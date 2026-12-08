@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fisio Prueba</title>
+<meta name="claude:search" content="Revista personal de fisioterapia que reúne artículos científicos recientes cada pocos días, ordenados por secciones como electroterapia, fisioterapia invasiva, tendinopatías, ejercicio terapéutico, roturas musculares, agentes físicos, ecografía, neurodegeneraciones, cardio, respiratorio y UCI. Cada artículo muestra un mini resumen en español y un botón Resumen que abre un resumen detallado por apartados y el enlace a la fuente. Parece el índice de una revista clínica.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fisio Prueba">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e18" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, clínico, sereno. IDEA: el índice de una revista clínica.
+   PICTURE: la propia lista de artículos. COLOUR: blanco, tinta, ultramar #1d2bd8.
+   TYPE: Spectral títulos + Inter texto. LAYOUT: una columna de lectura, pestañas de sección fijas. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mut:light-dark(#5d5a66,#a3a1b3);--line:light-dark(#e4e3ea,#262838);--ac:light-dark(#1d2bd8,#8f99ff);--soft:light-dark(#f2f3fd,#171a33);--card:light-dark(#fff,#12142a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.15;text-wrap:balance;margin:0}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:calc(env(safe-area-inset-top) + 22px) 0 10px;border-bottom:1px solid var(--line)}
+.prueba{margin:0 0 10px;padding:8px 12px;border-radius:8px;background:#e8590c;color:#fff;font-size:13px;font-weight:600}
+.top h1{font-size:clamp(30px,6vw,42px)}
+.top p{margin:6px 0 0;color:var(--mut);font-size:14px}
+.stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:14px}
+.stats b{font-family:Spectral,serif;font-size:22px;color:var(--ac);display:block;line-height:1}
+</style>
+<header class="top"><div class="wrap">
+  <div class="prueba">Versión de prueba · los cambios aquí no afectan a la app real</div>
+  <h1>Fisio Evidencia</h1>
+  <p id="upd">Cargando artículos…</p>
+  <div class="stats"><div><b id="sTot">–</b>artículos</div><div><b id="sNew">–</b>sin leer</div><div><b id="sSav">–</b>guardados</div></div>
+</div></header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;min-height:40px;font-size:14px;cursor:pointer;white-space:nowrap}
+.tab[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff}
+.tab small{opacity:.7;margin-left:4px}
+.tools{display:flex;gap:8px;padding:0 0 10px;flex-wrap:wrap}
+.tools input{flex:1 1 200px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;font-size:16px;min-height:44px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:0 12px;min-height:44px;font-size:14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--soft);color:var(--ac);font-weight:600}
+.sub{display:flex;gap:6px;flex-wrap:wrap;padding:0 0 10px}
+.sub button{border:1px dashed var(--line);background:none;border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer;min-height:34px}
+.sub button[aria-pressed=true]{border-style:solid;border-color:var(--ac);color:var(--ac)}
+</style>
+<nav class="nav"><div class="wrap">
+  <div class="tabs" id="tabs" role="toolbar" aria-label="Secciones"></div>
+  <div class="sub" id="sub" hidden></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Buscar: tendón de Aquiles, TENS, rodilla…" aria-label="Buscar">
+    <div class="seg" id="seg"><button data-f="todos" aria-pressed="true">Todos</button><button data-f="nuevos">Sin leer</button><button data-f="guardados">Guardados</button></div>
+  </div>
+</div></nav>
+
+<style>
+main{padding:18px 0 60px}
+.secHead{margin:8px 0 14px}
+.secHead h2{font-size:26px}
+.secHead p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.card{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px;margin:0 0 12px;transition:opacity .2s}
+.card.leido{opacity:.62}
+.meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--mut)}
+.pill{background:var(--soft);color:var(--ac);border-radius:6px;padding:2px 8px;font-weight:600;font-size:12.5px}
+.card h3{font-size:19px;margin:8px 0 6px}
+.mini{margin:0 0 12px;font-size:15.5px}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:none;border-radius:10px;padding:0 14px;min-height:44px;font-size:14px;cursor:pointer}
+.btn.pri{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:600}
+.btn[aria-pressed=true]{color:var(--ac);border-color:var(--ac)}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--mut)}
+.lote{font-size:13px;color:var(--mut);margin:18px 0 8px;border-top:1px solid var(--line);padding-top:10px}
+</style>
+<main class="wrap" id="main" aria-live="polite"><div class="empty">Cargando la biblioteca de artículos…</div></main>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(10,10,20,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.panel{background:var(--bg);width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px max(4vw,18px) calc(24px + env(safe-area-inset-bottom));animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+.panel h2{font-size:clamp(22px,4.5vw,28px);margin:10px 0 6px}
+.orig{font-size:13.5px;color:var(--mut);font-style:italic;margin:0 0 12px}
+.panel dl{margin:14px 0}
+.panel dt{font-family:Spectral,Georgia,serif;font-weight:600;font-size:18px;color:var(--ac);margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+.panel dt:first-child{border-top:0;padding-top:0}
+.panel dd{margin:6px 0 0;font-size:16px;line-height:1.65;max-width:68ch}
+.close{float:right;border:0;background:var(--soft);border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer}
+.src{font-size:13.5px;color:var(--mut);margin:14px 0}
+</style>
+<div class="sheet" id="sheet" hidden><div class="panel" role="dialog" aria-modal="true" aria-labelledby="dTit" id="panel"></div></div>
+
+<script>
+{
+const SEC=[
+ {id:'todo',n:'Todo'},
+ {id:'electroterapia',n:'Electroterapia',d:'TENS, NMES, corrientes analgésicas y excitomotoras.'},
+ {id:'invasiva',n:'Fisioterapia invasiva',d:'Punción seca, neuromodulación percutánea y técnicas con aguja.'},
+ {id:'tendinopatias',n:'Tendinopatías',d:'Diagnóstico, carga y tratamiento de tendones.'},
+ {id:'ejercicio',n:'Ejercicio terapéutico',d:'Ejercicio terapéutico y físico: dosis, tipos y resultados.'},
+ {id:'roturas',n:'Roturas musculares',d:'Lesión muscular, retorno al deporte y recaídas.'},
+ {id:'aft',n:'AFT',d:'Agentes físicos terapéuticos.',sub:['Diatermia','Ondas de choque','Magnetoterapia','EPI','Microcorrientes','Alto voltaje']},
+ {id:'ecografia',n:'Ecografía',d:'Ecografía aplicada a la fisioterapia.'},
+ {id:'otros',n:'Otros temas',d:'Temas cercanos que merece la pena conocer.'},
+ {id:'neuro',n:'Neurodegeneraciones',d:'Ejercicio terapéutico en enfermedades neurodegenerativas: Parkinson, esclerosis múltiple, ELA, Alzheimer.'},
+ {id:'cardio',n:'Cardio',d:'Rehabilitación cardiaca y fisioterapia cardiovascular.'},
+ {id:'respiratorio',n:'Respiratorio',d:'Fisioterapia respiratoria y rehabilitación pulmonar.'},
+ {id:'uci',n:'UCI',d:'Fisioterapia y movilización precoz en pacientes críticos.'}];
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
+let arts=[],meta={},sec='todo',subF='',filt='todos',q='';
+let st={leidos:{},guard:{}};
+try{st=Object.assign(st,JSON.parse(localStorage.getItem('fisioEvPrueba')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('fisioEvPrueba',JSON.stringify(st))}catch(e){}};
+const fmt=d=>{if(!d)return'';const [y,m,dd]=String(d).split('-').map(Number);return new Date(y,m-1,dd||1).toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'})};
+
+function counts(){
+  $('#sTot').textContent=arts.length;
+  $('#sNew').textContent=arts.filter(a=>!st.leidos[a.id]).length;
+  $('#sSav').textContent=arts.filter(a=>st.guard[a.id]).length;
+}
+function tabs(){
+  $('#tabs').innerHTML=SEC.map(s=>{const c=s.id==='todo'?arts.length:arts.filter(a=>a.seccion===s.id).length;
+    return `<button class="tab" data-s="${s.id}" aria-pressed="${s.id===sec}">${s.n}<small>${c}</small></button>`}).join('');
+  const S=SEC.find(s=>s.id===sec);
+  const sb=$('#sub');
+  if(S.sub){sb.hidden=false;sb.innerHTML=['',...S.sub].map(x=>`<button data-sub="${esc(x)}" aria-pressed="${x===subF}">${x||'Todas las técnicas'}</button>`).join('')}
+  else{sb.hidden=true;sb.innerHTML=''}
+}
+function list(){
+  const S=SEC.find(s=>s.id===sec);
+  const ql=q.trim().toLowerCase();
+  let L=arts.filter(a=>(sec==='todo'||a.seccion===sec)&&(!subF||a.subtema===subF)
+    &&(filt!=='nuevos'||!st.leidos[a.id])&&(filt!=='guardados'||st.guard[a.id])
+    &&(!ql||[a.titulo,a.titulo_original,a.mini,a.revista,a.subtema,(a.claves||[]).join(' ')].join(' ').toLowerCase().includes(ql)));
+  L.sort((a,b)=>String(b.añadido||'').localeCompare(String(a.añadido||''))||String(b.anio||'').localeCompare(String(a.anio||'')));
+  let h=`<div class="secHead"><h2>${S.n}</h2>${S.d?`<p>${S.d}</p>`:''}</div>`;
+  if(!L.length)h+=`<div class="empty">${arts.length?'Nada con estos filtros. Prueba otra sección o borra la búsqueda.':'Todavía no hay artículos guardados.'}</div>`;
+  let last='';
+  for(const a of L){
+    if(a.añadido!==last){h+=`<div class="lote">Añadidos el ${esc(fmt(a.añadido))}</div>`;last=a.añadido}
+    const secN=SEC.find(s=>s.id===a.seccion)?.n||'';
+    h+=`<article class="card ${st.leidos[a.id]?'leido':''}">
+      <div class="meta"><span class="pill">${esc(a.tipo)}</span>${sec==='todo'?`<span>${esc(secN)}</span>·`:''}${a.subtema?`<span>${esc(a.subtema)}</span>·`:''}<span>${esc(a.revista)}${a.anio?' · '+esc(a.anio):''}</span></div>
+      <h3>${esc(a.titulo)}</h3>
+      <p class="mini">${esc(a.mini)}</p>
+      <div class="acts"><button class="btn pri" data-open="${esc(a.id)}">Resumen</button>
+      <button class="btn" data-pass="${esc(a.id)}">${st.leidos[a.id]?'Visto':'Pasar'}</button>
+      <button class="btn" data-sav="${esc(a.id)}" aria-pressed="${!!st.guard[a.id]}">${st.guard[a.id]?'Guardado':'Guardar'}</button></div>
+    </article>`;
+  }
+  $('#main').innerHTML=h;
+}
+function render(){counts();tabs();list()}
+function open(id){
+  const a=arts.find(x=>x.id===id);if(!a)return;
+  st.leidos[id]=1;save();
+  const u=safeUrl(a.url);
+  const k=a.claves||[];const lab=['Qué estudia','Diseño y muestra','Resultados','Qué aporta a la clínica','Limitaciones'];
+  $('#panel').innerHTML=`<button class="close" id="cls" aria-label="Cerrar">×</button>
+   <div class="meta"><span class="pill">${esc(a.tipo)}</span>${a.subtema?`<span>${esc(a.subtema)}</span>`:''}</div>
+   <h2 id="dTit">${esc(a.titulo)}</h2>
+   ${a.titulo_original?`<p class="orig">Título original: ${esc(a.titulo_original)}</p>`:''}
+   <p class="mini">${esc(a.mini)}</p>
+   <dl>${k.map((t,i)=>`<dt>${esc(lab[i]||'Nota')}</dt><dd>${esc(t)}</dd>`).join('')}</dl>
+   <p class="src">${esc(a.autores||'')}${a.autores?'. ':''}${esc(a.revista)}${a.anio?', '+esc(a.anio):''}. Encontrado en ${esc(a.fuente)}.</p>
+   <div class="acts">${u?`<a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="${esc(u)}" target="_blank" rel="noopener">Abrir artículo completo</a>`:''}
+   <button class="btn" data-sav="${esc(a.id)}" aria-pressed="${!!st.guard[a.id]}">${st.guard[a.id]?'Guardado':'Guardar'}</button></div>`;
+  $('#sheet').hidden=false;$('#cls').focus();
+}
+const shut=()=>{$('#sheet').hidden=true;render()};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button,[data-s]');
+  if(e.target.id==='sheet')return shut();
+  if(!t)return;
+  if(t.id==='cls')return shut();
+  if(t.dataset.s){sec=t.dataset.s;subF='';location.hash=sec==='todo'?'':sec;render();window.scrollTo({top:0});return}
+  if(t.dataset.sub!==undefined){subF=t.dataset.sub;render();return}
+  if(t.dataset.f){filt=t.dataset.f;document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b===t));list();return}
+  if(t.dataset.open)return open(t.dataset.open);
+  if(t.dataset.pass){const i=t.dataset.pass;st.leidos[i]?delete st.leidos[i]:st.leidos[i]=1;save();render();return}
+  if(t.dataset.sav){const i=t.dataset.sav;st.guard[i]?delete st.guard[i]:st.guard[i]=1;save();t.setAttribute('aria-pressed',!!st.guard[i]);t.textContent=st.guard[i]?'Guardado':'Guardar';counts();return}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)shut()});
+$('#q').addEventListener('input',e=>{q=e.target.value;list()});
+const fromHash=()=>{const h=location.hash.slice(1);sec=SEC.some(s=>s.id===h)?h:'todo';subF='';render()};
+window.addEventListener('hashchange',fromHash);
+fromHash();
+
+const fail=()=>{$('#upd').textContent='No se pudo cargar la biblioteca.';$('#main').innerHTML='<div class="empty">No se pudieron cargar los artículos. Recarga la página.</div>'};
+fetch('../articulos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  arts=Array.isArray(d.articulos)?d.articulos.filter(a=>a&&a.id):[];
+  meta=d.meta||{};
+  if(meta.ultima)$('#upd').textContent=`Última actualización: ${fmt(meta.ultima)} · Próxima: ${fmt(meta.proxima)}`;
+  render();
+}).catch(fail);
+}
+</script>
+</body>
+</html>
