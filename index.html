@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Fisio Evidencia</title>
-<meta name="claude:search" content="Revista personal de fisioterapia que reúne artículos científicos recientes cada pocos días, ordenados por secciones como electroterapia, fisioterapia invasiva, tendinopatías, ejercicio terapéutico, roturas musculares, agentes físicos y ecografía. Cada artículo muestra un mini resumen en español y un botón Resumen que abre un resumen detallado por apartados y el enlace a la fuente. Parece el índice de una revista clínica.">
+<meta name="claude:search" content="Revista personal de fisioterapia que reúne artículos científicos recientes cada pocos días, ordenados por secciones como electroterapia, fisioterapia invasiva, tendinopatías, ejercicio terapéutico, roturas musculares, agentes físicos, ecografía, neurodegeneraciones, cardio, respiratorio y UCI. Cada artículo muestra un mini resumen en español y un botón Resumen que abre un resumen detallado por apartados y el enlace a la fuente. Parece el índice de una revista clínica.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -118,7 +118,11 @@ const SEC=[
  {id:'roturas',n:'Roturas musculares',d:'Lesión muscular, retorno al deporte y recaídas.'},
  {id:'aft',n:'AFT',d:'Agentes físicos terapéuticos.',sub:['Diatermia','Ondas de choque','Magnetoterapia','EPI','Microcorrientes','Alto voltaje']},
  {id:'ecografia',n:'Ecografía',d:'Ecografía aplicada a la fisioterapia.'},
- {id:'otros',n:'Otros temas',d:'Temas cercanos que merece la pena conocer.'}];
+ {id:'otros',n:'Otros temas',d:'Temas cercanos que merece la pena conocer.'},
+ {id:'neuro',n:'Neurodegeneraciones',d:'Ejercicio terapéutico en enfermedades neurodegenerativas: Parkinson, esclerosis múltiple, ELA, Alzheimer.'},
+ {id:'cardio',n:'Cardio',d:'Rehabilitación cardiaca y fisioterapia cardiovascular.'},
+ {id:'respiratorio',n:'Respiratorio',d:'Fisioterapia respiratoria y rehabilitación pulmonar.'},
+ {id:'uci',n:'UCI',d:'Fisioterapia y movilización precoz en pacientes críticos.'}];
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
