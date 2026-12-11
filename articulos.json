@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-08",
-  "proxima": "2026-12-09"
+  "ultima": "2026-12-11",
+  "proxima": "2026-12-12"
  },
  "articulos": [
+  {
+   "id": "interferenciales-artrosis-rodilla-2022",
+   "seccion": "electroterapia",
+   "subtema": "Interferenciales",
+   "tipo": "Metaanálisis",
+   "titulo": "Eficacia de las corrientes interferenciales en la artrosis de rodilla: revisión sistemática y metaanálisis de ensayos aleatorizados",
+   "titulo_original": "Effectiveness of interferential current therapy in patients with knee osteoarthritis: a systematic review and meta-analysis of randomized controlled trials",
+   "autores": "Chen HL, Yang FA, Lee TH, Liou TH, Escorpizo R, Chen HC",
+   "revista": "Scientific Reports",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9188606",
+   "añadido": "2026-12-11",
+   "mini": "10 ensayos y 493 pacientes con artrosis de rodilla: las interferenciales reducen el dolor a corto plazo (SMD −0,64) y a largo plazo (SMD −0,36). La mejora de la función solo se ve a corto plazo y es pequeña.",
+   "claves": [
+    "Las corrientes interferenciales son una de las electroterapias más usadas para el dolor de rodilla, pero su eficacia en la artrosis no estaba clara. Este metaanálisis reúne los ensayos aleatorizados que comparan interferenciales con placebo, simulación o control. Mide dolor, función (WOMAC), marcha y rigidez a corto y largo plazo.",
+    "Revisión sistemática y metaanálisis registrada en PROSPERO (CRD42021272873), siguiendo PRISMA. La calidad de los ensayos se valoró con la escala PEDro. Se incluyeron 10 ensayos con 493 pacientes: 262 recibieron interferenciales y 231 fueron controles. Las interferenciales se aplicaron solas o añadidas a ejercicio u otras terapias.",
+    "Dolor a corto plazo: SMD −0,64 (IC 95 %: −1,04 a −0,25; 9 ensayos, 467 pacientes). Dolor a largo plazo: SMD −0,36 (IC 95 %: −0,60 a −0,11). WOMAC a corto plazo, tras análisis de sensibilidad: SMD −0,39 (IC 95 %: −0,77 a −0,02). No hubo diferencias en WOMAC a largo plazo, test de marcha ni rigidez. No se notificaron efectos adversos graves.",
+    "Las interferenciales pueden ser un complemento para bajar el dolor en la artrosis de rodilla, sobre todo en las primeras semanas. El efecto sobre la función es pequeño y no se mantiene, así que no sustituyen al ejercicio. Tiene sentido usarlas como apoyo analgésico para facilitar que el paciente haga su programa de ejercicio.",
+    "La heterogeneidad fue moderada o alta porque los parámetros y protocolos de interferenciales variaron mucho entre estudios. Varios ensayos no cegaron bien a terapeutas ni pacientes. Solo 3 ensayos tuvieron seguimiento de más de 2 meses y 5 midieron solo justo al terminar el tratamiento. Es un trabajo de 2022: los autores piden ensayos más grandes y con seguimiento más largo."
+   ]
+  },
+  {
+   "id": "pens-ecoguiada-hombro-postquirurgico-2026",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico",
+   "titulo": "Estimulación eléctrica nerviosa percutánea ecoguiada (PENS) añadida a fisioterapia multimodal para el dolor de hombro tras cirugía",
+   "titulo_original": "Ultrasound-Guided Percutaneous Electrical Nerve Stimulation (PENS) as an Adjunct to a Multimodal Physical Therapy Program for Postoperative Shoulder Pain: A Randomized Clinical Trial",
+   "autores": "Abril-Serván MJ, García-Sanz F, Cases-Sebastia A, Rodríguez-Jiménez J, Gallego-Sendarrubias GM, Cleland JA, Arias-Buría JL",
+   "revista": "Healthcare",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2227-9032/14/11/1471",
+   "añadido": "2026-12-11",
+   "mini": "70 pacientes tras artroscopia de hombro: añadir 2 sesiones de PENS ecoguiada sobre los nervios supraescapular y axilar mejoró más la discapacidad (DASH −13,3 puntos a 3 meses) y la función (SPADI −13,9). El dolor no difirió entre grupos a los 3 meses.",
+   "claves": [
+    "Tras una artroscopia de hombro, el dolor y la discapacidad pueden frenar la rehabilitación. Este ensayo valora si añadir neuromodulación percutánea (PENS) ecoguiada sobre los nervios supraescapular y axilar mejora los resultados de un programa de terapia manual y ejercicio. Mide dolor, discapacidad, función, umbral de dolor a la presión, fuerza y movilidad.",
+    "Ensayo aleatorizado de grupos paralelos (NCT06331871) con 70 pacientes operados de hombro, 35 por grupo; edad media 50 años y 35,7 % mujeres. Ambos grupos hicieron terapia manual y ejercicio durante 12 semanas, empezando 4 semanas después de la cirugía. El grupo experimental recibió además 2 sesiones de PENS ecoguiada. Los evaluadores estaban cegados; pacientes y terapeutas no.",
+    "Dolor (NPRS): interacción grupo × tiempo significativa (p = 0,007), pero sin diferencia entre grupos a los 3 meses (p = 0,126). Discapacidad (DASH): diferencia a los 3 meses de −13,3 puntos (IC 95 %: −23,3 a −3,3). Función (SPADI): −13,9 puntos (IC 95 %: −25,9 a −1,9). El umbral de dolor a la presión mejoró en el infraespinoso, no en deltoides ni tibial anterior. Algunas medidas de fuerza y movilidad mejoraron más con PENS, con efectos pequeños.",
+    "Pocas sesiones de PENS ecoguiada pueden sumar algo de mejora en discapacidad y función al programa habitual tras cirugía de hombro. Los propios autores piden cautela: muchos intervalos de confianza no alcanzan la diferencia mínima clínicamente importante. Es una opción a considerar como complemento, no como base del tratamiento, que sigue siendo terapia manual y ejercicio.",
+    "Estudio de un solo centro y sin grupo de PENS simulada, así que no se puede separar el efecto placebo. Ni pacientes ni terapeutas estaban cegados. Seguimiento de solo 3 meses y dosis de PENS no optimizada (2 sesiones). Mezcla de procedimientos quirúrgicos y no se registró el consumo de analgésicos."
+   ]
+  },
+  {
+   "id": "tendinopatia-rotuliana-hsr-ultrasonido-2024",
+   "seccion": "tendinopatias",
+   "subtema": "Rotuliana",
+   "tipo": "Ensayo clínico",
+   "titulo": "Entrenamiento de resistencia pesada y lenta (HSR) y ultrasonido terapéutico de alta dosis en la tendinopatía rotuliana",
+   "titulo_original": "Comprehensive assessment of heavy slow resistance training and high-dose therapeutic ultrasound in managing patellar tendinopathy, a randomized single-blind controlled trial",
+   "autores": "Xiao L, Zhou H, He J, Liu H, Li Y, Liu Z, Hu H",
+   "revista": "BMC Sports Science, Medicine and Rehabilitation",
+   "anio": "2024",
+   "fuente": "BMC / Springer (acceso libre)",
+   "url": "https://link.springer.com/article/10.1186/s13102-024-01004-2",
+   "añadido": "2026-12-11",
+   "mini": "51 universitarios con tendinopatía rotuliana, 8 semanas: el VISA-P subió 17 puntos con HSR, 6 con ultrasonido y 21 combinando ambos. El ultrasonido solo fue el que menos ayudó.",
+   "claves": [
+    "El entrenamiento de resistencia pesada y lenta (HSR) es una de las bases del tratamiento de la tendinopatía rotuliana. El ultrasonido terapéutico sigue usándose mucho en clínica. Este ensayo compara HSR, ultrasonido de alta dosis y la combinación de ambos en dolor, función, equilibrio, salto, fuerza y características ecográficas del tendón.",
+    "Ensayo aleatorizado simple ciego (ISRCTN11447397, registro retrospectivo) con 51 estudiantes de 18 a 25 años, 17 por grupo, durante 8 semanas. HSR: 3 sesiones semanales de sentadilla, prensa y sentadilla búlgara, 4 series, ritmo 3 s excéntrico y 3 s concéntrico, progresando de 12RM a 6RM. Ultrasonido: 3 sesiones semanales sobre todo el tendón rotuliano, rodilla en flexión de unos 20°. Se midió VISA-P, EVA, Y-balance, test de Thomas, salto horizontal, fuerza isométrica y ecografía del tendón.",
+    "Los tres grupos mejoraron en VISA-P y EVA (p < 0,01). Cambio medio en VISA-P a las 8 semanas: +17 con HSR, +6 con ultrasonido y +21 con la combinación. En la EVA, la combinación superó a HSR (p < 0,05) y al ultrasonido (p < 0,01). A las 16 semanas, los grupos de HSR y combinado siguieron mejorando, mientras que el grupo de ultrasonido bajó ligeramente (de 74 a 70 puntos).",
+    "El ejercicio de carga progresiva sigue siendo el núcleo del tratamiento: el ultrasonido solo aporta poco y su efecto no se mantiene. Añadir ultrasonido al HSR dio algo más de mejora en este estudio. Útil para explicar al paciente que la pieza clave es la carga y que cualquier agente físico, si se usa, es un complemento.",
+    "Muestra pequeña de jóvenes universitarios, poco extrapolable a deportistas de élite o pacientes mayores. Los instructores no estaban cegados y algunos participantes pudieron hacer otros deportes. Seguimiento solo hasta las 16 semanas. Registro del ensayo retrospectivo."
+   ]
+  },
+  {
+   "id": "ejercicio-postura-cabeza-adelantada-cervicalgia-2026",
+   "seccion": "ejercicio",
+   "subtema": "Cervical",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicio terapéutico para la postura de cabeza adelantada en pacientes con dolor cervical",
+   "titulo_original": "Therapeutic Exercise for Forward Head Posture in Neck Pain Patients: A Systematic Review and Meta-Analysis",
+   "autores": "Xing Y, Wang R, Zhao X, Xu A",
+   "revista": "Journal of Pain Research",
+   "anio": "2026",
+   "fuente": "Dove Press (acceso libre)",
+   "url": "https://www.dovepress.com/therapeutic-exercise-for-forward-head-posture-in-neck-pain-patients-a--peer-reviewed-fulltext-article-JPR",
+   "añadido": "2026-12-11",
+   "mini": "10 ensayos y 550 pacientes con dolor cervical y cabeza adelantada: el ejercicio mejora el ángulo craneovertebral 3,4°, baja el dolor 1,4 puntos en la EVA y el NDI 5,4 puntos. Certeza moderada para la postura y baja para dolor y discapacidad.",
+   "claves": [
+    "La postura de cabeza adelantada se asocia con frecuencia al dolor cervical. Este metaanálisis evalúa si el ejercicio terapéutico (fortalecimiento, estiramientos, estabilización, propiocepción y corrección postural) mejora el ángulo craneovertebral, el dolor y la discapacidad cervical. También explora si importa combinar tipos de ejercicio o la duración del programa.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados (PROSPERO CRD420241331709), con PRISMA 2020 y modelo de efectos aleatorios. Se incluyeron 10 ensayos con 550 participantes. Los controles fueron placebo, no ejercicio, agentes físicos, medicación, otro ejercicio, intervención mínima o lista de espera. Se analizaron subgrupos: ejercicio único frente a combinado, y menos de 8 semanas frente a 8 o más.",
+    "Ángulo craneovertebral: +3,38° (IC 95 %: 2,10 a 4,65; 8 estudios, 420 participantes). Dolor (EVA): −1,42 puntos (IC 95 %: −2,11 a −0,73; 9 estudios, 480 participantes). Discapacidad (NDI): −5,44 puntos (IC 95 %: −8,56 a −2,32; 8 estudios, 400 participantes). Los análisis exploratorios apuntan a más beneficio con ejercicio combinado y con programas de 8 semanas o más. Certeza GRADE moderada para el ángulo y baja para dolor y discapacidad.",
+    "Un programa de ejercicio combinado (fuerza, estiramientos, control postural) de al menos 8 semanas es una opción razonable en pacientes con cervicalgia y cabeza adelantada. La mejora del dolor ronda 1,4 puntos sobre 10, modesta. Conviene explicar al paciente que la postura cambia poco en grados y que el objetivo principal es el dolor y la función.",
+    "Solo 10 ensayos, varios con muestras pequeñas. Heterogeneidad muy alta (I² de 74,6 % a 95,5 %). Los subgrupos son exploratorios y con poca potencia. Seguimiento casi siempre a corto plazo, parámetros de ejercicio mal descritos, sin cegamiento posible y solo estudios en inglés."
+   ]
+  },
   {
    "id": "parkinson-miembro-superior-dosis-2026",
    "seccion": "neuro",
