@@ -31,6 +31,18 @@
    "id": "artrosis"
   },
   {
+   "t": "Artrosis de codo",
+   "cat": "Codo",
+   "d": "Desgaste de la articulación del codo, poco frecuente, que aparece en trabajadores manuales pesados, deportistas de lanzamiento o tras fracturas. Da dolor al final del movimiento y pérdida de extensión.",
+   "id": "artrosis-de-codo"
+  },
+  {
+   "t": "Artrosis glenohumeral",
+   "cat": "Hombro",
+   "d": "Desgaste del cartílago de la articulación del hombro, menos frecuente que en rodilla o cadera. Da dolor profundo, rigidez y pérdida de rotación externa, a menudo con crepitación. Puede ser primaria o secundaria a roturas masivas del manguito (artropatía de manguito).",
+   "id": "artrosis-glenohumeral"
+  },
+  {
    "t": "Asma",
    "cat": "Cardiorrespiratorio",
    "d": "Enfermedad inflamatoria crónica de las vías respiratorias con obstrucción variable y reversible del flujo aéreo. Da sibilancias, disnea, opresión en el pecho y tos, a menudo por desencadenantes (alérgenos, ejercicio, frío).",
@@ -77,6 +89,42 @@
    "cat": "Rodilla",
    "d": "Dolor en la cara interna de la tibia, unos centímetros por debajo de la interlínea, donde se insertan sartorio, recto interno y semitendinoso. Es frecuente en mujeres con artrosis de rodilla y sobrepeso.",
    "id": "bursitis-anserina"
+  },
+  {
+   "t": "Bursitis del iliopsoas",
+   "cat": "Cadera y pelvis",
+   "d": "Inflamación de la bursa situada entre el tendón del iliopsoas y la cadera. Da dolor en la ingle al flexionar la cadera y puede asociarse a un chasquido interno de la cadera.",
+   "id": "bursitis-del-iliopsoas"
+  },
+  {
+   "t": "Bursitis olecraniana",
+   "cat": "Codo",
+   "d": "Inflamación de la bursa situada sobre el olécranon, en la punta del codo. Da una hinchazón blanda y visible, por apoyo repetido del codo, golpe, gota o infección.",
+   "id": "bursitis-olecraniana"
+  },
+  {
+   "t": "Bursitis prepatelar",
+   "cat": "Rodilla",
+   "d": "Inflamación de la bursa situada delante de la rótula, por arrodillarse mucho («rodilla de beata» o de fregona) o por golpes. Da una hinchazón blanda por delante de la rótula.",
+   "id": "bursitis-prepatelar"
+  },
+  {
+   "t": "Bursitis retrocalcánea",
+   "cat": "Tobillo y pie",
+   "d": "Inflamación de la bursa situada entre el tendón de Aquiles y el calcáneo. Suele acompañar a la tendinopatía insercional del Aquiles y a la deformidad de Haglund. Duele con el calzado que roza el talón.",
+   "id": "bursitis-retrocalcanea"
+  },
+  {
+   "t": "Bursitis subacromial",
+   "cat": "Hombro",
+   "d": "Inflamación o engrosamiento de la bursa subacromio-deltoidea, situada entre el acromion y el manguito rotador. Suele acompañar a la tendinopatía del manguito y da dolor en la cara lateral del hombro al elevar el brazo. En ecografía se ve como una bursa engrosada o con líquido.",
+   "id": "bursitis-subacromial"
+  },
+  {
+   "t": "Cadera en resorte",
+   "cat": "Cadera y pelvis",
+   "d": "Chasquido audible o palpable al mover la cadera. El externo se debe al roce de la cintilla iliotibial sobre el trocánter; el interno, al del tendón del iliopsoas sobre la eminencia iliopectínea. Muchas veces no duele.",
+   "id": "cadera-en-resorte"
   },
   {
    "t": "Capsulitis adhesiva (hombro congelado)",
@@ -128,9 +176,15 @@
   },
   {
    "t": "Codo de niñera (pronación dolorosa)",
-   "cat": "Codo, muñeca y mano",
+   "cat": "Codo",
    "d": "Subluxación de la cabeza del radio fuera del ligamento anular, típica en niños de 1 a 5 años al tirar bruscamente del brazo. El niño deja el brazo colgando en pronación. Se reduce con una maniobra sencilla.",
    "id": "codo-de-ninera-pronacion-dolorosa"
+  },
+  {
+   "t": "Condromalacia rotuliana",
+   "cat": "Rodilla",
+   "d": "Reblandecimiento y desgaste del cartílago de la cara posterior de la rótula. Es un hallazgo de imagen o artroscopia que puede acompañar al dolor femoropatelar, pero no siempre se relaciona con los síntomas.",
+   "id": "condromalacia-rotuliana"
   },
   {
    "t": "Conmoción cerebral",
@@ -146,7 +200,7 @@
   },
   {
    "t": "Contusión muscular",
-   "cat": "Músculo",
+   "cat": "Muslo y pierna",
    "d": "Lesión del músculo por un golpe directo que produce hematoma, dolor y pérdida de movilidad. Es frecuente en el cuádriceps en deportes de contacto («bocadillo»).",
    "id": "contusion-muscular"
   },
@@ -170,7 +224,7 @@
   },
   {
    "t": "Dedo en resorte",
-   "cat": "Tendones",
+   "cat": "Muñeca y mano",
    "d": "Bloqueo o chasquido al flexionar o extender un dedo porque el tendón flexor se engancha en la polea A1 engrosada. También llamado tenosinovitis estenosante.",
    "id": "dedo-en-resorte"
   },
@@ -224,7 +278,7 @@
   },
   {
    "t": "Distensión muscular",
-   "cat": "Músculo",
+   "cat": "Conceptos generales",
    "d": "Lesión muscular leve, sin rotura macroscópica de fibras o con rotura mínima. Da dolor y tensión pero conserva la mayor parte de la fuerza. En las clasificaciones actuales equivale a lesiones de grado bajo.",
    "id": "distension-muscular"
   },
@@ -272,9 +326,15 @@
   },
   {
    "t": "DOMS (agujetas)",
-   "cat": "Músculo",
+   "cat": "Conceptos generales",
    "d": "Dolor muscular de aparición tardía, 24-72 h después de un ejercicio nuevo o intenso, sobre todo excéntrico. Se debe a microlesión y a la respuesta posterior; no se debe al ácido láctico. Se resuelve solo en unos días.",
    "id": "doms-agujetas"
+  },
+  {
+   "t": "Dorsalgia",
+   "cat": "Columna",
+   "d": "Dolor en la región dorsal o torácica de la espalda. La mayoría es mecánica, pero tiene más causas graves que la lumbalgia (fractura osteoporótica, causas cardiacas o viscerales), por lo que conviene vigilar las banderas rojas.",
+   "id": "dorsalgia"
   },
   {
    "t": "Edema",
@@ -296,7 +356,7 @@
   },
   {
    "t": "Enfermedad de Dupuytren",
-   "cat": "Codo, muñeca y mano",
+   "cat": "Muñeca y mano",
    "d": "Engrosamiento y retracción de la fascia palmar que forma nódulos y cuerdas y lleva los dedos (sobre todo 4º y 5º) a flexión sin poder extenderlos. No suele doler.",
    "id": "enfermedad-de-dupuytren"
   },
@@ -350,13 +410,13 @@
   },
   {
    "t": "Epicondilalgia lateral",
-   "cat": "Tendones",
+   "cat": "Codo",
    "d": "Dolor en el epicóndilo lateral del codo por tendinopatía de los extensores de muñeca, sobre todo el extensor radial corto del carpo. También llamada «codo de tenista», aunque la mayoría de casos no son tenistas. Duele al agarrar y al extender la muñeca contra resistencia.",
    "id": "epicondilalgia-lateral"
   },
   {
    "t": "Epicondilalgia medial",
-   "cat": "Tendones",
+   "cat": "Codo",
    "d": "Dolor en el epicóndilo medial del codo por tendinopatía de los flexores y pronadores de muñeca. Se llama «codo de golfista». Duele al flexionar la muñeca y al pronar contra resistencia.",
    "id": "epicondilalgia-medial"
   },
@@ -494,15 +554,27 @@
   },
   {
    "t": "Fractura de Colles",
-   "cat": "Codo, muñeca y mano",
+   "cat": "Muñeca y mano",
    "d": "Fractura del extremo distal del radio con desplazamiento dorsal del fragmento, por caída sobre la mano en extensión. Da la deformidad en «dorso de tenedor». Es muy frecuente en mujeres mayores con osteoporosis.",
    "id": "fractura-de-colles"
   },
   {
    "t": "Fractura de escafoides",
-   "cat": "Codo, muñeca y mano",
+   "cat": "Muñeca y mano",
    "d": "Fractura del hueso escafoides del carpo por caída sobre la mano extendida. Duele en la tabaquera anatómica. Su riego es precario, por lo que tiene riesgo de no consolidar o de necrosis.",
    "id": "fractura-de-escafoides"
+  },
+  {
+   "t": "Fractura de húmero proximal",
+   "cat": "Hombro",
+   "d": "Fractura de la cabeza o el cuello del húmero, típica en mayores con osteoporosis tras una caída. La mayoría se tratan sin cirugía, con inmovilización breve y movilización precoz.",
+   "id": "fractura-de-humero-proximal"
+  },
+  {
+   "t": "Fractura de tobillo",
+   "cat": "Tobillo y pie",
+   "d": "Fractura de uno o varios maléolos (peroné, tibia o maléolo posterior), normalmente por torsión del pie. Se clasifica según Weber o Lauge-Hansen. Puede ser estable y tratarse con bota, o inestable y requerir cirugía.",
+   "id": "fractura-de-tobillo"
   },
   {
    "t": "Fractura por estrés",
@@ -656,7 +728,7 @@
   },
   {
    "t": "Lesión de isquiotibiales",
-   "cat": "Músculo",
+   "cat": "Muslo y pierna",
    "d": "La lesión muscular más frecuente en deportes con sprint. Suele afectar a la cabeza larga del bíceps femoral en la unión miotendinosa. Tiene alta tasa de recaída. El ejercicio excéntrico (curl nórdico) reduce el riesgo.",
    "id": "lesion-de-isquiotibiales"
   },
@@ -674,7 +746,7 @@
   },
   {
    "t": "Lesión del recto femoral",
-   "cat": "Músculo",
+   "cat": "Muslo y pierna",
    "d": "Rotura del recto femoral, típica al chutar o esprintar. Puede afectar al tendón central (septum), con peor pronóstico y vuelta al deporte más larga.",
    "id": "lesion-del-recto-femoral"
   },
@@ -740,7 +812,7 @@
   },
   {
    "t": "Miositis osificante",
-   "cat": "Músculo",
+   "cat": "Muslo y pierna",
    "d": "Formación de hueso dentro de un músculo tras un traumatismo, sobre todo después de contusiones grandes del cuádriceps. Se sospecha si el dolor y la pérdida de movilidad no mejoran tras 2-3 semanas. Se confirma con ecografía o radiografía.",
    "id": "miositis-osificante"
   },
@@ -824,7 +896,7 @@
   },
   {
    "t": "Pierna de tenista",
-   "cat": "Músculo",
+   "cat": "Muslo y pierna",
    "d": "Rotura de la cabeza medial del gemelo en su unión con el tendón, al extender la rodilla con el tobillo en flexión dorsal. Da un dolor brusco en la pantorrilla, como una pedrada.",
    "id": "pierna-de-tenista"
   },
@@ -866,7 +938,7 @@
   },
   {
    "t": "Punto gatillo miofascial",
-   "cat": "Músculo",
+   "cat": "Conceptos generales",
    "d": "Zona hiperirritable en una banda tensa de músculo esquelético, dolorosa a la presión, que puede dar dolor referido y respuesta de espasmo local. Se clasifica en activo (reproduce el dolor del paciente) o latente.",
    "id": "punto-gatillo-miofascial"
   },
@@ -878,7 +950,7 @@
   },
   {
    "t": "Rabdomiólisis",
-   "cat": "Músculo",
+   "cat": "Conceptos generales",
    "d": "Destrucción de fibras musculares con salida de su contenido a la sangre (mioglobina, CK). Puede darse por ejercicio extremo, traumatismo o fármacos. Da dolor, debilidad y orina oscura, y puede causar insuficiencia renal.",
    "id": "rabdomiolisis"
   },
@@ -902,7 +974,7 @@
   },
   {
    "t": "Rizartrosis",
-   "cat": "Codo, muñeca y mano",
+   "cat": "Muñeca y mano",
    "d": "Artrosis de la articulación trapeciometacarpiana, en la base del pulgar. Es muy frecuente en mujeres a partir de los 50 años. Da dolor al hacer pinza y al girar llaves o abrir botes, y con el tiempo deformidad en aducción.",
    "id": "rizartrosis"
   },
@@ -926,13 +998,13 @@
   },
   {
    "t": "Rotura del tendón de Aquiles",
-   "cat": "Tendones",
+   "cat": "Tobillo y pie",
    "d": "Rotura parcial o completa del tendón de Aquiles, normalmente por una contracción brusca en deportistas de 30-50 años. Se siente como una pedrada en la pantorrilla. La prueba de Thompson es positiva. Se trata con cirugía o de forma conservadora con carga funcional precoz.",
    "id": "rotura-del-tendon-de-aquiles"
   },
   {
    "t": "Rotura muscular",
-   "cat": "Músculo",
+   "cat": "Conceptos generales",
    "d": "Lesión con pérdida de continuidad de fibras musculares, normalmente por contracción excéntrica en un sprint o estiramiento brusco. Es típica en isquiotibiales, recto femoral y gemelo. Se clasifica por extensión y localización, por ejemplo con la clasificación británica de atletismo (BAMIC).",
    "id": "rotura-muscular"
   },
@@ -962,13 +1034,13 @@
   },
   {
    "t": "Síndrome compartimental agudo",
-   "cat": "Músculo",
+   "cat": "Conceptos generales",
    "d": "Aumento rápido de presión en un compartimento muscular, normalmente tras fractura o aplastamiento, que compromete la circulación. Es una urgencia quirúrgica. El signo clave es un dolor desproporcionado que empeora al estirar pasivamente el músculo.",
    "id": "sindrome-compartimental-agudo"
   },
   {
    "t": "Síndrome compartimental crónico de esfuerzo",
-   "cat": "Músculo",
+   "cat": "Muslo y pierna",
    "d": "Aumento de presión dentro de un compartimento muscular durante el ejercicio, casi siempre en la pierna. Da dolor, tensión y a veces hormigueo que aparecen a una distancia fija y ceden al parar. Se confirma midiendo la presión intracompartimental.",
    "id": "sindrome-compartimental-cronico-de-esfuerzo"
   },
@@ -998,7 +1070,7 @@
   },
   {
    "t": "Síndrome de dolor miofascial",
-   "cat": "Músculo",
+   "cat": "Conceptos generales",
    "d": "Dolor regional originado en puntos gatillo miofasciales: nódulos dolorosos en una banda tensa del músculo que reproducen un dolor referido característico. Es una indicación frecuente de punción seca.",
    "id": "sindrome-de-dolor-miofascial"
   },
@@ -1010,7 +1082,7 @@
   },
   {
    "t": "Síndrome de estrés tibial medial (periostitis)",
-   "cat": "Tobillo y pie",
+   "cat": "Muslo y pierna",
    "d": "Dolor difuso a lo largo del borde interno de la tibia, en su tercio distal, provocado por la carrera. Es frecuente en corredores que aumentan la carga de entrenamiento demasiado rápido. Si no se controla, puede progresar a fractura por estrés.",
    "id": "sindrome-de-estres-tibial-medial-periostitis"
   },
@@ -1027,14 +1099,20 @@
    "id": "sindrome-de-la-cintilla-iliotibial"
   },
   {
+   "t": "Síndrome de la grasa de Hoffa",
+   "cat": "Rodilla",
+   "d": "Dolor en la parte anterior de la rodilla, bajo el tendón rotuliano, por irritación o pinzamiento de la grasa infrapatelar (de Hoffa). Duele en hiperextensión y al estar de pie mucho tiempo.",
+   "id": "sindrome-de-la-grasa-de-hoffa"
+  },
+  {
    "t": "Síndrome del túnel carpiano",
-   "cat": "Codo, muñeca y mano",
+   "cat": "Muñeca y mano",
    "d": "Compresión del nervio mediano en el túnel carpiano de la muñeca. Da hormigueo y dolor en los dedos 1º a 3º y en la mitad del 4º, peor de noche, y en fases avanzadas atrofia de la eminencia tenar. Es la neuropatía por atrapamiento más frecuente.",
    "id": "sindrome-del-tunel-carpiano"
   },
   {
    "t": "Síndrome del túnel cubital",
-   "cat": "Codo, muñeca y mano",
+   "cat": "Codo",
    "d": "Compresión del nervio cubital en el codo, en el canal epitrocleo-olecraniano. Da hormigueo en los dedos 4º y 5º, peor con el codo flexionado mucho tiempo, y debilidad de la musculatura intrínseca de la mano.",
    "id": "sindrome-del-tunel-cubital"
   },
@@ -1088,67 +1166,67 @@
   },
   {
    "t": "Tendinopatía aquílea",
-   "cat": "Tendones",
+   "cat": "Tobillo y pie",
    "d": "Dolor y disfunción del tendón de Aquiles relacionados con la carga. Puede ser de porción media (2-6 cm por encima de la inserción, la más frecuente) o insercional (en el calcáneo). Da rigidez matutina y dolor al correr o saltar.",
    "id": "tendinopatia-aquilea"
   },
   {
    "t": "Tendinopatía calcificante del hombro",
-   "cat": "Tendones",
+   "cat": "Hombro",
    "d": "Depósito de cristales de hidroxiapatita cálcica en un tendón del manguito rotador, sobre todo el supraespinoso. Puede ser asintomática o dar dolor intenso, en especial en la fase de reabsorción. Es una indicación clásica de ondas de choque.",
    "id": "tendinopatia-calcificante-del-hombro"
   },
   {
    "t": "Tendinopatía de los peroneos",
-   "cat": "Tendones",
+   "cat": "Tobillo y pie",
    "d": "Dolor detrás o debajo del maléolo externo por afectación de los tendones peroneo largo y corto. Se asocia a esguinces de tobillo de repetición e inestabilidad lateral.",
    "id": "tendinopatia-de-los-peroneos"
   },
   {
    "t": "Tendinopatía del bíceps largo",
-   "cat": "Tendones",
+   "cat": "Hombro",
    "d": "Dolor en la cara anterior del hombro por afectación de la porción larga del bíceps en la corredera bicipital. A menudo va unida a lesiones del manguito rotador o del labrum superior (SLAP).",
    "id": "tendinopatia-del-biceps-largo"
   },
   {
    "t": "Tendinopatía del cuádriceps",
-   "cat": "Tendones",
+   "cat": "Rodilla",
    "d": "Dolor en la inserción del tendón cuadricipital en el polo superior de la rótula. Es menos frecuente que la rotuliana y aparece en deportes de salto y en personas mayores.",
    "id": "tendinopatia-del-cuadriceps"
   },
   {
    "t": "Tendinopatía del manguito rotador",
-   "cat": "Tendones",
+   "cat": "Hombro",
    "d": "Dolor de hombro relacionado con los tendones del manguito rotador, sobre todo el supraespinoso. Da dolor en la cara lateral del brazo al elevarlo, al dormir sobre ese lado y debilidad. Hoy se engloba en el «dolor de hombro relacionado con el manguito rotador».",
    "id": "tendinopatia-del-manguito-rotador"
   },
   {
    "t": "Tendinopatía del tibial posterior",
-   "cat": "Tendones",
+   "cat": "Tobillo y pie",
    "d": "Afectación del tendón tibial posterior, el principal soporte dinámico del arco interno del pie. Si progresa, produce pie plano adquirido del adulto. Da dolor detrás del maléolo interno y dificultad para ponerse de puntillas con un pie.",
    "id": "tendinopatia-del-tibial-posterior"
   },
   {
    "t": "Tendinopatía glútea",
-   "cat": "Tendones",
+   "cat": "Cadera y pelvis",
    "d": "Dolor en la cara lateral de la cadera por afectación de los tendones del glúteo medio y menor en el trocánter mayor, a menudo con bursitis asociada. Es frecuente en mujeres de más de 40 años. Duele al tumbarse sobre ese lado, al subir escaleras y al cruzar las piernas. Forma parte del síndrome doloroso del trocánter mayor.",
    "id": "tendinopatia-glutea"
   },
   {
    "t": "Tendinopatía insercional del Aquiles",
-   "cat": "Tendones",
+   "cat": "Tobillo y pie",
    "d": "Afectación del tendón de Aquiles en su inserción en el calcáneo. Suele asociarse a compresión contra el hueso (deformidad de Haglund, bursitis retrocalcánea) y responde peor a los estiramientos en dorsiflexión, que comprimen la zona.",
    "id": "tendinopatia-insercional-del-aquiles"
   },
   {
    "t": "Tendinopatía proximal de isquiotibiales",
-   "cat": "Tendones",
+   "cat": "Cadera y pelvis",
    "d": "Dolor en la tuberosidad isquiática por afectación del origen común de los isquiotibiales. Duele al estar sentado mucho tiempo, al correr cuesta arriba o en flexión de cadera con rodilla extendida.",
    "id": "tendinopatia-proximal-de-isquiotibiales"
   },
   {
    "t": "Tendinopatía rotuliana",
-   "cat": "Tendones",
+   "cat": "Rodilla",
    "d": "Dolor y disfunción del tendón rotuliano, casi siempre en su inserción en el polo inferior de la rótula. Es típica de deportes con saltos (voleibol, baloncesto), por lo que también se llama «rodilla del saltador». El dolor aparece al cargar, en sentadilla o salto, y es proporcional a la carga.",
    "id": "tendinopatia-rotuliana"
   },
@@ -1166,7 +1244,7 @@
   },
   {
    "t": "Tenosinovitis de De Quervain",
-   "cat": "Tendones",
+   "cat": "Muñeca y mano",
    "d": "Engrosamiento de la vaina del primer compartimento dorsal de la muñeca (abductor largo y extensor corto del pulgar). Da dolor en el lado radial de la muñeca al mover el pulgar. La prueba de Finkelstein suele ser positiva. Es frecuente en el posparto.",
    "id": "tenosinovitis-de-de-quervain"
   },
