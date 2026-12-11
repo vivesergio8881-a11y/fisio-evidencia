@@ -196,12 +196,11 @@ const SEC=[
  {id:'roturas',n:'Roturas musculares',c:'#e03131',c2:'#ff6b6b',i:'musculo',d:'Lesión muscular, vuelta al deporte y recaídas.'},
  {id:'aft',n:'AFT',c:'#6741d9',c2:'#9775fa',i:'ondas',d:'Agentes físicos terapéuticos.',sub:['Diatermia','Ondas de choque','Magnetoterapia','EPI','Microcorrientes','Alto voltaje']},
  {id:'ecografia',n:'Ecografía',c:'#0c8599',c2:'#22b8cf',i:'eco',d:'Ecografía aplicada a la fisioterapia.'},
- {id:'otros',n:'Otros temas',c:'#c2255c',c2:'#f06595',i:'mas',d:'Temas cercanos que merece la pena conocer.'},
  {id:'neuro',n:'Neurodegeneraciones',c:'#9c36b5',c2:'#cc5de8',i:'cerebro',d:'Ejercicio terapéutico en Parkinson, esclerosis múltiple, ELA y Alzheimer.'},
  {id:'cardio',n:'Cardio',c:'#c92a2a',c2:'#fa5252',i:'corazon',d:'Rehabilitación cardiaca y fisioterapia cardiovascular.'},
  {id:'respiratorio',n:'Respiratorio',c:'#1971c2',c2:'#4dabf7',i:'pulmon',d:'Fisioterapia respiratoria y rehabilitación pulmonar.'},
  {id:'uci',n:'UCI',c:'#e8590c',c2:'#ff922b',i:'monitor',d:'Fisioterapia y movilización precoz en pacientes críticos.'}];
-const S=id=>SEC.find(s=>s.id===id)||SEC[8];
+const S=id=>SEC.find(s=>s.id===id)||SEC[0];
 const ico=(k,cls='')=>`<svg ${cls} viewBox="0 0 64 64" aria-hidden="true">${I[k]||I.mas}</svg>`;
 const vars=s=>`--c:${s.c};--c2:${s.c2}`;
 const $=q=>document.querySelector(q);
@@ -298,7 +297,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden
 $('#q').addEventListener('input',e=>{q=e.target.value;list()});
 window.addEventListener('hashchange',route);
 fetch('../articulos.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  arts=Array.isArray(d.articulos)?d.articulos.filter(a=>a&&a.id):[];meta=d.meta||{};
+  arts=Array.isArray(d.articulos)?d.articulos.filter(a=>a&&a.id&&SEC.some(s=>s.id!=='todo'&&s.id===a.seccion)):[];meta=d.meta||{};
   $('#upd').textContent=meta.ultima?`Actualizada el ${fmt(meta.ultima)} · próxima el ${fmt(meta.proxima)}`:'';
   route();
 }).catch(()=>{route();$('#upd').textContent='No se pudieron cargar los artículos. Recarga la página.'});
