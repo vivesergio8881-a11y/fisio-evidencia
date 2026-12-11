@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ela-ejercicio-metaanalisis-2025",
+   "seccion": "neuro",
+   "subtema": "Esclerosis lateral amiotrófica",
+   "tipo": "Metaanálisis",
+   "titulo": "Efecto del ejercicio en la esclerosis lateral amiotrófica: revisión sistemática y metaanálisis",
+   "titulo_original": "The effect of exercise intervention on amyotrophic lateral sclerosis: a systematic review and meta-analysis",
+   "autores": "Ren S, Che X, Hu S, Feng X, Zhang J, Shi P",
+   "revista": "Frontiers in Neurology",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1499407/pdf",
+   "añadido": "2026-12-11",
+   "mini": "12 ensayos y 430 pacientes con ELA: el ejercicio mejora la función (SMD 0,50), la distancia de marcha (SMD 0,97) y la presión espiratoria máxima. No cambió la fatiga ni la capacidad vital forzada, y no se notificaron efectos adversos.",
+   "claves": [
+    "En la ELA hubo durante años miedo a que el ejercicio acelerase la pérdida de motoneuronas. Este metaanálisis reúne los ensayos aleatorizados que comparan ejercicio (aeróbico, de fuerza, combinado o entrenamiento de músculos respiratorios) con actividad habitual, estiramientos, rehabilitación neurológica o ejercicio placebo. Mide función, marcha, fatiga y función respiratoria.",
+    "Revisión sistemática y metaanálisis según PRISMA 2020, con búsqueda en CNKI, Web of Science, PubMed y Scopus hasta noviembre de 2022. Se incluyeron 12 ensayos con 430 participantes: 222 en ejercicio y 208 controles. Los resultados se expresaron como diferencia de medias estandarizada (SMD).",
+    "Función (escala de ELA): SMD 0,50 (IC 95 %: 0,06 a 0,94). Distancia en test de marcha: SMD 0,97 (0,45 a 1,49). Presión espiratoria máxima: SMD 0,50 (0,04 a 0,96). Sin diferencias en fatiga, presión inspiratoria máxima, capacidad vital forzada ni flujo espiratorio máximo. El ejercicio de fuerza fue el que más mejoró la función (SMD 0,69). Ningún ensayo notificó efectos adversos.",
+    "El ejercicio supervisado y adaptado parece seguro en la ELA y ayuda a mantener la función y la capacidad de marcha. El trabajo de fuerza moderada destaca para la función global. Encaja dentro de un abordaje multidisciplinar, ajustando la dosis a la fatiga y a la progresión de cada paciente.",
+    "Solo 12 estudios, con muy pocos para algunas variables respiratorias. Heterogeneidad alta en función, fatiga y capacidad vital. Aleatorización y ocultación mal descritas y abandonos frecuentes. Posible sesgo de publicación en la variable de función y resultados poco estables en el análisis de sensibilidad. La búsqueda acaba en 2022."
+   ]
+  },
+  {
+   "id": "nexaf-ejercicio-fibrilacion-auricular-bmj-2026",
+   "seccion": "cardio",
+   "subtema": "Fibrilación auricular",
+   "tipo": "Ensayo clínico",
+   "titulo": "Ejercicio a largo plazo y carga de arritmia en la fibrilación auricular no permanente: ensayo NEXAF",
+   "titulo_original": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): Randomised controlled trial",
+   "autores": "Nes BM, et al.",
+   "revista": "BMJ",
+   "anio": "2026",
+   "fuente": "BMJ / ESC Congress 2026",
+   "url": "https://doi.org/10.1136/bmj-2026-091648",
+   "añadido": "2026-12-11",
+   "mini": "295 pacientes con fibrilación auricular y poca actividad física: un año de ejercicio redujo el tiempo en fibrilación del 7,1 % al 3,9 % (−45 %). Bajaron un 46 % los ingresos por fibrilación, pero la calidad de vida no mejoró más que con la atención habitual.",
+   "claves": [
+    "La fibrilación auricular es la arritmia más frecuente y las guías ya recomiendan actividad física, pero los ensayos previos eran cortos y pequeños. NEXAF estudia si un programa de ejercicio de un año reduce la carga de arritmia, medida con un monitor cardiaco implantable. También valora calidad de vida, forma física e ingresos hospitalarios.",
+    "Ensayo aleatorizado 1:1, no cegado, en 3 centros de Noruega, con 295 pacientes con fibrilación auricular no permanente (edad media 64 años, 30 % mujeres) que hacían menos actividad de la recomendada: 147 al ejercicio y 148 a atención habitual. Todos llevaban un monitor cardiaco insertable. El programa empezó con 8 sesiones supervisadas de alta intensidad en 4-6 semanas y siguió con entrenamiento en casa guiado a distancia con reloj inteligente, app y plataforma web, hasta completar 12 meses.",
+    "Carga de fibrilación al año: 3,9 % del tiempo monitorizado con ejercicio frente a 7,1 % con atención habitual, reducción relativa del 45 % (p = 0,016). Episodios registrados en un año: 19.878 frente a 25.881. Calidad de vida específica (AFEQT): +5,6 frente a +4,4, sin diferencia (p = 0,43). Los ingresos totales bajaron un 37 % y los ingresos por fibrilación un 46 %. Mejoraron la capacidad cardiorrespiratoria y la frecuencia cardiaca en reposo.",
+    "El ejercicio estructurado, incluido el de alta intensidad, es parte del tratamiento de la fibrilación auricular, no solo un consejo general. Un modelo híbrido con pocas sesiones presenciales y seguimiento a distancia fue factible con pocos recursos de personal. Útil para derivar a estos pacientes a rehabilitación cardiaca y para quitar el miedo a entrenar con intensidad.",
+    "Ensayo no cegado. La calidad de vida mejoró en ambos grupos sin diferencias. Solo un 30 % de mujeres. Los datos sobre adherencia, abandonos y cifras exactas de forma física están en el artículo completo; este resumen se basa en la nota de la ESC y la difusión de la publicación en BMJ."
+   ]
+  },
+  {
+   "id": "bronquiectasias-rehabilitacion-con-sin-epoc-2026",
+   "seccion": "respiratorio",
+   "subtema": "Bronquiectasias",
+   "tipo": "Estudio observacional retrospectivo",
+   "titulo": "Eficacia del entrenamiento físico en bronquiectasias no fibrosis quística, con y sin EPOC",
+   "titulo_original": "Effectiveness of exercise training in people with non-cystic fibrosis bronchiectasis with and without COPD",
+   "autores": "Vitacca M, Paneroni M, Spanevello A, Carone M, Cassetti G, Lastoria C, Maniscalco M, Capelli A, Ambrosino N",
+   "revista": "Frontiers in Rehabilitation Sciences",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2026.1764160/full",
+   "añadido": "2026-12-11",
+   "mini": "1.471 pacientes con bronquiectasias en rehabilitación pulmonar hospitalaria: el test de marcha de 6 minutos mejoró unos 40 m con y sin EPOC asociada. Alrededor del 55-58 % superó la diferencia mínima clínicamente importante.",
+   "claves": [
+    "Las bronquiectasias no debidas a fibrosis quística a menudo conviven con EPOC, y no estaba claro si la rehabilitación pulmonar funciona igual en ambos casos. Este estudio compara los resultados del entrenamiento en pacientes con bronquiectasias con y sin EPOC. La variable principal es el test de marcha de 6 minutos.",
+    "Estudio observacional retrospectivo y multicéntrico en 9 hospitales de rehabilitación de Italia entre 2015 y 2024. De 2.673 pacientes ingresados, 1.471 tenían test de marcha antes y después: 125 sin EPOC y 1.346 con EPOC. El programa empezaba en los 2 primeros días de ingreso, con 2-3 horas diarias supervisadas de entrenamiento de resistencia aeróbica y fuerza, drenaje de secreciones si hacía falta, educación, nutrición y apoyo psicológico. Se midió también Barthel, Barthel disnea, CAT y SPPB.",
+    "El test de marcha mejoró 39 m en el grupo sin EPOC y 40 m en el grupo con EPOC, sin diferencia entre grupos (p = 0,75). La disnea en actividades (Barthel disnea) mejoró más en los pacientes con EPOC (p = 0,002). Barthel, CAT y SPPB no difirieron. Alcanzaron la diferencia mínima importante en la marcha el 58,4 % y el 54,8 %, sin diferencia (p = 0,44).",
+    "La rehabilitación pulmonar con entrenamiento físico beneficia a los pacientes con bronquiectasias tanto si tienen EPOC como si no. Los autores proponen ofrecerla de forma rutinaria a todos los pacientes con bronquiectasias. Combina entrenamiento con técnicas de drenaje de secreciones según la necesidad de cada paciente.",
+    "Diseño retrospectivo sin grupo control, con datos perdidos y sin ajuste por factores de confusión. Diagnósticos basados en códigos ICD y sin clasificación GOLD. Diez años de datos, lo que añade heterogeneidad. Solo efectos a corto plazo; el beneficio puede perderse a los 12 meses si no se mantiene el ejercicio."
+   ]
+  },
+  {
+   "id": "uci-entrenamiento-inspiratorio-destete-prolongado-2026",
+   "seccion": "uci",
+   "subtema": "Destete",
+   "tipo": "Metaanálisis",
+   "titulo": "Entrenamiento de la musculatura inspiratoria en el destete de la ventilación mecánica prolongada",
+   "titulo_original": "Inspiratory muscle training in weaning from prolonged mechanical ventilation: a systematic review and meta-analysis",
+   "autores": "Andrade-Rebolledo FA, Villagra-Morales G, Pérez LA",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835378/",
+   "añadido": "2026-12-11",
+   "mini": "7 ensayos con 642 pacientes en destete: el entrenamiento inspiratorio triplica la probabilidad de éxito del destete (OR 3,05) y sube la presión inspiratoria máxima unos 6 cmH2O. Los autores apuntan a intensidades altas.",
+   "claves": [
+    "La debilidad del diafragma es una causa frecuente de fracaso del destete en pacientes con ventilación mecánica prolongada. Este metaanálisis evalúa si el entrenamiento de la musculatura inspiratoria (con válvula umbral, resistiva o dispositivos electrónicos) mejora el éxito del destete y la fuerza inspiratoria. Lo compara con atención habitual, tubo en T o entrenamiento de baja intensidad.",
+    "Revisión sistemática y metaanálisis (PROSPERO CRD420251070529) según PRISMA, con riesgo de sesgo valorado con RoB 2 y modelo de efectos aleatorios. Se incluyeron 7 ensayos aleatorizados publicados desde 2019, con 642 pacientes adultos ventilados al menos 48 horas y en proceso de destete. Los protocolos, dispositivos e intensidades variaron entre estudios.",
+    "Éxito del destete (3 estudios): OR 3,05 (IC 95 %: 1,83 a 5,10), sin heterogeneidad (I² = 0 %). Presión inspiratoria máxima (6 estudios): +6,13 cmH2O (IC 95 %: 3,15 a 9,11), I² = 59 %. En uno de los ensayos, el éxito del destete fue del 74,8 % con entrenamiento frente al 44,5 % sin él, con más supervivencia a 60 días. Otro ensayo mostró mejor calidad de vida sin cambios en la presión inspiratoria ni en la duración de la ventilación.",
+    "En pacientes con destete difícil o prolongado, el entrenamiento inspiratorio es una herramienta útil para el fisioterapeuta de UCI. Los autores sugieren cargas altas, en torno al 50-60 % de la presión inspiratoria máxima. Conviene medir la presión inspiratoria máxima al inicio y ajustar la carga de forma progresiva.",
+    "Mucha variabilidad en protocolos, dispositivos y poblaciones. La mayoría de ensayos sin cegamiento, con muestras pequeñas, de un solo centro y sin seguimiento a largo plazo. Definición de ventilación prolongada no uniforme y búsqueda limitada a 4 bases de datos desde 2019. El artículo tiene incoherencias internas en algunas cifras y en el umbral de intensidad recomendado."
+   ]
+  },
+  {
    "id": "isquiotibiales-curl-inercial-reincidencia-2025",
    "seccion": "roturas",
    "subtema": "Isquiotibiales",
