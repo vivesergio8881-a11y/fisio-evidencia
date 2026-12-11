@@ -11,17 +11,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Fisio Prueba">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0e18" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0a1a36">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: formal, clínico, sereno. IDEA: el índice de una revista clínica.
    PICTURE: la propia lista. COLOUR: blanco, tinta, ultramar #1d2bd8.
    TYPE: Spectral títulos + Inter texto. LAYOUT: menú inicial con dos entradas (Artículos / Definiciones); cada una es su propia pantalla. */
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mut:light-dark(#5d5a66,#a3a1b3);--line:light-dark(#e4e3ea,#262838);--ac:light-dark(#1d2bd8,#8f99ff);--soft:light-dark(#f2f3fd,#171a33);--card:light-dark(#fff,#12142a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#0a1a36;--ink:#eef2fb;--mut:#a8b5cf;--line:#233a62;--ac:#8db1ff;--soft:#16305c;--card:#10244a;--on:#0a1a36}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
@@ -55,7 +53,7 @@ button,input{font:inherit;color:inherit}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;min-height:40px;font-size:14px;cursor:pointer;white-space:nowrap}
-.tab[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff}
+.tab[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:600}
 .tab small{opacity:.7;margin-left:4px}
 .tools{display:flex;gap:8px;padding:0 0 10px;flex-wrap:wrap}
 .tools input{flex:1 1 200px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;font-size:16px;min-height:44px}
@@ -78,7 +76,7 @@ main.list{padding-top:18px;padding-bottom:70px}
 .mini{margin:0 0 12px;font-size:15.5px}
 .acts{display:flex;gap:8px;flex-wrap:wrap}
 .btn{border:1px solid var(--line);background:none;border-radius:10px;padding:0 14px;min-height:44px;font-size:14px;cursor:pointer}
-.btn.pri{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:600}
+.btn.pri{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:600}
 .btn[aria-pressed=true]{color:var(--ac);border-color:var(--ac)}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--mut)}
 .lote{font-size:13px;color:var(--mut);margin:18px 0 8px;border-top:1px solid var(--line);padding-top:10px}
@@ -88,7 +86,7 @@ main.list{padding-top:18px;padding-bottom:70px}
 .def p{margin:0;font-size:15.5px;line-height:1.6}
 .dnum{font-size:13px;color:var(--mut);margin:0 0 4px}
 
-.sheet{position:fixed;inset:0;z-index:20;background:rgba(10,10,20,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(2,8,20,.65);display:flex;align-items:flex-end;justify-content:center}
 .panel{background:var(--bg);width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px max(4vw,18px) calc(60px + env(safe-area-inset-bottom));animation:up .22s ease-out}
 @keyframes up{from{transform:translateY(30px);opacity:0}}
 .panel h2{font-size:clamp(22px,4.5vw,28px);margin:10px 0 6px}
