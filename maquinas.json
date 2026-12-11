@@ -1,0 +1,611 @@
+{
+ "nota": "Parámetros orientativos. Cada equipo y protocolo puede variar: revisa siempre el manual del aparato y la valoración del paciente.",
+ "maquinas": [
+  {
+   "id": "tens",
+   "n": "TENS",
+   "tipo": "Electroterapia analgésica",
+   "que": "Estimulación eléctrica nerviosa transcutánea: corriente bifásica de baja frecuencia aplicada con electrodos en la piel para aliviar el dolor.",
+   "efectos": "Analgesia por «puerta de entrada» medular (frecuencia alta) y por liberación de opioides endógenos (frecuencia baja). El efecto es sobre todo durante la aplicación y poco después.",
+   "ind": [
+    {
+     "p": "Dolor postoperatorio",
+     "e": "Moderada",
+     "n": "Reduce el dolor y el consumo de analgésicos durante la aplicación."
+    },
+    {
+     "p": "Dolor agudo musculoesquelético",
+     "e": "Moderada",
+     "n": "Mejor que placebo durante la aplicación, según el metaanálisis de Johnson 2022."
+    },
+    {
+     "p": "Dolor crónico (lumbalgia, artrosis)",
+     "e": "Baja",
+     "n": "Resultados inconsistentes; útil como apoyo para moverse más, no como tratamiento único."
+    },
+    {
+     "p": "Dismenorrea",
+     "e": "Moderada",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Convencional: 80-150 Hz, pulso 50-200 µs, intensidad fuerte pero no dolorosa (sensación de hormigueo intenso).",
+    "Tipo acupuntura: 2-4 Hz, pulso 150-300 µs, intensidad que produce contracción visible.",
+    "Electrodos alrededor de la zona dolorosa o sobre el trayecto del nervio."
+   ],
+   "ses": "20-60 minutos, puede usarse varias veces al día y durante la actividad. Subir la intensidad a medida que el paciente se acostumbra.",
+   "contra": [
+    "Marcapasos o desfibrilador implantado (no aplicar sin valoración del cardiólogo).",
+    "Sobre el abdomen o la pelvis en el embarazo.",
+    "Cara anterior del cuello (seno carotídeo), ojos, cabeza en personas con epilepsia.",
+    "Piel dañada, zonas sin sensibilidad, trombosis venosa en la zona, tumor en la zona."
+   ],
+   "ev": "Moderada para dolor agudo y postoperatorio; baja para dolor crónico.",
+   "fuentes": [
+    {
+     "t": "Johnson et al. 2022, metaanálisis de 381 ensayos sobre TENS (BMJ Open)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8845179"
+    }
+   ]
+  },
+  {
+   "id": "nmes",
+   "n": "NMES (electroestimulación neuromuscular)",
+   "tipo": "Electroterapia excitomotora",
+   "que": "Corriente eléctrica que provoca contracciones musculares a través del nervio motor. Se usa para recuperar fuerza y masa muscular cuando el paciente no puede activar bien el músculo.",
+   "efectos": "Contracción muscular, mantenimiento o aumento de fuerza y masa, reducción de la inhibición muscular artrogénica. Recluta fibras rápidas que cuesta activar de forma voluntaria tras una lesión.",
+   "ind": [
+    {
+     "p": "Debilidad del cuádriceps tras cirugía de rodilla (LCA, prótesis)",
+     "e": "Moderada",
+     "n": "Añadida al ejercicio mejora la fuerza del cuádriceps en las primeras semanas."
+    },
+    {
+     "p": "Debilidad adquirida en la UCI",
+     "e": "Baja",
+     "n": "Puede reducir la pérdida de masa muscular; efecto incierto en la función."
+    },
+    {
+     "p": "EPOC e insuficiencia cardiaca graves",
+     "e": "Moderada",
+     "n": "Mejora fuerza y capacidad de ejercicio en pacientes que no pueden hacer ejercicio convencional."
+    },
+    {
+     "p": "Disfagia, ictus (estimulación funcional)",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Frecuencia 30-50 Hz (hasta 75-100 Hz para fuerza).",
+    "Pulso 200-400 µs, bifásico simétrico.",
+    "Tiempo de contracción y de descanso en relación 1:3 a 1:5 (por ejemplo 10 s / 30-50 s), con rampa de subida de 1-2 s.",
+    "Intensidad máxima tolerada; cuanto más fuerte la contracción, mayor efecto."
+   ],
+   "ses": "10-20 contracciones o 15-30 minutos por sesión, 3-5 días por semana, durante 4-8 semanas. Mejor combinada con contracción voluntaria o ejercicio.",
+   "contra": [
+    "Marcapasos o desfibrilador.",
+    "Trombosis venosa en la zona.",
+    "Embarazo (abdomen, pelvis y zona lumbar).",
+    "Piel dañada, tumor en la zona, fractura no estabilizada o tendón recién reparado si la contracción lo pone en riesgo."
+   ],
+   "ev": "Moderada para recuperar fuerza del cuádriceps tras cirugía; baja en UCI.",
+   "fuentes": []
+  },
+  {
+   "id": "interferenciales",
+   "n": "Corrientes interferenciales",
+   "tipo": "Electroterapia analgésica de media frecuencia",
+   "que": "Dos corrientes de media frecuencia (alrededor de 4.000 Hz) que se cruzan en los tejidos y generan una frecuencia de baja frecuencia (AMF) en profundidad.",
+   "efectos": "Analgesia parecida al TENS. Se dice que llega más profundo y es más cómoda, pero no se ha demostrado que sea mejor que el TENS.",
+   "ind": [
+    {
+     "p": "Lumbalgia y dolor musculoesquelético",
+     "e": "Baja",
+     "n": "Efecto analgésico pequeño y a corto plazo; añadida a ejercicio no suele aportar mucho."
+    },
+    {
+     "p": "Artrosis de rodilla",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Portadora 4.000 Hz (2.000 Hz en algunos equipos).",
+    "AMF 80-150 Hz para analgesia; 1-10 Hz para efecto tipo endorfínico.",
+    "Barrido de frecuencia para reducir la acomodación.",
+    "Técnica tetrapolar (4 electrodos cruzados) o bipolar premodulada."
+   ],
+   "ses": "10-20 minutos, 2-3 veces por semana, como complemento del ejercicio.",
+   "contra": [
+    "Las mismas que el TENS: marcapasos, embarazo (abdomen y pelvis), tumores, trombosis, piel dañada, zonas sin sensibilidad."
+   ],
+   "ev": "Baja. No supera al TENS.",
+   "fuentes": []
+  },
+  {
+   "id": "ultrasonido",
+   "n": "Ultrasonido terapéutico",
+   "tipo": "Agente físico (energía mecánica)",
+   "que": "Ondas sonoras de alta frecuencia (1 o 3 MHz) aplicadas con un cabezal y gel. Puede ser continuo (efecto térmico) o pulsado (efecto no térmico).",
+   "efectos": "Calentamiento de tejidos profundos en modo continuo; efectos mecánicos (cavitación, microcorrientes de líquido) en modo pulsado. La relevancia clínica de estos efectos es dudosa en la mayoría de patologías.",
+   "ind": [
+    {
+     "p": "Tendinopatía calcificante del hombro",
+     "e": "Moderada",
+     "n": "Un ensayo clásico (Ebenbichler 1999) mostró reabsorción de calcio; hoy se prefieren las ondas de choque."
+    },
+    {
+     "p": "Túnel carpiano",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Dolor musculoesquelético en general (lumbalgia, epicondilalgia, esguince)",
+     "e": "Muy baja",
+     "n": "No mejora más que el placebo en la mayoría de revisiones."
+    },
+    {
+     "p": "Consolidación de fracturas (LIPUS)",
+     "e": "Sin efecto demostrado",
+     "n": "El ensayo TRUST no encontró beneficio en fracturas de tibia operadas."
+    }
+   ],
+   "par": [
+    "1 MHz para tejidos profundos (3-5 cm); 3 MHz para superficiales (1-2 cm).",
+    "Continuo (térmico): 1-2 W/cm².",
+    "Pulsado (no térmico): 20 % de ciclo, 0,5-1 W/cm².",
+    "Mover el cabezal sin parar sobre una zona de unas 2 veces el área del cabezal."
+   ],
+   "ses": "5-10 minutos por zona, 2-3 veces por semana, 6-10 sesiones.",
+   "contra": [
+    "Sobre el útero en el embarazo, ojos, gónadas, tumores, zonas con trombosis o infección.",
+    "Sobre el cartílago de crecimiento en niños, sobre marcapasos o sobre la médula tras laminectomía.",
+    "Prótesis con cemento o implantes plásticos (modo térmico), zonas sin sensibilidad."
+   ],
+   "ev": "Muy baja o baja en casi todas las indicaciones.",
+   "fuentes": [
+    {
+     "t": "Ensayo TRUST 2016, ultrasonido pulsado en fracturas de tibia (BMJ)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27797787/"
+    }
+   ]
+  },
+  {
+   "id": "ondas-choque",
+   "n": "Ondas de choque",
+   "tipo": "Agente físico (energía mecánica)",
+   "que": "Ondas acústicas de alta energía y muy corta duración aplicadas sobre la piel. Las focales concentran la energía en profundidad; las radiales se dispersan desde la superficie y son más superficiales.",
+   "efectos": "Estimulan la reparación del tejido (neovascularización, síntesis de colágeno), fragmentan calcificaciones y reducen el dolor por hiperestimulación de las fibras nerviosas. En espasticidad reducen el tono muscular.",
+   "ind": [
+    {
+     "p": "Tendinopatía calcificante del hombro",
+     "e": "Alta",
+     "n": "Con focales de alta energía mejora el dolor y reabsorbe el calcio."
+    },
+    {
+     "p": "Fascitis plantar crónica",
+     "e": "Moderada",
+     "n": "Mejor que placebo a 3-6 meses."
+    },
+    {
+     "p": "Síndrome doloroso del trocánter mayor",
+     "e": "Moderada",
+     "n": ""
+    },
+    {
+     "p": "Tendinopatía aquílea de porción media e insercional",
+     "e": "Moderada",
+     "n": "Mejor combinada con ejercicio excéntrico o de carga."
+    },
+    {
+     "p": "Tendinopatía rotuliana",
+     "e": "Baja",
+     "n": "Resultados contradictorios; siempre junto a ejercicio de carga."
+    },
+    {
+     "p": "Epicondilalgia lateral",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Espasticidad tras ictus o parálisis cerebral",
+     "e": "Moderada",
+     "n": "Reduce el tono (escala de Ashworth) a corto y medio plazo."
+    },
+    {
+     "p": "Pseudoartrosis y retardo de consolidación",
+     "e": "Moderada",
+     "n": "Con focales de alta energía; uso médico."
+    }
+   ],
+   "par": [
+    "Radiales: 1,5-4 bar, 8-15 Hz, 2.000-3.000 impulsos por sesión.",
+    "Focales: densidad de energía 0,08-0,6 mJ/mm² según tejido (más alta en calcificaciones y hueso), 1.000-2.000 impulsos.",
+    "Localizar el punto más doloroso o guiar con ecografía.",
+    "No suele ser necesaria anestesia local; puede reducir el efecto."
+   ],
+   "ses": "3-5 sesiones, una por semana. El efecto completo se valora a las 8-12 semanas.",
+   "contra": [
+    "Embarazo, tumor en la zona, infección local.",
+    "Trastornos de la coagulación o anticoagulantes (relativa, valorar).",
+    "Cartílago de crecimiento en niños, sobre pulmón, grandes vasos o nervios, cerebro y médula.",
+    "Infiltración de corticoides en las 6 semanas previas (relativa)."
+   ],
+   "ev": "Alta en tendinopatía calcificante de hombro; moderada en fascitis plantar, tendinopatía glútea y aquílea, y espasticidad.",
+   "fuentes": [
+    {
+     "t": "Recomendaciones Delphi internacionales sobre ondas de choque en medicina deportiva (2025)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40032293/"
+    },
+    {
+     "t": "Physiopedia: Extracorporeal Shockwave Therapy",
+     "url": "https://www.physio-pedia.com/Extracorporeal_Shockwave_Therapy_(ESWT)"
+    },
+    {
+     "t": "Metaanálisis de ondas de choque en espasticidad (J Clin Med 2024)",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10932441/"
+    }
+   ]
+  },
+  {
+   "id": "laser",
+   "n": "Láser (fotobiomodulación)",
+   "tipo": "Agente físico (luz)",
+   "que": "Luz roja o infrarroja de baja potencia (600-1.000 nm) que se aplica sobre la piel. No calienta el tejido de forma apreciable.",
+   "efectos": "Modula la actividad celular (mitocondrias), con efectos antiinflamatorios y analgésicos y estimulación de la reparación del tejido. El efecto depende mucho de la dosis.",
+   "ind": [
+    {
+     "p": "Artrosis de rodilla",
+     "e": "Moderada",
+     "n": "Con dosis adecuadas reduce el dolor y la discapacidad, según el metaanálisis de Stausholm 2019."
+    },
+    {
+     "p": "Cervicalgia",
+     "e": "Moderada",
+     "n": "Reducción del dolor a corto plazo."
+    },
+    {
+     "p": "Tendinopatías (epicondilalgia, Aquiles)",
+     "e": "Baja",
+     "n": "Mejor como complemento del ejercicio."
+    },
+    {
+     "p": "Mucositis oral por quimioterapia",
+     "e": "Alta",
+     "n": "Uso en oncología."
+    },
+    {
+     "p": "Fascitis plantar",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Longitud de onda 780-860 nm u 904 nm.",
+    "Tendinopatías y articulaciones pequeñas: 2-4 J por punto.",
+    "Artrosis de rodilla: 4-8 J por punto, varios puntos sobre la interlínea (recomendaciones de la WALT).",
+    "Aplicar en contacto con la piel y perpendicular."
+   ],
+   "ses": "2-3 sesiones por semana durante 2-4 semanas (8-12 sesiones).",
+   "contra": [
+    "Ojos: gafas de protección obligatorias para paciente y fisioterapeuta.",
+    "Tumor en la zona, abdomen en el embarazo, tiroides.",
+    "Fármacos fotosensibilizantes, zonas con tatuaje oscuro (más absorción)."
+   ],
+   "ev": "Moderada en artrosis de rodilla y cervicalgia; baja en tendinopatías.",
+   "fuentes": [
+    {
+     "t": "Stausholm et al. 2019, metaanálisis de láser en artrosis de rodilla (BMJ Open)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830679/"
+    }
+   ]
+  },
+  {
+   "id": "diatermia",
+   "n": "Diatermia (onda corta y microondas)",
+   "tipo": "Agente físico (calor profundo)",
+   "que": "Energía electromagnética de alta frecuencia (onda corta 27,12 MHz; microondas 2.450 MHz) que calienta los tejidos en profundidad. Puede ser continua (térmica) o pulsada.",
+   "efectos": "Aumento de temperatura de músculo y tejidos periarticulares, aumento del flujo sanguíneo y de la extensibilidad del colágeno, y analgesia.",
+   "ind": [
+    {
+     "p": "Artrosis de rodilla",
+     "e": "Baja",
+     "n": "Efecto pequeño sobre el dolor; mejor antes del ejercicio."
+    },
+    {
+     "p": "Dolor musculoesquelético y rigidez",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Preparar el tejido antes de estiramientos o terapia manual",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Onda corta continua: dosis según la sensación de calor del paciente (de atérmica a calor intenso tolerable).",
+    "Onda corta pulsada para efectos no térmicos.",
+    "Microondas: aplicador a unos 10 cm de la piel."
+   ],
+   "ses": "15-20 minutos, 2-3 veces por semana.",
+   "contra": [
+    "Marcapasos e implantes electrónicos, metal en la zona (incluidos DIU de cobre y prótesis), embarazo.",
+    "Tumores, hemorragia, trombosis, infección aguda, zonas sin sensibilidad.",
+    "Ojos, gónadas, cartílago de crecimiento.",
+    "Retirar objetos metálicos y móviles; el paciente debe estar sobre camilla sin metal."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "tecar",
+   "n": "Tecarterapia (diatermia capacitiva-resistiva)",
+   "tipo": "Agente físico (calor profundo)",
+   "que": "Corriente de radiofrecuencia (alrededor de 448 kHz) aplicada con un electrodo móvil y una placa de retorno. En modo capacitivo calienta más los tejidos blandos ricos en agua; en modo resistivo, los de más resistencia (tendón, hueso, fascia).",
+   "efectos": "Aumento de la temperatura y del flujo sanguíneo, analgesia y mejora de la extensibilidad del tejido. También se usa en dosis atérmica.",
+   "ind": [
+    {
+     "p": "Dolor musculoesquelético (lumbalgia, tendinopatías, artrosis)",
+     "e": "Baja",
+     "n": "Pocos ensayos y pequeños; algunos muestran mejora del dolor añadida a ejercicio."
+    },
+    {
+     "p": "Recuperación tras lesiones musculares",
+     "e": "Muy baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Dosis según la sensación del paciente: atérmica, ligeramente térmica o térmica.",
+    "Capacitivo para músculo y tejidos superficiales; resistivo para tendón, ligamento y zonas óseas.",
+    "Usar crema conductora y mover el electrodo continuamente."
+   ],
+   "ses": "10-20 minutos, 2-3 veces por semana, 6-10 sesiones.",
+   "contra": [
+    "Marcapasos e implantes electrónicos, embarazo.",
+    "Tumores, trombosis, hemorragia, infección, zonas sin sensibilidad.",
+    "Metal en la zona (valorar en modo resistivo)."
+   ],
+   "ev": "Baja o muy baja.",
+   "fuentes": []
+  },
+  {
+   "id": "magnetoterapia",
+   "n": "Magnetoterapia",
+   "tipo": "Agente físico (campos magnéticos)",
+   "que": "Campos electromagnéticos pulsados de baja frecuencia (PEMF) aplicados con solenoides o placas. No producen calor ni sensación.",
+   "efectos": "Se le atribuyen efectos sobre la formación de hueso, la inflamación y el dolor. Los mecanismos en humanos no están bien establecidos.",
+   "ind": [
+    {
+     "p": "Artrosis de rodilla",
+     "e": "Baja",
+     "n": "Algunas revisiones muestran mejora pequeña del dolor; evidencia inconsistente."
+    },
+    {
+     "p": "Retardo de consolidación y pseudoartrosis",
+     "e": "Baja",
+     "n": "Uso médico en casos seleccionados."
+    },
+    {
+     "p": "Osteoporosis",
+     "e": "Muy baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Frecuencia 1-100 Hz (más baja para hueso, más alta para analgesia según protocolos).",
+    "Intensidad 1-100 Gauss según el equipo."
+   ],
+   "ses": "30-60 minutos, de 5 sesiones semanales a uso diario en domicilio, durante 2-6 semanas.",
+   "contra": [
+    "Marcapasos y otros implantes electrónicos, embarazo.",
+    "Tumores, hemorragia activa, infección aguda.",
+    "Epilepsia y tuberculosis activa (según fabricantes)."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "microcorrientes",
+   "n": "Microcorrientes",
+   "tipo": "Electroterapia subsensorial",
+   "que": "Corriente eléctrica de muy baja intensidad (microamperios, por debajo de 1 mA) que el paciente no nota.",
+   "efectos": "Se propone que favorece la reparación tisular imitando las corrientes endógenas de lesión. La base experimental es sobre todo en animales y heridas.",
+   "ind": [
+    {
+     "p": "Cicatrización de heridas",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Dolor musculoesquelético y DOMS",
+     "e": "Muy baja",
+     "n": "Pocos ensayos, pequeños y con resultados variables."
+    }
+   ],
+   "par": [
+    "Intensidad 10-600 µA.",
+    "Frecuencia 0,3-100 Hz según el protocolo."
+   ],
+   "ses": "20-60 minutos, de 3 sesiones semanales a diario.",
+   "contra": [
+    "Marcapasos, embarazo (abdomen y pelvis), tumores, trombosis, piel dañada sin protocolo de heridas."
+   ],
+   "ev": "Muy baja.",
+   "fuentes": []
+  },
+  {
+   "id": "alto-voltaje",
+   "n": "Corriente de alto voltaje",
+   "tipo": "Electroterapia (galvánica pulsada de alto voltaje)",
+   "que": "Corriente monofásica pulsada de doble pico, de alto voltaje (100-500 V) y pulsos muy cortos (5-100 µs). Tiene polaridad.",
+   "efectos": "Estimula la cicatrización de heridas (migración celular según la polaridad), reduce el edema y puede producir analgesia o contracción muscular.",
+   "ind": [
+    {
+     "p": "Úlceras por presión y heridas crónicas",
+     "e": "Baja",
+     "n": "La revisión Cochrane 2020 indica que puede aumentar la proporción de úlceras curadas, con certeza baja."
+    },
+    {
+     "p": "Edema agudo tras esguince",
+     "e": "Muy baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Frecuencia 80-120 Hz para heridas, intensidad sensitiva.",
+    "Polaridad negativa al inicio (fase inflamatoria o infección) y positiva después para estimular la epitelización (protocolos clínicos habituales).",
+    "Electrodo activo sobre gasa húmeda en la herida."
+   ],
+   "ses": "45-60 minutos, 5-7 días por semana, hasta la cicatrización.",
+   "contra": [
+    "Marcapasos, embarazo, tumores en la zona, osteomielitis no tratada, trombosis."
+   ],
+   "ev": "Baja para heridas.",
+   "fuentes": [
+    {
+     "t": "Cochrane 2020: estimulación eléctrica para úlceras por presión",
+     "url": "https://www.cochrane.org/CD012196/WOUNDS_electrical-stimulation-treating-pressure-ulcers"
+    }
+   ]
+  },
+  {
+   "id": "epi",
+   "n": "EPI (electrólisis percutánea intratisular)",
+   "tipo": "Fisioterapia invasiva",
+   "que": "Corriente galvánica aplicada a través de una aguja de acupuntura en el tendón o tejido lesionado, normalmente guiada con ecografía. La corriente produce una reacción electroquímica local.",
+   "efectos": "Produce una respuesta inflamatoria local controlada que se propone que reinicia la reparación del tejido degenerado.",
+   "ind": [
+    {
+     "p": "Tendinopatía rotuliana",
+     "e": "Baja",
+     "n": "Ensayos pequeños, combinada con ejercicio excéntrico."
+    },
+    {
+     "p": "Epicondilalgia lateral",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Fascitis plantar",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Lesión muscular crónica (fibrosis)",
+     "e": "Muy baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Intensidad de 0,3 a 3 mA según el protocolo (baja intensidad y más tiempo, o alta intensidad y menos tiempo).",
+    "Ejemplo frecuente en tendón: 3 mA durante 3 segundos, 3 aplicaciones.",
+    "Guiado con ecografía."
+   ],
+   "ses": "1 sesión cada 1-2 semanas, de 2 a 5 sesiones, siempre con ejercicio de carga.",
+   "contra": [
+    "Miedo a las agujas, anticoagulantes o trastornos de la coagulación.",
+    "Marcapasos, embarazo, infección local, tumor.",
+    "Metal en la zona."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "neuromodulacion",
+   "n": "Neuromodulación percutánea",
+   "tipo": "Fisioterapia invasiva",
+   "que": "Estimulación eléctrica de un nervio periférico a través de una aguja colocada cerca de él, guiada con ecografía (también llamada PENS).",
+   "efectos": "Analgesia y modulación de la excitabilidad del nervio y de los músculos que inerva. Se usa también para mejorar la activación muscular.",
+   "ind": [
+    {
+     "p": "Dolor musculoesquelético (hombro, lumbalgia, epicondilalgia)",
+     "e": "Baja",
+     "n": "Ensayos pequeños con resultados favorables a corto plazo."
+    },
+    {
+     "p": "Inhibición del cuádriceps o de otros músculos tras lesión",
+     "e": "Muy baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Baja frecuencia (2-10 Hz) con contracción visible del músculo del nervio estimulado, o alta frecuencia para analgesia.",
+    "Pulso 150-250 µs.",
+    "Aguja a pocos milímetros del nervio, sin tocarlo, guiada con ecografía."
+   ],
+   "ses": "1 sesión semanal, 1-4 sesiones, con ejercicio.",
+   "contra": [
+    "Las mismas que la punción seca y el TENS: miedo a las agujas, anticoagulación, infección, marcapasos, embarazo."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "crioterapia",
+   "n": "Crioterapia (frío)",
+   "tipo": "Agente físico (frío)",
+   "que": "Aplicación de frío local con hielo, bolsas de gel, inmersión o compresión con frío.",
+   "efectos": "Reduce el dolor, la velocidad de conducción nerviosa y el metabolismo del tejido. Su efecto sobre el edema y la recuperación de la lesión es dudoso.",
+   "ind": [
+    {
+     "p": "Dolor agudo tras lesión o cirugía",
+     "e": "Baja",
+     "n": "Alivia el dolor a corto plazo; no se ha demostrado que acelere la recuperación."
+    },
+    {
+     "p": "Recuperación tras el ejercicio (inmersión en agua fría)",
+     "e": "Baja",
+     "n": "Reduce las agujetas; usado de forma habitual tras el entrenamiento de fuerza puede reducir las ganancias."
+    }
+   ],
+   "par": [
+    "Hielo con una toalla fina húmeda entre el hielo y la piel.",
+    "10-20 minutos, repetible cada 1-2 horas en la fase aguda.",
+    "Inmersión: 10-15 °C durante 10-15 minutos."
+   ],
+   "ses": "En la fase aguda, varias veces al día durante los primeros días.",
+   "contra": [
+    "Fenómeno de Raynaud, urticaria por frío, crioglobulinemia.",
+    "Zonas sin sensibilidad, mala circulación arterial.",
+    "Nervios superficiales (por ejemplo, el peroneo en la cabeza del peroné): no aplicar más de 20 minutos."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "calor",
+   "n": "Termoterapia superficial (calor)",
+   "tipo": "Agente físico (calor)",
+   "que": "Calor superficial con bolsas calientes, mantas eléctricas, parafina o infrarrojos.",
+   "efectos": "Reduce el dolor y la rigidez y relaja la musculatura. Calienta sobre todo la piel y 1-2 cm por debajo.",
+   "ind": [
+    {
+     "p": "Lumbalgia aguda y subaguda",
+     "e": "Moderada",
+     "n": "Una revisión Cochrane mostró reducción pequeña del dolor y la discapacidad a corto plazo con calor local."
+    },
+    {
+     "p": "Rigidez en artrosis y artritis (manos)",
+     "e": "Baja",
+     "n": "La parafina se usa en artritis de manos."
+    }
+   ],
+   "par": [
+    "40-45 °C, con capas de toalla entre la fuente y la piel.",
+    "15-30 minutos (las mantas de calor de baja temperatura pueden usarse horas)."
+   ],
+   "ses": "Según necesidad, a menudo antes del ejercicio.",
+   "contra": [
+    "Inflamación aguda, hemorragia, infección.",
+    "Zonas sin sensibilidad, mala circulación, tumores.",
+    "Piel dañada, personas que no pueden avisar si quema."
+   ],
+   "ev": "Moderada para lumbalgia aguda; baja en el resto.",
+   "fuentes": []
+  }
+ ]
+}
