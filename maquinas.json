@@ -606,6 +606,471 @@
    ],
    "ev": "Moderada para lumbalgia aguda; baja en el resto.",
    "fuentes": []
+  },
+  {
+   "id": "galvanica",
+   "n": "Corriente galvánica",
+   "tipo": "Electroterapia (corriente continua)",
+   "que": "Corriente continua de baja intensidad que circula siempre en el mismo sentido, con un polo positivo y otro negativo.",
+   "efectos": "Efectos químicos bajo los electrodos (ácido bajo el positivo, alcalino bajo el negativo), aumento del flujo sanguíneo de la piel y efecto analgésico leve. Es la base de la iontoforesis y de la EPI.",
+   "ind": [
+    {
+     "p": "Dolor musculoesquelético superficial",
+     "e": "Muy baja",
+     "n": "Uso tradicional, con poca evidencia actual."
+    }
+   ],
+   "par": [
+    "Intensidad baja: hasta 0,1-0,2 mA por cm² de electrodo.",
+    "Electrodos con esponja bien húmeda para evitar quemaduras."
+   ],
+   "ses": "10-20 minutos, 3-5 sesiones por semana.",
+   "contra": [
+    "Marcapasos o desfibrilador implantado.",
+    "Abdomen y pelvis en el embarazo.",
+    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona.",
+    "Metal en la zona (riesgo de quemadura química).",
+    "Revisar la piel antes y después: es la corriente con más riesgo de quemadura."
+   ],
+   "ev": "Muy baja.",
+   "fuentes": []
+  },
+  {
+   "id": "iontoforesis",
+   "n": "Iontoforesis",
+   "tipo": "Electroterapia (corriente continua)",
+   "que": "Uso de corriente galvánica para hacer pasar un fármaco con carga eléctrica a través de la piel (por ejemplo, dexametasona o ácido acético).",
+   "efectos": "Lleva el fármaco a tejidos superficiales con menos efectos sistémicos que por vía oral.",
+   "ind": [
+    {
+     "p": "Fascitis plantar (dexametasona o ácido acético)",
+     "e": "Baja",
+     "n": "Alivio a corto plazo en algunos ensayos."
+    },
+    {
+     "p": "Epicondilalgia lateral",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Hiperhidrosis (con agua del grifo)",
+     "e": "Moderada",
+     "n": "Uso dermatológico."
+    }
+   ],
+   "par": [
+    "Dosis habitual 40-80 mA·min (por ejemplo 4 mA durante 10-20 minutos).",
+    "El fármaco va en el electrodo del mismo signo que su carga (la dexametasona en el negativo)."
+   ],
+   "ses": "3-6 sesiones, cada 1-3 días.",
+   "contra": [
+    "Marcapasos o desfibrilador implantado.",
+    "Abdomen y pelvis en el embarazo.",
+    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona.",
+    "Alergia al fármaco usado."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "diadinamicas",
+   "n": "Corrientes diadinámicas (Bernard)",
+   "tipo": "Electroterapia analgésica de baja frecuencia",
+   "que": "Corrientes semisinusoidales de 50 y 100 Hz sobre una base galvánica, con varias modalidades (DF, MF, CP, LP).",
+   "efectos": "Analgesia y aumento de la circulación local; efecto parecido al TENS, con componente galvánico.",
+   "ind": [
+    {
+     "p": "Dolor musculoesquelético agudo (esguinces, contusiones)",
+     "e": "Muy baja",
+     "n": "Poca investigación moderna; el TENS tiene mejor respaldo."
+    }
+   ],
+   "par": [
+    "Modalidad DF (100 Hz) al inicio y CP o LP después.",
+    "Intensidad sensitiva clara, sin dolor."
+   ],
+   "ses": "5-10 minutos, a diario o a días alternos, 5-10 sesiones.",
+   "contra": [
+    "Marcapasos o desfibrilador implantado.",
+    "Abdomen y pelvis en el embarazo.",
+    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona.",
+    "Metal en la zona, por el componente galvánico."
+   ],
+   "ev": "Muy baja.",
+   "fuentes": []
+  },
+  {
+   "id": "trabert",
+   "n": "Corriente de Träbert (ultraexcitante)",
+   "tipo": "Electroterapia analgésica de baja frecuencia",
+   "que": "Corriente rectangular monofásica de 143 Hz, con pulsos de 2 ms y pausas de 5 ms.",
+   "efectos": "Analgesia y relajación muscular. Se usaba sobre todo en dolor cervical y lumbar.",
+   "ind": [
+    {
+     "p": "Cervicalgia y lumbalgia",
+     "e": "Muy baja",
+     "n": "Pocos ensayos."
+    }
+   ],
+   "par": [
+    "Electrodos paravertebrales, intensidad alta tolerable (sensación de vibración fuerte)."
+   ],
+   "ses": "15 minutos, 6-10 sesiones.",
+   "contra": [
+    "Marcapasos o desfibrilador implantado.",
+    "Abdomen y pelvis en el embarazo.",
+    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona."
+   ],
+   "ev": "Muy baja.",
+   "fuentes": []
+  },
+  {
+   "id": "rusas",
+   "n": "Corrientes rusas (Kotz)",
+   "tipo": "Electroterapia excitomotora de media frecuencia",
+   "que": "Corriente alterna de 2.500 Hz modulada en ráfagas de 50 Hz, con ciclo de trabajo del 50 %. Es un tipo de NMES de media frecuencia.",
+   "efectos": "Contracción muscular potente para fortalecer. No se ha demostrado que sea mejor que la NMES convencional de baja frecuencia.",
+   "ind": [
+    {
+     "p": "Debilidad del cuádriceps tras cirugía o inmovilización",
+     "e": "Baja",
+     "n": "Efectos similares a otras formas de NMES."
+    }
+   ],
+   "par": [
+    "Portadora 2.500 Hz, ráfagas a 50 Hz.",
+    "Protocolo clásico «10/50/10»: 10 s de contracción, 50 s de descanso, 10 repeticiones.",
+    "Intensidad máxima tolerada."
+   ],
+   "ses": "10-15 minutos, 3-5 veces por semana, 3-6 semanas.",
+   "contra": [
+    "Marcapasos o desfibrilador implantado.",
+    "Abdomen y pelvis en el embarazo.",
+    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "fes",
+   "n": "FES (estimulación eléctrica funcional)",
+   "tipo": "Electroterapia neurológica",
+   "que": "NMES aplicada en el momento de un gesto funcional: por ejemplo, estimular el nervio peroneo al levantar el pie durante la marcha, o los músculos al pedalear.",
+   "efectos": "Sustituye o refuerza la contracción durante la tarea y favorece el reaprendizaje motor.",
+   "ind": [
+    {
+     "p": "Pie caído tras ictus o esclerosis múltiple",
+     "e": "Moderada",
+     "n": "Mejora la velocidad de marcha mientras se usa, con efecto parecido a una férula antiequino."
+    },
+    {
+     "p": "Función del brazo tras ictus",
+     "e": "Moderada",
+     "n": "Mejora la función motora junto a la terapia de tarea."
+    },
+    {
+     "p": "Lesión medular (cicloergómetro con FES)",
+     "e": "Baja",
+     "n": "Mejora masa muscular y condición cardiovascular."
+    }
+   ],
+   "par": [
+    "Frecuencia 20-40 Hz, pulso 200-300 µs.",
+    "Activación por un sensor (de talón o de inclinación) o sincronizada con el ejercicio."
+   ],
+   "ses": "Uso diario durante las actividades o sesiones de 30-60 minutos, varias semanas.",
+   "contra": [
+    "Marcapasos o desfibrilador implantado.",
+    "Abdomen y pelvis en el embarazo.",
+    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona."
+   ],
+   "ev": "Moderada en pie caído y miembro superior tras ictus.",
+   "fuentes": []
+  },
+  {
+   "id": "biofeedback",
+   "n": "Biofeedback electromiográfico",
+   "tipo": "Electroterapia (registro)",
+   "que": "Electrodos que registran la actividad eléctrica del músculo y la muestran en pantalla o con un sonido para que el paciente aprenda a activarlo o relajarlo.",
+   "efectos": "Mejora el control voluntario del músculo y la conciencia de su activación.",
+   "ind": [
+    {
+     "p": "Incontinencia urinaria (suelo pélvico)",
+     "e": "Moderada",
+     "n": "Añadido al entrenamiento del suelo pélvico puede mejorar los resultados."
+    },
+    {
+     "p": "Activación del cuádriceps o del vasto medial",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Recuperación motora tras ictus",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Electrodos de superficie sobre el músculo (o sonda intracavitaria en suelo pélvico).",
+    "Ajustar el umbral para que el objetivo sea alcanzable."
+   ],
+   "ses": "20-30 minutos, 2-3 veces por semana, integrado en el ejercicio.",
+   "contra": [
+    "Piel dañada; las sondas intracavitarias no deben usarse con infección o en el embarazo sin indicación."
+   ],
+   "ev": "Moderada en suelo pélvico.",
+   "fuentes": []
+  },
+  {
+   "id": "presoterapia",
+   "n": "Presoterapia (compresión neumática intermitente)",
+   "tipo": "Agente físico (compresión mecánica)",
+   "que": "Botas o mangas con cámaras de aire que se inflan de forma secuencial desde distal a proximal.",
+   "efectos": "Favorece el retorno venoso y linfático y reduce el edema.",
+   "ind": [
+    {
+     "p": "Prevención de trombosis venosa en pacientes inmovilizados",
+     "e": "Alta",
+     "n": "Uso hospitalario recomendado en guías."
+    },
+    {
+     "p": "Linfedema",
+     "e": "Baja",
+     "n": "Como complemento de la terapia descongestiva, no como sustituto."
+    },
+    {
+     "p": "Úlceras venosas",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Presión 30-60 mmHg (más baja en linfedema).",
+    "Inflado secuencial de distal a proximal."
+   ],
+   "ses": "30-60 minutos, a diario durante la fase de reducción del edema.",
+   "contra": [
+    "Trombosis venosa profunda activa (riesgo de embolia).",
+    "Insuficiencia cardiaca descompensada, infección de la piel o celulitis, arteriopatía grave."
+   ],
+   "ev": "Alta para prevenir trombosis; baja en linfedema.",
+   "fuentes": []
+  },
+  {
+   "id": "vibracion",
+   "n": "Vibración de cuerpo completo",
+   "tipo": "Agente físico (energía mecánica)",
+   "que": "Plataforma vibratoria sobre la que el paciente está de pie o hace ejercicios.",
+   "efectos": "Activación neuromuscular refleja y estímulo mecánico sobre el hueso. Se combina con ejercicio.",
+   "ind": [
+    {
+     "p": "Densidad mineral ósea en mujeres posmenopáusicas",
+     "e": "Baja",
+     "n": "Efectos pequeños e inconsistentes."
+    },
+    {
+     "p": "Equilibrio y fuerza en mayores",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Espasticidad y función en parálisis cerebral",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Frecuencia 20-50 Hz, amplitud 1-4 mm.",
+    "Series cortas de 30-60 segundos con descanso, rodillas algo flexionadas."
+   ],
+   "ses": "10-15 minutos, 3 veces por semana.",
+   "contra": [
+    "Embarazo, trombosis reciente, prótesis o fracturas recientes, epilepsia, piedras en el riñón o la vesícula, desprendimiento de retina."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "hidroterapia",
+   "n": "Hidroterapia y ejercicio acuático",
+   "tipo": "Agente físico (agua)",
+   "que": "Uso del agua (piscina, bañeras, chorros) por sus efectos de flotación, presión y temperatura. Incluye el ejercicio terapéutico en el agua.",
+   "efectos": "La flotación reduce la carga sobre las articulaciones; la presión hidrostática reduce el edema; el agua caliente relaja y reduce el dolor.",
+   "ind": [
+    {
+     "p": "Artrosis de rodilla y cadera",
+     "e": "Moderada",
+     "n": "Mejora a corto plazo del dolor y la función, parecida al ejercicio en tierra."
+    },
+    {
+     "p": "Fibromialgia",
+     "e": "Moderada",
+     "n": ""
+    },
+    {
+     "p": "Lumbalgia crónica",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Piscina a 32-36 °C para ejercicio terapéutico.",
+    "Progresar reduciendo la profundidad (más carga) o añadiendo resistencia."
+   ],
+   "ses": "30-60 minutos, 2-3 veces por semana.",
+   "contra": [
+    "Heridas abiertas, infecciones, incontinencia fecal.",
+    "Insuficiencia cardiaca o respiratoria no controladas, epilepsia no controlada."
+   ],
+   "ev": "Moderada en artrosis y fibromialgia.",
+   "fuentes": []
+  },
+  {
+   "id": "infrarrojos",
+   "n": "Infrarrojos",
+   "tipo": "Agente físico (calor superficial)",
+   "que": "Lámpara que emite radiación infrarroja y calienta la piel y los tejidos muy superficiales.",
+   "efectos": "Calor superficial: analgesia, relajación muscular y aumento del flujo sanguíneo de la piel.",
+   "ind": [
+    {
+     "p": "Dolor y rigidez musculoesquelética superficial",
+     "e": "Baja",
+     "n": "Efectos parecidos a otras formas de calor superficial."
+    }
+   ],
+   "par": [
+    "Lámpara a 50-75 cm de la piel, perpendicular.",
+    "Calor agradable, nunca quemante."
+   ],
+   "ses": "10-20 minutos.",
+   "contra": [
+    "Zonas sin sensibilidad, inflamación aguda, hemorragia, tumores.",
+    "Ojos (protección), piel dañada o con fármacos fotosensibilizantes."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "rpms",
+   "n": "Estimulación magnética periférica repetitiva",
+   "tipo": "Agente físico (campos magnéticos)",
+   "que": "Pulsos magnéticos breves e intensos aplicados con una bobina sobre el nervio o el músculo, que provocan contracción sin dolor y sin electrodos.",
+   "efectos": "Contracción muscular profunda y estímulo sensitivo; se usa para analgesia, fortalecimiento y espasticidad.",
+   "ind": [
+    {
+     "p": "Dolor lumbar y musculoesquelético",
+     "e": "Baja",
+     "n": "Ensayos pequeños con mejoras a corto plazo."
+    },
+    {
+     "p": "Incontinencia urinaria (silla magnética)",
+     "e": "Baja",
+     "n": ""
+    },
+    {
+     "p": "Espasticidad tras ictus",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Frecuencia 5-50 Hz según el objetivo; intensidad que produce contracción visible."
+   ],
+   "ses": "15-30 minutos, 2-5 veces por semana, 2-6 semanas.",
+   "contra": [
+    "Marcapasos e implantes electrónicos, metal en la zona, embarazo, epilepsia (cerca de la cabeza)."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "traccion",
+   "n": "Tracción mecánica",
+   "tipo": "Agente físico (fuerza mecánica)",
+   "que": "Aparato que aplica una fuerza de separación sobre la columna cervical o lumbar, de forma continua o intermitente.",
+   "efectos": "Separación de las vértebras y estiramiento de partes blandas; se propone que reduce la presión sobre el disco y las raíces.",
+   "ind": [
+    {
+     "p": "Radiculopatía cervical",
+     "e": "Baja",
+     "n": "Algunos ensayos muestran beneficio añadida al ejercicio; resultados inconsistentes."
+    },
+    {
+     "p": "Lumbalgia con o sin ciática",
+     "e": "Muy baja",
+     "n": "Las revisiones no muestran beneficio frente a placebo."
+    }
+   ],
+   "par": [
+    "Cervical: 8-15 % del peso corporal (unos 6-12 kg).",
+    "Lumbar: 25-50 % del peso corporal.",
+    "Intermitente con ciclos de tracción y reposo."
+   ],
+   "ses": "15-20 minutos, 2-3 veces por semana.",
+   "contra": [
+    "Inestabilidad o fractura vertebral, tumores, infección, osteoporosis grave.",
+    "Artritis reumatoide cervical, embarazo (lumbar), mielopatía, problemas de arteria vertebral."
+   ],
+   "ev": "Baja en radiculopatía cervical; muy baja en lumbalgia.",
+   "fuentes": []
+  },
+  {
+   "id": "tdcs",
+   "n": "Estimulación transcraneal por corriente continua (tDCS)",
+   "tipo": "Neuromodulación central",
+   "que": "Corriente continua muy débil aplicada sobre el cuero cabelludo para modificar la excitabilidad de la corteza cerebral.",
+   "efectos": "El ánodo aumenta y el cátodo reduce la excitabilidad cortical. Se combina con terapia motora para potenciar el aprendizaje.",
+   "ind": [
+    {
+     "p": "Recuperación motora tras ictus",
+     "e": "Baja",
+     "n": "Posible beneficio añadido a la rehabilitación, con evidencia de baja certeza."
+    },
+    {
+     "p": "Dolor crónico (fibromialgia)",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Intensidad 1-2 mA durante 20 minutos.",
+    "Ánodo sobre la corteza motora del hemisferio lesionado (montaje según protocolo)."
+   ],
+   "ses": "5 sesiones por semana durante 2-4 semanas, durante o antes de la terapia.",
+   "contra": [
+    "Implantes metálicos en la cabeza, marcapasos, epilepsia, lesiones en la piel del cuero cabelludo, embarazo."
+   ],
+   "ev": "Baja.",
+   "fuentes": []
+  },
+  {
+   "id": "presion-negativa",
+   "n": "Terapia de presión negativa",
+   "tipo": "Agente físico (presión)",
+   "que": "Apósito sellado conectado a una bomba de vacío que aplica presión negativa continua o intermitente sobre una herida.",
+   "efectos": "Retira el exudado, reduce el edema, acerca los bordes de la herida y estimula el tejido de granulación.",
+   "ind": [
+    {
+     "p": "Heridas quirúrgicas cerradas con riesgo de infección",
+     "e": "Moderada",
+     "n": "Reduce la infección de la herida quirúrgica."
+    },
+    {
+     "p": "Heridas crónicas y pie diabético",
+     "e": "Baja",
+     "n": ""
+    }
+   ],
+   "par": [
+    "Presión de -75 a -125 mmHg.",
+    "Cambio de apósito cada 2-3 días."
+   ],
+   "ses": "Continua hasta que la herida está lista para cierre o cura convencional.",
+   "contra": [
+    "Tumor en la herida, osteomielitis no tratada, vasos u órganos expuestos, tejido necrótico sin desbridar, fístulas no exploradas."
+   ],
+   "ev": "Moderada en heridas quirúrgicas.",
+   "fuentes": []
   }
  ]
 }

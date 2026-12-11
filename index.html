@@ -85,6 +85,15 @@ main.list{padding-top:18px;padding-bottom:70px}
 .def p{margin:0;font-size:15.5px;line-height:1.6}
 .dnum{font-size:13px;color:var(--mut);margin:0 0 4px}
 
+.ev{flex:none;display:inline-block;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700;white-space:nowrap}
+.ev-alta{background:#1f6f43;color:#d3f9d8}.ev-moderada{background:#1c4f9c;color:#d0e2ff}.ev-baja{background:#7a5a0a;color:#ffec99}.ev-muy-baja{background:#3d4660;color:#dee2e6}.ev-sin-efecto-demostrado{background:#7d2121;color:#ffd8d8}
+.mq{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;margin:0 0 10px;cursor:pointer;width:100%;text-align:left;display:block}
+.mq h3{font-size:19px;margin:4px 0 4px}.mq p{margin:0;color:var(--mut);font-size:14.5px}
+.mi{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.mi:first-of-type{border-top:0}
+.mi b{font-weight:600}.mi small{display:block;color:var(--mut);font-size:13.5px;margin-top:2px}
+.panel ul{margin:6px 0 0;padding-left:20px}.panel li{margin:4px 0;line-height:1.55}
+.aviso{font-size:13px;color:var(--mut);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin:14px 0}
 .sheet{position:fixed;inset:0;z-index:20;background:rgba(2,8,20,.65);display:flex;align-items:flex-end;justify-content:center}
 .panel{background:var(--bg);width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding:20px max(4vw,18px) calc(60px + env(safe-area-inset-bottom));animation:up .22s ease-out}
 @keyframes up{from{transform:translateY(30px);opacity:0}}
@@ -108,7 +117,8 @@ main.list{padding-top:18px;padding-bottom:70px}
   </div></header>
   <div class="wrap menu">
     <button class="opt" data-go="articulos"><span class="k">Evidencia</span><h2>Artículos</h2><p>Estudios recientes resumidos en español, ordenados por secciones.</p><div class="n"><b id="mTot">–</b> artículos · <b id="mNew">–</b> sin leer</div></button>
-    <button class="opt" data-go="definiciones"><span class="k">Diccionario</span><h2>Definiciones</h2><p>Qué es cada patología, explicado en pocas líneas.</p><div class="n"><b id="mDef">–</b> patologías</div></button>
+    <button class="opt" data-go="definiciones"><span class="k">Diccionario</span><h2>Patologías</h2><p>Qué es cada patología, ordenadas por zona del cuerpo.</p><div class="n"><b id="mDef">–</b> patologías</div></button>
+    <button class="opt" data-go="maquinas"><span class="k">Agentes físicos y electroterapia</span><h2>Uso de máquinas</h2><p>Qué aparato usar en cada patología: efectos, parámetros, sesiones y contraindicaciones.</p><div class="n"><b id="mMaq">–</b> aparatos</div></button>
   </div>
 </div>
 
@@ -134,14 +144,28 @@ main.list{padding-top:18px;padding-bottom:70px}
 <div id="vDef" hidden>
   <header class="top"><div class="wrap">
     <button class="back" data-go="">← Inicio</button>
-    <h1>Definiciones</h1>
-    <p>Qué es cada patología, explicado en pocas líneas.</p>
+    <h1>Patologías</h1>
+    <p>Qué es cada patología, ordenadas por zona del cuerpo.</p>
   </div></header>
   <nav class="nav"><div class="wrap">
     <div class="tabs" id="dcats" role="toolbar" aria-label="Categorías"></div>
     <div class="tools"><input id="dq" type="search" placeholder="Buscar: rotuliana, Parkinson, EPOC…" aria-label="Buscar definición"></div>
   </div></nav>
   <main class="wrap list" aria-live="polite"><p class="dnum" id="dnum"></p><div id="dlist"></div></main>
+</div>
+
+<!-- MÁQUINAS -->
+<div id="vMaq" hidden>
+  <header class="top"><div class="wrap">
+    <button class="back" data-go="">← Inicio</button>
+    <h1>Uso de máquinas</h1>
+    <p id="mnota"></p>
+  </div></header>
+  <nav class="nav"><div class="wrap">
+    <div class="tabs"><button class="tab" data-mv="maq" id="mvMaq" aria-pressed="true">Por máquina</button><button class="tab" data-mv="pat" id="mvPat" aria-pressed="false">Por patología</button></div>
+    <div class="tools"><input id="mq" type="search" placeholder="Buscar: TENS, fascitis, rodilla…" aria-label="Buscar máquina o patología"></div>
+  </div></nav>
+  <main class="wrap list" aria-live="polite"><div id="mlist"></div></main>
 </div>
 
 <div class="sheet" id="sheet" hidden><div class="panel" role="dialog" aria-modal="true" aria-labelledby="dTit" id="panel"></div></div>
@@ -166,7 +190,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
 const norm=v=>String(v||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const fmt=d=>{if(!d)return'';const [y,m,dd]=String(d).split('-').map(Number);return new Date(y,m-1,dd||1).toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'})};
-let arts=[],meta={},defs=[],sec='todo',subF='',filt='todos',q='',dq='',dcat='',view='';
+let maqs=[],mnota='',mv='maq',mq='',arts=[],meta={},defs=[],sec='todo',subF='',filt='todos',q='',dq='',dcat='',view='';
 let st={leidos:{},guard:{}};
 try{st=Object.assign(st,JSON.parse(localStorage.getItem('fisioEv')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('fisioEv',JSON.stringify(st))}catch(e){}};
@@ -177,6 +201,7 @@ function counts(){
   $('#sNew').textContent=$('#mNew').textContent=nNew;
   $('#sSav').textContent=arts.filter(a=>st.guard[a.id]).length;
   $('#mDef').textContent=defs.length;
+  $('#mMaq').textContent=maqs.length||'–';
 }
 function tabs(){
   $('#tabs').innerHTML=SEC.map(s=>{const c=s.id==='todo'?arts.length:arts.filter(a=>a.seccion===s.id).length;
@@ -245,14 +270,54 @@ function open(id){
    <button class="btn" data-sav="${esc(a.id)}" aria-pressed="${!!st.guard[a.id]}">${st.guard[a.id]?'Guardado':'Guardar'}</button></div>`;
   $('#sheet').hidden=false;$('#panel').scrollTop=0;$('#cls').focus();
 }
-const shut=()=>{$('#sheet').hidden=true;renderArt()};
+const shut=()=>{$('#sheet').hidden=true;if(view==='articulos')renderArt()};
+const EVO=['Alta','Moderada','Baja','Muy baja','Sin efecto demostrado'];
+const evc=e=>'ev ev-'+norm(e).replace(/\s+/g,'-');
+const evr=e=>{const i=EVO.indexOf(e);return i<0?9:i};
+function renderMaq(){
+  $('#mnota').textContent=mnota;
+  $('#mvMaq').setAttribute('aria-pressed',mv==='maq');$('#mvPat').setAttribute('aria-pressed',mv==='pat');
+  const ql=norm(mq.trim());let h='';
+  if(!maqs.length){$('#mlist').innerHTML='<div class="empty">Cargando…</div>';return}
+  if(mv==='maq'){
+    const L=maqs.filter(m=>!ql||norm([m.n,m.tipo,m.que,m.ind.map(i=>i.p).join(' ')].join(' ')).includes(ql));
+    for(const m of L){const best=m.ind.slice().sort((a,b)=>evr(a.e)-evr(b.e))[0];
+      h+=`<button class="mq" data-maq="${esc(m.id)}"><div class="meta"><span class="pill">${esc(m.tipo)}</span>${best?`<span class="${evc(best.e)}">Mejor evidencia: ${esc(best.e)}</span>`:''}</div><h3>${esc(m.n)}</h3><p>${esc(m.ind.map(i=>i.p).slice(0,3).join(' · '))}</p></button>`}
+    if(!L.length)h='<div class="empty">No hay ninguna con esa búsqueda.</div>';
+  }else{
+    const P={};for(const m of maqs)for(const i of m.ind)(P[i.p]=P[i.p]||[]).push({m,i});
+    const keys=Object.keys(P).filter(k=>!ql||norm(k+' '+P[k].map(x=>x.m.n).join(' ')).includes(ql)).sort((a,b)=>a.localeCompare(b,'es'));
+    for(const k of keys){const L=P[k].sort((a,b)=>evr(a.i.e)-evr(b.i.e));
+      h+=`<article class="def"><h3>${esc(k)}</h3>${L.map(x=>`<div class="mi"><div><b>${esc(x.m.n)}</b>${x.i.n?`<small>${esc(x.i.n)}</small>`:''}</div><span class="${evc(x.i.e)}">${esc(x.i.e)}</span></div>`).join('')}<div class="acts" style="margin-top:8px">${L.map(x=>`<button class="btn" data-maq="${esc(x.m.id)}">Ver ${esc(x.m.n.split(' (')[0])}</button>`).join('')}</div></article>`}
+    if(!keys.length)h='<div class="empty">No hay ninguna con esa búsqueda.</div>';
+  }
+  $('#mlist').innerHTML=h;
+}
+function openMaq(id){
+  const m=maqs.find(x=>x.id===id);if(!m)return;
+  const ul=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  $('#panel').innerHTML=`<button class="close" id="cls" aria-label="Cerrar">×</button>
+   <div class="meta"><span class="pill">${esc(m.tipo)}</span></div>
+   <h2 id="dTit">${esc(m.n)}</h2>
+   <p class="mini">${esc(m.que)}</p>
+   <dl><dt>Efectos</dt><dd>${esc(m.efectos)}</dd>
+   <dt>Patologías y evidencia</dt><dd>${m.ind.slice().sort((a,b)=>evr(a.e)-evr(b.e)).map(i=>`<div class="mi"><div><b>${esc(i.p)}</b>${i.n?`<small>${esc(i.n)}</small>`:''}</div><span class="${evc(i.e)}">${esc(i.e)}</span></div>`).join('')}</dd>
+   <dt>Parámetros orientativos</dt><dd>${ul(m.par)}</dd>
+   <dt>Sesiones</dt><dd>${esc(m.ses)}</dd>
+   <dt>Contraindicaciones y precauciones</dt><dd>${ul(m.contra)}</dd>
+   <dt>Evidencia en resumen</dt><dd>${esc(m.ev)}</dd></dl>
+   ${m.fuentes.length?`<p class="src">Fuentes: ${m.fuentes.map(f=>`<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener" style="color:var(--ac)">${esc(f.t)}</a>`).join(' · ')}</p>`:''}
+   <p class="aviso">${esc(mnota)} Niveles de evidencia orientativos, resumidos de revisiones y ensayos; no sustituyen al juicio clínico.</p>`;
+  $('#sheet').hidden=false;$('#panel').scrollTop=0;$('#cls').focus();
+}
 function route(){
   const h=location.hash.slice(1);
   const [v,s]=h.split('/');
-  view=v==='articulos'||v==='definiciones'?v:'';
-  $('#vMenu').hidden=view!=='';$('#vArt').hidden=view!=='articulos';$('#vDef').hidden=view!=='definiciones';
+  view=['articulos','definiciones','maquinas'].includes(v)?v:'';
+  $('#vMenu').hidden=view!=='';$('#vArt').hidden=view!=='articulos';$('#vDef').hidden=view!=='definiciones';$('#vMaq').hidden=view!=='maquinas';
   if(view==='articulos'){const ns=SEC.some(x=>x.id===s)?s:'todo';if(ns!==sec){sec=ns;subF=''}renderArt()}
   else if(view==='definiciones')renderDef();
+  else if(view==='maquinas')renderMaq();
   else counts();
   window.scrollTo({top:0});
 }
@@ -262,6 +327,8 @@ document.addEventListener('click',e=>{
   if(t.id==='cls')return shut();
   if(t.dataset.go!==undefined){location.hash=t.dataset.go;return}
   if(t.dataset.s){location.hash='articulos'+(t.dataset.s==='todo'?'':'/'+t.dataset.s);return}
+  if(t.dataset.mv){mv=t.dataset.mv;renderMaq();return}
+  if(t.dataset.maq)return openMaq(t.dataset.maq);
   if(t.dataset.dcat!==undefined){dcat=t.dataset.dcat;renderDef();return}
   if(t.dataset.sub!==undefined){subF=t.dataset.sub;renderArt();return}
   if(t.dataset.f){filt=t.dataset.f;document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b===t));list();return}
@@ -272,6 +339,8 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)shut()});
 $('#q').addEventListener('input',e=>{q=e.target.value;list()});
 $('#dq').addEventListener('input',e=>{dq=e.target.value;dlist()});
+$('#mq').addEventListener('input',e=>{mq=e.target.value;renderMaq()});
+fetch('maquinas.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{maqs=Array.isArray(d.maquinas)?d.maquinas:[];mnota=d.nota||'';if(view==='maquinas')renderMaq();else counts()}).catch(()=>{});
 window.addEventListener('hashchange',route);
 route();
 
