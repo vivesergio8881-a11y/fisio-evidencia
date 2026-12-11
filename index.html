@@ -211,20 +211,22 @@ function list(){
   $('#main').innerHTML=h;
 }
 function renderArt(){counts();tabs();list();requestAnimationFrame(()=>$('#tabs .tab[aria-pressed=true]')?.scrollIntoView({inline:'center',block:'nearest'}))}
+const REG=['Hombro','Codo','Muñeca y mano','Columna','Cadera y pelvis','Muslo y pierna','Rodilla','Tobillo y pie','Neurología','Cardiorrespiratorio','UCI y paciente crítico','Reumatología y hueso','Dolor','Pediatría','Conceptos generales'];
+const rk=c=>{const i=REG.indexOf(c);return i<0?99:i};
 function renderDef(){
-  const cats=[...new Set(defs.map(d=>d.cat))].sort((a,b)=>a.localeCompare(b,'es'));
-  $('#dcats').innerHTML=['',...cats].map(c=>{const n=c?defs.filter(d=>d.cat===c).length:defs.length;return `<button class="tab" data-dcat="${esc(c)}" aria-pressed="${c===dcat}">${esc(c||'Todas')}<small>${n}</small></button>`}).join('');
+  const cats=[...new Set(defs.map(d=>d.cat))].sort((a,b)=>rk(a)-rk(b)||a.localeCompare(b,'es'));
+  $('#dcats').innerHTML=['',...cats].map(c=>{const n=c?defs.filter(d=>d.cat===c).length:defs.length;return `<button class="tab" data-dcat="${esc(c)}" aria-pressed="${c===dcat}">${esc(c||'Todo')}<small>${n}</small></button>`}).join('');
   dlist();
 }
 function dlist(){
   const ql=norm(dq.trim());
   const L=defs.filter(d=>(!dcat||d.cat===dcat)&&(!ql||norm(d.t+' '+d.d).includes(ql)));
-  L.sort((a,b)=>{if(ql){const x=norm(a.t).includes(ql),y=norm(b.t).includes(ql);if(x!==y)return x?-1:1}return a.t.localeCompare(b.t,'es')});
+  L.sort((a,b)=>{if(ql){const x=norm(a.t).includes(ql),y=norm(b.t).includes(ql);if(x!==y)return x?-1:1;return a.t.localeCompare(b.t,'es')}return rk(a.cat)-rk(b.cat)||a.cat.localeCompare(b.cat,'es')||a.t.localeCompare(b.t,'es')});
   $('#dnum').textContent=defs.length?`${L.length} de ${defs.length} definiciones`:'';
   let h='',last='';
   if(!L.length)h=`<div class="empty">${defs.length?'No hay ninguna con esa búsqueda.':'Cargando definiciones…'}</div>`;
-  for(const d of L){const l=norm(d.t)[0].toUpperCase();if(!ql&&l!==last){h+=`<div class="letra">${esc(l)}</div>`;last=l}
-    h+=`<article class="def"><div class="meta"><span class="pill">${esc(d.cat)}</span></div><h3 style="margin-top:6px">${esc(d.t)}</h3><p>${esc(d.d)}</p></article>`}
+  for(const d of L){if(!ql&&!dcat&&d.cat!==last){h+=`<div class="letra">${esc(d.cat)}</div>`;last=d.cat}
+    h+=`<article class="def">${ql?`<div class="meta"><span class="pill">${esc(d.cat)}</span></div>`:''}<h3${ql?' style="margin-top:6px"':''}>${esc(d.t)}</h3><p>${esc(d.d)}</p></article>`}
   $('#dlist').innerHTML=h;
 }
 function open(id){
