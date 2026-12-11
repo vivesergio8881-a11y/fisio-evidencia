@@ -1,0 +1,1204 @@
+{
+ "definiciones": [
+  {
+   "t": "Alodinia",
+   "cat": "Dolor",
+   "d": "Dolor provocado por un estímulo que normalmente no duele, como el roce de la ropa.",
+   "id": "alodinia"
+  },
+  {
+   "t": "Angina de pecho",
+   "cat": "Cardiorrespiratorio",
+   "d": "Dolor u opresión en el pecho por falta transitoria de riego en el corazón. La estable aparece con el esfuerzo y cede con reposo o nitroglicerina; la inestable aparece en reposo o empeora y es una urgencia.",
+   "id": "angina-de-pecho"
+  },
+  {
+   "t": "Artritis reumatoide",
+   "cat": "Reumatología y hueso",
+   "d": "Enfermedad autoinmune crónica que causa inflamación de la membrana sinovial, sobre todo en articulaciones pequeñas de manos y pies, de forma simétrica. Da dolor, hinchazón y rigidez matutina de más de una hora. Sin tratamiento destruye las articulaciones.",
+   "id": "artritis-reumatoide"
+  },
+  {
+   "t": "Artrofibrosis",
+   "cat": "Rodilla",
+   "d": "Formación excesiva de tejido cicatricial dentro de la rodilla tras una cirugía o un traumatismo, que limita la flexión y la extensión de forma persistente. Es una complicación de la reconstrucción del LCA o de la prótesis de rodilla.",
+   "id": "artrofibrosis"
+  },
+  {
+   "t": "Artrosis",
+   "cat": "Reumatología y hueso",
+   "d": "Enfermedad de toda la articulación con pérdida progresiva de cartílago, cambios en el hueso subcondral, osteofitos e inflamación sinovial de bajo grado. Da dolor mecánico, rigidez breve y pérdida de función. El ejercicio, la educación y el control del peso son el tratamiento de primera línea.",
+   "id": "artrosis"
+  },
+  {
+   "t": "Asma",
+   "cat": "Cardiorrespiratorio",
+   "d": "Enfermedad inflamatoria crónica de las vías respiratorias con obstrucción variable y reversible del flujo aéreo. Da sibilancias, disnea, opresión en el pecho y tos, a menudo por desencadenantes (alérgenos, ejercicio, frío).",
+   "id": "asma"
+  },
+  {
+   "t": "Ataxia",
+   "cat": "Neurología",
+   "d": "Falta de coordinación del movimiento voluntario sin debilidad, por lesión del cerebelo, de la sensibilidad profunda o del sistema vestibular. Da marcha con base amplia, temblor de intención y dismetría.",
+   "id": "ataxia"
+  },
+  {
+   "t": "Atelectasia",
+   "cat": "Cardiorrespiratorio",
+   "d": "Colapso de una parte del pulmón, de modo que esos alvéolos no se ventilan. Es frecuente tras cirugía torácica o abdominal y en pacientes encamados. Se previene con movilización precoz y técnicas de expansión pulmonar.",
+   "id": "atelectasia"
+  },
+  {
+   "t": "Atrofia muscular espinal",
+   "cat": "Pediatría",
+   "d": "Enfermedad genética por pérdida de las motoneuronas del asta anterior de la médula. Produce debilidad e hipotonía progresivas. Hoy existen tratamientos génicos que cambian mucho su evolución.",
+   "id": "atrofia-muscular-espinal"
+  },
+  {
+   "t": "Bronquiectasias",
+   "cat": "Cardiorrespiratorio",
+   "d": "Dilatación permanente e irreversible de los bronquios, con acumulación de moco e infecciones de repetición. Da tos crónica con mucha expectoración. Las técnicas de drenaje de secreciones son clave en su tratamiento.",
+   "id": "bronquiectasias"
+  },
+  {
+   "t": "Bronquitis crónica",
+   "cat": "Cardiorrespiratorio",
+   "d": "Tos con expectoración la mayoría de los días durante al menos 3 meses al año, 2 años seguidos. Forma parte de la EPOC.",
+   "id": "bronquitis-cronica"
+  },
+  {
+   "t": "Bursitis",
+   "cat": "Conceptos generales",
+   "d": "Inflamación de una bolsa serosa (bursa), el saco de líquido que reduce la fricción entre tendón, músculo y hueso. Causa dolor localizado, a veces hinchazón y calor. Puede ser mecánica, por traumatismo, infecciosa o por depósitos de cristales.",
+   "id": "bursitis"
+  },
+  {
+   "t": "Bursitis anserina",
+   "cat": "Rodilla",
+   "d": "Dolor en la cara interna de la tibia, unos centímetros por debajo de la interlínea, donde se insertan sartorio, recto interno y semitendinoso. Es frecuente en mujeres con artrosis de rodilla y sobrepeso.",
+   "id": "bursitis-anserina"
+  },
+  {
+   "t": "Capsulitis adhesiva (hombro congelado)",
+   "cat": "Hombro",
+   "d": "Engrosamiento y retracción de la cápsula de la articulación glenohumeral que limita mucho el movimiento activo y pasivo, sobre todo la rotación externa. Pasa por fases de dolor, rigidez y recuperación, y puede durar de 1 a 3 años. Es más frecuente en mujeres de 40-60 años y en diabéticos.",
+   "id": "capsulitis-adhesiva-hombro-congelado"
+  },
+  {
+   "t": "Cardiopatía isquémica",
+   "cat": "Cardiorrespiratorio",
+   "d": "Enfermedad del corazón por falta de riego en el músculo cardiaco, casi siempre por aterosclerosis de las arterias coronarias. Incluye la angina de pecho y el infarto de miocardio. La rehabilitación cardiaca con ejercicio reduce la mortalidad cardiovascular y los reingresos.",
+   "id": "cardiopatia-isquemica"
+  },
+  {
+   "t": "Catastrofismo",
+   "cat": "Dolor",
+   "d": "Forma de pensar exagerada y negativa ante el dolor: rumiar, magnificarlo y sentirse indefenso. Predice más dolor y discapacidad. Se mide con la escala PCS.",
+   "id": "catastrofismo"
+  },
+  {
+   "t": "Cefalea cervicogénica",
+   "cat": "Dolor",
+   "d": "Dolor de cabeza referido desde estructuras de la columna cervical, normalmente de un solo lado, que empeora con ciertos movimientos o posturas del cuello.",
+   "id": "cefalea-cervicogenica"
+  },
+  {
+   "t": "Cefalea tensional",
+   "cat": "Dolor",
+   "d": "El tipo de cefalea más frecuente: dolor de cabeza bilateral, opresivo como una banda, de intensidad leve a moderada, que no empeora con la actividad física. Puede asociarse a sensibilidad de la musculatura pericraneal.",
+   "id": "cefalea-tensional"
+  },
+  {
+   "t": "Cervicalgia",
+   "cat": "Columna",
+   "d": "Dolor en la región cervical, con o sin irradiación a hombro y brazo. La mayoría es inespecífica y mecánica. Se trata con ejercicio, terapia manual y educación.",
+   "id": "cervicalgia"
+  },
+  {
+   "t": "Ciática",
+   "cat": "Columna",
+   "d": "Dolor que se irradia por la nalga y la pierna siguiendo el trayecto del nervio ciático, casi siempre por compresión de las raíces L5 o S1 por una hernia discal. El dolor de pierna suele ser mayor que el de espalda.",
+   "id": "ciatica"
+  },
+  {
+   "t": "Coccigodinia",
+   "cat": "Columna",
+   "d": "Dolor en el cóccix, normalmente al estar sentado o al levantarse. Suele aparecer tras una caída o un parto.",
+   "id": "coccigodinia"
+  },
+  {
+   "t": "Codo de niñera (pronación dolorosa)",
+   "cat": "Codo, muñeca y mano",
+   "d": "Subluxación de la cabeza del radio fuera del ligamento anular, típica en niños de 1 a 5 años al tirar bruscamente del brazo. El niño deja el brazo colgando en pronación. Se reduce con una maniobra sencilla.",
+   "id": "codo-de-ninera-pronacion-dolorosa"
+  },
+  {
+   "t": "Conmoción cerebral",
+   "cat": "Neurología",
+   "d": "Traumatismo craneoencefálico leve que altera la función cerebral de forma transitoria. Da cefalea, mareo, confusión, problemas de memoria o sensibilidad a la luz, con o sin pérdida de conocimiento. En el deporte se sigue un protocolo gradual de vuelta a la actividad.",
+   "id": "conmocion-cerebral"
+  },
+  {
+   "t": "Contractura",
+   "cat": "Conceptos generales",
+   "d": "Acortamiento mantenido e involuntario de un músculo o de los tejidos blandos de una articulación que limita el movimiento. En lenguaje coloquial se usa para el músculo tenso y doloroso tras sobrecarga.",
+   "id": "contractura"
+  },
+  {
+   "t": "Contusión muscular",
+   "cat": "Músculo",
+   "d": "Lesión del músculo por un golpe directo que produce hematoma, dolor y pérdida de movilidad. Es frecuente en el cuádriceps en deportes de contacto («bocadillo»).",
+   "id": "contusion-muscular"
+  },
+  {
+   "t": "COVID persistente",
+   "cat": "Cardiorrespiratorio",
+   "d": "Síntomas que persisten o aparecen tras una infección por SARS-CoV-2, más de 12 semanas después, sin otra explicación. Los más frecuentes son fatiga, disnea, alteraciones cognitivas y malestar tras el esfuerzo. El ejercicio debe dosificarse con cuidado si hay malestar postesfuerzo.",
+   "id": "covid-persistente"
+  },
+  {
+   "t": "Coxartrosis",
+   "cat": "Cadera y pelvis",
+   "d": "Artrosis de la cadera: pérdida progresiva de cartílago con cambios en el hueso subcondral y osteofitos. Da dolor en la ingle, rigidez y pérdida de rotación interna. El tratamiento de primera línea es educación, ejercicio y control del peso.",
+   "id": "coxartrosis"
+  },
+  {
+   "t": "Debilidad adquirida en la UCI",
+   "cat": "UCI y paciente crítico",
+   "d": "Debilidad generalizada y simétrica que aparece en pacientes críticos sin otra causa que la explique, por polineuropatía, miopatía o ambas. Se diagnostica con una puntuación MRC menor de 48/60. Se asocia a ventilación mecánica prolongada, sepsis, inmovilidad y algunos fármacos.",
+   "id": "debilidad-adquirida-en-la-uci"
+  },
+  {
+   "t": "Dedo en resorte",
+   "cat": "Tendones",
+   "d": "Bloqueo o chasquido al flexionar o extender un dedo porque el tendón flexor se engancha en la polea A1 engrosada. También llamado tenosinovitis estenosante.",
+   "id": "dedo-en-resorte"
+  },
+  {
+   "t": "Delirium",
+   "cat": "UCI y paciente crítico",
+   "d": "Alteración aguda y fluctuante de la atención y la conciencia, frecuente en pacientes críticos y en mayores hospitalizados. Se asocia a peor pronóstico. La movilización precoz forma parte de las medidas para prevenirlo.",
+   "id": "delirium"
+  },
+  {
+   "t": "Derrame pleural",
+   "cat": "Cardiorrespiratorio",
+   "d": "Acumulación de líquido entre las dos hojas de la pleura que comprime el pulmón. Da disnea y dolor torácico.",
+   "id": "derrame-pleural"
+  },
+  {
+   "t": "Desacondicionamiento físico",
+   "cat": "Conceptos generales",
+   "d": "Pérdida de capacidad física (fuerza, resistencia, función cardiovascular) por inactividad, reposo prolongado u hospitalización.",
+   "id": "desacondicionamiento-fisico"
+  },
+  {
+   "t": "Destete difícil",
+   "cat": "UCI y paciente crítico",
+   "d": "Fracaso del primer intento de retirar la ventilación mecánica, o necesidad de hasta 3 pruebas de respiración espontánea o hasta 7 días para conseguirlo. Si se necesitan más, se habla de destete prolongado. La debilidad de los músculos respiratorios es una causa frecuente.",
+   "id": "destete-dificil"
+  },
+  {
+   "t": "Discinesia escapular",
+   "cat": "Hombro",
+   "d": "Alteración de la posición o del movimiento de la escápula en reposo o al elevar el brazo (por ejemplo, borde medial despegado). Es más un hallazgo que una patología y puede acompañar a muchos problemas de hombro.",
+   "id": "discinesia-escapular"
+  },
+  {
+   "t": "Disfunción de la articulación sacroilíaca",
+   "cat": "Cadera y pelvis",
+   "d": "Dolor en la zona de la sacroilíaca, debajo de la cintura y a un lado. Se diagnostica cuando 3 o más pruebas de provocación son positivas (cluster de Laslett). Es frecuente en el embarazo y en espondiloartritis.",
+   "id": "disfuncion-de-la-articulacion-sacroiliaca"
+  },
+  {
+   "t": "Disfunción diafragmática inducida por el ventilador",
+   "cat": "UCI y paciente crítico",
+   "d": "Pérdida de fuerza y masa del diafragma por inactividad durante la ventilación mecánica controlada. Puede aparecer en pocos días y dificulta el destete. Se valora con ecografía del diafragma.",
+   "id": "disfuncion-diafragmatica-inducida-por-el-ventilador"
+  },
+  {
+   "t": "Displasia de cadera",
+   "cat": "Cadera y pelvis",
+   "d": "Desarrollo anormal de la cadera en el que el acetábulo no cubre bien la cabeza del fémur. En bebés se cribra al nacer (Ortolani, Barlow). En adultos jóvenes produce inestabilidad, dolor y artrosis precoz.",
+   "id": "displasia-de-cadera"
+  },
+  {
+   "t": "Distensión muscular",
+   "cat": "Músculo",
+   "d": "Lesión muscular leve, sin rotura macroscópica de fibras o con rotura mínima. Da dolor y tensión pero conserva la mayor parte de la fuerza. En las clasificaciones actuales equivale a lesiones de grado bajo.",
+   "id": "distension-muscular"
+  },
+  {
+   "t": "Distrofia muscular de Duchenne",
+   "cat": "Pediatría",
+   "d": "Enfermedad genética ligada al cromosoma X, por falta de distrofina, que produce debilidad muscular progresiva desde la infancia en niños. Es típico el signo de Gowers (el niño trepa sobre sus piernas para levantarse). Con el tiempo afecta a la respiración y al corazón.",
+   "id": "distrofia-muscular-de-duchenne"
+  },
+  {
+   "t": "Diástasis de rectos abdominales",
+   "cat": "Cadera y pelvis",
+   "d": "Separación de los dos rectos del abdomen por ensanchamiento de la línea alba. Es muy frecuente en el embarazo y el posparto. Se suele considerar significativa a partir de unos 2 cm de separación.",
+   "id": "diastasis-de-rectos-abdominales"
+  },
+  {
+   "t": "Dolor crónico",
+   "cat": "Dolor",
+   "d": "Dolor que persiste o reaparece durante más de 3 meses. Desde la CIE-11 puede ser una enfermedad en sí misma (dolor crónico primario) o secundario a otra enfermedad.",
+   "id": "dolor-cronico"
+  },
+  {
+   "t": "Dolor de cintura pélvica en el embarazo",
+   "cat": "Cadera y pelvis",
+   "d": "Dolor en la sínfisis del pubis o las sacroilíacas durante el embarazo o el posparto. Duele al caminar, al subir escaleras o al darse la vuelta en la cama. Se trata con ejercicio, educación y, a veces, cinturón pélvico.",
+   "id": "dolor-de-cintura-pelvica-en-el-embarazo"
+  },
+  {
+   "t": "Dolor neuropático",
+   "cat": "Dolor",
+   "d": "Dolor causado por una lesión o enfermedad del sistema nervioso somatosensorial. Suele describirse como quemazón, descarga eléctrica o pinchazos, con alteraciones de la sensibilidad en el territorio del nervio.",
+   "id": "dolor-neuropatico"
+  },
+  {
+   "t": "Dolor nociceptivo",
+   "cat": "Dolor",
+   "d": "Dolor que surge por daño real o amenaza de daño a tejidos que no son nerviosos, por activación de los nociceptores. Suele ser localizado y proporcional al estímulo mecánico.",
+   "id": "dolor-nociceptivo"
+  },
+  {
+   "t": "Dolor nociplástico",
+   "cat": "Dolor",
+   "d": "Dolor que surge por una alteración de cómo el sistema nervioso procesa el dolor, sin daño claro en los tejidos ni lesión nerviosa que lo explique. Es el mecanismo propuesto en la fibromialgia y en parte del dolor crónico.",
+   "id": "dolor-nociplastico"
+  },
+  {
+   "t": "DOMS (agujetas)",
+   "cat": "Músculo",
+   "d": "Dolor muscular de aparición tardía, 24-72 h después de un ejercicio nuevo o intenso, sobre todo excéntrico. Se debe a microlesión y a la respuesta posterior; no se debe al ácido láctico. Se resuelve solo en unos días.",
+   "id": "doms-agujetas"
+  },
+  {
+   "t": "Edema",
+   "cat": "Conceptos generales",
+   "d": "Acumulación de líquido en el espacio intersticial que produce hinchazón. Puede deberse a inflamación, inmovilidad, insuficiencia venosa o linfática, o enfermedad cardiaca o renal.",
+   "id": "edema"
+  },
+  {
+   "t": "Enfermedad arterial periférica",
+   "cat": "Cardiorrespiratorio",
+   "d": "Estrechamiento de las arterias de las piernas por aterosclerosis. Da claudicación intermitente: dolor en la pantorrilla al caminar que obliga a parar y cede con el reposo. El entrenamiento de marcha supervisado aumenta la distancia que se puede caminar.",
+   "id": "enfermedad-arterial-periferica"
+  },
+  {
+   "t": "Enfermedad de Alzheimer",
+   "cat": "Neurología",
+   "d": "La causa más frecuente de demencia. Es neurodegenerativa, con depósito de placas de beta-amiloide y ovillos de proteína tau. Empieza con pérdida de memoria reciente y avanza hacia el deterioro de otras funciones cognitivas y la dependencia. El ejercicio físico ayuda a mantener la función física y puede ralentizar el deterioro.",
+   "id": "enfermedad-de-alzheimer"
+  },
+  {
+   "t": "Enfermedad de Dupuytren",
+   "cat": "Codo, muñeca y mano",
+   "d": "Engrosamiento y retracción de la fascia palmar que forma nódulos y cuerdas y lleva los dedos (sobre todo 4º y 5º) a flexión sin poder extenderlos. No suele doler.",
+   "id": "enfermedad-de-dupuytren"
+  },
+  {
+   "t": "Enfermedad de Osgood-Schlatter",
+   "cat": "Rodilla",
+   "d": "Apofisitis de tracción de la tuberosidad anterior de la tibia en adolescentes deportistas en pleno estirón. Da dolor y bulto en la tuberosidad tibial. Suele resolverse al terminar el crecimiento, ajustando la carga.",
+   "id": "enfermedad-de-osgood-schlatter"
+  },
+  {
+   "t": "Enfermedad de Parkinson",
+   "cat": "Neurología",
+   "d": "Enfermedad neurodegenerativa por pérdida de neuronas dopaminérgicas de la sustancia negra. Sus signos principales son bradicinesia, rigidez, temblor de reposo e inestabilidad postural. También da síntomas no motores (estreñimiento, alteraciones del sueño y del ánimo). El ejercicio (aeróbico, fuerza, equilibrio, baile) mejora la función.",
+   "id": "enfermedad-de-parkinson"
+  },
+  {
+   "t": "Enfermedad de Perthes",
+   "cat": "Pediatría",
+   "d": "Necrosis avascular de la cabeza del fémur en niños, normalmente de 4 a 8 años. Da cojera y dolor en cadera o rodilla. El pronóstico es mejor cuanto más pequeño es el niño.",
+   "id": "enfermedad-de-perthes"
+  },
+  {
+   "t": "Enfermedad de Scheuermann",
+   "cat": "Columna",
+   "d": "Cifosis dorsal rígida en adolescentes por acuñamiento de 5° o más en al menos tres vértebras seguidas. Puede dar dolor dorsal.",
+   "id": "enfermedad-de-scheuermann"
+  },
+  {
+   "t": "Enfermedad de Sever",
+   "cat": "Tobillo y pie",
+   "d": "Apofisitis de tracción del calcáneo en niños de 8 a 14 años activos. Da dolor en la parte posterior del talón con la carrera y el salto. Se resuelve al cerrarse el cartílago de crecimiento.",
+   "id": "enfermedad-de-sever"
+  },
+  {
+   "t": "Enfermedad de Sinding-Larsen-Johansson",
+   "cat": "Rodilla",
+   "d": "Apofisitis de tracción del polo inferior de la rótula en adolescentes, equivalente a Osgood-Schlatter pero en la rótula. Es típica en deportes de salto.",
+   "id": "enfermedad-de-sinding-larsen-johansson"
+  },
+  {
+   "t": "Enfisema",
+   "cat": "Cardiorrespiratorio",
+   "d": "Destrucción de las paredes de los alvéolos con atrapamiento de aire. Forma parte de la EPOC.",
+   "id": "enfisema"
+  },
+  {
+   "t": "Entesopatía",
+   "cat": "Conceptos generales",
+   "d": "Alteración de la entesis, la zona donde un tendón o ligamento se inserta en el hueso. Puede ser mecánica (por sobrecarga) o inflamatoria (entesitis en espondiloartritis).",
+   "id": "entesopatia"
+  },
+  {
+   "t": "Epicondilalgia lateral",
+   "cat": "Tendones",
+   "d": "Dolor en el epicóndilo lateral del codo por tendinopatía de los extensores de muñeca, sobre todo el extensor radial corto del carpo. También llamada «codo de tenista», aunque la mayoría de casos no son tenistas. Duele al agarrar y al extender la muñeca contra resistencia.",
+   "id": "epicondilalgia-lateral"
+  },
+  {
+   "t": "Epicondilalgia medial",
+   "cat": "Tendones",
+   "d": "Dolor en el epicóndilo medial del codo por tendinopatía de los flexores y pronadores de muñeca. Se llama «codo de golfista». Duele al flexionar la muñeca y al pronar contra resistencia.",
+   "id": "epicondilalgia-medial"
+  },
+  {
+   "t": "Epifisiólisis femoral proximal",
+   "cat": "Pediatría",
+   "d": "Deslizamiento de la cabeza del fémur sobre el cuello a través del cartílago de crecimiento, en adolescentes, sobre todo chicos con sobrepeso. Da cojera y dolor en cadera o rodilla. Es una urgencia ortopédica.",
+   "id": "epifisiolisis-femoral-proximal"
+  },
+  {
+   "t": "EPOC",
+   "cat": "Cardiorrespiratorio",
+   "d": "Enfermedad pulmonar obstructiva crónica: limitación persistente y poco reversible del flujo aéreo, casi siempre por tabaco. Incluye bronquitis crónica y enfisema. Da disnea, tos y expectoración. La rehabilitación pulmonar mejora la disnea, la capacidad de ejercicio y la calidad de vida.",
+   "id": "epoc"
+  },
+  {
+   "t": "Esclerosis lateral amiotrófica (ELA)",
+   "cat": "Neurología",
+   "d": "Enfermedad neurodegenerativa que destruye la primera y la segunda motoneurona. Produce debilidad y atrofia muscular progresiva, fasciculaciones, espasticidad, y con el tiempo dificultad para tragar y respirar. La fisioterapia se centra en mantener la función, la respiración y la calidad de vida.",
+   "id": "esclerosis-lateral-amiotrofica-ela"
+  },
+  {
+   "t": "Esclerosis múltiple",
+   "cat": "Neurología",
+   "d": "Enfermedad autoinmune del sistema nervioso central que produce desmielinización y daño de los axones. Afecta sobre todo a adultos jóvenes, más a mujeres. Da brotes o progresión de debilidad, fatiga, alteraciones sensitivas, visuales, de equilibrio y de esfínteres.",
+   "id": "esclerosis-multiple"
+  },
+  {
+   "t": "Escoliosis idiopática del adolescente",
+   "cat": "Columna",
+   "d": "Curvatura lateral de la columna con rotación vertebral, de más de 10° de Cobb, sin causa conocida, que aparece entre los 10 años y el final del crecimiento. Es más frecuente y progresa más en chicas. Según el grado se vigila, se trata con ejercicio específico (método Schroth), corsé o cirugía.",
+   "id": "escoliosis-idiopatica-del-adolescente"
+  },
+  {
+   "t": "Esguince",
+   "cat": "Conceptos generales",
+   "d": "Lesión de un ligamento por estiramiento brusco más allá de su límite. Se clasifica en grado I (distensión sin rotura), grado II (rotura parcial) y grado III (rotura completa con inestabilidad).",
+   "id": "esguince"
+  },
+  {
+   "t": "Esguince del ligamento colateral medial",
+   "cat": "Rodilla",
+   "d": "Lesión del ligamento lateral interno de la rodilla por una fuerza en valgo. Es el ligamento de la rodilla que se lesiona con más frecuencia y casi siempre se trata sin cirugía.",
+   "id": "esguince-del-ligamento-colateral-medial"
+  },
+  {
+   "t": "Esguince lateral de tobillo",
+   "cat": "Tobillo y pie",
+   "d": "Lesión de los ligamentos externos del tobillo por inversión del pie. El ligamento peroneoastragalino anterior es el que se lesiona primero y con más frecuencia. Es la lesión deportiva más común, y hasta un 40 % desarrolla inestabilidad crónica.",
+   "id": "esguince-lateral-de-tobillo"
+  },
+  {
+   "t": "Esguince sindesmal (esguince alto de tobillo)",
+   "cat": "Tobillo y pie",
+   "d": "Lesión de los ligamentos que unen la tibia y el peroné por encima del tobillo, por rotación externa del pie. Tarda más en recuperarse que el esguince lateral.",
+   "id": "esguince-sindesmal-esguince-alto-de-tobillo"
+  },
+  {
+   "t": "Espasticidad",
+   "cat": "Neurología",
+   "d": "Aumento del tono muscular que depende de la velocidad del estiramiento pasivo, por lesión de la primera motoneurona (ictus, lesión medular, esclerosis múltiple, parálisis cerebral). Se mide con la escala de Ashworth modificada.",
+   "id": "espasticidad"
+  },
+  {
+   "t": "Espolón calcáneo",
+   "cat": "Tobillo y pie",
+   "d": "Excrecencia ósea en la cara inferior del calcáneo. Es un hallazgo radiológico frecuente que muchas veces no da síntomas; no es por sí mismo la causa del dolor de talón.",
+   "id": "espolon-calcaneo"
+  },
+  {
+   "t": "Espondilitis anquilosante (espondiloartritis axial)",
+   "cat": "Reumatología y hueso",
+   "d": "Enfermedad inflamatoria crónica que afecta a las sacroilíacas y la columna y puede llevar a fusión vertebral. Empieza en adultos jóvenes con dolor lumbar inflamatorio: aparece de forma progresiva, empeora con el reposo y mejora con el ejercicio. Se asocia al HLA-B27.",
+   "id": "espondilitis-anquilosante-espondiloartritis-axial"
+  },
+  {
+   "t": "Espondilolisis",
+   "cat": "Columna",
+   "d": "Defecto o fractura por estrés en la pars interarticularis de una vértebra, normalmente L5. Es frecuente en adolescentes que hacen deportes con hiperextensión (gimnasia, cricket, ballet). Da dolor lumbar con la extensión.",
+   "id": "espondilolisis"
+  },
+  {
+   "t": "Espondilolistesis",
+   "cat": "Columna",
+   "d": "Deslizamiento de una vértebra sobre la de debajo. Puede ser ístmica (por espondilolisis) o degenerativa (por artrosis, típica en L4-L5 en mujeres mayores). Se gradúa de I a IV según el porcentaje de deslizamiento.",
+   "id": "espondilolistesis"
+  },
+  {
+   "t": "Estenosis de canal lumbar",
+   "cat": "Columna",
+   "d": "Estrechamiento del canal vertebral o de los forámenes que comprime las raíces nerviosas, normalmente por artrosis en mayores de 60 años. Da claudicación neurógena: dolor y pesadez en las piernas al caminar que mejora al sentarse o al inclinarse hacia delante.",
+   "id": "estenosis-de-canal-lumbar"
+  },
+  {
+   "t": "Fascitis plantar",
+   "cat": "Tobillo y pie",
+   "d": "Dolor en la planta del pie, en la inserción de la fascia plantar en el calcáneo. Es típico que duela con los primeros pasos de la mañana o al levantarse tras estar sentado. Hoy se prefiere «fasciopatía» o «dolor plantar del talón», porque no suele haber inflamación.",
+   "id": "fascitis-plantar"
+  },
+  {
+   "t": "Fibrilación auricular",
+   "cat": "Cardiorrespiratorio",
+   "d": "Arritmia en la que las aurículas se activan de forma desordenada y el pulso se vuelve irregular. Aumenta el riesgo de ictus y de insuficiencia cardiaca. Es la arritmia sostenida más frecuente.",
+   "id": "fibrilacion-auricular"
+  },
+  {
+   "t": "Fibromialgia",
+   "cat": "Reumatología y hueso",
+   "d": "Síndrome de dolor crónico generalizado acompañado de fatiga, sueño no reparador y problemas cognitivos, sin daño en los tejidos que lo explique. Se relaciona con sensibilización central. El ejercicio aeróbico y de fuerza progresivo y la educación son el tratamiento con más evidencia.",
+   "id": "fibromialgia"
+  },
+  {
+   "t": "Fibrosis pulmonar idiopática",
+   "cat": "Cardiorrespiratorio",
+   "d": "Enfermedad pulmonar intersticial progresiva en la que el tejido pulmonar se cicatriza y endurece, sin causa conocida. Da disnea de esfuerzo progresiva, tos seca y desaturación al hacer ejercicio.",
+   "id": "fibrosis-pulmonar-idiopatica"
+  },
+  {
+   "t": "Fibrosis quística",
+   "cat": "Cardiorrespiratorio",
+   "d": "Enfermedad genética que produce moco espeso en pulmones, páncreas y otros órganos, con infecciones respiratorias de repetición y bronquiectasias. La fisioterapia respiratoria diaria para eliminar secreciones forma parte del tratamiento.",
+   "id": "fibrosis-quistica"
+  },
+  {
+   "t": "Fractura",
+   "cat": "Conceptos generales",
+   "d": "Pérdida de continuidad de un hueso. Se describe por localización, trazo (transversal, oblicuo, espiroideo, conminuto), desplazamiento y si es abierta o cerrada.",
+   "id": "fractura"
+  },
+  {
+   "t": "Fractura de cadera",
+   "cat": "Reumatología y hueso",
+   "d": "Fractura del extremo proximal del fémur (cuello, intertrocantérea o subtrocantérea), sobre todo en mayores con osteoporosis tras una caída. Tiene alta mortalidad al año. Levantarse y caminar pronto tras la cirugía mejora el pronóstico.",
+   "id": "fractura-de-cadera"
+  },
+  {
+   "t": "Fractura de Colles",
+   "cat": "Codo, muñeca y mano",
+   "d": "Fractura del extremo distal del radio con desplazamiento dorsal del fragmento, por caída sobre la mano en extensión. Da la deformidad en «dorso de tenedor». Es muy frecuente en mujeres mayores con osteoporosis.",
+   "id": "fractura-de-colles"
+  },
+  {
+   "t": "Fractura de escafoides",
+   "cat": "Codo, muñeca y mano",
+   "d": "Fractura del hueso escafoides del carpo por caída sobre la mano extendida. Duele en la tabaquera anatómica. Su riego es precario, por lo que tiene riesgo de no consolidar o de necrosis.",
+   "id": "fractura-de-escafoides"
+  },
+  {
+   "t": "Fractura por estrés",
+   "cat": "Conceptos generales",
+   "d": "Fractura por fatiga del hueso tras cargas repetidas por debajo del umbral de rotura, sin un traumatismo claro. Es típica en corredores y militares (tibia, metatarsianos, cuello femoral). Da dolor progresivo con la carga y dolor a la palpación ósea.",
+   "id": "fractura-por-estres"
+  },
+  {
+   "t": "Fragilidad",
+   "cat": "Conceptos generales",
+   "d": "Síndrome geriátrico de menor reserva fisiológica que aumenta la vulnerabilidad ante pequeños estresores. Según los criterios de Fried: pérdida de peso, agotamiento, baja actividad, marcha lenta y debilidad.",
+   "id": "fragilidad"
+  },
+  {
+   "t": "Gonartrosis",
+   "cat": "Rodilla",
+   "d": "Artrosis de la rodilla, la articulación con artrosis más frecuente. Da dolor mecánico, rigidez breve por la mañana (menos de 30 minutos), crepitación y pérdida de función. El ejercicio terapéutico y la pérdida de peso son la base del tratamiento.",
+   "id": "gonartrosis"
+  },
+  {
+   "t": "Gota",
+   "cat": "Reumatología y hueso",
+   "d": "Artritis por depósito de cristales de urato monosódico debido a un exceso de ácido úrico. Da ataques agudos muy dolorosos, típicamente en la primera articulación metatarsofalángica del dedo gordo (podagra).",
+   "id": "gota"
+  },
+  {
+   "t": "Hallux rigidus",
+   "cat": "Tobillo y pie",
+   "d": "Artrosis de la primera articulación metatarsofalángica, con pérdida de la flexión dorsal del dedo gordo. Duele al impulsarse al caminar.",
+   "id": "hallux-rigidus"
+  },
+  {
+   "t": "Hallux valgus (juanete)",
+   "cat": "Tobillo y pie",
+   "d": "Desviación del primer dedo del pie hacia fuera, con prominencia de la cabeza del primer metatarsiano hacia dentro. Es más frecuente en mujeres y se asocia a factores hereditarios y al calzado.",
+   "id": "hallux-valgus-juanete"
+  },
+  {
+   "t": "Hematoma",
+   "cat": "Conceptos generales",
+   "d": "Acumulación de sangre fuera de los vasos tras una rotura vascular, normalmente por traumatismo. En músculo puede ser intramuscular o intermuscular.",
+   "id": "hematoma"
+  },
+  {
+   "t": "Hemiplejia y hemiparesia",
+   "cat": "Neurología",
+   "d": "Parálisis (hemiplejia) o debilidad (hemiparesia) de un lado del cuerpo, normalmente por una lesión en el hemisferio cerebral contrario, como un ictus.",
+   "id": "hemiplejia-y-hemiparesia"
+  },
+  {
+   "t": "Hernia discal",
+   "cat": "Columna",
+   "d": "Desplazamiento del material del disco intervertebral (núcleo pulposo) fuera de sus límites, que puede comprimir o irritar una raíz nerviosa. Se clasifica en protrusión, extrusión y secuestro. Muchas hernias no dan síntomas, y las sintomáticas a menudo se reabsorben solas.",
+   "id": "hernia-discal"
+  },
+  {
+   "t": "Hiperalgesia",
+   "cat": "Dolor",
+   "d": "Respuesta de dolor aumentada ante un estímulo que normalmente sí duele.",
+   "id": "hiperalgesia"
+  },
+  {
+   "t": "Hipercifosis",
+   "cat": "Columna",
+   "d": "Aumento de la curvatura dorsal por encima de lo normal (unos 40-45°). Puede ser postural, por enfermedad de Scheuermann en adolescentes o por fracturas vertebrales osteoporóticas en mayores.",
+   "id": "hipercifosis"
+  },
+  {
+   "t": "Hiperlaxitud articular",
+   "cat": "Conceptos generales",
+   "d": "Rango de movimiento articular mayor del normal para la edad y el sexo. Se valora con la escala de Beighton. Puede ser asintomática o asociarse a dolor e inestabilidad (trastorno del espectro de hipermovilidad).",
+   "id": "hiperlaxitud-articular"
+  },
+  {
+   "t": "Hipertensión arterial",
+   "cat": "Cardiorrespiratorio",
+   "d": "Presión arterial mantenida de 140/90 mmHg o más en consulta. Es un factor de riesgo cardiovascular importante. El ejercicio aeróbico, el dinámico de fuerza y sobre todo el isométrico reducen la presión arterial.",
+   "id": "hipertension-arterial"
+  },
+  {
+   "t": "Ictus (accidente cerebrovascular)",
+   "cat": "Neurología",
+   "d": "Interrupción brusca del flujo sanguíneo en una zona del cerebro, por obstrucción de una arteria (isquémico, unos 85 %) o por rotura (hemorrágico). Según la zona afectada da hemiparesia, alteraciones del habla, de la sensibilidad o de la visión. La rehabilitación precoz e intensiva mejora la recuperación.",
+   "id": "ictus-accidente-cerebrovascular"
+  },
+  {
+   "t": "Incontinencia urinaria de esfuerzo",
+   "cat": "Cadera y pelvis",
+   "d": "Pérdida de orina al toser, estornudar, saltar o hacer esfuerzo, por debilidad del suelo pélvico o del soporte uretral. El entrenamiento de la musculatura del suelo pélvico es el tratamiento de primera línea.",
+   "id": "incontinencia-urinaria-de-esfuerzo"
+  },
+  {
+   "t": "Inestabilidad articular",
+   "cat": "Conceptos generales",
+   "d": "Incapacidad de una articulación para mantener sus superficies centradas durante el movimiento, por laxitud o lesión de los estabilizadores pasivos o déficit del control muscular. Da sensación de fallo o de que la articulación «se sale».",
+   "id": "inestabilidad-articular"
+  },
+  {
+   "t": "Inestabilidad crónica de tobillo",
+   "cat": "Tobillo y pie",
+   "d": "Sensación de fallo, esguinces de repetición y pérdida de confianza en el tobillo tras un primer esguince. Combina laxitud mecánica y déficits funcionales (propiocepción, control postural, fuerza).",
+   "id": "inestabilidad-cronica-de-tobillo"
+  },
+  {
+   "t": "Inestabilidad femoropatelar",
+   "cat": "Rodilla",
+   "d": "Luxación o subluxación lateral de la rótula, normalmente en jóvenes con factores anatómicos (tróclea poco profunda, rótula alta). Suele asociarse a rotura del ligamento femoropatelar medial.",
+   "id": "inestabilidad-femoropatelar"
+  },
+  {
+   "t": "Inestabilidad glenohumeral",
+   "cat": "Hombro",
+   "d": "Tendencia del húmero a salirse de la glena. Puede ser traumática (tras una luxación, con lesión de Bankart), atraumática por laxitud multidireccional, o por mal control muscular.",
+   "id": "inestabilidad-glenohumeral"
+  },
+  {
+   "t": "Infarto agudo de miocardio",
+   "cat": "Cardiorrespiratorio",
+   "d": "Muerte de una parte del músculo cardiaco por obstrucción completa de una arteria coronaria. Da dolor opresivo en el pecho que puede irradiarse al brazo, cuello o mandíbula, con sudor frío. Tras la fase aguda está indicada la rehabilitación cardiaca.",
+   "id": "infarto-agudo-de-miocardio"
+  },
+  {
+   "t": "Insuficiencia cardiaca",
+   "cat": "Cardiorrespiratorio",
+   "d": "Incapacidad del corazón para bombear la sangre que necesita el organismo, o para hacerlo sin presiones de llenado altas. Da disnea, fatiga y edemas. Se clasifica por la fracción de eyección (reducida, levemente reducida, conservada) y por la clase funcional NYHA (I-IV). El ejercicio mejora la capacidad funcional y la calidad de vida.",
+   "id": "insuficiencia-cardiaca"
+  },
+  {
+   "t": "Insuficiencia venosa crónica",
+   "cat": "Cardiorrespiratorio",
+   "d": "Mal funcionamiento de las válvulas de las venas de las piernas que hace que la sangre se acumule. Da pesadez, varices, edema y, en fases avanzadas, cambios en la piel y úlceras.",
+   "id": "insuficiencia-venosa-cronica"
+  },
+  {
+   "t": "Kinesiofobia",
+   "cat": "Dolor",
+   "d": "Miedo excesivo e irracional a moverse por creer que el movimiento causará una nueva lesión o más dolor. Se asocia a peor recuperación en el dolor musculoesquelético. Se mide con la escala de Tampa.",
+   "id": "kinesiofobia"
+  },
+  {
+   "t": "Latigazo cervical (whiplash)",
+   "cat": "Columna",
+   "d": "Lesión de la región cervical por un mecanismo de aceleración-desaceleración brusca, típico en colisiones de coche por detrás. Puede dar dolor de cuello, cefalea, mareo y síntomas en los brazos. Se clasifica en grados de 0 a IV según la Quebec Task Force.",
+   "id": "latigazo-cervical-whiplash"
+  },
+  {
+   "t": "Lesión de Bankart",
+   "cat": "Hombro",
+   "d": "Desinserción del labrum anteroinferior de la glena, normalmente tras una luxación anterior del hombro. Favorece nuevas luxaciones.",
+   "id": "lesion-de-bankart"
+  },
+  {
+   "t": "Lesión de isquiotibiales",
+   "cat": "Músculo",
+   "d": "La lesión muscular más frecuente en deportes con sprint. Suele afectar a la cabeza larga del bíceps femoral en la unión miotendinosa. Tiene alta tasa de recaída. El ejercicio excéntrico (curl nórdico) reduce el riesgo.",
+   "id": "lesion-de-isquiotibiales"
+  },
+  {
+   "t": "Lesión de menisco",
+   "cat": "Rodilla",
+   "d": "Rotura de un menisco (el interno con más frecuencia). Puede ser traumática en jóvenes, por un giro con el pie apoyado, o degenerativa en mayores. Da dolor en la interlínea articular, derrame y a veces bloqueos. En las roturas degenerativas, el ejercicio da resultados parecidos a la artroscopia.",
+   "id": "lesion-de-menisco"
+  },
+  {
+   "t": "Lesión del labrum de la cadera",
+   "cat": "Cadera y pelvis",
+   "d": "Rotura del rodete fibrocartilaginoso del acetábulo, a menudo asociada a pinzamiento femoroacetabular o displasia. Da dolor inguinal, chasquidos o bloqueos.",
+   "id": "lesion-del-labrum-de-la-cadera"
+  },
+  {
+   "t": "Lesión del recto femoral",
+   "cat": "Músculo",
+   "d": "Rotura del recto femoral, típica al chutar o esprintar. Puede afectar al tendón central (septum), con peor pronóstico y vuelta al deporte más larga.",
+   "id": "lesion-del-recto-femoral"
+  },
+  {
+   "t": "Lesión medular",
+   "cat": "Neurología",
+   "d": "Daño en la médula espinal que causa pérdida de la función motora, sensitiva y autónoma por debajo del nivel de la lesión. Puede ser completa o incompleta y se clasifica con la escala ASIA (A-E). Según el nivel produce tetraplejia (cervical) o paraplejia (dorsal o lumbar).",
+   "id": "lesion-medular"
+  },
+  {
+   "t": "Lesión SLAP",
+   "cat": "Hombro",
+   "d": "Lesión del labrum superior de la glena, de delante a atrás, en la zona donde se inserta el bíceps largo. Es típica en deportistas de lanzamiento y tras caídas sobre el brazo extendido.",
+   "id": "lesion-slap"
+  },
+  {
+   "t": "Linfedema",
+   "cat": "Cardiorrespiratorio",
+   "d": "Acumulación de líquido rico en proteínas en los tejidos por fallo del sistema linfático. Puede ser primario o secundario, típico tras cirugía de cáncer de mama con extirpación de ganglios axilares. Se trata con terapia descongestiva compleja (drenaje linfático, vendaje, ejercicio, cuidado de la piel).",
+   "id": "linfedema"
+  },
+  {
+   "t": "Lumbalgia inespecífica",
+   "cat": "Columna",
+   "d": "Dolor en la zona lumbar sin una causa específica identificable (fractura, infección, tumor, enfermedad inflamatoria o compresión nerviosa). Supone alrededor del 90 % de los casos. Se clasifica en aguda (menos de 6 semanas), subaguda (6-12) y crónica (más de 12).",
+   "id": "lumbalgia-inespecifica"
+  },
+  {
+   "t": "Luxación",
+   "cat": "Conceptos generales",
+   "d": "Pérdida completa y mantenida del contacto entre las superficies articulares de una articulación. Suele requerir reducción y se asocia a lesión de cápsula y ligamentos.",
+   "id": "luxacion"
+  },
+  {
+   "t": "Luxación acromioclavicular",
+   "cat": "Hombro",
+   "d": "Lesión de los ligamentos acromioclaviculares y coracoclaviculares, normalmente por caída sobre el hombro. Se clasifica de I a VI según Rockwood; los grados altos producen el «signo de la tecla».",
+   "id": "luxacion-acromioclavicular"
+  },
+  {
+   "t": "Metatarsalgia",
+   "cat": "Tobillo y pie",
+   "d": "Dolor en la planta del antepié, bajo las cabezas de los metatarsianos. Puede deberse a sobrecarga mecánica, calzado, pie cavo, hallux valgus o neuroma de Morton.",
+   "id": "metatarsalgia"
+  },
+  {
+   "t": "Mielopatía cervical",
+   "cat": "Columna",
+   "d": "Compresión de la médula espinal en el cuello, normalmente por cambios degenerativos. Da torpeza en las manos, alteración de la marcha, signos de primera motoneurona (Hoffmann, hiperreflexia) y a veces alteración de esfínteres. Requiere valoración por el médico.",
+   "id": "mielopatia-cervical"
+  },
+  {
+   "t": "Migraña",
+   "cat": "Dolor",
+   "d": "Cefalea primaria en crisis de 4 a 72 horas: dolor normalmente de un solo lado, pulsátil, de intensidad moderada o grave, que empeora con la actividad física, con náuseas, fotofobia o fonofobia. A veces va precedida de aura.",
+   "id": "migrana"
+  },
+  {
+   "t": "Miopatía del paciente crítico",
+   "cat": "UCI y paciente crítico",
+   "d": "Afectación primaria del músculo en el paciente crítico, con pérdida de miosina. Se asocia a corticoides, bloqueantes neuromusculares y sepsis.",
+   "id": "miopatia-del-paciente-critico"
+  },
+  {
+   "t": "Miositis osificante",
+   "cat": "Músculo",
+   "d": "Formación de hueso dentro de un músculo tras un traumatismo, sobre todo después de contusiones grandes del cuádriceps. Se sospecha si el dolor y la pérdida de movilidad no mejoran tras 2-3 semanas. Se confirma con ecografía o radiografía.",
+   "id": "miositis-osificante"
+  },
+  {
+   "t": "Necrosis avascular",
+   "cat": "Reumatología y hueso",
+   "d": "Muerte de tejido óseo por falta de riego. Es típica en la cabeza del fémur, asociada a corticoides, alcohol o fracturas. Puede acabar en colapso del hueso y artrosis.",
+   "id": "necrosis-avascular"
+  },
+  {
+   "t": "Neumonía",
+   "cat": "Cardiorrespiratorio",
+   "d": "Infección del tejido pulmonar con relleno de los alvéolos. Da fiebre, tos, expectoración y dificultad para respirar.",
+   "id": "neumonia"
+  },
+  {
+   "t": "Neuroma de Morton",
+   "cat": "Tobillo y pie",
+   "d": "Engrosamiento del nervio interdigital, casi siempre entre el 3º y el 4º metatarsiano. Da dolor quemante, hormigueo en los dedos y sensación de «piedra en el zapato». Empeora con calzado estrecho.",
+   "id": "neuroma-de-morton"
+  },
+  {
+   "t": "Neuropatía periférica",
+   "cat": "Neurología",
+   "d": "Lesión de los nervios periféricos que da alteraciones sensitivas (hormigueo, ardor, pérdida de sensibilidad), motoras o autonómicas. La causa más frecuente es la diabetes, que da una afectación «en calcetín y guante».",
+   "id": "neuropatia-periferica"
+  },
+  {
+   "t": "Osteopenia",
+   "cat": "Reumatología y hueso",
+   "d": "Masa ósea por debajo de lo normal pero sin llegar a osteoporosis (T-score entre -1 y -2,5 en la densitometría).",
+   "id": "osteopenia"
+  },
+  {
+   "t": "Osteoporosis",
+   "cat": "Reumatología y hueso",
+   "d": "Enfermedad del esqueleto con baja masa ósea y deterioro de la microarquitectura del hueso, que aumenta el riesgo de fractura. Se diagnostica con una densitometría con T-score de -2,5 o menos. Las fracturas típicas son de vértebra, cadera y muñeca. El ejercicio de fuerza y de impacto ayuda a mantener el hueso y a prevenir caídas.",
+   "id": "osteoporosis"
+  },
+  {
+   "t": "Osteítis de pubis",
+   "cat": "Cadera y pelvis",
+   "d": "Inflamación y edema óseo de la sínfisis del pubis y el hueso cercano por sobrecarga repetida, típica en futbolistas y corredores. Da dolor en la zona central del pubis.",
+   "id": "osteitis-de-pubis"
+  },
+  {
+   "t": "Parálisis braquial obstétrica",
+   "cat": "Pediatría",
+   "d": "Lesión del plexo braquial durante el parto por tracción del cuello. La más frecuente es la de Erb-Duchenne (C5-C6): el brazo queda en aducción y rotación interna con el codo extendido.",
+   "id": "paralisis-braquial-obstetrica"
+  },
+  {
+   "t": "Parálisis cerebral infantil",
+   "cat": "Neurología",
+   "d": "Grupo de trastornos permanentes del movimiento y la postura por una lesión no progresiva del cerebro en desarrollo (antes, durante o poco después del nacimiento). Puede ser espástica (la más frecuente), discinética o atáxica. La función motora se clasifica con el GMFCS (niveles I-V).",
+   "id": "paralisis-cerebral-infantil"
+  },
+  {
+   "t": "Parálisis facial periférica (de Bell)",
+   "cat": "Neurología",
+   "d": "Debilidad o parálisis brusca de la musculatura de un lado de la cara por afectación del nervio facial, sin causa identificada. Afecta a la frente y a la boca del mismo lado. La mayoría se recupera en semanas o meses.",
+   "id": "paralisis-facial-periferica-de-bell"
+  },
+  {
+   "t": "Pie cavo",
+   "cat": "Tobillo y pie",
+   "d": "Arco longitudinal interno anormalmente alto. Reduce la absorción de impactos y aumenta la carga en talón y antepié. Puede tener origen neurológico (Charcot-Marie-Tooth).",
+   "id": "pie-cavo"
+  },
+  {
+   "t": "Pie plano",
+   "cat": "Tobillo y pie",
+   "d": "Pérdida o disminución del arco longitudinal interno del pie. En niños suele ser flexible y fisiológico. En adultos puede ser adquirido, por ejemplo por disfunción del tibial posterior.",
+   "id": "pie-plano"
+  },
+  {
+   "t": "Pie zambo",
+   "cat": "Pediatría",
+   "d": "Deformidad congénita del pie en equino, varo, aducto y cavo. Se trata desde las primeras semanas con el método Ponseti: yesos seriados, tenotomía del Aquiles y férula de abducción.",
+   "id": "pie-zambo"
+  },
+  {
+   "t": "Pierna de tenista",
+   "cat": "Músculo",
+   "d": "Rotura de la cabeza medial del gemelo en su unión con el tendón, al extender la rodilla con el tobillo en flexión dorsal. Da un dolor brusco en la pantorrilla, como una pedrada.",
+   "id": "pierna-de-tenista"
+  },
+  {
+   "t": "Pinzamiento femoroacetabular",
+   "cat": "Cadera y pelvis",
+   "d": "Contacto anormal entre el fémur y el acetábulo por la forma del hueso: tipo cam (protuberancia en la unión cabeza-cuello), tipo pincer (acetábulo que cubre demasiado) o mixto. Da dolor en la ingle con flexión y rotación interna y puede dañar el labrum y el cartílago.",
+   "id": "pinzamiento-femoroacetabular"
+  },
+  {
+   "t": "Plagiocefalia posicional",
+   "cat": "Pediatría",
+   "d": "Aplanamiento de una zona del cráneo del bebé por apoyar siempre la cabeza en la misma posición. Se previene y trata cambiando de postura y con tiempo boca abajo cuando el bebé está despierto; en casos moderados o graves se usa casco ortopédico.",
+   "id": "plagiocefalia-posicional"
+  },
+  {
+   "t": "Polimialgia reumática",
+   "cat": "Reumatología y hueso",
+   "d": "Enfermedad inflamatoria de mayores de 50 años que da dolor y rigidez en cintura escapular y pélvica, sobre todo por la mañana, con marcadores de inflamación elevados. Responde muy rápido a los corticoides.",
+   "id": "polimialgia-reumatica"
+  },
+  {
+   "t": "Polineuropatía del paciente crítico",
+   "cat": "UCI y paciente crítico",
+   "d": "Degeneración axonal de los nervios motores y sensitivos en pacientes críticos, sobre todo con sepsis o fallo multiorgánico. Contribuye a la debilidad adquirida en la UCI y a la dificultad para retirar el respirador.",
+   "id": "polineuropatia-del-paciente-critico"
+  },
+  {
+   "t": "Protrusión discal",
+   "cat": "Columna",
+   "d": "Desplazamiento del disco en el que la base es más ancha que la parte desplazada. Es muy frecuente en resonancias de personas sin dolor.",
+   "id": "protrusion-discal"
+  },
+  {
+   "t": "Pubalgia (dolor inguinal del deportista)",
+   "cat": "Cadera y pelvis",
+   "d": "Dolor en la ingle o el pubis en deportistas, sobre todo futbolistas. Según el consenso de Doha se clasifica en: relacionado con los aductores, con el iliopsoas, con la zona inguinal, con el pubis, y otras causas de cadera.",
+   "id": "pubalgia-dolor-inguinal-del-deportista"
+  },
+  {
+   "t": "Punto gatillo miofascial",
+   "cat": "Músculo",
+   "d": "Zona hiperirritable en una banda tensa de músculo esquelético, dolorosa a la presión, que puede dar dolor referido y respuesta de espasmo local. Se clasifica en activo (reproduce el dolor del paciente) o latente.",
+   "id": "punto-gatillo-miofascial"
+  },
+  {
+   "t": "Quiste de Baker",
+   "cat": "Rodilla",
+   "d": "Bolsa de líquido sinovial en la parte posterior de la rodilla, entre el gemelo medial y el semimembranoso. Suele acompañar a artrosis o lesión meniscal. Si se rompe, imita una trombosis venosa.",
+   "id": "quiste-de-baker"
+  },
+  {
+   "t": "Rabdomiólisis",
+   "cat": "Músculo",
+   "d": "Destrucción de fibras musculares con salida de su contenido a la sangre (mioglobina, CK). Puede darse por ejercicio extremo, traumatismo o fármacos. Da dolor, debilidad y orina oscura, y puede causar insuficiencia renal.",
+   "id": "rabdomiolisis"
+  },
+  {
+   "t": "Radiculopatía",
+   "cat": "Columna",
+   "d": "Afectación de una raíz nerviosa espinal, normalmente por hernia discal o estenosis foraminal. Da dolor irradiado por el territorio de esa raíz (dermatoma), hormigueo, pérdida de sensibilidad, debilidad o reflejos disminuidos.",
+   "id": "radiculopatia"
+  },
+  {
+   "t": "Radiculopatía cervical",
+   "cat": "Columna",
+   "d": "Afectación de una raíz nerviosa cervical, normalmente C6 o C7, por hernia discal u osteofitos. Da dolor que se irradia al brazo, hormigueo y a veces debilidad en el territorio de la raíz.",
+   "id": "radiculopatia-cervical"
+  },
+  {
+   "t": "Rigidez articular",
+   "cat": "Conceptos generales",
+   "d": "Pérdida del rango de movimiento de una articulación por cambios en cápsula, ligamentos, músculo o superficies articulares. Aparece tras inmovilización, cirugía, artrosis o artritis.",
+   "id": "rigidez-articular"
+  },
+  {
+   "t": "Rizartrosis",
+   "cat": "Codo, muñeca y mano",
+   "d": "Artrosis de la articulación trapeciometacarpiana, en la base del pulgar. Es muy frecuente en mujeres a partir de los 50 años. Da dolor al hacer pinza y al girar llaves o abrir botes, y con el tiempo deformidad en aducción.",
+   "id": "rizartrosis"
+  },
+  {
+   "t": "Rotura del ligamento cruzado anterior (LCA)",
+   "cat": "Rodilla",
+   "d": "Rotura del LCA, normalmente sin contacto: al cambiar de dirección, frenar o caer de un salto con la rodilla en valgo. Suele oírse un chasquido y la rodilla se hincha en pocas horas. Las pruebas de Lachman y pivot shift son positivas. Se trata con rehabilitación, con o sin reconstrucción quirúrgica.",
+   "id": "rotura-del-ligamento-cruzado-anterior-lca"
+  },
+  {
+   "t": "Rotura del ligamento cruzado posterior (LCP)",
+   "cat": "Rodilla",
+   "d": "Lesión del LCP por golpe en la tibia con la rodilla flexionada (contra el salpicadero) o por hiperflexión. Da cajón posterior y signo de hundimiento posterior de la tibia. Muchas se tratan sin cirugía.",
+   "id": "rotura-del-ligamento-cruzado-posterior-lcp"
+  },
+  {
+   "t": "Rotura del manguito rotador",
+   "cat": "Hombro",
+   "d": "Rotura parcial o completa de uno o más tendones del manguito rotador, sobre todo del supraespinoso. Puede ser traumática (en jóvenes) o degenerativa (muy frecuente a partir de los 60 años, muchas veces sin síntomas). Da dolor y debilidad al elevar y rotar.",
+   "id": "rotura-del-manguito-rotador"
+  },
+  {
+   "t": "Rotura del tendón de Aquiles",
+   "cat": "Tendones",
+   "d": "Rotura parcial o completa del tendón de Aquiles, normalmente por una contracción brusca en deportistas de 30-50 años. Se siente como una pedrada en la pantorrilla. La prueba de Thompson es positiva. Se trata con cirugía o de forma conservadora con carga funcional precoz.",
+   "id": "rotura-del-tendon-de-aquiles"
+  },
+  {
+   "t": "Rotura muscular",
+   "cat": "Músculo",
+   "d": "Lesión con pérdida de continuidad de fibras musculares, normalmente por contracción excéntrica en un sprint o estiramiento brusco. Es típica en isquiotibiales, recto femoral y gemelo. Se clasifica por extensión y localización, por ejemplo con la clasificación británica de atletismo (BAMIC).",
+   "id": "rotura-muscular"
+  },
+  {
+   "t": "Sarcopenia",
+   "cat": "Conceptos generales",
+   "d": "Pérdida progresiva y generalizada de masa y fuerza muscular, típica del envejecimiento. Se asocia a caídas, discapacidad y mortalidad. Se diagnostica por baja fuerza de prensión y baja masa muscular, y se trata sobre todo con ejercicio de fuerza y nutrición.",
+   "id": "sarcopenia"
+  },
+  {
+   "t": "Sensibilización central",
+   "cat": "Dolor",
+   "d": "Aumento de la respuesta de las neuronas del sistema nervioso central a estímulos normales o por debajo del umbral. Da dolor amplificado, alodinia e hiperalgesia más allá de la zona lesionada.",
+   "id": "sensibilizacion-central"
+  },
+  {
+   "t": "Sepsis",
+   "cat": "UCI y paciente crítico",
+   "d": "Disfunción orgánica que pone en riesgo la vida, causada por una respuesta descontrolada del organismo a una infección. El shock séptico añade hipotensión que necesita fármacos vasopresores y lactato alto.",
+   "id": "sepsis"
+  },
+  {
+   "t": "Subluxación",
+   "cat": "Conceptos generales",
+   "d": "Pérdida parcial del contacto entre las superficies articulares, que a menudo se recoloca de forma espontánea. Es frecuente en hombro y rótula.",
+   "id": "subluxacion"
+  },
+  {
+   "t": "Síndrome compartimental agudo",
+   "cat": "Músculo",
+   "d": "Aumento rápido de presión en un compartimento muscular, normalmente tras fractura o aplastamiento, que compromete la circulación. Es una urgencia quirúrgica. El signo clave es un dolor desproporcionado que empeora al estirar pasivamente el músculo.",
+   "id": "sindrome-compartimental-agudo"
+  },
+  {
+   "t": "Síndrome compartimental crónico de esfuerzo",
+   "cat": "Músculo",
+   "d": "Aumento de presión dentro de un compartimento muscular durante el ejercicio, casi siempre en la pierna. Da dolor, tensión y a veces hormigueo que aparecen a una distancia fija y ceden al parar. Se confirma midiendo la presión intracompartimental.",
+   "id": "sindrome-compartimental-cronico-de-esfuerzo"
+  },
+  {
+   "t": "Síndrome de apnea obstructiva del sueño",
+   "cat": "Cardiorrespiratorio",
+   "d": "Episodios repetidos de cierre de la vía aérea superior durante el sueño, con caídas de oxígeno y microdespertares. Da ronquidos, pausas respiratorias y somnolencia durante el día.",
+   "id": "sindrome-de-apnea-obstructiva-del-sueno"
+  },
+  {
+   "t": "Síndrome de cauda equina",
+   "cat": "Columna",
+   "d": "Compresión de las raíces de la cola de caballo, normalmente por una hernia discal grande. Da anestesia en silla de montar, retención o incontinencia de orina o heces y debilidad en las piernas. Es una urgencia quirúrgica (bandera roja).",
+   "id": "sindrome-de-cauda-equina"
+  },
+  {
+   "t": "Síndrome de distrés respiratorio agudo (SDRA)",
+   "cat": "UCI y paciente crítico",
+   "d": "Insuficiencia respiratoria aguda grave por inflamación difusa del pulmón con edema no cardiogénico. Da hipoxemia grave e infiltrados en ambos pulmones. Suele requerir ventilación mecánica y, a veces, colocar al paciente boca abajo (prono).",
+   "id": "sindrome-de-distres-respiratorio-agudo-sdra"
+  },
+  {
+   "t": "Síndrome de dolor femoropatelar",
+   "cat": "Rodilla",
+   "d": "Dolor alrededor o detrás de la rótula que aumenta con la sentadilla, las escaleras, saltar o estar mucho rato sentado con las rodillas flexionadas. Es muy frecuente en adolescentes y corredores. El tratamiento con más evidencia es el ejercicio de cadera y rodilla.",
+   "id": "sindrome-de-dolor-femoropatelar"
+  },
+  {
+   "t": "Síndrome de dolor miofascial",
+   "cat": "Músculo",
+   "d": "Dolor regional originado en puntos gatillo miofasciales: nódulos dolorosos en una banda tensa del músculo que reproducen un dolor referido característico. Es una indicación frecuente de punción seca.",
+   "id": "sindrome-de-dolor-miofascial"
+  },
+  {
+   "t": "Síndrome de dolor regional complejo",
+   "cat": "Dolor",
+   "d": "Dolor persistente, desproporcionado respecto a la lesión inicial, con alteraciones sensitivas, vasomotoras (color, temperatura), sudomotoras (edema, sudoración) y motoras o tróficas. Suele aparecer en mano o pie tras una fractura o cirugía. Se diagnostica con los criterios de Budapest.",
+   "id": "sindrome-de-dolor-regional-complejo"
+  },
+  {
+   "t": "Síndrome de estrés tibial medial (periostitis)",
+   "cat": "Tobillo y pie",
+   "d": "Dolor difuso a lo largo del borde interno de la tibia, en su tercio distal, provocado por la carrera. Es frecuente en corredores que aumentan la carga de entrenamiento demasiado rápido. Si no se controla, puede progresar a fractura por estrés.",
+   "id": "sindrome-de-estres-tibial-medial-periostitis"
+  },
+  {
+   "t": "Síndrome de Guillain-Barré",
+   "cat": "Neurología",
+   "d": "Polirradiculoneuropatía aguda autoinmune, a menudo tras una infección, que produce debilidad ascendente y simétrica con pérdida de reflejos. Puede afectar a la musculatura respiratoria. La mayoría se recupera, pero puede necesitar meses de rehabilitación.",
+   "id": "sindrome-de-guillain-barre"
+  },
+  {
+   "t": "Síndrome de la cintilla iliotibial",
+   "cat": "Rodilla",
+   "d": "Dolor en la cara lateral de la rodilla, sobre el epicóndilo femoral lateral, típico en corredores y ciclistas. Aparece a una distancia o tiempo fijos de carrera y empeora cuesta abajo.",
+   "id": "sindrome-de-la-cintilla-iliotibial"
+  },
+  {
+   "t": "Síndrome del túnel carpiano",
+   "cat": "Codo, muñeca y mano",
+   "d": "Compresión del nervio mediano en el túnel carpiano de la muñeca. Da hormigueo y dolor en los dedos 1º a 3º y en la mitad del 4º, peor de noche, y en fases avanzadas atrofia de la eminencia tenar. Es la neuropatía por atrapamiento más frecuente.",
+   "id": "sindrome-del-tunel-carpiano"
+  },
+  {
+   "t": "Síndrome del túnel cubital",
+   "cat": "Codo, muñeca y mano",
+   "d": "Compresión del nervio cubital en el codo, en el canal epitrocleo-olecraniano. Da hormigueo en los dedos 4º y 5º, peor con el codo flexionado mucho tiempo, y debilidad de la musculatura intrínseca de la mano.",
+   "id": "sindrome-del-tunel-cubital"
+  },
+  {
+   "t": "Síndrome del túnel tarsiano",
+   "cat": "Tobillo y pie",
+   "d": "Compresión del nervio tibial posterior en el túnel tarsiano, detrás del maléolo interno. Da hormigueo y dolor quemante en la planta del pie.",
+   "id": "sindrome-del-tunel-tarsiano"
+  },
+  {
+   "t": "Síndrome doloroso del trocánter mayor",
+   "cat": "Cadera y pelvis",
+   "d": "Dolor en la cara lateral de la cadera sobre el trocánter mayor. Engloba la tendinopatía glútea y la bursitis trocantérea. Es frecuente en mujeres de mediana edad y duele al tumbarse sobre ese lado.",
+   "id": "sindrome-doloroso-del-trocanter-mayor"
+  },
+  {
+   "t": "Síndrome facetario",
+   "cat": "Columna",
+   "d": "Dolor lumbar o cervical que se atribuye a las articulaciones interapofisarias (facetas). Suele empeorar con la extensión y la rotación. Se confirma con bloqueos anestésicos.",
+   "id": "sindrome-facetario"
+  },
+  {
+   "t": "Síndrome piriforme",
+   "cat": "Cadera y pelvis",
+   "d": "Dolor en la nalga, a veces irradiado por la pierna, atribuido a la irritación del nervio ciático por el músculo piriforme. Es un diagnóstico controvertido y de exclusión. Hoy se incluye en el «síndrome glúteo profundo».",
+   "id": "sindrome-piriforme"
+  },
+  {
+   "t": "Síndrome post-UCI (PICS)",
+   "cat": "UCI y paciente crítico",
+   "d": "Problemas físicos, cognitivos y psicológicos nuevos o que empeoran tras una estancia en la UCI y persisten después del alta: debilidad, fatiga, problemas de memoria, ansiedad, depresión o estrés postraumático. También puede afectar a la familia (PICS-F).",
+   "id": "sindrome-post-uci-pics"
+  },
+  {
+   "t": "Síndrome subacromial",
+   "cat": "Hombro",
+   "d": "Dolor de hombro al elevar el brazo, atribuido clásicamente al pinzamiento de los tendones del manguito y la bursa bajo el acromion. Hoy se prefiere el término «dolor de hombro relacionado con el manguito rotador», porque la compresión mecánica no explica bien el dolor y la cirugía de descompresión no supera al placebo.",
+   "id": "sindrome-subacromial"
+  },
+  {
+   "t": "Tendinitis",
+   "cat": "Conceptos generales",
+   "d": "Inflamación aguda de un tendón. En la práctica el término se usa poco en fisioterapia actual, porque la mayoría de los cuadros dolorosos crónicos del tendón no muestran células inflamatorias; se prefiere «tendinopatía».",
+   "id": "tendinitis"
+  },
+  {
+   "t": "Tendinopatía",
+   "cat": "Conceptos generales",
+   "d": "Término general para el dolor y la pérdida de función de un tendón relacionados con la carga. Incluye cambios en la estructura del tendón (desorganización del colágeno, aumento de sustancia fundamental, neovascularización) con poca o ninguna inflamación. Ha sustituido en gran parte a «tendinitis», que implica una inflamación que casi nunca se demuestra.",
+   "id": "tendinopatia"
+  },
+  {
+   "t": "Tendinopatía aquílea",
+   "cat": "Tendones",
+   "d": "Dolor y disfunción del tendón de Aquiles relacionados con la carga. Puede ser de porción media (2-6 cm por encima de la inserción, la más frecuente) o insercional (en el calcáneo). Da rigidez matutina y dolor al correr o saltar.",
+   "id": "tendinopatia-aquilea"
+  },
+  {
+   "t": "Tendinopatía calcificante del hombro",
+   "cat": "Tendones",
+   "d": "Depósito de cristales de hidroxiapatita cálcica en un tendón del manguito rotador, sobre todo el supraespinoso. Puede ser asintomática o dar dolor intenso, en especial en la fase de reabsorción. Es una indicación clásica de ondas de choque.",
+   "id": "tendinopatia-calcificante-del-hombro"
+  },
+  {
+   "t": "Tendinopatía de los peroneos",
+   "cat": "Tendones",
+   "d": "Dolor detrás o debajo del maléolo externo por afectación de los tendones peroneo largo y corto. Se asocia a esguinces de tobillo de repetición e inestabilidad lateral.",
+   "id": "tendinopatia-de-los-peroneos"
+  },
+  {
+   "t": "Tendinopatía del bíceps largo",
+   "cat": "Tendones",
+   "d": "Dolor en la cara anterior del hombro por afectación de la porción larga del bíceps en la corredera bicipital. A menudo va unida a lesiones del manguito rotador o del labrum superior (SLAP).",
+   "id": "tendinopatia-del-biceps-largo"
+  },
+  {
+   "t": "Tendinopatía del cuádriceps",
+   "cat": "Tendones",
+   "d": "Dolor en la inserción del tendón cuadricipital en el polo superior de la rótula. Es menos frecuente que la rotuliana y aparece en deportes de salto y en personas mayores.",
+   "id": "tendinopatia-del-cuadriceps"
+  },
+  {
+   "t": "Tendinopatía del manguito rotador",
+   "cat": "Tendones",
+   "d": "Dolor de hombro relacionado con los tendones del manguito rotador, sobre todo el supraespinoso. Da dolor en la cara lateral del brazo al elevarlo, al dormir sobre ese lado y debilidad. Hoy se engloba en el «dolor de hombro relacionado con el manguito rotador».",
+   "id": "tendinopatia-del-manguito-rotador"
+  },
+  {
+   "t": "Tendinopatía del tibial posterior",
+   "cat": "Tendones",
+   "d": "Afectación del tendón tibial posterior, el principal soporte dinámico del arco interno del pie. Si progresa, produce pie plano adquirido del adulto. Da dolor detrás del maléolo interno y dificultad para ponerse de puntillas con un pie.",
+   "id": "tendinopatia-del-tibial-posterior"
+  },
+  {
+   "t": "Tendinopatía glútea",
+   "cat": "Tendones",
+   "d": "Dolor en la cara lateral de la cadera por afectación de los tendones del glúteo medio y menor en el trocánter mayor, a menudo con bursitis asociada. Es frecuente en mujeres de más de 40 años. Duele al tumbarse sobre ese lado, al subir escaleras y al cruzar las piernas. Forma parte del síndrome doloroso del trocánter mayor.",
+   "id": "tendinopatia-glutea"
+  },
+  {
+   "t": "Tendinopatía insercional del Aquiles",
+   "cat": "Tendones",
+   "d": "Afectación del tendón de Aquiles en su inserción en el calcáneo. Suele asociarse a compresión contra el hueso (deformidad de Haglund, bursitis retrocalcánea) y responde peor a los estiramientos en dorsiflexión, que comprimen la zona.",
+   "id": "tendinopatia-insercional-del-aquiles"
+  },
+  {
+   "t": "Tendinopatía proximal de isquiotibiales",
+   "cat": "Tendones",
+   "d": "Dolor en la tuberosidad isquiática por afectación del origen común de los isquiotibiales. Duele al estar sentado mucho tiempo, al correr cuesta arriba o en flexión de cadera con rodilla extendida.",
+   "id": "tendinopatia-proximal-de-isquiotibiales"
+  },
+  {
+   "t": "Tendinopatía rotuliana",
+   "cat": "Tendones",
+   "d": "Dolor y disfunción del tendón rotuliano, casi siempre en su inserción en el polo inferior de la rótula. Es típica de deportes con saltos (voleibol, baloncesto), por lo que también se llama «rodilla del saltador». El dolor aparece al cargar, en sentadilla o salto, y es proporcional a la carga.",
+   "id": "tendinopatia-rotuliana"
+  },
+  {
+   "t": "Tendinosis",
+   "cat": "Conceptos generales",
+   "d": "Degeneración del tendón sin inflamación: desorganización de las fibras de colágeno, aumento de proteoglicanos y vasos y nervios nuevos. Es un hallazgo histológico o ecográfico; clínicamente se engloba dentro de tendinopatía.",
+   "id": "tendinosis"
+  },
+  {
+   "t": "Tenosinovitis",
+   "cat": "Conceptos generales",
+   "d": "Inflamación de la vaina sinovial que rodea a un tendón. Da dolor al mover el tendón, a veces crepitación y tumefacción a lo largo de la vaina. Ejemplos: tenosinovitis de De Quervain o dedo en resorte.",
+   "id": "tenosinovitis"
+  },
+  {
+   "t": "Tenosinovitis de De Quervain",
+   "cat": "Tendones",
+   "d": "Engrosamiento de la vaina del primer compartimento dorsal de la muñeca (abductor largo y extensor corto del pulgar). Da dolor en el lado radial de la muñeca al mover el pulgar. La prueba de Finkelstein suele ser positiva. Es frecuente en el posparto.",
+   "id": "tenosinovitis-de-de-quervain"
+  },
+  {
+   "t": "Tortícolis muscular congénita",
+   "cat": "Pediatría",
+   "d": "Acortamiento del esternocleidomastoideo en el recién nacido que inclina la cabeza hacia ese lado y la gira hacia el contrario. A veces se palpa una «oliva» en el músculo. Se trata con fisioterapia (estiramientos y colocación) y suele resolverse en el primer año.",
+   "id": "torticolis-muscular-congenita"
+  },
+  {
+   "t": "Trastorno temporomandibular",
+   "cat": "Dolor",
+   "d": "Grupo de problemas de la articulación temporomandibular y de los músculos de la masticación. Da dolor en la mandíbula o delante del oído, chasquidos, limitación para abrir la boca o bloqueos.",
+   "id": "trastorno-temporomandibular"
+  },
+  {
+   "t": "Traumatismo craneoencefálico",
+   "cat": "Neurología",
+   "d": "Lesión del cerebro por una fuerza externa. Se clasifica en leve, moderado o grave según la escala de Glasgow. Puede dejar secuelas físicas, cognitivas y conductuales.",
+   "id": "traumatismo-craneoencefalico"
+  },
+  {
+   "t": "Trombosis venosa profunda",
+   "cat": "Cardiorrespiratorio",
+   "d": "Formación de un coágulo en una vena profunda, normalmente de la pierna. Da hinchazón, dolor, calor y enrojecimiento. Puede desprenderse y causar una embolia pulmonar. Es más probable tras cirugía, inmovilización o cáncer.",
+   "id": "trombosis-venosa-profunda"
+  },
+  {
+   "t": "Vértigo posicional paroxístico benigno (VPPB)",
+   "cat": "Neurología",
+   "d": "Vértigo breve, de segundos, al cambiar la posición de la cabeza (tumbarse, girarse en la cama, mirar arriba), por otoconias desplazadas a un conducto semicircular, normalmente el posterior. Se diagnostica con la maniobra de Dix-Hallpike y se trata con maniobras de reposicionamiento (Epley).",
+   "id": "vertigo-posicional-paroxistico-benigno-vppb"
+  }
+ ]
+}
