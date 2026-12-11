@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "isquiotibiales-curl-inercial-reincidencia-2025",
+   "seccion": "roturas",
+   "subtema": "Isquiotibiales",
+   "tipo": "Ensayo clínico",
+   "titulo": "Curl femoral inercial (flywheel) en deportistas con antecedente de rotura de isquiotibiales: efectos sobre estructura y función muscular",
+   "titulo_original": "Effects of Flywheel Leg Curls on Muscle Structure and Function in Athletes with a History of Hamstring Strain Injury: A Randomized Controlled Trial",
+   "autores": "Sampietro M, Campana V, Pereira Thiem L, Albarenque M, Ribeiro de Oliveira R, Baroni BM",
+   "revista": "Sports Health",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12313596",
+   "añadido": "2026-12-11",
+   "mini": "26 jugadores de fútbol y rugby con lesión previa de isquiotibiales, 8 semanas: el curl en máquina inercial subió la fuerza excéntrica un 19 % frente al 6 % del curl convencional y alargó más los fascículos del bíceps femoral (8,9 % frente a 2,5 %). Hubo 1 recaída frente a 3, sin diferencia estadística.",
+   "claves": [
+    "Tras una rotura de isquiotibiales quedan déficits de fuerza excéntrica y fascículos más cortos en la porción larga del bíceps femoral, dos factores ligados a la recaída. Este ensayo compara el curl femoral en máquina inercial (flywheel) con el curl en máquina convencional dentro del mismo programa. Mide fuerza, longitud de fascículo por ecografía, flexibilidad y recaídas a 6 meses.",
+    "Ensayo aleatorizado de grupos paralelos (NCT04050813) con 26 jugadores varones profesionales o semiprofesionales de fútbol y rugby, con lesión estructural de isquiotibiales en los 18 meses previos; 13 por grupo. Ambos grupos hicieron 8 semanas, 2 sesiones por semana, del mismo programa supervisado (calentamiento, estabilidad lumbopélvica y fuerza de miembro inferior). La única diferencia era el curl femoral: convencional o inercial. Fuerza excéntrica con dinamómetro manual y fascículos con ecografía de campo extendido.",
+    "Fuerza excéntrica: +19,1 % con inercial frente a +6,2 % con convencional (p = 0,04; diferencia ajustada 43,4 N, IC 95 %: 3,9 a 82,9). Longitud de fascículo: +8,9 % frente a +2,5 % (p = 0,01). Fuerza isométrica a 45°: +27,7 % frente a +9,0 % (p = 0,01); a 90° sin diferencia. Recaídas a 6 meses: 1 de 13 (7,7 %) con inercial y 3 de 13 (23,1 %) con convencional, riesgo relativo 3,0 (IC 95 %: 0,31 a 28,9), no significativo.",
+    "Cambiar el curl convencional por uno inercial dentro de la readaptación parece dar más fuerza excéntrica y fascículos más largos en poco tiempo. Es una opción sencilla para reforzar la fase final de vuelta al deporte en isquiotibiales. El dato de recaídas va en buena dirección, pero con tan pocos casos no permite afirmar que prevenga lesiones.",
+    "Muestra pequeña y solo hombres deportistas. Muy pocas recaídas, de ahí el intervalo de confianza tan amplio. No se controló la carga de entrenamiento y partidos durante el seguimiento, ni se estandarizó el trabajo de campo. El entrenador no estaba cegado y la dinamometría manual depende del evaluador."
+   ]
+  },
+  {
+   "id": "alto-voltaje-esguince-tobillo-agudo-2010",
+   "seccion": "aft",
+   "subtema": "Alto voltaje",
+   "tipo": "Ensayo clínico",
+   "titulo": "Corriente pulsada de alto voltaje añadida al tratamiento convencional en el esguince agudo de tobillo",
+   "titulo_original": "Effect of high-voltage pulsed current plus conventional treatment on acute ankle sprain",
+   "autores": "Sandoval MC, Ramirez C, Camargo DM, Salvini TF",
+   "revista": "Brazilian Journal of Physical Therapy",
+   "anio": "2010",
+   "fuente": "SciELO (acceso libre)",
+   "url": "https://scielo.br/j/rbfis/a/SkZvfrQpwGBBYzjZdKRLNwx/abstract/?lang=en",
+   "añadido": "2026-12-11",
+   "mini": "28 pacientes con esguince lateral agudo de tobillo: añadir alto voltaje a crioterapia y ejercicio no cambió dolor, edema, movilidad ni marcha. Con polaridad negativa el alta llegó en 1,7 semanas frente a 2,2 del grupo control.",
+   "claves": [
+    "La corriente pulsada de alto voltaje se usa en clínica para reducir el edema y el dolor tras traumatismos agudos. Este ensayo valora si añadirla al tratamiento convencional del esguince lateral de tobillo (crioterapia y ejercicio) mejora la recuperación. Compara además la polaridad negativa con la positiva.",
+    "Ensayo clínico aleatorizado, controlado y doble ciego con 28 pacientes con esguince lateral de tobillo de entre 2 y 96 horas de evolución. Tres grupos: tratamiento convencional (crioterapia 20 minutos y ejercicio terapéutico), convencional más alto voltaje con polaridad negativa y convencional más alto voltaje con polaridad positiva. El alto voltaje se aplicó 30 minutos a intensidad submotora y 120 pps. Se midió dolor, edema, rango de movimiento y marcha antes de la primera y después de la última sesión.",
+    "Los autores no encontraron diferencias entre grupos en dolor, edema, movilidad ni marcha. El tratamiento terminó a las 1,7 semanas (rango 1,2-2,2) en el grupo de polaridad negativa y a las 2,2 semanas (rango 1,8-2,6) en el grupo control. Cifras detalladas de cada variable en el artículo.",
+    "En el esguince agudo de tobillo, la base sigue siendo el tratamiento convencional con ejercicio. El alto voltaje con polaridad negativa podría acortar algo la fase inicial, pero este ensayo no muestra diferencias significativas en ninguna variable clínica. Si se usa, que sea como complemento opcional y sin esperar grandes cambios en el edema.",
+    "Muestra muy pequeña y sin cifras por grupo en el resumen. No se encontraron diferencias significativas, así que las ventajas de la polaridad negativa son solo orientativas. Es un estudio de 2010; la evidencia en humanos sobre alto voltaje sigue siendo escasa y de baja calidad."
+   ]
+  },
+  {
+   "id": "ecografia-biofeedback-transverso-mayores-lumbalgia-2025",
+   "seccion": "ecografia",
+   "subtema": "Ecografía de biofeedback (RUSI)",
+   "tipo": "Ensayo clínico piloto",
+   "titulo": "Aprender a activar el transverso del abdomen con un ecógrafo portátil en mayores con lumbalgia crónica",
+   "titulo_original": "Learning Transversus Abdominis Activation in Older Adults with Chronic Low Back Pain Using an Ultrasound-Based Wearable: A Randomized Controlled Pilot Study",
+   "autores": "Perotti L, Stamm O, Strohm H, Jenne J, Fournelle M, Lahmann N, Müller-Werdan U",
+   "revista": "Journal of Functional Morphology and Kinesiology",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11755582/",
+   "añadido": "2026-12-11",
+   "mini": "24 mayores de 65 años con lumbalgia crónica: aprender a activar el transverso con ecografía en tiempo real dio resultados similares a hacerlo con palpación (p = 0,58 en la maniobra de hundimiento abdominal). Los participantes valoraron bien la experiencia con el ecógrafo.",
+   "claves": [
+    "La ecografía de rehabilitación (RUSI) permite al paciente ver en pantalla cómo contrae el transverso del abdomen. Este estudio piloto compara un sistema de ecografía inalámbrico y portátil, fijado al cuerpo, con el biofeedback por palpación del fisioterapeuta y del propio paciente. El objetivo es enseñar la activación selectiva del transverso en personas mayores con lumbalgia crónica.",
+    "Ensayo aleatorizado piloto de dos grupos paralelos, registrado en el registro alemán de ensayos (DRKS00032676). Participaron 24 adultos de 65 años o más con lumbalgia crónica, 12 por grupo. Se midió la ratio de activación preferente del transverso durante la maniobra de hundimiento abdominal (ADIM) y el bracing abdominal, en decúbito supino. También se valoró la carga de trabajo (NASA TLX), el disfrute (PACES-S) y la experiencia de uso del ecógrafo.",
+    "Sin diferencias entre grupos en la activación preferente del transverso durante el hundimiento abdominal (p = 0,58; media 0,034 con ecografía y 0,014 con palpación) ni durante el bracing (p = 0,45). El disfrute fue similar (mediana 18 frente a 15; p = 0,38). Tampoco hubo diferencias en carga de trabajo. La experiencia de uso del ecógrafo puntuó entre 1,56 y 1,98 en las escalas del cuestionario.",
+    "La ecografía en tiempo real es una herramienta viable para enseñar el control del transverso en pacientes mayores, y la aceptan bien. En una sola sesión no supera a la palpación bien hecha. Puede ser útil cuando el paciente no entiende la consigna o cuando se quiere objetivar la contracción en consulta.",
+    "Muestra piloto pequeña y sin potencia para demostrar equivalencia: que no haya diferencias no significa que sean iguales. Solo se analizaron registros en supino, porque en bipedestación la imagen era mala. Una única sesión, sin datos de retención a largo plazo. La segmentación semiautomática necesitó corrección manual."
+   ]
+  },
+  {
+   "id": "fascitis-plantar-autotratamiento-supervisado-2025",
+   "seccion": "otros",
+   "subtema": "Pie",
+   "tipo": "Ensayo clínico",
+   "titulo": "Programa autoadministrado y supervisado de automasaje, estiramientos y fuerza para la fascitis plantar crónica",
+   "titulo_original": "A randomized controlled trial of a supervised self-administered program for chronic plantar fasciitis",
+   "autores": "Buttagat V, Boonyaratana Y, Kluayhomthong S, Noiprasert S, Keawduangdee P, Areeudomwong P",
+   "revista": "Chiropractic & Manual Therapies",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12837117/",
+   "añadido": "2026-12-11",
+   "mini": "64 pacientes con fascitis plantar crónica, 4 semanas: automasaje con un palo, estiramientos de tríceps sural e isométricos redujeron el dolor 2,9 puntos más que un folleto educativo a las 8 semanas. La función (FAAM) mejoró 19,7 puntos más.",
+   "claves": [
+    "La fascitis plantar crónica es frecuente y muchas veces el paciente tiene que manejarla en casa. Este ensayo valora un programa autoadministrado, pero supervisado por un fisioterapeuta, que combina automasaje plantar, estiramientos y fuerza isométrica. Lo compara con un folleto educativo de autocuidado.",
+    "Ensayo aleatorizado 1:1 con análisis por intención de tratar (TCTR20240923001), realizado en Tailandia entre 2024 y 2025. 64 pacientes, 32 por grupo, con edad media de 60,3 y 56,9 años. Grupo de intervención: 4 semanas, 3 sesiones por semana de unos 40 minutos, con automasaje tailandés de la planta con un palo, estiramientos sentados de gemelo y sóleo e isométricos de flexores plantares y de los dedos. Grupo control: folleto sobre baños de pies con agua caliente y control del peso.",
+    "Diferencias ajustadas a favor del programa a las 4 y 8 semanas. Dolor (EVA 0-10): −2,5 (IC 95 %: −3,5 a −1,5) y −2,9 (−3,9 a −1,9). Dorsiflexión de tobillo: +5,2° y +6,4°. Función FAAM (0-100): +15,3 (9,6 a 20,9) y +19,7 (14,3 a 25,2). El umbral de dolor a la presión también mejoró más. Sin efectos adversos graves; un paciente tuvo molestia leve en la pantorrilla que cedió en 24 horas.",
+    "Un programa sencillo de automasaje, estiramiento y fuerza, con algo de supervisión, reduce el dolor y mejora la función de forma clínicamente relevante en un mes. Es barato y fácil de enseñar en consulta para que el paciente lo continúe en casa. Recuerda que el control fue solo un folleto, así que parte del efecto puede deberse a la atención recibida.",
+    "Pacientes sobre todo mayores, lo que limita la extrapolación. Seguimiento de solo un mes tras terminar. Sin cegamiento de los pacientes y sin un grupo de tratamiento aplicado por el fisioterapeuta para comparar. Uno de los autores desarrolló el palo de automasaje, aunque no se comercializa."
+   ]
+  },
+  {
    "id": "interferenciales-artrosis-rodilla-2022",
    "seccion": "electroterapia",
    "subtema": "Interferenciales",
