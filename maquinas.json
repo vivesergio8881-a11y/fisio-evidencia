@@ -145,11 +145,6 @@
      "p": "Dolor musculoesquelético en general (lumbalgia, epicondilalgia, esguince)",
      "e": "Muy baja",
      "n": "No mejora más que el placebo en la mayoría de revisiones."
-    },
-    {
-     "p": "Consolidación de fracturas (LIPUS)",
-     "e": "Sin efecto demostrado",
-     "n": "El ensayo TRUST no encontró beneficio en fracturas de tibia operadas."
     }
    ],
    "par": [
@@ -165,12 +160,7 @@
     "Prótesis con cemento o implantes plásticos (modo térmico), zonas sin sensibilidad."
    ],
    "ev": "Muy baja o baja en casi todas las indicaciones.",
-   "fuentes": [
-    {
-     "t": "Ensayo TRUST 2016, ultrasonido pulsado en fracturas de tibia (BMJ)",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/27797787/"
-    }
-   ]
+   "fuentes": []
   },
   {
    "id": "ondas-choque",
@@ -608,34 +598,6 @@
    "fuentes": []
   },
   {
-   "id": "galvanica",
-   "n": "Corriente galvánica",
-   "tipo": "Electroterapia (corriente continua)",
-   "que": "Corriente continua de baja intensidad que circula siempre en el mismo sentido, con un polo positivo y otro negativo.",
-   "efectos": "Efectos químicos bajo los electrodos (ácido bajo el positivo, alcalino bajo el negativo), aumento del flujo sanguíneo de la piel y efecto analgésico leve. Es la base de la iontoforesis y de la EPI.",
-   "ind": [
-    {
-     "p": "Dolor musculoesquelético superficial",
-     "e": "Muy baja",
-     "n": "Uso tradicional, con poca evidencia actual."
-    }
-   ],
-   "par": [
-    "Intensidad baja: hasta 0,1-0,2 mA por cm² de electrodo.",
-    "Electrodos con esponja bien húmeda para evitar quemaduras."
-   ],
-   "ses": "10-20 minutos, 3-5 sesiones por semana.",
-   "contra": [
-    "Marcapasos o desfibrilador implantado.",
-    "Abdomen y pelvis en el embarazo.",
-    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona.",
-    "Metal en la zona (riesgo de quemadura química).",
-    "Revisar la piel antes y después: es la corriente con más riesgo de quemadura."
-   ],
-   "ev": "Muy baja.",
-   "fuentes": []
-  },
-  {
    "id": "iontoforesis",
    "n": "Iontoforesis",
    "tipo": "Electroterapia (corriente continua)",
@@ -670,58 +632,6 @@
     "Alergia al fármaco usado."
    ],
    "ev": "Baja.",
-   "fuentes": []
-  },
-  {
-   "id": "diadinamicas",
-   "n": "Corrientes diadinámicas (Bernard)",
-   "tipo": "Electroterapia analgésica de baja frecuencia",
-   "que": "Corrientes semisinusoidales de 50 y 100 Hz sobre una base galvánica, con varias modalidades (DF, MF, CP, LP).",
-   "efectos": "Analgesia y aumento de la circulación local; efecto parecido al TENS, con componente galvánico.",
-   "ind": [
-    {
-     "p": "Dolor musculoesquelético agudo (esguinces, contusiones)",
-     "e": "Muy baja",
-     "n": "Poca investigación moderna; el TENS tiene mejor respaldo."
-    }
-   ],
-   "par": [
-    "Modalidad DF (100 Hz) al inicio y CP o LP después.",
-    "Intensidad sensitiva clara, sin dolor."
-   ],
-   "ses": "5-10 minutos, a diario o a días alternos, 5-10 sesiones.",
-   "contra": [
-    "Marcapasos o desfibrilador implantado.",
-    "Abdomen y pelvis en el embarazo.",
-    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona.",
-    "Metal en la zona, por el componente galvánico."
-   ],
-   "ev": "Muy baja.",
-   "fuentes": []
-  },
-  {
-   "id": "trabert",
-   "n": "Corriente de Träbert (ultraexcitante)",
-   "tipo": "Electroterapia analgésica de baja frecuencia",
-   "que": "Corriente rectangular monofásica de 143 Hz, con pulsos de 2 ms y pausas de 5 ms.",
-   "efectos": "Analgesia y relajación muscular. Se usaba sobre todo en dolor cervical y lumbar.",
-   "ind": [
-    {
-     "p": "Cervicalgia y lumbalgia",
-     "e": "Muy baja",
-     "n": "Pocos ensayos."
-    }
-   ],
-   "par": [
-    "Electrodos paravertebrales, intensidad alta tolerable (sensación de vibración fuerte)."
-   ],
-   "ses": "15 minutos, 6-10 sesiones.",
-   "contra": [
-    "Marcapasos o desfibrilador implantado.",
-    "Abdomen y pelvis en el embarazo.",
-    "Piel dañada, zonas sin sensibilidad, tumor o trombosis en la zona."
-   ],
-   "ev": "Muy baja.",
    "fuentes": []
   },
   {
