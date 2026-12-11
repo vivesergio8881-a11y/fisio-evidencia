@@ -61,10 +61,34 @@
    "id": "atelectasia"
   },
   {
+   "t": "Atrapamiento nervioso",
+   "cat": "Conceptos generales",
+   "d": "Compresión crónica de un nervio periférico al pasar por un canal estrecho (túnel carpiano, canal cubital, túnel tarsiano). Da hormigueo y dolor en su territorio y, si progresa, debilidad y atrofia.",
+   "id": "atrapamiento-nervioso"
+  },
+  {
+   "t": "Atrofia muscular",
+   "cat": "Conceptos generales",
+   "d": "Disminución del tamaño del músculo por desuso, inmovilización, denervación, enfermedad o envejecimiento. Con la inmovilización se pierde masa muscular de forma apreciable en pocos días.",
+   "id": "atrofia-muscular"
+  },
+  {
    "t": "Atrofia muscular espinal",
    "cat": "Pediatría",
    "d": "Enfermedad genética por pérdida de las motoneuronas del asta anterior de la médula. Produce debilidad e hipotonía progresivas. Hoy existen tratamientos génicos que cambian mucho su evolución.",
    "id": "atrofia-muscular-espinal"
+  },
+  {
+   "t": "Avulsión",
+   "cat": "Conceptos generales",
+   "d": "Arrancamiento de un fragmento de hueso por la tracción de un tendón o un ligamento que se inserta en él. Es típico en adolescentes, en los que el cartílago de crecimiento es más débil que el tendón.",
+   "id": "avulsion"
+  },
+  {
+   "t": "Axonotmesis",
+   "cat": "Conceptos generales",
+   "d": "Lesión nerviosa con rotura de axones pero con las cubiertas del nervio conservadas. El axón degenera por debajo de la lesión y vuelve a crecer a unos 1-3 mm al día, por lo que la recuperación tarda meses.",
+   "id": "axonotmesis"
   },
   {
    "t": "Bronquiectasias",
@@ -125,6 +149,12 @@
    "cat": "Cadera y pelvis",
    "d": "Chasquido audible o palpable al mover la cadera. El externo se debe al roce de la cintilla iliotibial sobre el trocánter; el interno, al del tendón del iliopsoas sobre la eminencia iliopectínea. Muchas veces no duele.",
    "id": "cadera-en-resorte"
+  },
+  {
+   "t": "Calambre muscular",
+   "cat": "Muslo y pierna",
+   "d": "Contracción involuntaria, brusca y dolorosa de un músculo, que cede en segundos o minutos. Es frecuente en la pantorrilla, de noche o durante el ejercicio prolongado. Se alivia estirando el músculo.",
+   "id": "calambre-muscular"
   },
   {
    "t": "Capsulitis adhesiva (hombro congelado)",
@@ -193,6 +223,12 @@
    "id": "conmocion-cerebral"
   },
   {
+   "t": "Consolidación ósea",
+   "cat": "Conceptos generales",
+   "d": "Proceso por el que el hueso fracturado se repara: fase inflamatoria, formación de callo blando, callo duro y remodelación. En adultos suele tardar de 6 a 12 semanas según el hueso.",
+   "id": "consolidacion-osea"
+  },
+  {
    "t": "Contractura",
    "cat": "Conceptos generales",
    "d": "Acortamiento mantenido e involuntario de un músculo o de los tejidos blandos de una articulación que limita el movimiento. En lenguaje coloquial se usa para el músculo tenso y doloroso tras sobrecarga.",
@@ -223,10 +259,22 @@
    "id": "debilidad-adquirida-en-la-uci"
   },
   {
+   "t": "Dedo en martillo",
+   "cat": "Muñeca y mano",
+   "d": "Pérdida de la extensión activa de la falange distal de un dedo por rotura del tendón extensor o por arrancamiento óseo en su inserción, normalmente por un golpe en la punta del dedo. Se trata con férula en extensión unas 6-8 semanas.",
+   "id": "dedo-en-martillo"
+  },
+  {
    "t": "Dedo en resorte",
    "cat": "Muñeca y mano",
    "d": "Bloqueo o chasquido al flexionar o extender un dedo porque el tendón flexor se engancha en la polea A1 engrosada. También llamado tenosinovitis estenosante.",
    "id": "dedo-en-resorte"
+  },
+  {
+   "t": "Dedos en garra y en martillo",
+   "cat": "Tobillo y pie",
+   "d": "Deformidades de los dedos menores del pie. En la garra se extiende la metatarsofalángica y se flexionan las interfalángicas; en el martillo solo se flexiona la interfalángica proximal. Se asocian a calzado estrecho, pie cavo y neuropatía.",
+   "id": "dedos-en-garra-y-en-martillo"
   },
   {
    "t": "Delirium",
@@ -257,6 +305,12 @@
    "cat": "Hombro",
    "d": "Alteración de la posición o del movimiento de la escápula en reposo o al elevar el brazo (por ejemplo, borde medial despegado). Es más un hallazgo que una patología y puede acompañar a muchos problemas de hombro.",
    "id": "discinesia-escapular"
+  },
+  {
+   "t": "Discopatía degenerativa",
+   "cat": "Columna",
+   "d": "Cambios del disco intervertebral con la edad: pérdida de agua y altura, fisuras y protrusiones. Es muy frecuente en personas sin dolor, por lo que en imagen no siempre explica los síntomas.",
+   "id": "discopatia-degenerativa"
   },
   {
    "t": "Disfunción de la articulación sacroilíaca",
@@ -293,6 +347,12 @@
    "cat": "Cadera y pelvis",
    "d": "Separación de los dos rectos del abdomen por ensanchamiento de la línea alba. Es muy frecuente en el embarazo y el posparto. Se suele considerar significativa a partir de unos 2 cm de separación.",
    "id": "diastasis-de-rectos-abdominales"
+  },
+  {
+   "t": "Doble aplastamiento (double crush)",
+   "cat": "Conceptos generales",
+   "d": "Hipótesis según la cual un nervio comprimido en un punto (por ejemplo, la raíz cervical) se vuelve más vulnerable a otra compresión en un punto más distal (por ejemplo, el túnel carpiano).",
+   "id": "doble-aplastamiento-double-crush"
   },
   {
    "t": "Dolor crónico",
@@ -343,6 +403,12 @@
    "id": "edema"
   },
   {
+   "t": "Edema óseo",
+   "cat": "Rodilla",
+   "d": "Aumento de líquido en el hueso visible en la resonancia, por contusión ósea, sobrecarga, fractura por estrés o artrosis. Es típico tras una rotura de LCA, en el cóndilo femoral lateral y la meseta tibial posterior.",
+   "id": "edema-oseo"
+  },
+  {
    "t": "Enfermedad arterial periférica",
    "cat": "Cardiorrespiratorio",
    "d": "Estrechamiento de las arterias de las piernas por aterosclerosis. Da claudicación intermitente: dolor en la pantorrilla al caminar que obliga a parar y cede con el reposo. El entrenamiento de marcha supervisado aumenta la distancia que se puede caminar.",
@@ -359,6 +425,12 @@
    "cat": "Muñeca y mano",
    "d": "Engrosamiento y retracción de la fascia palmar que forma nódulos y cuerdas y lleva los dedos (sobre todo 4º y 5º) a flexión sin poder extenderlos. No suele doler.",
    "id": "enfermedad-de-dupuytren"
+  },
+  {
+   "t": "Enfermedad de Kienböck",
+   "cat": "Muñeca y mano",
+   "d": "Necrosis avascular del hueso semilunar del carpo. Da dolor y rigidez en el centro de la muñeca y, con el tiempo, colapso del hueso y artrosis.",
+   "id": "enfermedad-de-kienbock"
   },
   {
    "t": "Enfermedad de Osgood-Schlatter",
@@ -457,10 +529,34 @@
    "id": "esguince"
   },
   {
+   "t": "Esguince cervical",
+   "cat": "Columna",
+   "d": "Lesión de los ligamentos y partes blandas del cuello por un movimiento brusco, típicamente en un latigazo. Da dolor y rigidez cervical sin lesión ósea ni neurológica.",
+   "id": "esguince-cervical"
+  },
+  {
+   "t": "Esguince de Lisfranc",
+   "cat": "Tobillo y pie",
+   "d": "Lesión de los ligamentos de la articulación tarsometatarsiana, sobre todo entre la cuña medial y el 2º metatarsiano. Puede pasar desapercibida. Da dolor en el mediopié, hematoma en la planta e incapacidad para ponerse de puntillas.",
+   "id": "esguince-de-lisfranc"
+  },
+  {
+   "t": "Esguince del ligamento colateral lateral",
+   "cat": "Rodilla",
+   "d": "Lesión del ligamento lateral externo de la rodilla por una fuerza en varo. Es menos frecuente que la del colateral medial y a menudo se asocia a lesión del ángulo posterolateral.",
+   "id": "esguince-del-ligamento-colateral-lateral"
+  },
+  {
    "t": "Esguince del ligamento colateral medial",
    "cat": "Rodilla",
    "d": "Lesión del ligamento lateral interno de la rodilla por una fuerza en valgo. Es el ligamento de la rodilla que se lesiona con más frecuencia y casi siempre se trata sin cirugía.",
    "id": "esguince-del-ligamento-colateral-medial"
+  },
+  {
+   "t": "Esguince deltoideo",
+   "cat": "Tobillo y pie",
+   "d": "Lesión del ligamento deltoideo, en la cara interna del tobillo, por eversión del pie. Es mucho menos frecuente que el esguince lateral y a menudo se asocia a fractura del peroné.",
+   "id": "esguince-deltoideo"
   },
   {
    "t": "Esguince lateral de tobillo",
@@ -529,6 +625,12 @@
    "id": "fibromialgia"
   },
   {
+   "t": "Fibrosis muscular",
+   "cat": "Conceptos generales",
+   "d": "Sustitución de tejido muscular por tejido cicatricial tras una lesión, que reduce la elasticidad y puede favorecer las recaídas.",
+   "id": "fibrosis-muscular"
+  },
+  {
    "t": "Fibrosis pulmonar idiopática",
    "cat": "Cardiorrespiratorio",
    "d": "Enfermedad pulmonar intersticial progresiva en la que el tejido pulmonar se cicatriza y endurece, sin causa conocida. Da disnea de esfuerzo progresiva, tos seca y desaturación al hacer ejercicio.",
@@ -547,16 +649,34 @@
    "id": "fractura"
   },
   {
+   "t": "Fractura abierta",
+   "cat": "Conceptos generales",
+   "d": "Fractura en la que el hueso comunica con el exterior a través de una herida. Tiene riesgo alto de infección y requiere antibiótico y limpieza quirúrgica urgente.",
+   "id": "fractura-abierta"
+  },
+  {
    "t": "Fractura de cadera",
    "cat": "Reumatología y hueso",
    "d": "Fractura del extremo proximal del fémur (cuello, intertrocantérea o subtrocantérea), sobre todo en mayores con osteoporosis tras una caída. Tiene alta mortalidad al año. Levantarse y caminar pronto tras la cirugía mejora el pronóstico.",
    "id": "fractura-de-cadera"
   },
   {
+   "t": "Fractura de clavícula",
+   "cat": "Hombro",
+   "d": "Fractura frecuente por caída sobre el hombro, sobre todo en el tercio medio. La mayoría consolida con tratamiento conservador; las muy desplazadas o acortadas pueden operarse.",
+   "id": "fractura-de-clavicula"
+  },
+  {
    "t": "Fractura de Colles",
    "cat": "Muñeca y mano",
    "d": "Fractura del extremo distal del radio con desplazamiento dorsal del fragmento, por caída sobre la mano en extensión. Da la deformidad en «dorso de tenedor». Es muy frecuente en mujeres mayores con osteoporosis.",
    "id": "fractura-de-colles"
+  },
+  {
+   "t": "Fractura de diáfisis de tibia",
+   "cat": "Muslo y pierna",
+   "d": "Fractura del cuerpo de la tibia por traumatismo de alta energía o torsión. Es la fractura de hueso largo más frecuente. Puede complicarse con síndrome compartimental agudo.",
+   "id": "fractura-de-diafisis-de-tibia"
   },
   {
    "t": "Fractura de escafoides",
@@ -571,10 +691,64 @@
    "id": "fractura-de-humero-proximal"
   },
   {
+   "t": "Fractura de Jones",
+   "cat": "Tobillo y pie",
+   "d": "Fractura de la base del quinto metatarsiano en la unión de la metáfisis y la diáfisis. Tiene mal riego, por lo que consolida mal. En deportistas a menudo se opera.",
+   "id": "fractura-de-jones"
+  },
+  {
+   "t": "Fractura de la cabeza del radio",
+   "cat": "Codo",
+   "d": "La fractura más frecuente del codo en adultos, por caída sobre la mano extendida. Da dolor en la cara lateral del codo y al girar el antebrazo. Las no desplazadas se tratan con movilización precoz.",
+   "id": "fractura-de-la-cabeza-del-radio"
+  },
+  {
+   "t": "Fractura de meseta tibial",
+   "cat": "Rodilla",
+   "d": "Fractura de la superficie articular de la tibia en la rodilla, por traumatismo en valgo o varo con carga axial. Afecta a la superficie articular, por lo que tiene riesgo de artrosis posterior.",
+   "id": "fractura-de-meseta-tibial"
+  },
+  {
+   "t": "Fractura de olécranon",
+   "cat": "Codo",
+   "d": "Fractura de la punta del cúbito en el codo, por caída directa sobre el codo. Si está desplazada se opera, porque se pierde la extensión activa del codo.",
+   "id": "fractura-de-olecranon"
+  },
+  {
+   "t": "Fractura de rótula",
+   "cat": "Rodilla",
+   "d": "Fractura de la rótula por golpe directo o por contracción brusca del cuádriceps. Si se pierde la extensión activa de la rodilla o está desplazada, se opera.",
+   "id": "fractura-de-rotula"
+  },
+  {
    "t": "Fractura de tobillo",
    "cat": "Tobillo y pie",
    "d": "Fractura de uno o varios maléolos (peroné, tibia o maléolo posterior), normalmente por torsión del pie. Se clasifica según Weber o Lauge-Hansen. Puede ser estable y tratarse con bota, o inestable y requerir cirugía.",
    "id": "fractura-de-tobillo"
+  },
+  {
+   "t": "Fractura del boxeador",
+   "cat": "Muñeca y mano",
+   "d": "Fractura del cuello del quinto metacarpiano por dar un puñetazo con el puño cerrado. La mayoría se trata sin cirugía.",
+   "id": "fractura-del-boxeador"
+  },
+  {
+   "t": "Fractura del quinto metatarsiano por avulsión",
+   "cat": "Tobillo y pie",
+   "d": "Arrancamiento óseo de la base del quinto metatarsiano por tracción del peroneo corto durante un esguince en inversión. Suele consolidar bien con bota y carga según tolerancia.",
+   "id": "fractura-del-quinto-metatarsiano-por-avulsion"
+  },
+  {
+   "t": "Fractura patológica",
+   "cat": "Conceptos generales",
+   "d": "Fractura en un hueso debilitado por otra enfermedad (tumor, metástasis, quiste, osteoporosis grave), con un traumatismo mínimo o nulo.",
+   "id": "fractura-patologica"
+  },
+  {
+   "t": "Fractura por avulsión de la pelvis",
+   "cat": "Cadera y pelvis",
+   "d": "Arrancamiento de un fragmento óseo donde se inserta un tendón, en adolescentes con el cartílago de crecimiento aún abierto, al esprintar o chutar. Lugares típicos: espina ilíaca anterosuperior (sartorio), anteroinferior (recto femoral) y tuberosidad isquiática (isquiotibiales).",
+   "id": "fractura-por-avulsion-de-la-pelvis"
   },
   {
    "t": "Fractura por estrés",
@@ -583,10 +757,46 @@
    "id": "fractura-por-estres"
   },
   {
+   "t": "Fractura por estrés de metatarsiano",
+   "cat": "Tobillo y pie",
+   "d": "Fractura por fatiga de un metatarsiano, normalmente el 2º o el 3º («fractura del recluta»), por aumento brusco de la carga de carrera o marcha. Da dolor en el dorso del pie con hinchazón.",
+   "id": "fractura-por-estres-de-metatarsiano"
+  },
+  {
+   "t": "Fractura por estrés de tibia",
+   "cat": "Muslo y pierna",
+   "d": "Fractura por fatiga de la tibia en corredores, a menudo como evolución del síndrome de estrés tibial medial. Las de la cortical anterior (la «línea temida») tienen mal pronóstico y alto riesgo de no consolidar.",
+   "id": "fractura-por-estres-de-tibia"
+  },
+  {
+   "t": "Fractura por estrés del cuello femoral",
+   "cat": "Cadera y pelvis",
+   "d": "Fractura por fatiga del cuello del fémur en corredores y militares. Da dolor inguinal con la carga. Las de la cara superior (de tensión) tienen riesgo de desplazarse y suelen operarse.",
+   "id": "fractura-por-estres-del-cuello-femoral"
+  },
+  {
+   "t": "Fractura por estrés del navicular",
+   "cat": "Tobillo y pie",
+   "d": "Fractura por fatiga del escafoides tarsiano en atletas de velocidad y salto. Da un dolor vago en el dorso medial del pie y se diagnostica tarde. Tiene riesgo alto de no consolidar.",
+   "id": "fractura-por-estres-del-navicular"
+  },
+  {
+   "t": "Fractura vertebral osteoporótica",
+   "cat": "Columna",
+   "d": "Fractura por compresión del cuerpo vertebral en personas con osteoporosis, a veces tras un esfuerzo mínimo. Es frecuente en la columna dorsal y lumbar alta. Da dolor agudo, pérdida de altura y aumento de la cifosis. Muchas no se diagnostican.",
+   "id": "fractura-vertebral-osteoporotica"
+  },
+  {
    "t": "Fragilidad",
    "cat": "Conceptos generales",
    "d": "Síndrome geriátrico de menor reserva fisiológica que aumenta la vulnerabilidad ante pequeños estresores. Según los criterios de Fried: pérdida de peso, agotamiento, baja actividad, marcha lenta y debilidad.",
    "id": "fragilidad"
+  },
+  {
+   "t": "Ganglión",
+   "cat": "Muñeca y mano",
+   "d": "Quiste lleno de líquido espeso que sale de una articulación o de la vaina de un tendón, típico en el dorso de la muñeca. Es benigno, puede cambiar de tamaño y a menudo desaparece solo.",
+   "id": "ganglion"
   },
   {
    "t": "Gonartrosis",
@@ -631,6 +841,12 @@
    "id": "hernia-discal"
   },
   {
+   "t": "Hernia muscular",
+   "cat": "Muslo y pierna",
+   "d": "Salida de parte del músculo a través de un defecto de la fascia que lo envuelve. Es típica en el tibial anterior. Se ve como un bulto que aparece al contraer el músculo.",
+   "id": "hernia-muscular"
+  },
+  {
    "t": "Hiperalgesia",
    "cat": "Dolor",
    "d": "Respuesta de dolor aumentada ante un estímulo que normalmente sí duele.",
@@ -647,6 +863,12 @@
    "cat": "Conceptos generales",
    "d": "Rango de movimiento articular mayor del normal para la edad y el sexo. Se valora con la escala de Beighton. Puede ser asintomática o asociarse a dolor e inestabilidad (trastorno del espectro de hipermovilidad).",
    "id": "hiperlaxitud-articular"
+  },
+  {
+   "t": "Hiperostosis esquelética idiopática difusa (DISH)",
+   "cat": "Columna",
+   "d": "Osificación de los ligamentos de la columna, sobre todo el longitudinal anterior en la zona dorsal, que forma puentes óseos entre vértebras. Es típica en mayores, diabéticos y personas con obesidad. Da rigidez más que dolor.",
+   "id": "hiperostosis-esqueletica-idiopatica-difusa-dish"
   },
   {
    "t": "Hipertensión arterial",
@@ -697,6 +919,12 @@
    "id": "infarto-agudo-de-miocardio"
   },
   {
+   "t": "Inhibición muscular artrogénica",
+   "cat": "Conceptos generales",
+   "d": "Incapacidad para activar por completo un músculo sano tras una lesión o derrame articular, por un reflejo que lo inhibe. Es típica en el cuádriceps tras lesiones o cirugía de rodilla.",
+   "id": "inhibicion-muscular-artrogenica"
+  },
+  {
    "t": "Insuficiencia cardiaca",
    "cat": "Cardiorrespiratorio",
    "d": "Incapacidad del corazón para bombear la sangre que necesita el organismo, o para hacerlo sin presiones de llenado altas. Da disnea, fatiga y edemas. Se clasifica por la fracción de eyección (reducida, levemente reducida, conservada) y por la clase funcional NYHA (I-IV). El ejercicio mejora la capacidad funcional y la calidad de vida.",
@@ -721,10 +949,28 @@
    "id": "latigazo-cervical-whiplash"
   },
   {
+   "t": "Laxitud ligamentosa",
+   "cat": "Conceptos generales",
+   "d": "Aumento del desplazamiento de una articulación en las pruebas de estrés por ligamentos más elásticos o elongados. No es lo mismo que inestabilidad: puede haber laxitud sin síntomas.",
+   "id": "laxitud-ligamentosa"
+  },
+  {
+   "t": "Lesión condral",
+   "cat": "Rodilla",
+   "d": "Lesión del cartílago articular por traumatismo o desgaste. Como el cartílago no tiene vasos, cicatriza mal. Da dolor con la carga y derrame. Se clasifica por profundidad (escala ICRS u Outerbridge).",
+   "id": "lesion-condral"
+  },
+  {
    "t": "Lesión de Bankart",
    "cat": "Hombro",
    "d": "Desinserción del labrum anteroinferior de la glena, normalmente tras una luxación anterior del hombro. Favorece nuevas luxaciones.",
    "id": "lesion-de-bankart"
+  },
+  {
+   "t": "Lesión de Hill-Sachs",
+   "cat": "Hombro",
+   "d": "Impactación ósea en la parte posterosuperior de la cabeza del húmero que se produce al chocar contra el borde de la glena durante una luxación anterior. Si es grande puede engancharse y favorecer nuevas luxaciones.",
+   "id": "lesion-de-hill-sachs"
   },
   {
    "t": "Lesión de isquiotibiales",
@@ -739,10 +985,58 @@
    "id": "lesion-de-menisco"
   },
   {
+   "t": "Lesión del aductor largo",
+   "cat": "Cadera y pelvis",
+   "d": "La lesión muscular más frecuente de la ingle, típica en fútbol al chutar o cambiar de dirección. Afecta a la unión miotendinosa o a la inserción proximal. Duele al juntar las piernas contra resistencia.",
+   "id": "lesion-del-aductor-largo"
+  },
+  {
+   "t": "Lesión del fibrocartílago triangular (TFCC)",
+   "cat": "Muñeca y mano",
+   "d": "Lesión del complejo fibrocartílago triangular, en el lado cubital de la muñeca, por caída o por carga repetida en giro. Da dolor en el borde cubital de la muñeca al girar el antebrazo o apoyar la mano, a veces con chasquido.",
+   "id": "lesion-del-fibrocartilago-triangular-tfcc"
+  },
+  {
    "t": "Lesión del labrum de la cadera",
    "cat": "Cadera y pelvis",
    "d": "Rotura del rodete fibrocartilaginoso del acetábulo, a menudo asociada a pinzamiento femoroacetabular o displasia. Da dolor inguinal, chasquidos o bloqueos.",
    "id": "lesion-del-labrum-de-la-cadera"
+  },
+  {
+   "t": "Lesión del ligamento colateral cubital",
+   "cat": "Codo",
+   "d": "Lesión del ligamento lateral interno del codo por estrés en valgo repetido, típica en lanzadores (béisbol, jabalina). Da dolor medial al lanzar y pérdida de velocidad.",
+   "id": "lesion-del-ligamento-colateral-cubital"
+  },
+  {
+   "t": "Lesión del ligamento escafolunar",
+   "cat": "Muñeca y mano",
+   "d": "Rotura del ligamento entre el escafoides y el semilunar, por caída sobre la mano en extensión. Es la inestabilidad del carpo más frecuente. Sin tratamiento puede evolucionar a artrosis (muñeca SLAC).",
+   "id": "lesion-del-ligamento-escafolunar"
+  },
+  {
+   "t": "Lesión del nervio axilar",
+   "cat": "Hombro",
+   "d": "Lesión del nervio axilar, a menudo tras una luxación de hombro o una fractura del cuello del húmero. Da debilidad del deltoides y pérdida de sensibilidad en la cara lateral del hombro («parche del sargento»).",
+   "id": "lesion-del-nervio-axilar"
+  },
+  {
+   "t": "Lesión del nervio femoral",
+   "cat": "Muslo y pierna",
+   "d": "Lesión del nervio femoral por cirugía de cadera o abdominal, hematoma del iliopsoas o traumatismo. Da debilidad del cuádriceps con fallo de la rodilla y alteración sensitiva en la cara anterior del muslo.",
+   "id": "lesion-del-nervio-femoral"
+  },
+  {
+   "t": "Lesión del nervio peroneo común",
+   "cat": "Muslo y pierna",
+   "d": "Lesión del nervio peroneo en la cabeza del peroné, por compresión (piernas cruzadas, yesos, encamamiento), fractura o esguince grave. Da pie caído: no se puede levantar la punta del pie ni evertirlo, con marcha en estepaje.",
+   "id": "lesion-del-nervio-peroneo-comun"
+  },
+  {
+   "t": "Lesión del nervio torácico largo (escápula alada)",
+   "cat": "Hombro",
+   "d": "Lesión del nervio que inerva el serrato anterior, por tracción, compresión o cirugía. El borde medial de la escápula se despega del tórax, sobre todo al empujar contra una pared.",
+   "id": "lesion-del-nervio-toracico-largo-escapula-alada"
   },
   {
    "t": "Lesión del recto femoral",
@@ -751,16 +1045,40 @@
    "id": "lesion-del-recto-femoral"
   },
   {
+   "t": "Lesión del sóleo",
+   "cat": "Muslo y pierna",
+   "d": "Lesión del músculo sóleo, frecuente en corredores de fondo y veteranos. Da dolor y tensión en la pantorrilla, a menudo progresivos, sin el dolor brusco de la lesión del gemelo. Duele al hacer elevación de talones con la rodilla flexionada.",
+   "id": "lesion-del-soleo"
+  },
+  {
+   "t": "Lesión del ángulo posterolateral",
+   "cat": "Rodilla",
+   "d": "Lesión de las estructuras posterolaterales de la rodilla (ligamento colateral lateral, tendón poplíteo y ligamento poplíteo-peroneo). Suele acompañar a roturas de cruzados. Si no se trata, deja inestabilidad en varo y rotación externa.",
+   "id": "lesion-del-angulo-posterolateral"
+  },
+  {
    "t": "Lesión medular",
    "cat": "Neurología",
    "d": "Daño en la médula espinal que causa pérdida de la función motora, sensitiva y autónoma por debajo del nivel de la lesión. Puede ser completa o incompleta y se clasifica con la escala ASIA (A-E). Según el nivel produce tetraplejia (cervical) o paraplejia (dorsal o lumbar).",
    "id": "lesion-medular"
   },
   {
+   "t": "Lesión osteocondral del astrágalo",
+   "cat": "Tobillo y pie",
+   "d": "Lesión del cartílago y del hueso subcondral de la cúpula del astrágalo, a menudo tras esguinces de tobillo. Da dolor profundo persistente, derrame y a veces bloqueos.",
+   "id": "lesion-osteocondral-del-astragalo"
+  },
+  {
    "t": "Lesión SLAP",
    "cat": "Hombro",
    "d": "Lesión del labrum superior de la glena, de delante a atrás, en la zona donde se inserta el bíceps largo. Es típica en deportistas de lanzamiento y tras caídas sobre el brazo extendido.",
    "id": "lesion-slap"
+  },
+  {
+   "t": "Ligamento: rotura parcial y completa",
+   "cat": "Conceptos generales",
+   "d": "Una rotura parcial (grado II) conserva parte de las fibras y algo de estabilidad. Una completa (grado III) interrumpe todo el ligamento y produce inestabilidad clara en las pruebas de estrés.",
+   "id": "ligamento-rotura-parcial-y-completa"
   },
   {
    "t": "Linfedema",
@@ -785,6 +1103,24 @@
    "cat": "Hombro",
    "d": "Lesión de los ligamentos acromioclaviculares y coracoclaviculares, normalmente por caída sobre el hombro. Se clasifica de I a VI según Rockwood; los grados altos producen el «signo de la tecla».",
    "id": "luxacion-acromioclavicular"
+  },
+  {
+   "t": "Luxación de codo",
+   "cat": "Codo",
+   "d": "Salida de la articulación del codo, casi siempre hacia atrás, por caída sobre la mano extendida. Puede asociar fracturas (tríada terrible). Tras la reducción se busca movilizar pronto para evitar rigidez.",
+   "id": "luxacion-de-codo"
+  },
+  {
+   "t": "Luxación glenohumeral",
+   "cat": "Hombro",
+   "d": "Salida completa de la cabeza del húmero de la glena, en más del 95 % de los casos hacia delante (anterior), por caída o golpe con el brazo en abducción y rotación externa. Requiere reducción. En jóvenes la tasa de nueva luxación es alta.",
+   "id": "luxacion-glenohumeral"
+  },
+  {
+   "t": "Meralgia parestésica",
+   "cat": "Cadera y pelvis",
+   "d": "Compresión del nervio femorocutáneo lateral al pasar bajo el ligamento inguinal. Da hormigueo, ardor o entumecimiento en la cara anterolateral del muslo, sin debilidad. Se asocia a obesidad, embarazo, ropa o cinturones apretados.",
+   "id": "meralgia-parestesica"
   },
   {
    "t": "Metatarsalgia",
@@ -829,16 +1165,58 @@
    "id": "neumonia"
   },
   {
+   "t": "Neuralgia del pudendo",
+   "cat": "Cadera y pelvis",
+   "d": "Dolor en la zona del periné, genitales o recto por afectación del nervio pudendo. Empeora típicamente al estar sentado y mejora de pie o sentado en un inodoro. Se asocia a ciclismo y a cirugía o partos.",
+   "id": "neuralgia-del-pudendo"
+  },
+  {
    "t": "Neuroma de Morton",
    "cat": "Tobillo y pie",
    "d": "Engrosamiento del nervio interdigital, casi siempre entre el 3º y el 4º metatarsiano. Da dolor quemante, hormigueo en los dedos y sensación de «piedra en el zapato». Empeora con calzado estrecho.",
    "id": "neuroma-de-morton"
   },
   {
+   "t": "Neuropatía del nervio de Baxter",
+   "cat": "Tobillo y pie",
+   "d": "Atrapamiento del primer ramo del nervio plantar lateral en el talón. Da dolor en la cara medial del talón y puede confundirse con la fascitis plantar. Puede causar atrofia del abductor del quinto dedo.",
+   "id": "neuropatia-del-nervio-de-baxter"
+  },
+  {
+   "t": "Neuropatía del nervio supraescapular",
+   "cat": "Hombro",
+   "d": "Compresión o tracción del nervio supraescapular en la escotadura supraescapular o espinoglenoidea. Da dolor posterior de hombro y debilidad y atrofia del supraespinoso y del infraespinoso. Es típica en voleibol y en deportes de lanzamiento.",
+   "id": "neuropatia-del-nervio-supraescapular"
+  },
+  {
    "t": "Neuropatía periférica",
    "cat": "Neurología",
    "d": "Lesión de los nervios periféricos que da alteraciones sensitivas (hormigueo, ardor, pérdida de sensibilidad), motoras o autonómicas. La causa más frecuente es la diabetes, que da una afectación «en calcetín y guante».",
    "id": "neuropatia-periferica"
+  },
+  {
+   "t": "Neuropraxia",
+   "cat": "Conceptos generales",
+   "d": "El grado más leve de lesión nerviosa: bloqueo de la conducción sin rotura del axón, por compresión o estiramiento. Se recupera por completo en días o semanas.",
+   "id": "neuropraxia"
+  },
+  {
+   "t": "Neurotmesis",
+   "cat": "Conceptos generales",
+   "d": "Sección completa del nervio, incluidas sus cubiertas. No se recupera de forma espontánea y necesita reparación quirúrgica.",
+   "id": "neurotmesis"
+  },
+  {
+   "t": "Osteocondritis disecante",
+   "cat": "Rodilla",
+   "d": "Lesión del hueso subcondral que puede desprender un fragmento de hueso y cartílago, típica en el cóndilo femoral medial de adolescentes deportistas. Da dolor, derrame y, si el fragmento se suelta, bloqueos.",
+   "id": "osteocondritis-disecante"
+  },
+  {
+   "t": "Osteomielitis",
+   "cat": "Conceptos generales",
+   "d": "Infección del hueso, por vía sanguínea (más en niños) o por contaminación directa tras una fractura abierta o una cirugía. Da dolor, fiebre y signos de inflamación local.",
+   "id": "osteomielitis"
   },
   {
    "t": "Osteopenia",
@@ -871,6 +1249,12 @@
    "id": "paralisis-cerebral-infantil"
   },
   {
+   "t": "Parálisis del nervio radial",
+   "cat": "Codo",
+   "d": "Lesión del nervio radial, por fractura de la diáfisis del húmero o por compresión prolongada en el brazo («parálisis del sábado noche»). Da mano caída: no se pueden extender la muñeca ni los dedos.",
+   "id": "paralisis-del-nervio-radial"
+  },
+  {
    "t": "Parálisis facial periférica (de Bell)",
    "cat": "Neurología",
    "d": "Debilidad o parálisis brusca de la musculatura de un lado de la cara por afectación del nervio facial, sin causa identificada. Afecta a la frente y a la boca del mismo lado. La mayoría se recupera en semanas o meses.",
@@ -881,6 +1265,18 @@
    "cat": "Tobillo y pie",
    "d": "Arco longitudinal interno anormalmente alto. Reduce la absorción de impactos y aumenta la carga en talón y antepié. Puede tener origen neurológico (Charcot-Marie-Tooth).",
    "id": "pie-cavo"
+  },
+  {
+   "t": "Pie de Charcot",
+   "cat": "Tobillo y pie",
+   "d": "Destrucción progresiva de huesos y articulaciones del pie en personas con neuropatía, sobre todo diabética. Da un pie caliente, hinchado y deformado, a veces sin dolor. Requiere descarga para evitar deformidades graves.",
+   "id": "pie-de-charcot"
+  },
+  {
+   "t": "Pie diabético",
+   "cat": "Tobillo y pie",
+   "d": "Conjunto de úlceras, infección o destrucción de tejidos del pie en personas con diabetes, por neuropatía y enfermedad vascular. Es la principal causa de amputación no traumática. La prevención incluye revisar los pies y usar calzado adecuado.",
+   "id": "pie-diabetico"
   },
   {
    "t": "Pie plano",
@@ -901,16 +1297,40 @@
    "id": "pierna-de-tenista"
   },
   {
+   "t": "Pinzamiento anterior de tobillo",
+   "cat": "Tobillo y pie",
+   "d": "Dolor en la parte anterior del tobillo al flexionarlo hacia arriba, por osteofitos en tibia y astrágalo o por tejido blando atrapado. Es típico en futbolistas («tobillo del futbolista»).",
+   "id": "pinzamiento-anterior-de-tobillo"
+  },
+  {
    "t": "Pinzamiento femoroacetabular",
    "cat": "Cadera y pelvis",
    "d": "Contacto anormal entre el fémur y el acetábulo por la forma del hueso: tipo cam (protuberancia en la unión cabeza-cuello), tipo pincer (acetábulo que cubre demasiado) o mixto. Da dolor en la ingle con flexión y rotación interna y puede dañar el labrum y el cartílago.",
    "id": "pinzamiento-femoroacetabular"
   },
   {
+   "t": "Pinzamiento posterior de tobillo",
+   "cat": "Tobillo y pie",
+   "d": "Dolor en la parte posterior del tobillo al apuntar el pie hacia abajo, por compresión de un os trigonum o de partes blandas. Es típico en bailarines de ballet y futbolistas.",
+   "id": "pinzamiento-posterior-de-tobillo"
+  },
+  {
    "t": "Plagiocefalia posicional",
    "cat": "Pediatría",
    "d": "Aplanamiento de una zona del cráneo del bebé por apoyar siempre la cabeza en la misma posición. Se previene y trata cambiando de postura y con tiempo boca abajo cuando el bebé está despierto; en casos moderados o graves se usa casco ortopédico.",
    "id": "plagiocefalia-posicional"
+  },
+  {
+   "t": "Plexopatía braquial",
+   "cat": "Hombro",
+   "d": "Lesión del plexo braquial por tracción (motos, caídas), compresión o inflamación (síndrome de Parsonage-Turner). Da debilidad y alteraciones sensitivas en el brazo según las raíces o troncos afectados.",
+   "id": "plexopatia-braquial"
+  },
+  {
+   "t": "Plica sinovial",
+   "cat": "Rodilla",
+   "d": "Pliegue de la membrana sinovial, restos del desarrollo embrionario, que puede engrosarse e irritarse, sobre todo la plica medial. Da dolor en la cara interna de la rodilla y a veces chasquido.",
+   "id": "plica-sinovial"
   },
   {
    "t": "Polimialgia reumática",
@@ -931,10 +1351,22 @@
    "id": "protrusion-discal"
   },
   {
+   "t": "Pseudoartrosis",
+   "cat": "Conceptos generales",
+   "d": "Fallo de consolidación de una fractura: el hueso no se une tras el tiempo esperado (en general 6-9 meses). Favorecido por el tabaco, la diabetes, el mal riego o la inestabilidad del foco.",
+   "id": "pseudoartrosis"
+  },
+  {
    "t": "Pubalgia (dolor inguinal del deportista)",
    "cat": "Cadera y pelvis",
    "d": "Dolor en la ingle o el pubis en deportistas, sobre todo futbolistas. Según el consenso de Doha se clasifica en: relacionado con los aductores, con el iliopsoas, con la zona inguinal, con el pubis, y otras causas de cadera.",
    "id": "pubalgia-dolor-inguinal-del-deportista"
+  },
+  {
+   "t": "Pulgar del esquiador",
+   "cat": "Muñeca y mano",
+   "d": "Lesión del ligamento colateral cubital de la metacarpofalángica del pulgar por una fuerza en abducción, por ejemplo al caer con el bastón de esquí. Da dolor e inestabilidad al hacer pinza.",
+   "id": "pulgar-del-esquiador"
   },
   {
    "t": "Punto gatillo miofascial",
@@ -967,6 +1399,12 @@
    "id": "radiculopatia-cervical"
   },
   {
+   "t": "Retardo de consolidación",
+   "cat": "Conceptos generales",
+   "d": "Fractura que tarda más de lo normal en consolidar para ese hueso y esa localización, sin haber fracasado aún del todo.",
+   "id": "retardo-de-consolidacion"
+  },
+  {
    "t": "Rigidez articular",
    "cat": "Conceptos generales",
    "d": "Pérdida del rango de movimiento de una articulación por cambios en cápsula, ligamentos, músculo o superficies articulares. Aparece tras inmovilización, cirugía, artrosis o artritis.",
@@ -977,6 +1415,12 @@
    "cat": "Muñeca y mano",
    "d": "Artrosis de la articulación trapeciometacarpiana, en la base del pulgar. Es muy frecuente en mujeres a partir de los 50 años. Da dolor al hacer pinza y al girar llaves o abrir botes, y con el tiempo deformidad en aducción.",
    "id": "rizartrosis"
+  },
+  {
+   "t": "Rotura del bíceps distal",
+   "cat": "Codo",
+   "d": "Rotura del tendón del bíceps en su inserción en el radio, al frenar una carga con el codo flexionado, sobre todo en hombres de 40-60 años. Da pérdida de fuerza de supinación y flexión y deformidad del vientre muscular. Suele repararse con cirugía.",
+   "id": "rotura-del-biceps-distal"
   },
   {
    "t": "Rotura del ligamento cruzado anterior (LCA)",
@@ -991,10 +1435,28 @@
    "id": "rotura-del-ligamento-cruzado-posterior-lcp"
   },
   {
+   "t": "Rotura del ligamento femoropatelar medial",
+   "cat": "Rodilla",
+   "d": "Rotura del principal estabilizador pasivo de la rótula, que se produce en casi todas las luxaciones laterales de rótula. Si las luxaciones se repiten, se puede reconstruir con cirugía.",
+   "id": "rotura-del-ligamento-femoropatelar-medial"
+  },
+  {
    "t": "Rotura del manguito rotador",
    "cat": "Hombro",
    "d": "Rotura parcial o completa de uno o más tendones del manguito rotador, sobre todo del supraespinoso. Puede ser traumática (en jóvenes) o degenerativa (muy frecuente a partir de los 60 años, muchas veces sin síntomas). Da dolor y debilidad al elevar y rotar.",
    "id": "rotura-del-manguito-rotador"
+  },
+  {
+   "t": "Rotura del pectoral mayor",
+   "cat": "Hombro",
+   "d": "Rotura del tendón del pectoral mayor cerca de su inserción en el húmero, típica en press de banca con mucha carga. Da dolor brusco, hematoma y pérdida del pliegue axilar anterior. Las completas suelen repararse con cirugía.",
+   "id": "rotura-del-pectoral-mayor"
+  },
+  {
+   "t": "Rotura del tendón cuadricipital",
+   "cat": "Rodilla",
+   "d": "Rotura del tendón del cuádriceps por encima de la rótula, en mayores de 40 años, a menudo con factores de riesgo (diabetes, insuficiencia renal, corticoides). Se pierde la extensión activa de la rodilla. Requiere cirugía.",
+   "id": "rotura-del-tendon-cuadricipital"
   },
   {
    "t": "Rotura del tendón de Aquiles",
@@ -1003,10 +1465,22 @@
    "id": "rotura-del-tendon-de-aquiles"
   },
   {
+   "t": "Rotura del tendón rotuliano",
+   "cat": "Rodilla",
+   "d": "Rotura completa del tendón rotuliano, normalmente en menores de 40 años por contracción brusca del cuádriceps al caer de un salto. No se puede extender la rodilla y la rótula sube. Requiere cirugía.",
+   "id": "rotura-del-tendon-rotuliano"
+  },
+  {
    "t": "Rotura muscular",
    "cat": "Conceptos generales",
    "d": "Lesión con pérdida de continuidad de fibras musculares, normalmente por contracción excéntrica en un sprint o estiramiento brusco. Es típica en isquiotibiales, recto femoral y gemelo. Se clasifica por extensión y localización, por ejemplo con la clasificación británica de atletismo (BAMIC).",
    "id": "rotura-muscular"
+  },
+  {
+   "t": "Rotura proximal de isquiotibiales",
+   "cat": "Cadera y pelvis",
+   "d": "Arrancamiento del tendón de los isquiotibiales de la tuberosidad isquiática, por flexión brusca de cadera con la rodilla extendida (caída en esquí acuático, spagat). Las completas con retracción suelen repararse con cirugía.",
+   "id": "rotura-proximal-de-isquiotibiales"
   },
   {
    "t": "Sarcopenia",
@@ -1025,6 +1499,12 @@
    "cat": "UCI y paciente crítico",
    "d": "Disfunción orgánica que pone en riesgo la vida, causada por una respuesta descontrolada del organismo a una infección. El shock séptico añade hipotensión que necesita fármacos vasopresores y lactato alto.",
    "id": "sepsis"
+  },
+  {
+   "t": "Sesamoiditis",
+   "cat": "Tobillo y pie",
+   "d": "Dolor e inflamación de los sesamoideos bajo la cabeza del primer metatarsiano, por sobrecarga en bailarines, corredores o calzado de tacón. Duele al apoyar el antepié y al extender el dedo gordo.",
+   "id": "sesamoiditis"
   },
   {
    "t": "Subluxación",
@@ -1105,6 +1585,30 @@
    "id": "sindrome-de-la-grasa-de-hoffa"
   },
   {
+   "t": "Síndrome de Parsonage-Turner",
+   "cat": "Hombro",
+   "d": "Neuritis braquial aguda de causa inmunitaria: dolor muy intenso de hombro durante días, seguido de debilidad y atrofia de músculos de la cintura escapular cuando cede el dolor. La recuperación es lenta, de meses a años.",
+   "id": "sindrome-de-parsonage-turner"
+  },
+  {
+   "t": "Síndrome del canal de Guyon",
+   "cat": "Muñeca y mano",
+   "d": "Compresión del nervio cubital en la muñeca, en el canal de Guyon, frecuente en ciclistas por el apoyo en el manillar. Da hormigueo en los dedos 4º y 5º y debilidad de la musculatura intrínseca de la mano.",
+   "id": "sindrome-del-canal-de-guyon"
+  },
+  {
+   "t": "Síndrome del desfiladero torácico",
+   "cat": "Hombro",
+   "d": "Compresión del plexo braquial, la arteria o la vena subclavia al pasar entre la clavícula, la primera costilla y los escalenos. La forma neurogénica (la más frecuente) da hormigueo y debilidad en el brazo, peor con los brazos elevados.",
+   "id": "sindrome-del-desfiladero-toracico"
+  },
+  {
+   "t": "Síndrome del pronador redondo",
+   "cat": "Codo",
+   "d": "Compresión del nervio mediano en el antebrazo proximal, a nivel del pronador redondo. Da dolor en el antebrazo y hormigueo en el territorio del mediano, sin el empeoramiento nocturno típico del túnel carpiano.",
+   "id": "sindrome-del-pronador-redondo"
+  },
+  {
    "t": "Síndrome del túnel carpiano",
    "cat": "Muñeca y mano",
    "d": "Compresión del nervio mediano en el túnel carpiano de la muñeca. Da hormigueo y dolor en los dedos 1º a 3º y en la mitad del 4º, peor de noche, y en fases avanzadas atrofia de la eminencia tenar. Es la neuropatía por atrapamiento más frecuente.",
@@ -1115,6 +1619,12 @@
    "cat": "Codo",
    "d": "Compresión del nervio cubital en el codo, en el canal epitrocleo-olecraniano. Da hormigueo en los dedos 4º y 5º, peor con el codo flexionado mucho tiempo, y debilidad de la musculatura intrínseca de la mano.",
    "id": "sindrome-del-tunel-cubital"
+  },
+  {
+   "t": "Síndrome del túnel radial",
+   "cat": "Codo",
+   "d": "Compresión del nervio interóseo posterior (rama del radial) en el antebrazo proximal, a menudo en la arcada de Frohse. Da dolor en la cara lateral del antebrazo que se confunde con la epicondilalgia. Si progresa, debilidad para extender los dedos.",
+   "id": "sindrome-del-tunel-radial"
   },
   {
    "t": "Síndrome del túnel tarsiano",
@@ -1133,6 +1643,12 @@
    "cat": "Columna",
    "d": "Dolor lumbar o cervical que se atribuye a las articulaciones interapofisarias (facetas). Suele empeorar con la extensión y la rotación. Se confirma con bloqueos anestésicos.",
    "id": "sindrome-facetario"
+  },
+  {
+   "t": "Síndrome glúteo profundo",
+   "cat": "Cadera y pelvis",
+   "d": "Atrapamiento del nervio ciático en el espacio subglúteo por el piriforme, bandas fibrosas, otros rotadores o los isquiotibiales. Da dolor en la nalga, a menudo irradiado por la pierna, que empeora sentado más de 20-30 minutos.",
+   "id": "sindrome-gluteo-profundo"
   },
   {
    "t": "Síndrome piriforme",
@@ -1271,6 +1787,12 @@
    "cat": "Cardiorrespiratorio",
    "d": "Formación de un coágulo en una vena profunda, normalmente de la pierna. Da hinchazón, dolor, calor y enrojecimiento. Puede desprenderse y causar una embolia pulmonar. Es más probable tras cirugía, inmovilización o cáncer.",
    "id": "trombosis-venosa-profunda"
+  },
+  {
+   "t": "Turf toe",
+   "cat": "Tobillo y pie",
+   "d": "Esguince de la cápsula plantar de la primera metatarsofalángica por hiperextensión del dedo gordo. Es típico en deportes sobre césped artificial con calzado flexible.",
+   "id": "turf-toe"
   },
   {
    "t": "Vértigo posicional paroxístico benigno (VPPB)",
