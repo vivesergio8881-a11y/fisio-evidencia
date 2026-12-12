@@ -5,6 +5,72 @@
  },
  "articulos": [
   {
+   "id": "radiofrecuencia-pnf-lumbalgia-2025",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Radiofrecuencia monopolar capacitiva-resistiva añadida a facilitación neuromuscular propioceptiva en la lumbalgia crónica: ensayo aleatorizado",
+   "titulo_original": "Evaluating the Efficacy of Capacitive Resistive Monopolar Radiofrequency Combined With Proprioceptive Neuromuscular Facilitation in Managing Chronic Low Back Pain: A Randomised Controlled Trial",
+   "autores": "Jurak I, Grabar S, Žura N, Jakuš L",
+   "revista": "Physiotherapy Research International",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11582020",
+   "añadido": "2026-12-12",
+   "mini": "En 62 adultos con lumbalgia crónica, añadir 15 minutos de radiofrecuencia capacitiva-resistiva (448 kHz) a la FNP redujo el dolor 2,46 cm más en la EVA y el Oswestry 17,1 puntos más que la FNP sola. Medido al día siguiente de la última de 10 sesiones.",
+   "claves": [
+    "Evalúa la diatermia por radiofrecuencia monopolar capacitiva-resistiva (CRMRF, tipo tecarterapia) en la lumbalgia crónica inespecífica. Se aplica antes de ejercicios de facilitación neuromuscular propioceptiva (FNP). Se compara con la FNP sola.",
+    "Ensayo aleatorizado simple ciego (evaluadores), paralelo 1:1, en una policlínica privada (NCT05682287). 62 adultos con lumbalgia de más de 12 semanas, 31 por grupo, análisis por intención de tratar. Grupo experimental: 15 minutos de CRMRF a 448 kHz y 20 minutos de FNP. Control: 20 minutos de FNP. 10 sesiones en 2 semanas.",
+    "EVA: de 6,81 a 2,00 en el grupo experimental y de 6,35 a 4,00 en el control (2,46 cm más de mejora). Oswestry: de 38,6 a 10,4 frente a 37,2 a 26,1 (17,1 puntos más). Roland-Morris: 5,46 puntos más de mejora; Quebec: 19,8 puntos más. Interacción grupo × tiempo con p<0,001 en las cuatro variables (η² parcial 0,29 a 0,41). Los autores indican que las diferencias superan la mínima diferencia clínicamente importante.",
+    "La radiofrecuencia capacitiva-resistiva puede ser un complemento útil antes del ejercicio en la lumbalgia crónica, con mejoras a corto plazo superiores al ejercicio solo. Puede facilitar que el paciente tolere mejor el trabajo activo en las primeras sesiones. No sustituye al ejercicio, que fue la base en ambos grupos.",
+    "Sin grupo placebo, por la dificultad de simular el calor, así que no se puede descartar el efecto placebo. Sin seguimiento a medio ni largo plazo. Muestra pequeña de un solo centro. Pacientes y terapeutas no estaban cegados."
+   ]
+  },
+  {
+   "id": "rusi-suelo-pelvico-revision-2026",
+   "seccion": "ecografia",
+   "subtema": "Ecografía de biofeedback (RUSI)",
+   "tipo": "Revisión narrativa",
+   "titulo": "Ecografía rehabilitadora (RUSI) como biofeedback visual en la disfunción del suelo pélvico: revisión narrativa",
+   "titulo_original": "Rehabilitative Ultrasound Imaging as Visual Biofeedback in Pelvic Floor Dysfunction: A Narrative Review",
+   "autores": "Daniel DS, Goldenberg M, Kalichman L",
+   "revista": "Tomography",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2379-139x/12/1/10",
+   "añadido": "2026-12-12",
+   "mini": "Revisa el uso de la ecografía transperineal y transabdominal como biofeedback para enseñar a contraer y relajar el suelo pélvico. En un estudio, el 57 % de las mujeres que no lo conseguían con instrucciones verbales contrajeron bien tras unos 5 minutos de biofeedback ecográfico.",
+   "claves": [
+    "Revisa cómo se usa la ecografía en la rehabilitación del suelo pélvico como biofeedback visual en tiempo real. Incluye la vía transperineal y la transabdominal. Se aplica para enseñar la contracción correcta, evitar empujar hacia abajo o compensar con otros músculos, guiar la relajación en suelos pélvicos hiperactivos y seguir la evolución.",
+    "Revisión narrativa, no sistemática, sin herramientas formales de calidad. Búsqueda en PubMed, Cochrane y MEDLINE, en inglés, hasta julio de 2025. Incluye ensayos aleatorizados, estudios prospectivos y retrospectivos y metaanálisis. Poblaciones: mujeres en posparto, mujeres mayores de 55 años y hombres tras prostatectomía.",
+    "Dietz y cols.: el 57 % (32 de 56) de las mujeres que fallaban con instrucción verbal lograron una contracción correcta tras unos 5 minutos de ecografía transperineal. Yoshida y cols.: los hombres entrenados con ecografía tras prostatectomía recuperaron la continencia antes (75,6 frente a 121,8 días, p=0,037). Bech y cols.: solo el grupo con ecografía transabdominal mantuvo la ganancia de fuerza a las 24 semanas. Ikeda y Mori no encontraron diferencias frente a la palpación vaginal.",
+    "La ecografía es una herramienta útil para enseñar el control del suelo pélvico, sobre todo en pacientes que no entienden la contracción solo con explicaciones. La vía transabdominal no es invasiva y es aplicable en la consulta del fisioterapeuta. Rinde al menos igual que otros métodos de biofeedback, aunque no se ha demostrado que sea superior.",
+    "Revisión narrativa con posible sesgo de selección y solo en inglés. Muchos estudios incluidos son pequeños, no aleatorizados o sin grupo control. Pocos ensayos comparan la ecografía con EMG o manometría y el seguimiento suele ser de 3 a 6 meses. Protocolos no estandarizados, variabilidad entre observadores en la vía transperineal y barreras de coste y formación."
+   ]
+  },
+  {
+   "id": "biofeedback-ecografico-preparto-2026",
+   "seccion": "ecografia",
+   "subtema": "Ecografía de biofeedback (RUSI)",
+   "tipo": "Ensayo clínico",
+   "titulo": "Entrenamiento preparto con biofeedback ecográfico dirigido por fisioterapeuta: ensayo aleatorizado",
+   "titulo_original": "Physiotherapist-led ultrasound-guided visual biofeedback prelabor training: a randomised controlled trial",
+   "autores": "Ben-Ami N, Tischler T, Reznik Ruff S, Hendin N, Hadar E, Rousseau S, Perlman S",
+   "revista": "BMC Pregnancy and Childbirth",
+   "anio": "2026",
+   "fuente": "Universidad Hebrea de Jerusalén, repositorio CRIS (acceso libre)",
+   "url": "https://cris.huji.ac.il/en/publications/physiotherapist-led-ultrasound-guided-visual-biofeedback-prelabor/",
+   "añadido": "2026-12-12",
+   "mini": "161 primíparas a término: el entrenamiento preparto del suelo pélvico y del pujo con ecografía como biofeedback se asoció a menos partos instrumentales (p=0,050), más periné íntegro (p=0,025) y menos retención urinaria posparto (p=0,039). No cambió la duración del expulsivo ni la tasa de cesáreas.",
+   "claves": [
+    "Evalúa si un fisioterapeuta puede preparar el parto usando la ecografía como biofeedback visual. Las embarazadas entrenan la contracción del suelo pélvico y la técnica de pujo del expulsivo viendo la imagen ecográfica en tiempo real. Se compara con el mismo entrenamiento con instrucciones verbales y con la educación prenatal habitual.",
+    "Ensayo aleatorizado simple ciego en un centro comunitario (NCT05258786). 161 nulíparas a término con embarazo único y presentación cefálica; 120 completaron el estudio. Grupo de intervención: biofeedback ecográfico transperineal y transabdominal. Control: instrucciones verbales. Tercer grupo: educación prenatal estándar.",
+    "En el grupo de intervención la eficacia del pujo mejoró durante el biofeedback y bajó al retirarlo (patrón cuadrático, p=0,007); la eficacia de la contracción del suelo pélvico apenas cambió. Frente a los otros dos grupos juntos, hubo menos partos vaginales instrumentales (p=0,050), más periné íntegro (p=0,025) y menos retención urinaria posparto con sondaje (p=0,039). Sin diferencias en duración del expulsivo, cesáreas ni incontinencia de esfuerzo. Cifras en el artículo.",
+    "Abre un papel concreto para el fisioterapeuta de suelo pélvico en la preparación al parto con ecografía. El biofeedback ayuda a aprender el pujo, aunque el efecto se pierde al retirarlo, lo que sugiere practicar cerca del parto. Los resultados obstétricos apuntan a un beneficio, pero deben confirmarse.",
+    "Se perdió a una cuarta parte de la muestra (de 161 a 120). Los resultados obstétricos se comparan con los dos grupos control juntos y algunos quedan justo en el límite de significación. El resumen no detalla las limitaciones ni las cifras absolutas. Un solo centro."
+   ]
+  },
+  {
    "id": "entrenamiento-neuroplastico-epicondilalgia-2025",
    "seccion": "tendinopatias",
    "subtema": "Epicondilalgia lateral",
