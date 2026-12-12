@@ -5,6 +5,50 @@
  },
  "articulos": [
   {
+   "id": "microcorrientes-revision-narrativa-2025",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Revisión narrativa",
+   "titulo": "Eficacia terapéutica de las microcorrientes: revisión narrativa",
+   "titulo_original": "Investigating the therapeutic efficacy of microcurrent therapy: a narrative review",
+   "autores": "Jonik S, Rothka AJ, Cherin N",
+   "revista": "Therapeutic Advances in Chronic Disease",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357078/",
+   "añadido": "2026-12-12",
+   "mini": "Revisa estudios celulares, animales y humanos sobre microcorrientes en heridas, lesión muscular y dolor. Corrientes de 100-500 μA aumentaron un 30-40 % la síntesis de proteínas y el ATP en laboratorio, mientras que 5 mA la inhibieron.",
+   "claves": [
+    "Resume qué se sabe de las microcorrientes, corrientes de intensidad por debajo de 1 mA que no se perciben. Revisa sus posibles usos en heridas, lesión musculoesquelética, dolor crónico, desacondicionamiento y algunos trastornos neuropsiquiátricos. También explica los mecanismos propuestos: reparación celular, modulación de la inflamación y analgesia.",
+    "Revisión narrativa con búsqueda en PubMed, Web of Science, Cochrane Library y Scopus. No es sistemática ni agrupa datos en un metaanálisis. Incluye estudios en células, en animales y ensayos en humanos.",
+    "Corrientes de 100-500 μA aumentaron células satélite, ATP y síntesis de proteínas un 30-40 % frente a control; un estudio con 500 μA multiplicó el ATP por cinco, mientras que 5 mA lo inhibió. Por encima de 300 μA mejoró la cicatrización de úlceras por presión de grado 2-3, y con 50-100 μA el cierre de quemaduras fue un 36 % más rápido. En dolor de rodilla, una revisión encontró reducción significativa del dolor a la tercera semana (p<0,01). Menos del 1 % de los usuarios de estimulación craneal refirió efectos adversos.",
+    "La intensidad importa: el efecto biológico se ve en el rango de microamperios y desaparece o se invierte con miliamperios. Las microcorrientes pueden ser un complemento en heridas y recuperación muscular, con muy pocos efectos adversos. No hay base para usarlas como tratamiento principal del dolor musculoesquelético.",
+    "Revisión narrativa, sin selección sistemática ni valoración formal de la calidad. Gran parte de los datos procede de estudios celulares o animales. Los estudios en humanos son pequeños, con controles limitados y protocolos muy distintos; a menudo no se informa de la densidad de corriente. Coste-efectividad sin establecer."
+   ]
+  },
+  {
+   "id": "interferenciales-esternotomia-2025",
+   "seccion": "electroterapia",
+   "subtema": "Interferenciales",
+   "tipo": "Ensayo clínico",
+   "titulo": "Corriente interferencial esternal tras esternotomía: ensayo aleatorizado controlado con placebo sobre dolor y cicatrización",
+   "titulo_original": "Sternal interferential current stimulation after sternotomy: a randomized, sham-controlled trial on pain and wound healing",
+   "autores": "Schulz N, Vo G, van Wijnen P, Wilhelmi T, Coch M, Lange U, Klemm P",
+   "revista": "Journal of Rehabilitation Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379721",
+   "añadido": "2026-12-12",
+   "mini": "200 pacientes en rehabilitación cardiaca tras esternotomía: 6 sesiones de interferenciales sobre el esternón redujeron el dolor 8,3 puntos más que el placebo (EVA, IC 95 % −11,2 a −5,4). Además, fue 5,9 veces más probable reducir o dejar la analgesia.",
+   "claves": [
+    "Estudia si la corriente interferencial aplicada sobre el esternón reduce el dolor y ayuda a cicatrizar tras una cirugía cardiaca por esternotomía. Se aplica durante la rehabilitación cardiaca hospitalaria. También mide marcadores inflamatorios (TNF-α e IL-6), función pulmonar y calidad de vida.",
+    "Ensayo aleatorizado doble ciego, controlado con placebo, en un solo centro de Alemania. 200 pacientes (100 por grupo) incluidos 8-12 días después de la cirugía. Intervención: 6 sesiones de 18 minutos en 21 días a 4 kHz. Placebo: la corriente se apagaba al alcanzar el umbral de sensación. Ambos grupos siguieron el mismo programa de rehabilitación multimodal.",
+    "Dolor (EVA): diferencia ajustada de −8,3 puntos a favor de la intervención (IC 95 % −11,2 a −5,4; p<0,001). Reducción o retirada de analgésicos: OR 5,9. TNF-α bajó 7,00 pg/ml más (p<0,0001) e IL-6 0,36 pg/ml más (p=0,04). Capacidad vital, FEV1 y calidad de vida (HeartQoL) sin diferencias significativas. No hubo efectos adversos con la corriente; las dos infecciones de herida ocurrieron en el grupo placebo.",
+    "Las interferenciales son una opción segura y sin fármacos para el dolor esternal en la rehabilitación cardiaca. Permiten reducir analgésicos en pacientes con mucha medicación. Es fácil de incorporar a la rutina de la planta o del gimnasio de rehabilitación.",
+    "Un solo centro y sin seguimiento tras la rehabilitación. El ensayo se registró de forma retrospectiva (reclutamiento 2013-2015, registro 2020). Cegamiento parcial, ya que al grupo placebo se le avisó de que la estimulación podía no ser continua. No se puede afirmar que la bajada de citocinas cause la mejora del dolor. Posible falta de potencia para variables secundarias."
+   ]
+  },
+  {
    "id": "radiofrecuencia-pnf-lumbalgia-2025",
    "seccion": "aft",
    "subtema": "Diatermia",
