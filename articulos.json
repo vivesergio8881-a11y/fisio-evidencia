@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "entrenamiento-neuroplastico-epicondilalgia-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Epicondilalgia lateral",
+   "tipo": "Ensayo clínico",
+   "titulo": "Entrenamiento neuroplástico del tendón (con metrónomo) en la epicondilalgia lateral: ensayo aleatorizado",
+   "titulo_original": "Innovative neuroplastic healing: tendon Neuroplastic Training role in pain alleviation and boosting strength in lateral epicondylitis: a randomized controlled trial",
+   "autores": "Khan H, Razzaq A, Afridi A, et al.",
+   "revista": "BMC Musculoskeletal Disorders",
+   "anio": "2025",
+   "fuente": "BMC (acceso libre)",
+   "url": "https://doi.org/10.1186/s12891-025-08328-1",
+   "añadido": "2026-12-12",
+   "mini": "En 34 adultos con epicondilalgia lateral, 4 semanas de fuerza de muñeca guiada por metrónomo redujeron más el dolor y la discapacidad (PRTEE) que estiramientos y liberación miofascial. La bajada de dolor fue de 5,12 puntos frente a 3,29 en la escala NPRS.",
+   "claves": [
+    "Estudia el entrenamiento neuroplástico del tendón (TNT) en la epicondilalgia lateral. Consiste en ejercicios de fuerza a ritmo marcado por un estímulo externo, en este caso un metrónomo. Se compara con un tratamiento pasivo de estiramientos de extensores de muñeca y liberación miofascial.",
+    "Ensayo aleatorizado doble ciego (participantes y evaluadores) con 34 adultos de 25 a 45 años. Ambos grupos hicieron 3 sesiones por semana durante 4 semanas, con 10 minutos de calor previo. El grupo TNT hizo flexión y extensión de muñeca con mancuerna a 20 latidos por minuto (3 s concéntrico, 3 s excéntrico), 4 series de 8 repeticiones, con carga de 1 lb hasta un máximo de 5 kg. Variables: PRTEE, NPRS y fuerza de prensión con dinamómetro.",
+    "Los dos grupos mejoraron dolor, discapacidad y fuerza (p<0,001). La interacción tiempo × grupo fue significativa para dolor, discapacidad y fuerza (p<0,001), a favor del TNT. El dolor bajó 5,12 puntos en el grupo TNT y 3,29 en el control entre el inicio y la semana 4. La fuerza de prensión no fue distinta entre grupos en la semana 4.",
+    "Refuerza que la carga progresiva del tendón supera al tratamiento pasivo en la epicondilalgia. El metrónomo es una herramienta barata para controlar el tempo y la calidad de la contracción. Es fácil de enseñar como programa domiciliario.",
+    "Muestra pequeña y reclutada por conveniencia. El control no hizo un programa de carga equivalente, así que no se puede saber si el beneficio viene del metrónomo o simplemente de cargar el tendón. No se midieron variables neurofisiológicas, por lo que el mecanismo neuroplástico es especulativo. Seguimiento de solo 4 semanas."
+   ]
+  },
+  {
+   "id": "excentrico-tendinopatias-deportistas-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Ejercicio",
+   "tipo": "Revisión de alcance",
+   "titulo": "Entrenamiento excéntrico en tendinopatías de deportistas: revisión de alcance y mapa de lagunas de evidencia",
+   "titulo_original": "Eccentric Training for Tendinopathies in Athletes: A Scoping Review and Evidence Gap Map",
+   "autores": "Trybulski R, Olaniszyn G, Matuszczyk F, Gałęziok K, Vovkanych A, Svyshch Y",
+   "revista": "Journal of Sports Science & Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912672",
+   "añadido": "2026-12-12",
+   "mini": "31 estudios (29 ensayos aleatorizados) en deportistas con tendinopatía, sobre todo rotuliana y aquílea: el excéntrico reduce el dolor y mejora la función de forma constante. La evidencia es débil para rendimiento, remodelado del tendón y superioridad frente a otras opciones.",
+   "claves": [
+    "Revisa qué se sabe del entrenamiento excéntrico en deportistas con tendinopatía y dónde faltan datos. Incluye protocolos como sentadilla declinada, protocolo de Alfredson y resistencia pesada lenta (HSR). Los comparadores fueron concéntrico, ondas de choque, láser, placebo, cirugía o no hacer ejercicio.",
+    "Revisión de alcance según PRISMA-ScR con búsqueda en PubMed, Scopus, Web of Science y Google Scholar hasta agosto de 2025. Se incluyeron 31 estudios: 29 aleatorizados y 2 no aleatorizados. Sobre todo tendinopatía rotuliana en voleibol y baloncesto, y aquílea en corredores y futbolistas. Riesgo de sesgo valorado con RoB 2 y ROBINS-I.",
+    "El excéntrico redujo el dolor y mejoró la función de forma consistente. La HSR y las terapias añadidas mostraron efectos comparables o sumatorios. Las tasas de vuelta al deporte fueron altas y los efectos adversos mínimos. Hubo menos consistencia en rendimiento deportivo, remodelado del tendón y superioridad frente a otras intervenciones. No hay metaanálisis; cifras de cada estudio en el artículo.",
+    "Confirma que el trabajo de carga, excéntrico o HSR, debe ser la base del tratamiento en tendinopatía rotuliana y aquílea en deportistas. La HSR es una alternativa válida si el excéntrico se tolera mal. Las técnicas pasivas, como ondas de choque, se entienden como complemento y no como sustituto.",
+    "Al ser revisión de alcance no estima tamaños del efecto. Muestras pequeñas, pocos datos a largo plazo y registro escaso de efectos adversos. Falta de cegamiento y uso de variables autoinformadas. Solo un ensayo (Malliaras 2013) tuvo bajo riesgo de sesgo en todos los dominios."
+   ]
+  },
+  {
+   "id": "fuerza-vs-caminar-fibromialgia-2026",
+   "seccion": "ejercicio",
+   "subtema": "Fibromialgia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Fuerza progresiva frente a fuerza constante o caminar en el impacto de la fibromialgia: ensayo aleatorizado cegado",
+   "titulo_original": "Strength Training Versus Walking on the Fibromyalgia Impact: A Blinded Randomised Controlled Trial",
+   "autores": "Pontes-Silva A, Dibai-Filho AV, de Melo TS, Menegalli-Santos L, DeSantana JM, de Souza MC, Avila MA",
+   "revista": "Musculoskeletal Care",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12894804/",
+   "añadido": "2026-12-12",
+   "mini": "66 adultos con fibromialgia: la fuerza a intensidad progresiva (50 % a 90 % de 1RM) no redujo el impacto (FIQR) más que la fuerza a intensidad constante o caminar. Los tres grupos mejoraron entre 16 y 22 puntos a las 12 semanas, sin llegar al mínimo clínicamente importante de 27.",
+   "claves": [
+    "Compara tres formas de ejercicio en fibromialgia: fuerza con intensidad progresiva, fuerza con intensidad constante y caminar en cinta. La pregunta es si subir la carga hasta intensidades altas da más beneficio sobre el impacto global de la enfermedad. Todos recibieron además una sesión de educación en dolor de 45 minutos.",
+    "Ensayo aleatorizado cegado realizado en Brasil entre 2022 y 2025, con 66 adultos de 20 a 55 años (22 por grupo, más del 90 % mujeres). 24 sesiones supervisadas, 2 por semana durante 3 meses, y después 3 meses sin ejercicio. Fuerza progresiva: 50 %, 70 % y 90 % de 1RM por meses, 3 series de 10 en seis ejercicios. Fuerza constante: 50 % de 1RM. Caminar: 40 minutos al 60-70 % de la frecuencia cardiaca máxima estimada.",
+    "Sin diferencias entre grupos en el FIQR total en ningún momento (progresiva frente a caminar a 12 semanas: 9,37; IC 95 % −5,53 a 24,29). Mejora dentro de cada grupo a 12 semanas: 16,88 (progresiva), 15,96 (constante) y 21,78 (caminar). La fuerza de prensión fue mayor en los dos grupos de fuerza que en caminar, y la extensión de rodilla mejoró más con la progresiva. Sueño, ansiedad, depresión y dolor mejoraron en todos, sin diferencias relevantes entre grupos.",
+    "En fibromialgia el tipo de ejercicio importa menos que hacerlo con regularidad. No hace falta llegar a cargas altas para mejorar el impacto de la enfermedad, lo que permite elegir según preferencia y tolerancia del paciente. Si el objetivo es ganar fuerza, la carga progresiva sí aporta más.",
+    "Grupos pequeños y abandonos de hasta el 41 % según el brazo. Muchos datos de adherencia sin responder. Ninguna mejora alcanzó el mínimo clínicamente importante, cuya validez los propios autores ponen en duda. El hallazgo a favor de caminar se basa en una subescala, no en la variable principal."
+   ]
+  },
+  {
+   "id": "programa-progresivo-manguito-cohorte-2025",
+   "seccion": "ejercicio",
+   "subtema": "Hombro",
+   "tipo": "Estudio de cohortes",
+   "titulo": "Un programa de ejercicio de hombro estandarizado y progresivo por criterios es eficaz en el dolor de hombro relacionado con el manguito rotador: estudio de cohortes prospectivo",
+   "titulo_original": "A standardized criteria-based progressive shoulder exercise program is effective in managing rotator cuff-related shoulder pain: A prospective cohort study",
+   "autores": "Chepeha J, Silveira A, Sheps D, Luciak-Corea C, Styles-Tripp F, Beaupre L",
+   "revista": "PLOS One",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12286389",
+   "añadido": "2026-12-12",
+   "mini": "143 pacientes con dolor de hombro del manguito rotador siguieron un programa de 12 semanas que avanza por criterios, no por tiempo. A las 26 semanas el dolor con actividad bajó de 5,7 a 2,5 y el WORC subió de 47,5 % a 75,0 %.",
+   "claves": [
+    "Describe los resultados de un programa estandarizado de ejercicio de hombro para el dolor relacionado con el manguito rotador. El programa tiene 3 fases y el paso de una a otra depende de cumplir criterios clínicos, no de las semanas transcurridas. Combina sesiones supervisadas con un programa domiciliario.",
+    "Estudio de cohortes prospectivo sin grupo control, con 143 pacientes reclutados entre 2015 y 2018 en Canadá. Programa de 12 semanas con sesiones de fisioterapia cada 1-2 semanas al principio y ejercicio en casa al menos 4 días por semana. Evaluaciones al inicio y a las 6, 12 y 26 semanas; a las 26 semanas se valoró al 79 % (113 pacientes).",
+    "Entre el inicio y las 26 semanas el dolor bajó 1,6 puntos en reposo (2,9 a 1,2), 2,7 por la noche (4,3 a 1,6) y 3,2 con actividad (5,7 a 2,5), todos con p<0,001. La abducción pasó de 119,7° a 146,6° y la fuerza de abducción de 21,7 a 25,5 N. El WORC subió de 47,5 % a 75,0 %, con mejora clínicamente importante ya a las 12 semanas. La asistencia fue del 93 % y el 92 % hizo los ejercicios en casa.",
+    "Ofrece un modelo práctico: pocas sesiones presenciales, mucho trabajo en casa y progresión por criterios. Con este formato se logró una adherencia alta y mejoras clínicamente relevantes a los 3 meses. Puede servir de plantilla para estructurar el tratamiento conservador del hombro doloroso.",
+    "Al no tener grupo control no demuestra que sea mejor que otros programas ni que la evolución natural. El 11 % necesitó cirugía y salió del seguimiento, lo que puede inflar el efecto. Algunos pacientes no tenían imagen que confirmara la patología del manguito. Adherencia en parte autoinformada y sin cálculo de tamaño muestral."
+   ]
+  },
+  {
    "id": "snmes-artrosis-rodilla-2025",
    "seccion": "electroterapia",
    "subtema": "NMES",
