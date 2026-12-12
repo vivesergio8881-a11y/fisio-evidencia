@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-11",
-  "proxima": "2026-12-12"
+  "ultima": "2026-12-12",
+  "proxima": "2026-12-13"
  },
  "articulos": [
+  {
+   "id": "snmes-artrosis-rodilla-2025",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico",
+   "titulo": "NMES superpuesta a contracción voluntaria en la artrosis de rodilla: ensayo aleatorizado de 6 semanas",
+   "titulo_original": "The effectiveness of 6-week superimposed neuromuscular electrical stimulation in knee osteoarthritis: an assessor blinded randomized controlled clinical trial",
+   "autores": "Mete O, Yaman A, Zaman Ç, Kara S, Yaşa ME, Aktaş S, Adıgüzel E",
+   "revista": "Archives of Orthopaedic and Trauma Surgery",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12182488",
+   "añadido": "2026-12-12",
+   "mini": "En 58 pacientes con artrosis de rodilla, solo la NMES aplicada mientras el paciente contraía el cuádriceps (sNMES) aumentó la fuerza (de 106,8 a 130,5, p<0,01). También fue el grupo con mayor mejora del WOMAC (de 52,5 a 28,9).",
+   "claves": [
+    "Compara dos formas de aplicar la electroestimulación neuromuscular (NMES) al cuádriceps en la artrosis de rodilla. En la NMES superpuesta (sNMES) el paciente contrae voluntariamente durante cada estímulo; en la NMES clásica el músculo se contrae solo por la corriente. Ambas se añaden a fisioterapia convencional y se comparan con fisioterapia convencional sola.",
+    "Ensayo aleatorizado con evaluador cegado (NCT06277570), realizado en un hospital de Ankara entre 2023 y 2024. Incluyó 58 adultos de 45 a 65 años con artrosis Kellgren-Lawrence 2-3: 20 en sNMES, 20 en NMES y 18 en control. Todos hicieron 18 sesiones, 3 por semana durante 6 semanas. La fisioterapia convencional incluía calor, TENS, ultrasonido y ejercicio en grupo supervisado.",
+    "La interacción tiempo × grupo fue significativa para la fuerza del cuádriceps (p<0,01; η² parcial 0,209): solo mejoró el grupo sNMES (de 106,8 a 130,5; ganancia media de 23,7 N, un 22 %). El WOMAC mejoró en los tres grupos, más en sNMES (de 52,5 a 28,9) que en NMES (de 42,0 a 33,6) y control (de 49,2 a 36,8). Dolor, energía y función social del SF-36 también favorecieron a la sNMES. No hubo diferencias en grosor muscular, equilibrio, propiocepción ni sit-to-stand.",
+    "Pedir al paciente que contraiga activamente durante el estímulo es un cambio sencillo y sin coste que parece mejorar la ganancia de fuerza frente a la NMES pasiva. Es útil en pacientes con inhibición del cuádriceps que no toleran cargas altas. Los autores proponen sustituir la NMES clásica por la superpuesta en el tratamiento conservador.",
+    "Seguimiento solo a 6 semanas, sin datos a medio ni largo plazo. Se reclutaron 58 pacientes cuando el cálculo de muestra pedía 81. No se publican intervalos de confianza y algunas medidas no son de referencia, como la propiocepción con inclinómetro digital. Grupos con valores basales de WOMAC distintos."
+   ]
+  },
+  {
+   "id": "tens-electrodos-nervios-rodilla-2025",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "La colocación de los electrodos cambia el resultado del TENS en la artrosis de rodilla: estudio en cadáver y ensayo aleatorizado",
+   "titulo_original": "Electrode Placement Affects Clinical Outcome in Transcutaneous Electrical Nerve Stimulation for Knee Osteoarthritis: A Combined Cadaver Study and Randomized Controlled Trial",
+   "autores": "Xu Y, Bai Y, Deng M, Hu X, Lian M, Huang Z, Su L",
+   "revista": "Pain and Therapy",
+   "anio": "2025",
+   "fuente": "DOAJ (acceso libre)",
+   "url": "https://doaj.org/article/35c7903fed6440e1bc30a0e045634108",
+   "añadido": "2026-12-12",
+   "mini": "En 80 pacientes con artrosis de rodilla, colocar los electrodos de TENS sobre las zonas con más densidad nerviosa redujo más el dolor (EVA) y mejoró más el WOMAC que ponerlos sobre la zona de dolor (p<0,05). Cifras en el artículo.",
+   "claves": [
+    "Estudia si importa dónde se ponen los electrodos de TENS en la artrosis de rodilla. Primero localiza en cadáveres las zonas cutáneas con más densidad de ramas nerviosas. Después compara en pacientes colocar los electrodos en esas zonas frente a la colocación habitual sobre el punto de dolor.",
+    "Fase anatómica con 20 cadáveres adultos fijados en formol. Fase clínica: ensayo aleatorizado doble ciego con 80 pacientes con artrosis Kellgren-Lawrence 2-3, 40 por grupo. Las cuatro zonas de alta densidad nerviosa fueron el tendón del cuádriceps, el ligamento rotuliano, la interlínea medial y la zona superomedial. Registro ChiCTR2500098200, hecho de forma retrospectiva.",
+    "El grupo con electrodos en zonas de alta densidad nerviosa mejoró más en la EVA y en el WOMAC total y sus subescalas de dolor, rigidez y función, todas con p<0,05. El resumen no da tamaños del efecto ni valores brutos. Cifras en el artículo.",
+    "Da una referencia anatómica concreta para colocar los electrodos: tendón del cuádriceps, ligamento rotuliano, interlínea medial y zona superomedial. Es un ajuste sin coste que puede mejorar el efecto analgésico del TENS. Los autores lo explican por una activación más eficaz de las aferencias sensitivas.",
+    "Un solo centro y muestra moderada. Registro del ensayo posterior al inicio. El resumen no aporta tamaño del efecto ni duración del seguimiento, por lo que la relevancia clínica de la diferencia no se puede valorar sin el texto completo. Las limitaciones no aparecen en el resumen."
+   ]
+  },
+  {
+   "id": "epi-pns-tunel-carpiano-2025",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electrólisis percutánea y estimulación nerviosa ecoguiadas en el síndrome del túnel carpiano: ensayo aleatorizado",
+   "titulo_original": "Effect of ultrasound-guided percutaneous electrolysis and nerve stimulation on pain and function in carpal tunnel syndrome: A randomized clinical trial",
+   "autores": "Borrella-Andrés S, Rodríguez-Sanz J, López-de-Celis C, Marqués García I, Bueno-Gracia E, Rodríguez-Mena D, Malo-Urriés M",
+   "revista": "Pain Medicine",
+   "anio": "2025",
+   "fuente": "Zaguán, repositorio de la Universidad de Zaragoza (acceso libre)",
+   "url": "https://zaguan.unizar.es/record/169382",
+   "añadido": "2026-12-12",
+   "mini": "En 46 pacientes con túnel carpiano, 3 sesiones de electrólisis percutánea más estimulación nerviosa ecoguiada mejoraron más que el placebo el dolor, la función y la sensibilidad. Tamaños del efecto grandes (0,64 a 2,09), salvo en fuerza de prensión y pinza.",
+   "claves": [
+    "Evalúa una técnica invasiva ecoguiada para el síndrome del túnel carpiano. Combina electrólisis percutánea en el túnel con estimulación eléctrica percutánea del nervio mediano. Se compara con una intervención simulada (sham).",
+    "Ensayo clínico aleatorizado en dos centros con 46 pacientes, asignados a intervención o sham. Ambos grupos recibieron 3 sesiones en 4 semanas. Variables principales: dolor medio y peor dolor. Secundarias: cuestionario de Boston, test neurodinámico ULNT1, fuerza de prensión y pinza, discriminación de dos puntos, umbrales sensitivos y de dolor a la presión. Seguimiento a 4, 12 y 24 semanas.",
+    "Hubo diferencias significativas entre grupos en todas las variables salvo la fuerza de prensión y de pinza. El grupo de intervención mejoró más en dolor, discapacidad funcional, umbrales sensitivos y movilidad neural. Los tamaños del efecto fueron grandes, de 0,64 a 2,09, y la mejora se mantuvo a los 6 meses. Cifras en el artículo.",
+    "Con solo 3 sesiones, la técnica ofrece una alternativa mínimamente invasiva antes de plantear infiltración o cirugía en el túnel carpiano. Exige dominio de la ecografía para guiar la aguja junto al nervio mediano. No mejora la fuerza, por lo que conviene combinarla con trabajo activo de la mano.",
+    "Muestra pequeña. El resumen no da el reparto por grupo ni las cifras brutas de dolor. Con un sham no se puede separar el efecto de la electrólisis del de la estimulación nerviosa. Las limitaciones no se detallan en el resumen."
+   ]
+  },
+  {
+   "id": "puncion-profunda-superficial-cuello-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Revisión sistemática",
+   "titulo": "Punción seca profunda frente a superficial en el dolor cervical: revisión sistemática de ensayos aleatorizados",
+   "titulo_original": "Deep Versus Superficial Dry Needling for Neck Pain: A Systematic Review of Randomised Clinical Trials",
+   "autores": "Alhakami AM, Sahely A, Alshami AMY",
+   "revista": "Medicina (Kaunas)",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12566475",
+   "añadido": "2026-12-12",
+   "mini": "8 ensayos y 525 pacientes con dolor cervical y puntos gatillo en trapecio superior: la punción seca profunda y la superficial tienen efectos parecidos sobre dolor y discapacidad. La mayoría de ensayos no encontró diferencias entre ambas.",
+   "claves": [
+    "Compara la punción seca profunda (la aguja entra en el punto gatillo del músculo) con la superficial (la aguja queda en tejido subcutáneo sobre el punto gatillo). La población son adultos con dolor cervical y puntos gatillo miofasciales en el trapecio superior. Mide dolor, discapacidad y otras variables como umbral de dolor a la presión y control motor.",
+    "Revisión sistemática según PRISMA, registrada en PROSPERO (CRD42024587994). Búsqueda en siete bases de datos hasta septiembre de 2024, solo en inglés. Se incluyeron 8 ensayos aleatorizados con 525 participantes; dos tenían además un brazo sham. Por la heterogeneidad no se hizo metaanálisis, sino síntesis narrativa con RoB 2.",
+    "En dolor, la mayoría de ensayos no encontró diferencias entre técnicas. Dos favorecieron la profunda (por ejemplo, Myburgh 2012: diferencia NRS-101 de 2,18 frente a 0,80) y uno la superficial (Martín-Rodríguez 2019: EVA 2,2 frente a 0,8). En discapacidad, dos ensayos de alto riesgo de sesgo favorecieron la profunda. Umbral de dolor a la presión, control motor y grosor muscular dieron resultados mixtos.",
+    "Ambas técnicas producen mejoras a corto plazo con al menos una sesión. La punción superficial puede ser una opción en pacientes que no toleran la profunda o en zonas de riesgo, sin pérdida clara de efecto. La elección puede basarse en la tolerancia del paciente y la seguridad anatómica.",
+    "Solo 2 de 8 ensayos con bajo riesgo de sesgo. Mucha variabilidad en longitud y profundidad de aguja, número de sesiones y escalas, lo que impidió el metaanálisis. Casi ningún seguimiento pasa de una semana. Muestras pequeñas y búsqueda limitada al inglés."
+   ]
+  },
   {
    "id": "ela-ejercicio-metaanalisis-2025",
    "seccion": "neuro",
