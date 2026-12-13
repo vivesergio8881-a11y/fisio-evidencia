@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ondas-choque-epicondilitis-revision-paraguas-2025",
+   "seccion": "aft",
+   "subtema": "Ondas de choque",
+   "tipo": "Revisión paraguas de metaanálisis",
+   "titulo": "Ondas de choque, ultrasonido terapéutico e infiltraciones de corticoide en la epicondilitis lateral: revisión paraguas de metaanálisis",
+   "titulo_original": "Comparison of extracorporeal shockwave therapy, ultrasound therapy, and corticosteroid injections for treatment of lateral epicondylitis: an umbrella review of meta-analyses",
+   "autores": "Zhu P, Tang P, Su J, Yang Y, Yang S, Zhang C, Xiao W, Zhou Y, Li Y, Deng Z",
+   "revista": "Journal of Orthopaedics and Traumatology",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12361003",
+   "añadido": "2026-12-13",
+   "mini": "En epicondilitis lateral, las ondas de choque redujeron el dolor frente a placebo (−0,68 puntos EVA) y más que el ultrasonido (−1,65 a los 3 meses). La ganancia de fuerza de prensión (3,3 kg) no llegó a ser clínicamente importante.",
+   "claves": [
+    "Reúne los metaanálisis que comparan ondas de choque extracorpóreas con placebo, ultrasonido terapéutico e infiltraciones de corticoide en la epicondilitis lateral (codo de tenista). Mide dolor, respuesta del 50 % en dolor, fuerza de prensión, test de Thomsen y función del codo.",
+    "Revisión paraguas registrada en PROSPERO (CRD42024586419), con búsqueda en cuatro bases hasta agosto de 2024. Incluye 9 metaanálisis: 5 de calidad alta según AMSTAR 2, 3 moderada y 1 baja. Se valoró la certeza con GRADE y el solapamiento de estudios primarios. No especifica protocolos de ondas de choque; solo distingue baja (<0,12 mJ/mm²) y alta energía.",
+    "Frente a placebo, las ondas de choque redujeron el dolor EVA (DM −0,68; IC 95 % −1,06 a −0,30; I² 75 %) y aumentaron la probabilidad de reducir el dolor a la mitad (RR 1,38). Frente al ultrasonido, el dolor bajó 1,42 puntos más al mes y 1,65 a los 3 meses. La fuerza de prensión mejoró 3,33 kg frente a placebo (p = 0,007), por debajo de lo clínicamente importante; el test de Thomsen y la función frente a ultrasonido no difirieron.",
+    "Las ondas de choque son una opción razonable para el dolor en la epicondilitis, preferible al ultrasonido terapéutico. Según los autores también superan a la infiltración de corticoide. No esperar grandes cambios de fuerza: conviene combinarlas con ejercicio de carga progresiva para recuperar función.",
+    "Calidad variable de los metaanálisis incluidos, muestras modestas y heterogeneidad alta. Algunos metaanálisis tenían datos incompletos. Solo literatura en inglés, tiempos de seguimiento distintos y posible sesgo de publicación por ensayos repetidos entre revisiones."
+   ]
+  },
+  {
+   "id": "alto-voltaje-ulceras-metaanalisis-2023",
+   "seccion": "aft",
+   "subtema": "Alto voltaje",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Efecto de la corriente pulsada monofásica de alto voltaje en úlceras diabéticas y sus factores fisiopatológicos: revisión sistemática y metaanálisis",
+   "titulo_original": "The effect of high-voltage monophasic pulsed current on diabetic ulcers and their potential pathophysiologic factors: A systematic review and meta-analysis",
+   "autores": "",
+   "revista": "Wound Repair and Regeneration",
+   "anio": "2023",
+   "fuente": "PubMed (resumen)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36507861/",
+   "añadido": "2026-12-13",
+   "mini": "En úlceras por presión, añadir corriente pulsada de alto voltaje a la cura estándar duplicó la probabilidad de curación completa (RR 2,08; 8 estudios, 358 úlceras). En úlceras diabéticas la evidencia no fue concluyente.",
+   "claves": [
+    "Revisa si la corriente pulsada monofásica de alto voltaje (HVMPC), sumada a la cura estándar, ayuda a cerrar úlceras cutáneas, con foco en la úlcera diabética. Compara frente a estimulación simulada o ausencia de estimulación más la misma cura. También recoge datos sobre factores fisiopatológicos relacionados con la cicatrización.",
+    "Revisión sistemática con metaanálisis. Incluye 32 estudios con 1.061 pacientes y 1.103 lesiones; 12 ensayos aleatorizados entraron en el análisis cuantitativo. El resumen no detalla los parámetros de estimulación usados.",
+    "En úlceras por presión, la HVMPC probablemente aumentó la curación completa (RR 2,08; IC 95 % 1,42 a 3,04; I² 0 %; 8 estudios, 358 úlceras). En úlceras diabéticas no se halló evidencia concluyente, aunque la evidencia indirecta podría sugerir beneficio. Se comunicaron pocas reacciones adversas.",
+    "Hay evidencia de certeza moderada para usar el alto voltaje como complemento en úlceras por presión. En el pie diabético su uso sigue sin respaldo firme y debe plantearse como opción experimental. Recuerda que el alto voltaje tiene su indicación más sólida en heridas, no en dolor musculoesquelético.",
+    "El resumen no da cifras para la úlcera diabética ni describe los protocolos. Los estudios son heterogéneos en tipo de herida y parámetros. Solo se ha leído el resumen; detalles del riesgo de sesgo en el artículo."
+   ]
+  },
+  {
+   "id": "ecografo-portatil-grosor-cuadriceps-fiabilidad-2025",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad y concordancia entre un ecógrafo portátil de mano y uno convencional para medir el grosor del recto femoral y el vasto intermedio",
+   "titulo_original": "Reliability and Inter-Device Agreement Between a Portable Handheld Ultrasound Scanner and a Conventional Ultrasound System for Assessing the Thickness of the Rectus Femoris and Vastus Intermedius",
+   "autores": "Emerson C, Kim HK, Irving BA, Papadopoulos E",
+   "revista": "Journal of Functional Morphology and Kinesiology",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12372025",
+   "añadido": "2026-12-13",
+   "mini": "Un ecógrafo inalámbrico de mano midió el grosor del recto femoral y del vasto intermedio con la misma fiabilidad que un equipo convencional (CCI 0,98). La diferencia media entre aparatos fue de 0,6-0,7 mm.",
+   "claves": [
+    "Comprueba si un ecógrafo portátil de mano (Clarius L15 HD3) mide el grosor del cuádriceps igual de bien que un equipo convencional (GE LOGIQ e). Valora la fiabilidad intraevaluador, entre evaluadores y entre aparatos. También relaciona el grosor con la fuerza máxima en extensión de rodilla.",
+    "Estudio transversal de fiabilidad con 20 adultos jóvenes sanos (edad media 21,9 años, 80 % mujeres). Dos evaluadores midieron en la primera visita y uno repitió a los 5-7 días. Se midieron recto femoral y vasto intermedio con ambos aparatos y se hizo un test de 1RM en extensión de rodilla.",
+    "Fiabilidad test-retest con CCI de 0,94 a 0,97 en ambos aparatos; entre evaluadores 0,97; entre aparatos 0,98 para los dos músculos. Diferencia media entre aparatos de 0,06 cm en recto femoral y 0,07 cm en vasto intermedio. El grosor del recto femoral se correlacionó con la 1RM (r = 0,62; p = 0,004); el del vasto intermedio no tras ajustar por sexo.",
+    "Un ecógrafo portátil, más barato y fácil de llevar a consulta o domicilio, sirve para seguir el grosor del cuádriceps en rehabilitación. Permite objetivar atrofia o ganancia muscular tras cirugía de rodilla o en programas de fuerza. Conviene usar siempre el mismo aparato y el mismo protocolo en un paciente.",
+    "Muestra pequeña (20) y solo jóvenes sanos, así que no se sabe si vale igual en mayores, pacientes con obesidad o con atrofia. No se midió área de sección transversal ni ecogenicidad. Los evaluadores tenían distinta experiencia y midieron en tiempo real, no sobre imágenes aleatorizadas."
+   ]
+  },
+  {
+   "id": "sonda-inalambrica-cuadriceps-deportistas-2025",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de validación",
+   "titulo": "Valoración del cuádriceps en deportistas universitarias de primera división: validación de sondas inalámbricas frente a ecógrafos convencionales",
+   "titulo_original": "Assessment of Quadriceps Muscle Characteristics in Female Division I Athletes: A Validation Study of Wireless Probes Against Standard Ultrasound Units",
+   "autores": "Tolzman JE, Grozier CD, Parmar A, Collins K, Kuenze C, Winn B, Harkey MS",
+   "revista": "Journal of Sport Rehabilitation",
+   "anio": "2025",
+   "fuente": "PMC (manuscrito de autor, acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12336988/",
+   "añadido": "2026-12-13",
+   "mini": "En 29 deportistas, el grosor del recto femoral medido con sonda inalámbrica se correlacionó bien con el área de sección del equipo convencional (r = 0,71). La ecogenicidad solo se correlacionó de forma moderada (r = 0,49) y la sonda inalámbrica la sobrestimó.",
+   "claves": [
+    "Compara una sonda ecográfica inalámbrica (Clarius L15 HD3) con un ecógrafo convencional de carro (GE LOGIQ P9) para valorar el cuádriceps. Estudia si el grosor muscular con sonda inalámbrica puede sustituir al área de sección panorámica y si la ecogenicidad (calidad muscular) coincide entre equipos.",
+    "Estudio transversal de validación con muestra de conveniencia: 29 deportistas universitarias de primera división (voleibol, fútbol y hockey hierba), edad media 20,1 años. Se tomaron tres imágenes por aparato en el punto medio del muslo: panorámicas con el equipo de carro y estáticas con la sonda inalámbrica.",
+    "El grosor del recto femoral con sonda inalámbrica (2,0 cm) se correlacionó con el área de sección del equipo de carro (10,1 cm²) con r = 0,71 (p<0,001), y el orden de las deportistas coincidió bien (ρ = 0,77). La ecogenicidad se correlacionó de forma moderada (r = 0,49; p = 0,007), con valores más altos en la sonda inalámbrica (62,0 frente a 56,2 UA).",
+    "Si no se dispone de imagen panorámica, el grosor medido con una sonda inalámbrica es una aproximación razonable al tamaño muscular. La ecogenicidad no es intercambiable entre equipos: la ganancia automática de la sonda la altera. Para seguir a un paciente, usar siempre el mismo equipo y fijar la ganancia.",
+    "Solo mujeres deportistas jóvenes, lo que limita aplicarlo a otras poblaciones o músculos. No se pidió evitar ejercicio antes de la prueba. El grosor sustituye al área real y el método de ecogenicidad no cubre toda la sección. No se incluyeron medidas de fuerza o función."
+   ]
+  },
+  {
    "id": "tendinopatia-glutea-imagen-leap-2025",
    "seccion": "tendinopatias",
    "subtema": "Glútea",
