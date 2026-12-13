@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "prp-lesion-muscular-paraguas-2026",
+   "seccion": "roturas",
+   "subtema": "PRP en lesión muscular aguda",
+   "tipo": "Revisión paraguas y metaanálisis",
+   "titulo": "Plasma rico en plaquetas en lesiones musculares agudas: revisión paraguas y metaanálisis de vuelta al deporte y recaídas",
+   "titulo_original": "Platelet-Rich Plasma in Acute Muscle Injuries: An Umbrella Review and Meta-analysis of Return to Sport and Reinjury Outcomes",
+   "autores": "Kobayashi EN, Sprey JWC, Jorge PB",
+   "revista": "Orthopaedic Journal of Sports Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12966554/",
+   "añadido": "2026-12-13",
+   "mini": "8 revisiones sistemáticas: el PRP redujo el riesgo de recaída un 16 % (RR 0,84), con certeza alta. No acortó de forma significativa la vuelta al deporte (−4,4 días, IC que cruza el cero).",
+   "claves": [
+    "El plasma rico en plaquetas (PRP) se usa mucho en medicina deportiva para roturas musculares, pero las revisiones previas dan resultados dispares. Esta revisión paraguas reúne las revisiones sistemáticas publicadas para comparar el PRP con el tratamiento convencional. Los resultados principales son el tiempo de vuelta al deporte y la tasa de recaída.",
+    "Revisión de revisiones sistemáticas siguiendo PRISMA, con búsqueda en PubMed, Embase, BVS y Scopus hasta abril de 2025. Se identificaron 1.464 registros y se incluyeron 8 revisiones sistemáticas. La calidad se valoró con ROBIS y la certeza con GRADE. Se usaron modelos de efectos aleatorios con ajuste HKSJ. Nivel de evidencia 2.",
+    "El PRP redujo el riesgo de recaída (RR 0,84; IC 95 %: 0,76-0,92; I² = 0 %), con certeza alta. La vuelta al deporte fue 4,43 días antes de media, pero sin significación estadística (IC 95 %: −9,28 a 0,42) y con certeza baja. El efecto sobre el dolor a corto plazo fue inconsistente. Las complicaciones fueron escasas, con certeza muy baja a baja.",
+    "El PRP puede tener un papel como complemento al programa de readaptación en deportistas, sobre todo para reducir recaídas. No conviene prometer al paciente una vuelta más rápida al deporte por el PRP. El ejercicio progresivo sigue siendo la base del tratamiento; el PRP, si se usa, es un añadido selectivo.",
+    "Pocas revisiones incluidas y estudios primarios pequeños. La preparación del PRP y la definición de los resultados varían mucho entre estudios. El seguimiento fue inferior a 12 semanas y la notificación de efectos adversos fue incompleta. Los autores piden estandarizar protocolos y medidas."
+   ]
+  },
+  {
+   "id": "buenas-practicas-lesion-muscular-gpc-2025",
+   "seccion": "roturas",
+   "subtema": "Guías de práctica clínica",
+   "tipo": "Revisión de guías de práctica clínica",
+   "titulo": "Buenas prácticas de rehabilitación en lesiones musculares: revisión de guías de práctica clínica",
+   "titulo_original": "Rehabilitative Good Practices in the Treatment of Patients with Muscle Injuries",
+   "autores": "Agostini F, de Sire A, Finamore N, Savina A, Sveva V, Fisicaro A, Fricano A, Longo UG, Ammendolia A, Bernetti A, Mangone M, Paoloni M",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/40806982",
+   "añadido": "2026-12-13",
+   "mini": "8 guías de práctica clínica sobre lesión muscular: el tratamiento conservador es el estándar y el ejercicio excéntrico aparece en 7 de 8. Hay poco acuerdo en el tipo y el momento del ejercicio y en los criterios de vuelta al juego.",
+   "claves": [
+    "La rehabilitación de las lesiones musculares es casi siempre conservadora, pero los protocolos son poco precisos. Esta revisión recoge qué recomiendan las guías de práctica clínica (GPC) publicadas sobre ejercicio, protocolos iniciales, agentes físicos y otras técnicas.",
+    "Revisión de GPC con protocolo registrado en PROSPERO (CRD42025636441), búsqueda en Medline y Cochrane CENTRAL y valoración de calidad con AGREE II. Se incluyeron 8 guías, 2 centradas en isquiotibiales. Las de mayor puntuación global fueron Bleakley 2010 (91,7 %) y Paton 2023 (83,3 %). No se hizo metaanálisis.",
+    "El ejercicio isométrico aparece en 6 guías, sobre todo en fase postaguda. El excéntrico figura en todas menos una, pero no en fase aguda. Concéntrico (4 guías), isocinético (3) y pliométrico (3, solo fase avanzada) completan la progresión. PRICE es el protocolo inicial más citado; POLICE aparece en 2. Los AINE no se recomiendan o quedan en duda porque pueden retrasar la curación. Láser, ultrasonido, electroterapia analgésica y vendaje aparecen en algunas guías con evidencia limitada; la diatermia tiene evidencia baja y las ondas de choque no tienen estudios suficientes en humanos.",
+    "Una progresión razonable: isometría precoz, después concéntrico y excéntrico, e isocinético y pliometría en la fase avanzada, con trabajo de estabilidad central, equilibrio y mantenimiento aeróbico. El estiramiento precoz no tiene apoyo claro y una guía lo desaconseja al inicio. La restricción del flujo sanguíneo se cita como opción prometedora pero aún emergente. Los criterios de vuelta al juego siguen sin consenso, así que conviene combinar varios.",
+    "Es una síntesis narrativa sin metaanálisis. La mayoría de las guías tienen más de 10 años y solo una es de los últimos cinco. El rigor metodológico de las guías fue bajo en el dominio 3 de AGREE II. Las recomendaciones de agentes físicos se basan en poca evidencia."
+   ]
+  },
+  {
+   "id": "alzheimer-cognitivo-ejercicio-red-2026",
+   "seccion": "neuro",
+   "subtema": "Alzheimer",
+   "tipo": "Metaanálisis en red",
+   "titulo": "Intervenciones combinadas basadas en entrenamiento cognitivo en Alzheimer: efecto sobre cognición, función ejecutiva y emociones negativas",
+   "titulo_original": "A meta-analysis of the effects of combined interventions centered on cognitive training on cognition, executive function, and negative emotions in patients with Alzheimer's disease",
+   "autores": "Zhou X, Hu Y, Yang Z",
+   "revista": "Frontiers in Neurology",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1883995/full",
+   "añadido": "2026-12-13",
+   "mini": "19 ensayos y más de 2.000 pacientes con Alzheimer: combinar entrenamiento cognitivo y ejercicio físico fue lo mejor para la función ejecutiva (SUCRA 99,9 %) y las emociones negativas (SUCRA 83,7 %). Para la cognición global destacó la combinación con estimulación cerebral no invasiva.",
+   "claves": [
+    "En el Alzheimer se usan entrenamiento cognitivo, ejercicio físico y estimulación cerebral, solos o combinados. No estaba claro qué combinación es mejor según el objetivo. Este metaanálisis en red compara cinco opciones: atención habitual, entrenamiento cognitivo, ejercicio físico, cognitivo más ejercicio (CET) y cognitivo más estimulación cerebral no invasiva (CNIBS).",
+    "Revisión sistemática con metaanálisis en red frecuentista (Stata 17). Búsqueda en PubMed, Embase, Web of Science, Cochrane y EBSCO de ensayos aleatorizados. Se incluyeron 19 ensayos con más de 2.000 pacientes. El ranking se hizo con SUCRA.",
+    "Cognición global: CNIBS quedó primero (SUCRA 75,4 %) y CET segundo (72,4 %), ambos por encima de la atención habitual y de las intervenciones únicas. Función ejecutiva: CET fue el mejor (SUCRA 99,9 %), superior al ejercicio solo (DME 3,71; IC 95 %: 3,16-4,26) y a la atención habitual (DME 1,69; IC: 0,48-2,91). Emociones negativas: CET primero (83,7 %) y ejercicio solo segundo (57,9 %).",
+    "El ejercicio rinde más en el Alzheimer si se combina con tareas cognitivas (doble tarea, ejercicios con cálculo, memoria o toma de decisiones). El ejercicio solo ya ayuda en el estado de ánimo. Los autores recomiendan elegir la estrategia según el objetivo principal del paciente: función ejecutiva y ánimo, o cognición global.",
+    "Heterogeneidad muy alta (I² 87-94 %). Varias comparaciones se basan sobre todo en evidencia indirecta. Posible sesgo de publicación en cognición y emociones. Sin cegamiento de pacientes ni terapeutas, pocos estudios por intervención, sin seguimiento a largo plazo e instrumentos de medida distintos. Hay alguna incoherencia en el texto sobre la ventana de búsqueda."
+   ]
+  },
+  {
+   "id": "em-intervalos-velocidad-pico-piloto-2025",
+   "seccion": "neuro",
+   "subtema": "Esclerosis múltiple",
+   "tipo": "Ensayo clínico piloto",
+   "titulo": "Entrenamiento interválico a velocidad pico frente a marcha de intensidad moderada en esclerosis múltiple con fatiga grave: ensayo piloto",
+   "titulo_original": "Feasibility and efficacy of peak-velocity interval training vs. moderate-intensity walking training in people with multiple sclerosis with severe fatigue and walking impairment: A pilot randomized controlled trial",
+   "autores": "Cleland BT, Jeng B, Brown N, Motl RW, Madhavan S",
+   "revista": "Multiple Sclerosis and Related Disorders",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12926876/",
+   "añadido": "2026-12-13",
+   "mini": "12 personas con EM, fatiga y alteración de la marcha: 12 sesiones de marcha interválica a velocidad pico fueron seguras (0 efectos adversos, 86 % de adherencia). El VO₂ pico subió un 14 % frente a un 1 % con marcha continua moderada.",
+   "claves": [
+    "El entrenamiento interválico de alta intensidad podría mejorar la marcha y la fatiga en la esclerosis múltiple más que el continuo moderado. Pocos estudios lo han probado en personas con fatiga intensa y marcha alterada. Este piloto evalúa la viabilidad de la marcha interválica a velocidad pico (PVIT).",
+    "Ensayo aleatorizado piloto de un centro (NCT06264336). 12 adultos con EM (edad media 49,3 años; 9 mujeres; FSS > 4; PDDS 3-6) asignados a PVIT (n = 7) o marcha continua moderada (MICT, n = 5). Ambos grupos hicieron 12 sesiones de hasta 40 minutos.",
+    "Retención del 100 %, sin efectos adversos, adherencia del 86 % y cumplimiento de la intensidad del 100 %. El grupo PVIT caminó al 95 % de su velocidad máxima frente al 70 % en MICT. El VO₂ pico mejoró un 14 % con PVIT y un 1 % con MICT (d = 0,86; p = 0,05 en t-test, no significativo en prueba no paramétrica). Fatiga, velocidad de marcha y cognición no cambiaron de forma distinta entre grupos.",
+    "La marcha interválica a alta velocidad parece segura y tolerable incluso en pacientes con EM, fatiga alta y discapacidad moderada. Puede ser una opción para mejorar la capacidad aeróbica en pocas sesiones. Por ahora no hay pruebas de que mejore más la fatiga o la marcha que el entrenamiento moderado.",
+    "Muestra muy pequeña y con poca potencia. El grupo PVIT empezó con peor VO₂ pico y menor velocidad de marcha. Se usaron pruebas paramétricas pese al tamaño muestral. Hay discrepancias entre el resumen y las tablas (edad y reserva de frecuencia cardiaca). Hace falta un ensayo más grande."
+   ]
+  },
+  {
    "id": "ondas-choque-epicondilitis-revision-paraguas-2025",
    "seccion": "aft",
    "subtema": "Ondas de choque",
