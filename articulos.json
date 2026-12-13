@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "rc-precoz-infarto-eca-2026",
+   "seccion": "cardio",
+   "subtema": "Infarto agudo de miocardio",
+   "tipo": "Ensayo clínico",
+   "titulo": "Rehabilitación cardiaca integral basada en ejercicio en fase precoz tras infarto de miocardio: ensayo aleatorizado",
+   "titulo_original": "Early-Phase Exercise-Based Comprehensive Cardiac Rehabilitation Program after Myocardial Infarction: A Randomized Controlled Trial",
+   "autores": "Ocaker Aktan Ö, Özalevli S, Dursun H, Başkurt AA, Özgen Alpaydın A, Kaya D",
+   "revista": "Acta Cardiologica Sinica",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835870",
+   "añadido": "2026-12-13",
+   "mini": "32 pacientes tras infarto: un programa supervisado iniciado en la primera semana y mantenido 8 semanas aumentó la marcha de 6 minutos en 97 m frente a la atención habitual. También mejoraron fatiga, sueño y calidad de vida, sin efectos adversos.",
+   "claves": [
+    "La rehabilitación cardiaca mejora el pronóstico tras un infarto, pero no está claro cuándo empezar ni qué incluir. Este ensayo prueba un programa supervisado que arranca en la primera semana tras el infarto, ya durante el ingreso. Mide capacidad de ejercicio, fuerza de prensión, fatiga, sueño y calidad de vida.",
+    "Ensayo aleatorizado de un centro (NCT06924034), con asignación oculta, evaluadores cegados y análisis por intención de tratar. 32 pacientes estables tras infarto (16 por grupo; edad media 52,5 y 55,9 años), sin pérdidas. Intervención en dos fases, hospitalaria y ambulatoria, con ejercicio aeróbico, calisténico y de fuerza durante 8 semanas. El control recibió la atención habitual.",
+    "Frente al control, el grupo de intervención mejoró la distancia en 6 minutos en 97,3 m (IC 95 %: 58,8-135,7), el sentarse-levantarse en 30 s en 3,1 repeticiones (IC: 1,3-4,9) y la prensión en 5,7 kg (IC: 0,3-11,3). La fatiga (FACIT) mejoró 8,8 puntos y el índice de sueño de Pittsburgh bajó 2,7 puntos. El SF-12 y el MacNew mejoraron salvo el dominio social del MacNew (p = 0,109). No hubo efectos adversos.",
+    "Empezar el ejercicio supervisado en la primera semana tras un infarto estable parece seguro y da mejoras funcionales grandes en 8 semanas. Incluir fuerza además de aeróbico ayuda a recuperar fuerza de prensión y capacidad de levantarse. Merece la pena medir también fatiga y sueño, que mejoraron de forma clara.",
+    "Un solo centro y muestra pequeña, con pacientes relativamente jóvenes, lo que limita la generalización. Los autores piden ensayos multicéntricos más grandes. Al no haber efectos adversos, sugieren probar el programa en poblaciones de más riesgo."
+   ]
+  },
+  {
+   "id": "hiit-dosis-coronaria-ic-2026",
+   "seccion": "cardio",
+   "subtema": "Cardiopatía isquémica e insuficiencia cardiaca",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Dosis óptima de entrenamiento interválico de alta intensidad en enfermedad coronaria e insuficiencia cardiaca",
+   "titulo_original": "Optimal doses of high-intensity interval training in patients with coronary artery disease and heart failure: a systematic review and meta-analysis",
+   "autores": "Wu Y, Wang H",
+   "revista": "Frontiers in Cardiovascular Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829331",
+   "añadido": "2026-12-13",
+   "mini": "19 ensayos y 1.152 pacientes: el HIIT subió el VO₂ pico 1,69 ml/kg/min en enfermedad coronaria y 2,46 en insuficiencia cardiaca. Las mayores ganancias se vieron con sesiones de más de 35 minutos y programas de 12 semanas o más.",
+   "claves": [
+    "El entrenamiento interválico de alta intensidad (HIIT) se usa cada vez más en rehabilitación cardiaca, pero no hay acuerdo sobre la dosis. Esta revisión analiza cuánto mejora la capacidad aeróbica en enfermedad coronaria e insuficiencia cardiaca y qué parámetros (frecuencia, duración, semanas, recuperación) se asocian a más efecto.",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados (PROSPERO CRD420251128651), búsqueda en 7 bases de datos hasta septiembre de 2025. 19 ensayos con 1.152 pacientes (571 HIIT y 581 control): 9 en enfermedad coronaria y 10 en insuficiencia cardiaca. Protocolos de 2-5 sesiones por semana, 3-24 semanas y unos 20-50 minutos por sesión. Sesgo valorado con RoB 2.",
+    "VO₂ pico: +1,69 ml/kg/min en coronarios (IC 95 %: 1,02-2,35; I² = 45 %) y +2,46 en insuficiencia cardiaca (IC: 0,64-4,28; I² = 79 %). VO₂ en el primer umbral ventilatorio: +0,97 en coronarios (3 estudios) y +1,39 en insuficiencia cardiaca (5 estudios). En coronarios, más ganancia con 36 sesiones o más, 12 semanas o más y sesiones de más de 35 minutos. En insuficiencia cardiaca, la duración de la sesión fue el factor principal y 3-4 sesiones por semana mostraron beneficio.",
+    "Propuesta de los autores para coronarios: al menos 2 días por semana, 12 semanas o más, sesiones de más de 35 minutos, recuperación activa a 40 % del VO₂ pico o más y relación trabajo/descanso de 0,5 a 1,33. Para insuficiencia cardiaca: al menos 3 días por semana, 12 semanas, sesiones de más de 35 minutos y relación trabajo/descanso de 0,5 a 1. Sirve como punto de partida para programar HIIT en la consulta.",
+    "La mayoría de las comparaciones por subgrupos no fueron significativas, así que las dosis propuestas se apoyan en evidencia débil. Heterogeneidad alta en insuficiencia cardiaca y pocos estudios para el umbral ventilatorio. Sin cegamiento de participantes, sin seguimiento a largo plazo y sin hospitalizaciones como resultado. 9 estudios no registraron efectos adversos graves."
+   ]
+  },
+  {
+   "id": "acbt-opep-epoc-hipersecrecion-2026",
+   "seccion": "respiratorio",
+   "subtema": "EPOC · técnicas de drenaje de secreciones",
+   "tipo": "Estudio observacional retrospectivo",
+   "titulo": "Rehabilitación pulmonar con técnicas de limpieza de vía aérea (ACBT y OPEP) en EPOC con hipersecreción",
+   "titulo_original": "Pulmonary Rehabilitation with Airway Clearance Techniques Improves Mucus Hypersecretion and Clinical Outcomes in COPD: A Retrospective Study",
+   "autores": "Li H, Li M, Liu W, Wang D",
+   "revista": "International Journal of Chronic Obstructive Pulmonary Disease",
+   "anio": "2026",
+   "fuente": "Dove Medical Press (acceso libre)",
+   "url": "https://www.dovepress.com/pulmonary-rehabilitation-with-airway-clearance-techniques-improves-muc-peer-reviewed-fulltext-article-COPD",
+   "añadido": "2026-12-13",
+   "mini": "118 pacientes ingresados con EPOC e hipersecreción: añadir ciclo activo de respiración y presión espiratoria positiva oscilante redujo más el volumen y la viscosidad del esputo. El 67,9 % alcanzó la mejora mínima importante en el CAT frente al 24,2 %.",
+   "claves": [
+    "La hipersecreción de moco empeora los síntomas y la función pulmonar en la EPOC. Este estudio compara la rehabilitación pulmonar con técnicas específicas de limpieza de vía aérea frente a la rehabilitación con respiración básica. Las técnicas son el ciclo activo de técnicas respiratorias (ACBT) y la presión espiratoria positiva oscilante (OPEP).",
+    "Cohorte retrospectiva de un centro con 118 adultos ingresados con EPOC moderada estable e hipersecreción (abril 2024-julio 2025). Grupo ACBT/OPEP (n = 56): ACBT 2 veces al día y OPEP 3 veces al día durante el ingreso. Grupo control (n = 62): labios fruncidos, respiración diafragmática y tos eficaz 3 veces al día. La asignación la decidía el médico, no el azar.",
+    "Al alta, el volumen de esputo bajó 6,8 ml más y la viscosidad 46 mPa·s más en el grupo ACBT/OPEP (p < 0,001). Respondieron en viscosidad (reducción ≥ 20 %) el 69,6 % frente al 29,0 %. FEV1 e índices de vía aérea pequeña mejoraron más. El CAT bajó 3,6 puntos más (IC 95 %: −5,0 a −2,2) y el 67,9 % superó la mejora mínima importante frente al 24,2 % (RR 2,81). La disnea mMRC mejoró solo en el grupo de intervención. Sin efectos adversos graves.",
+    "En pacientes con EPOC y mucho moco, ACBT y un dispositivo OPEP son fáciles de añadir a la rehabilitación y parecen mejorar el aclaramiento y los síntomas en pocos días. Encaja con la práctica de combinar técnica activa y dispositivo. Útil como argumento para pautar estas técnicas ya durante el ingreso.",
+    "Diseño retrospectivo y no aleatorizado, con posible sesgo de selección y confusión. Un centro, muestra modesta y sin cálculo del tamaño muestral. Solo se siguió hasta el alta: no hay datos de exacerbaciones, reingresos ni mortalidad. Hay incoherencias internas en el número de pacientes y en si las mucinas se midieron en suero o esputo. Los autores lo consideran exploratorio."
+   ]
+  },
+  {
+   "id": "rp-epid-caracteristicas-programa-2025",
+   "seccion": "respiratorio",
+   "subtema": "Enfermedad pulmonar intersticial",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Qué características del programa de rehabilitación pulmonar benefician más en la enfermedad pulmonar intersticial",
+   "titulo_original": "Benefits of different characteristics of pulmonary rehabilitation programs in patients with interstitial lung disease: a systematic review and meta-analysis",
+   "autores": "Chen Q, Qiu Y, Xu M, Dong L",
+   "revista": "Annals of Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12570254/",
+   "añadido": "2026-12-13",
+   "mini": "33 estudios y 1.671 pacientes con enfermedad pulmonar intersticial: la rehabilitación pulmonar mejoró la marcha de 6 minutos en 46 m y redujo la disnea. Los programas de 4-8 semanas y los que añadían entrenamiento respiratorio dieron las mayores mejoras.",
+   "claves": [
+    "La rehabilitación pulmonar se recomienda en la enfermedad pulmonar intersticial (EPID), pero los programas varían mucho en duración, contenido y lugar. Esta revisión estudia qué características del programa se asocian a más beneficio en capacidad de ejercicio, disnea y calidad de vida.",
+    "Revisión sistemática con metaanálisis (PROSPERO CRD42025640248). Búsqueda en PubMed, Embase, Web of Science, Cochrane y registros de ensayos hasta junio de 2025. 33 estudios con 1.671 pacientes con EPID. Selección y extracción por dos investigadores independientes. Subgrupos por duración, componentes y modalidad (domicilio, supervisado, remoto).",
+    "La rehabilitación mejoró la distancia en 6 minutos en 46,0 m (IC 95 %: 39,5-52,6), la saturación mínima durante la prueba en 1,97 puntos, la disnea de Borg en 1,2 puntos y el SF-36 en 4,6 puntos. La frecuencia cardiaca pico y el SGRQ no cambiaron de forma significativa. Los programas de 4-8 semanas lograron la mayor mejora en la marcha (66,9 m). Añadir entrenamiento respiratorio a resistencia y fuerza dio más ganancia (64,2 frente a 39,8 m; p = 0,02).",
+    "En EPID, un programa de 4-8 semanas que combine resistencia, fuerza y entrenamiento respiratorio parece la opción más rentable. Los programas en domicilio, supervisados o a distancia mejoraron todos la resistencia, así que la modalidad puede adaptarse al paciente. Conviene vigilar la saturación durante el esfuerzo, que también mejora.",
+    "Los estudios no separaron a los pacientes por causa o tipo de EPID ni por estadio de función pulmonar. No se valoró bien si los cambios superan la mínima diferencia clínicamente importante de cada escala. Los programas mixtos (supervisado más domicilio) no alcanzaron significación."
+   ]
+  },
+  {
    "id": "prp-lesion-muscular-paraguas-2026",
    "seccion": "roturas",
    "subtema": "PRP en lesión muscular aguda",
