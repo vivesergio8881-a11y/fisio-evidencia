@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "tendinopatia-glutea-imagen-leap-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Glútea",
+   "tipo": "Análisis secundario de ensayo clínico",
+   "titulo": "Hallazgos de imagen en pacientes con tendinopatía glútea diagnosticada clínicamente: análisis secundario del ensayo LEAP",
+   "titulo_original": "Imaging findings in patients with clinically diagnosed gluteal tendinopathy: a secondary analysis of a randomised clinical trial",
+   "autores": "Grimaldi A, Nasser A, Mellor R, Vicenzino B, et al.",
+   "revista": "Archives of Orthopaedic and Trauma Surgery",
+   "anio": "2025",
+   "fuente": "Springer (acceso libre, CC BY 4.0)",
+   "url": "https://link.springer.com/article/10.1007/s00402-025-05964-z",
+   "añadido": "2026-12-13",
+   "mini": "En 202 pacientes con tendinopatía glútea, el 64 % tenía afectados glúteo medio y menor, unos 4 de cada 10 tenían roturas y el 36 % calcificación. La gravedad en la resonancia no se relacionó con dolor, función ni discapacidad.",
+   "claves": [
+    "Describe qué muestran la resonancia y la radiografía en personas con tendinopatía glútea diagnosticada por clínica. Analiza dónde está la lesión, cuántas roturas y calcificaciones hay, y si la gravedad en la imagen se relaciona con dolor, función y discapacidad. Usa los datos basales del ensayo LEAP.",
+    "Análisis secundario observacional del ensayo LEAP, que comparó educación más ejercicio (14 sesiones en 8 semanas), una infiltración ecoguiada de corticoide y esperar y ver. Se aleatorizaron 204 personas (167 mujeres, edad media 54,8 años); hubo imagen de 202. Este análisis no evalúa el efecto de los tratamientos.",
+    "130 de 202 (64 %) tenían patología en glúteo medio y glúteo menor a la vez. 85 personas (alrededor del 41-42 %) tenían roturas: de 99 roturas, 77 (78 %) parciales y 22 (22 %) completas. El 36 % (73) mostraba calcificación en la radiografía. La puntuación de gravedad en resonancia no se correlacionó con dolor, función ni discapacidad (p>0,6).",
+    "Una resonancia con roturas parciales o varios tendones afectados no predice cuánto le duele ni cuánto limita al paciente. Los autores sugieren que la educación más ejercicio puede seguir siendo el primer paso aunque haya cambios estructurales importantes. Ayuda a no alarmar al paciente con el informe de imagen.",
+    "No hubo avulsiones del glúteo medio en la muestra. Varios radiólogos informaron las pruebas sin medir la fiabilidad entre ellos, y el sistema de puntuación no tiene datos de fiabilidad. No se describió la patología de la bursa. El ensayo no estaba diseñado para ver si el efecto del tratamiento cambia según la gravedad en la imagen."
+   ]
+  },
+  {
+   "id": "tendinopatia-factores-metabolicos-revision-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Factores metabólicos",
+   "tipo": "Revisión sistemática",
+   "titulo": "Más allá de la carga mecánica: factores metabólicos y rehabilitación avanzada en la tendinopatía deportiva",
+   "titulo_original": "Beyond Mechanical Load: Metabolic Factors and Advanced Rehabilitation in Sports Tendinopathy: A Comprehensive Systematic Review",
+   "autores": "Kuliś S, Kłobuchowski W, Skorulski M, Ornowski K, Gołaś A, Maszczyk A, Pietraszewski P",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12610271",
+   "añadido": "2026-12-13",
+   "mini": "Revisa 40 estudios sobre cómo el síndrome metabólico, la diabetes y los suplementos de colágeno influyen en la tendinopatía y su rehabilitación. En un estudio de Aquiles insercional, los pacientes con síndrome metabólico tuvieron 2,3 puntos más de dolor EVA y más uso de fármacos (65 % frente a 28 %).",
+   "claves": [
+    "Revisa si factores metabólicos (síndrome metabólico, diabetes) y suplementos como los péptidos de colágeno influyen en el resultado de la rehabilitación de tendinopatías en deportistas. También revisa enfoques de rehabilitación avanzada: progresión por criterios, entrenamiento neuroplástico y carga por fases.",
+    "Revisión sistemática según PRISMA 2020, registrada en PROSPERO (CRD420251154542), con valoración del riesgo de sesgo y GRADE. De 499 registros se incluyeron 40 estudios: 5 ensayos aleatorizados, 9 revisiones sistemáticas, 5 cohortes, 20 revisiones narrativas o de alcance y 1 serie de casos. Solo 10 aportaban datos primarios.",
+    "En tendinopatía aquílea insercional (n = 56), los pacientes con síndrome metabólico tuvieron peor evolución: diferencia de dolor EVA de 2,3 ± 0,8, satisfacción del 78 % frente al 92 % y uso de medicación del 65 % frente al 28 %. Añadir péptidos de colágeno al trabajo excéntrico (n = 59) redujo más el dolor en reposo (p<0,05). Un piloto de carga por fases (n = 10) subió el VISA-A de 41 a 78 a los 12 meses. La heterogeneidad (I² 73-85 %) impidió el metaanálisis.",
+    "Recuerda que en tendinopatías resistentes al ejercicio conviene preguntar por diabetes, obesidad o dislipemia, porque pueden empeorar la respuesta. Los autores proponen cribado metabólico rutinario. Los protocolos avanzados son prometedores pero aún preliminares.",
+    "Solo 5 ensayos aleatorizados; el 72,5 % de lo incluido son revisiones. La certeza GRADE es baja o muy baja para la mayoría de protocolos avanzados. Muestras mayoritariamente masculinas, seguimientos cortos, posible sesgo de publicación e incoherencias menores en las tablas."
+   ]
+  },
+  {
+   "id": "ejercicio-neuromuscular-celecoxib-artrosis-rodilla-2025",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Ejercicio neuromuscular añadido a celecoxib frente a celecoxib solo en artrosis de rodilla: ensayo aleatorizado",
+   "titulo_original": "Neuromuscular exercise in addition to celecoxib versus celecoxib alone for symptomatic and radiographic knee osteoarthritis: a randomized controlled trial",
+   "autores": "Yang X, Song H, Li X, Wu T, Li J, He C",
+   "revista": "BMC Sports Science, Medicine and Rehabilitation",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12288239",
+   "añadido": "2026-12-13",
+   "mini": "Añadir 12 semanas de ejercicio neuromuscular al celecoxib mejoró el WOMAC total 10,4 puntos más que el fármaco solo a las 24 semanas. El 78,6 % alcanzó la mejora mínima importante frente al 51,9 %.",
+   "claves": [
+    "Compara el ejercicio neuromuscular (programa NEXA) más celecoxib frente al celecoxib solo en artrosis de rodilla sintomática. Mide dolor (EVA), función (WOMAC, KOOS) y pruebas físicas como el test de 6 minutos marcha y el Timed Up and Go.",
+    "Ensayo aleatorizado de un centro, con evaluador cegado. 60 personas de 40 a 70 años con artrosis Kellgren-Lawrence 2-3 y dolor moderado o intenso, 30 por grupo; 5 abandonos a las 24 semanas. Ambos grupos tomaron celecoxib 200 mg/día 12 semanas; el grupo NEXA hizo además 3 sesiones semanales de 60 minutos (2 supervisadas y 1 en casa).",
+    "A las 24 semanas el grupo con ejercicio mejoró más el dolor (diferencia −10,3 mm en EVA de 100; p = 0,026) y el WOMAC total (−10,4; IC 95 % −15,5 a −5,3; p<0,001). También mejoró el KOOS en todas sus subescalas, el test de 6 minutos (p = 0,006) y el TUG (p = 0,001). Alcanzaron la mejora mínima importante del WOMAC el 78,6 % frente al 51,9 % (p = 0,037). A las 12 semanas la diferencia en dolor no era significativa (p = 0,545). Efectos adversos leves y similares.",
+    "El ejercicio supervisado aporta beneficio funcional que el fármaco solo no da, y la ventaja se mantiene o crece a los 6 meses, después de terminar el programa. Argumento útil para pacientes que esperan que la pastilla lo resuelva. La mejora del dolor, según los propios autores, no llegó a ser clínicamente importante.",
+    "No hay grupo de solo ejercicio, así que no se sabe si el beneficio es del ejercicio, de la combinación o del autocuidado. El grupo de ejercicio tuvo más contacto con el fisioterapeuta (sesgo de atención). Sin cegamiento de pacientes ni terapeutas, adherencia autoinformada, un solo centro y sin seguimiento radiográfico."
+   ]
+  },
+  {
+   "id": "ejercicio-con-dolor-hombro-manguito-2024",
+   "seccion": "ejercicio",
+   "subtema": "Hombro",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Ejercicio con dolor en el dolor de hombro crónico relacionado con el manguito rotador: ensayo aleatorizado con seguimiento de 6 meses",
+   "titulo_original": "Exercise into Pain in Chronic Rotator Cuff-Related Shoulder Pain: A Randomized Controlled Trial with 6-Month Follow-Up",
+   "autores": "Cavaggion C, Luque-Suarez A, Voogt L, Juul-Kristensen B, Wollants G, Beke L, Fransen E, Struyf F",
+   "revista": "Open Access Journal of Sports Medicine",
+   "anio": "2024",
+   "fuente": "Dove Press (acceso libre)",
+   "url": "https://www.dovepress.com/exercise-into-pain-in-chronic-rotator-cuff-related-shoulder-pain-a-ran-peer-reviewed-fulltext-article-OAJSM",
+   "añadido": "2026-12-13",
+   "mini": "Hacer ejercicio provocando dolor 4-7/10 no fue mejor que hacerlo sin dolor (≤2/10) en el hombro doloroso crónico: diferencia en SPADI de 4,15 puntos a los 6 meses (p = 0,33). Ambos grupos mejoraron unos 33 puntos.",
+   "claves": [
+    "Estudia si conviene que el ejercicio provoque dolor en el dolor de hombro relacionado con el manguito rotador. Compara un programa con un ejercicio que provoca dolor 4-7/10 frente a un programa con todos los ejercicios a 2/10 o menos. Mide discapacidad (SPADI), dolor, miedo al dolor, creencias de evitación, calidad de vida, fuerza y rango.",
+    "Ensayo aleatorizado de un centro en Bélgica, con paciente y evaluador cegados. 43 participantes con dolor crónico; intervención de 12 semanas con 9 sesiones supervisadas, ejercicio en casa 3 veces por semana y estiramiento manual posterior del hombro. Seguimiento a 6 meses.",
+    "No hubo diferencias entre grupos en SPADI (interacción p = 0,25): 5,78 puntos a las 12 semanas (p = 0,33) y 4,15 a los 6 meses (p = 0,33), por debajo de la diferencia mínima importante de 10 puntos. Ambos grupos mejoraron mucho: unos 33 puntos de SPADI a los 6 meses. Cambio clínicamente relevante en el 70 % del grupo con dolor frente al 84 % del grupo sin dolor (p = 0,45). Tampoco hubo diferencias en dolor, miedo, calidad de vida, fuerza, rango ni efectos adversos.",
+    "No hace falta buscar dolor durante el ejercicio para mejorar el hombro doloroso crónico; los dos enfoques funcionan. El fisioterapeuta puede elegir la intensidad según la tolerancia y preferencias del paciente. Útil para pacientes con miedo al movimiento.",
+    "Sin grupo control, no se puede separar el efecto del tratamiento de la evolución natural. Muestra pequeña, dos fisioterapeutas de una sola clínica y solo el 13 % de los cribados incluidos, con poco dolor en reposo. El evaluador formaba parte del equipo y hubo desviaciones respecto al registro del ensayo."
+   ]
+  },
+  {
    "id": "electroestimulacion-lca-metaanalisis-2025",
    "seccion": "electroterapia",
    "subtema": "NMES",
