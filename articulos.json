@@ -5,6 +5,50 @@
  },
  "articulos": [
   {
+   "id": "nmes-uci-protocolos-rs-2026",
+   "seccion": "uci",
+   "subtema": "Electroestimulación neuromuscular",
+   "tipo": "Revisión sistemática",
+   "titulo": "Electroestimulación neuromuscular para la rehabilitación precoz en pacientes críticos: revisión de los protocolos usados",
+   "titulo_original": "Neuromuscular electrical stimulation for early rehabilitation in critically ill patients: a systematic review of applied protocols",
+   "autores": "Daum N, Drewniok N, Bald A, Homann L, Warner L, Scheffenbichler FT, Leder A, Liebl M, Reißhauer A, Wollersheim T, Schaller SJ, Weber-Carstens S, et al., Grunow JJ",
+   "revista": "Critical Care",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12930722/",
+   "añadido": "2026-12-13",
+   "mini": "44 estudios y 2.553 pacientes de UCI usaron 50 protocolos distintos de electroestimulación. La frecuencia iba de 20 a 121 Hz y el ancho de pulso de 250 a 1.400 µs: esa falta de estándar puede explicar los resultados contradictorios.",
+   "claves": [
+    "La electroestimulación neuromuscular (NMES) se usa en UCI para frenar la pérdida muscular de pacientes que no pueden moverse activamente. Los ensayos dan resultados inconsistentes, quizá porque cada uno usa parámetros distintos. Esta revisión recoge y describe los protocolos aplicados.",
+    "Revisión sistemática siguiendo PRISMA, sin metaanálisis. Búsqueda en MEDLINE, Cochrane, PEDro y CINAHL hasta el 18 de agosto de 2025. Se incluyeron ensayos aleatorizados y estudios observacionales en adultos de UCI con NMES para rehabilitación precoz: 44 estudios (40 ensayos, 4 observacionales) con 2.553 pacientes.",
+    "Se identificaron 50 protocolos diferentes. La mayoría estimulaba los miembros inferiores con onda rectangular bifásica. Ancho de pulso de 250 a 1.400 µs, frecuencia de 20 a 121 Hz e intensidad de 2 a 250 mA o de 20 a 250 V. La mayoría de los estudios tenía riesgo de sesgo moderado o alto; solo 3 ensayos tenían riesgo bajo.",
+    "Antes de aplicar NMES en UCI conviene fijar y registrar los parámetros: músculo, forma de onda, ancho de pulso, frecuencia, intensidad y duración. La pauta más repetida es estimular cuádriceps y otros músculos de la pierna con onda bifásica rectangular. Útil como referencia para diseñar un protocolo de unidad o un estudio.",
+    "No se combinaron resultados clínicos, así que no responde si la NMES funciona. La descripción de parámetros en los estudios fue incompleta e inconsistente. Diseños, poblaciones y grupos control muy distintos. Muchos ensayos eran pequeños o piloto. Los autores piden protocolos y notificación armonizados."
+   ]
+  },
+  {
+   "id": "movilizacion-reforzada-uci-ma-2025",
+   "seccion": "uci",
+   "subtema": "Movilización precoz",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Movilización reforzada frente a habitual en adultos críticos: revisión sistemática y metaanálisis de ensayos aleatorizados",
+   "titulo_original": "Effect of Enhanced Versus Usual Mobilization Activities in Critically Ill Adults: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "autores": "Carayannopoulos KL, Chaudhuri D, McNett M, Balas MC, Kho ME, Stollings J, Young B, Krupp A, Kim AJ, Chowdhury SR",
+   "revista": "Critical Care Medicine",
+   "anio": "2025",
+   "fuente": "PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40810584/",
+   "añadido": "2026-12-13",
+   "mini": "59 ensayos y 8.462 pacientes críticos: la movilización reforzada redujo la debilidad adquirida en UCI (RR 0,79) y acortó la ventilación mecánica en 1,07 días. Los autores apuntan a que empezar pronto importa más que subir la intensidad.",
+   "claves": [
+    "La movilización en UCI se recomienda para prevenir la debilidad adquirida, pero no está claro cuánto aporta aumentarla respecto a la práctica habitual. Este metaanálisis compara movilización reforzada (más precoz, más frecuente o más intensa) con la habitual en adultos críticos.",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados (PROSPERO CRD42024550360), con evaluación de certeza GRADE. Se incluyeron 59 ensayos con 8.462 adultos ingresados en UCI. Resultados: debilidad adquirida en UCI, delirio, días de ventilación mecánica, estancia y efectos adversos.",
+    "La movilización reforzada redujo la debilidad adquirida en UCI (RR 0,79; IC 95 %: 0,66-0,95; certeza moderada). Acortó la ventilación mecánica invasiva en 1,07 días (IC: −1,64 a −0,50; certeza moderada) y la duración del delirio en 1,34 días (IC: −1,85 a −0,83; certeza baja). La estancia en UCI y hospitalaria podría bajar algo (certeza baja). Apenas hubo diferencia en efectos adversos (certeza baja).",
+    "Movilizar más y antes al paciente crítico reduce la debilidad y acorta la ventilación sin más efectos adversos. Según los autores, la exposición precoz a la movilización parece pesar más que la intensidad. En la práctica, prioriza empezar pronto y de forma sistemática antes que sesiones muy intensas.",
+    "La certeza es baja para delirio, estancia y seguridad. Las intervenciones de «movilización reforzada» son muy diversas entre ensayos. En el resumen no constan resultados de mortalidad, función física a largo plazo ni calidad de vida. Solo se leyó el resumen; el texto completo no es de acceso libre."
+   ]
+  },
+  {
    "id": "rc-precoz-infarto-eca-2026",
    "seccion": "cardio",
    "subtema": "Infarto agudo de miocardio",
