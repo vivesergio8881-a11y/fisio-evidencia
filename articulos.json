@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-12",
-  "proxima": "2026-12-13"
+  "ultima": "2026-12-13",
+  "proxima": "2026-12-14"
  },
  "articulos": [
+  {
+   "id": "electroestimulacion-lca-metaanalisis-2025",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Electroestimulación para la recuperación funcional del miembro inferior tras cirugía del ligamento cruzado anterior: revisión sistemática y metaanálisis",
+   "titulo_original": "Effect of electrical stimulation on functional recovery of lower limbs in patients after anterior cruciate ligament surgery: a systematic review and meta-analysis",
+   "autores": "Shan W, Zheng T, Zhang J, Pang R",
+   "revista": "BMJ Open",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12306215",
+   "añadido": "2026-12-13",
+   "mini": "Añadir electroestimulación a la fisioterapia estándar tras reconstrucción del LCA mejoró la fuerza (DME 0,55), el rango de movimiento (DME 1,10) y la escala Lysholm (DME 1,05). No cambió el perímetro del muslo.",
+   "claves": [
+    "Analiza si sumar electroestimulación (NMES, TENS o tipo no especificado) a la fisioterapia habitual mejora la recuperación tras la reconstrucción del ligamento cruzado anterior. Compara fisioterapia más electroestimulación frente a fisioterapia sola. Mide fuerza, rango de movimiento, función autopercibida, dolor y perímetro del miembro.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados, registrada en PROSPERO (CRD42024549752). Se buscó en cinco bases de datos hasta febrero de 2024. Incluye 15 ensayos con 1.583 pacientes de unos 15 a 50 años, población general y deportistas.",
+    "La electroestimulación mejoró la fuerza muscular (DME 0,55; IC 95 % 0,14 a 0,95; I² 74 %), el rango de movimiento (DME 1,10; IC 0,40 a 1,79) y la escala Lysholm (DME 1,05; IC 0,36 a 1,73). También mejoró el dolor medido con EVA (DME 0,87; IC 0,38 a 1,37). El perímetro del miembro no cambió de forma significativa (DME 0,61; IC −0,78 a 2,00).",
+    "Apoya usar la electroestimulación como complemento en la fase temprana tras la cirugía del LCA, sobre todo para recuperar fuerza del cuádriceps y función. Los autores califican la certeza de la evidencia como moderada. No sustituye al ejercicio, se suma a él.",
+    "Los ensayos son pequeños (menos de 50 personas cada uno) y la heterogeneidad es alta. No se hicieron subgrupos por tipo de corriente, y muchos estudios no especifican los parámetros. Pacientes y terapeutas no estaban cegados y no se valoraron efectos a largo plazo."
+   ]
+  },
+  {
+   "id": "nmes-precoz-protesis-rodilla-2025",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Efecto de la electroestimulación neuromuscular sobre la fuerza del cuádriceps en el postoperatorio temprano de la prótesis total de rodilla",
+   "titulo_original": "Effects of Neuromuscular Electrical Stimulation on Quadriceps Muscle Strength in the Early Postoperative Period after Total Knee Arthroplasty",
+   "autores": "Sakai S, Watanabe M, Itoh Y, Sato N, Hamaguchi N, Fukuta M",
+   "revista": "Physical Therapy Research",
+   "anio": "2025",
+   "fuente": "J-STAGE (acceso libre)",
+   "url": "https://www.jstage.jst.go.jp/article/ptr/28/1/28_E10327/_article",
+   "añadido": "2026-12-13",
+   "mini": "Añadir NMES del cuádriceps desde el segundo día tras la prótesis de rodilla no mejoró la fuerza, el rango, el dolor ni el TUG frente a la rehabilitación estándar. Ejemplo de resultado negativo: fuerza p = 0,412.",
+   "claves": [
+    "Estudia si la electroestimulación neuromuscular (NMES) del cuádriceps iniciada muy pronto tras una prótesis total de rodilla acelera la recuperación de fuerza. Se compara con la rehabilitación estándar sola. También mide rango articular, dolor y movilidad funcional.",
+    "Ensayo aleatorizado de un solo centro y sin cegamiento. Participaron 37 pacientes (60 rodillas): 19 en el grupo NMES y 18 en el control. Ambos hicieron rehabilitación desde el día 1; el grupo NMES añadió 15 minutos de estimulación a la máxima intensidad tolerable (10 s encendido, 10 s apagado), dos veces al día durante 4 semanas desde el día 2.",
+    "Los dos grupos mejoraron con el tiempo en todas las variables. No hubo diferencias entre grupos en fuerza isométrica del cuádriceps (p = 0,412), flexión (p = 0,668), extensión (p = 1,000), dolor EVA (p = 0,192) ni Timed Up and Go (p = 0,296). Se midió antes de la cirugía y a las 4, 8 y 12 semanas.",
+    "En este contexto, la NMES precoz no aportó beneficio adicional a una rehabilitación estándar bien hecha. Contrasta con otros estudios positivos, por lo que la dosis, el momento de inicio y la intensidad real alcanzada pueden ser clave. No justifica usarla de rutina sin seleccionar pacientes con déficit de activación marcado.",
+    "Un solo centro, muestra pequeña y sin cegamiento. El resumen no da medias, desviaciones ni tamaños del efecto, ni cálculo del tamaño muestral. La intensidad tolerable en el postoperatorio inmediato puede haber sido baja y limitar el efecto."
+   ]
+  },
+  {
+   "id": "puncion-seca-hong-vs-mantenida-cervical-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca con inserciones múltiples frente a inserción mantenida en dolor cervical miofascial: ensayo aleatorizado",
+   "titulo_original": "Comparing Multiple Versus Sustained Insertion Dry Needling Therapy for Myofascial Neck Pain: A Randomized Controlled Trial",
+   "autores": "Olaniszyn G, Kużdżał A, Kawczyński A, Matuszczyk F, Gałęziok K, Clemente FM, Trybulski R",
+   "revista": "Annals of Rehabilitation Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12425498",
+   "añadido": "2026-12-13",
+   "mini": "En puntos gatillo del trapecio superior, dejar la aguja insertada 1 minuto dio a las 24 h mayor umbral de dolor a la presión (88,6 frente a 72,7 N/cm) que la técnica de Hong. Con Hong, el 73,3 % tuvo más dolor a las 24 h frente al 13,3 %.",
+   "claves": [
+    "Compara dos formas de punción seca en puntos gatillo del trapecio superior: la técnica de Hong (entradas y salidas rápidas repetidas) y la inserción mantenida (una entrada y la aguja quieta unos 60 segundos). Mide rigidez y tono muscular, umbral de dolor a la presión, fuerza isométrica, perfusión y efectos adversos.",
+    "Ensayo aleatorizado con cegamiento simple. 30 participantes, 15 por grupo. Cada persona recibió punción real en un lado y punción simulada con aguja telescópica en el otro. Mediciones en reposo, a los 5 minutos, 24 horas y 7 días.",
+    "A las 24 horas la inserción mantenida mostró menor rigidez (unos 295 frente a 357 N/m; p<0,001), mayor umbral de dolor a la presión (88,6 frente a 72,7 N/cm; p<0,001) y más fuerza (35,1 frente a 31,5 kgf; p = 0,018). La técnica de Hong (unas 40 punciones por punto) aumentó más la perfusión a los 5 minutos. Dolor tras la punción a las 24 h: 73,3 % con Hong frente a 13,3 %; hematomas: 40 % frente a 13,3 %.",
+    "Sugiere que una inserción mantenida puede ser igual o más eficaz y mucho mejor tolerada que la técnica de Hong en el trapecio. Menos agujetas postpunción facilita continuar con ejercicio al día siguiente. Útil para elegir técnica en pacientes con miedo al dolor.",
+    "Muestra pequeña y seguimiento de solo 7 días. El número medio de punciones con Hong (unas 40) es alto y puede sesgar la comparación. Terapeutas y evaluadores no estaban cegados. Hay incoherencias de presentación: en la discusión la fuerza no difiere de la simulada, aunque el resumen dice lo contrario."
+   ]
+  },
+  {
+   "id": "pens-ciatico-3hz-vs-10hz-lumbalgia-2025",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico aleatorizado (piloto)",
+   "titulo": "Frecuencia óptima de la neuromodulación percutánea ecoguiada en pacientes con dolor lumbar: estudio piloto",
+   "titulo_original": "Optimal Low-Frequency Parameter of Percutaneous Electrical Nerve Stimulation in Patients with Lower Back Pain: A Pilot Study",
+   "autores": "San-Emeterio-Iglesias R, Romero-Morales C, Minaya-Muñoz F, De-la-Cruz-Torres B",
+   "revista": "Life (MDPI)",
+   "anio": "2025",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://mdpi.com/2075-1729/15/7/1005",
+   "añadido": "2026-12-13",
+   "mini": "Una sesión de neuromodulación percutánea ecoguiada del nervio ciático a 3 Hz bajó el dolor de 4,85 a 1,90 en una semana, frente a 5,40 a 4,25 con 10 Hz. La discapacidad (Oswestry) no difirió entre frecuencias.",
+   "claves": [
+    "Compara dos frecuencias bajas de neuromodulación percutánea (PENS) ecoguiada sobre el nervio ciático en lumbalgia crónica inespecífica: 3 Hz frente a 10 Hz. Mide dolor, discapacidad, rotación interna de cadera, equilibrio (Y Balance) y fuerza de cadera con dinamómetro.",
+    "Ensayo piloto aleatorizado (NCT05106920) con 40 adultos de 18 a 65 años y dolor de al menos 6 meses, 20 por grupo. Una única sesión con ráfagas de 10 segundos y 10 de descanso. Valoración al inicio y a la semana.",
+    "Dolor (NRS): con 3 Hz pasó de 4,85 a 1,90 y con 10 Hz de 5,40 a 4,25 (interacción p = 0,001). Oswestry: de 16,3 a 8,1 con 3 Hz y de 19,8 a 13,9 con 10 Hz, sin diferencia entre grupos (p = 0,081) y sin alcanzar la diferencia mínima clínicamente importante. Ambos grupos mejoraron rango, equilibrio y fuerza; la flexión de cadera difirió entre grupos (p = 0,012).",
+    "Da un dato práctico de parametrización: en PENS del ciático para lumbalgia, 3 Hz parece mejor que 10 Hz para el alivio del dolor a corto plazo. Puede orientar la elección de frecuencia en clínica mientras no haya ensayos mayores. Los autores lo presentan como evidencia preliminar.",
+    "Estudio piloto con una sola sesión y seguimiento de una semana. No hay grupo simulado ni placebo, así que no se puede separar el efecto de la técnica del efecto del tiempo o de la expectativa. Hay una discrepancia entre resumen y tabla en un dato de fuerza."
+   ]
+  },
   {
    "id": "microcorrientes-revision-narrativa-2025",
    "seccion": "aft",
