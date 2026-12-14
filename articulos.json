@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ejercicio-tendinopatia-rotuliana-nma-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Rotuliana",
+   "tipo": "Metaanálisis en red",
+   "titulo": "Eficacia comparada de los tipos de ejercicio en la tendinopatía rotuliana: revisión sistemática y metaanálisis en red de ensayos aleatorizados",
+   "titulo_original": "Comparative effectiveness of exercise interventions for patellar tendinopathy: a systematic review and network meta-analysis of randomized controlled trials",
+   "autores": "Liu Y, Li C, Yang F",
+   "revista": "BMC Sports Science, Medicine and Rehabilitation",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13308153/",
+   "añadido": "2026-12-14",
+   "mini": "Ningún tipo de ejercicio superó a la resistencia pesada y lenta (HSR) en el VISA-P a unas 12 semanas. Sobrecarga excéntrica (SMD 0,33) y restricción del flujo sanguíneo (SMD 0,26) quedaron en la parte alta del ranking, sin diferencia significativa.",
+   "claves": [
+    "Compara entre sí los distintos programas de ejercicio usados en la tendinopatía rotuliana, tomando como referencia la resistencia pesada y lenta (HSR). La variable principal fue el cuestionario VISA-P a corto plazo, en el seguimiento más cercano a 12 semanas.",
+    "Revisión sistemática y metaanálisis en red frecuentista de efectos aleatorios (PROSPERO CRD420261296478). Se incluyeron 17 ensayos; la red principal reunió 10 estudios, 313 participantes y 11 tipos de intervención. Las poblaciones eran sobre todo deportistas (voleibol, universitarios, militares) de 17 a 34 años de media.",
+    "Frente a HSR: sobrecarga excéntrica SMD 0,33 (IC 95% -0,87 a 1,52), restricción del flujo sanguíneo 0,26 (-0,40 a 0,92) y resistencia moderada lenta 0,12 (-0,49 a 0,72), sin diferencias significativas. Quedaron por debajo de HSR el entrenamiento con volante de inercia (-1,00), el excéntrico en escalón (-1,30) y el concéntrico (-2,59). La mayoría de ensayos tenía riesgo de sesgo con «algunas dudas».",
+    "La HSR sigue siendo una referencia razonable para la tendinopatía rotuliana. Otras progresiones de carga (sobrecarga excéntrica, restricción del flujo, carga moderada lenta) parecen comparables y se pueden elegir según tolerancia al dolor, material y supervisión disponible. El ejercicio solo concéntrico rinde peor.",
+    "Red pequeña y poco conectada, con intervalos amplios. No se pudo evaluar bien la heterogeneidad ni la inconsistencia. Que ninguna técnica supere a HSR no demuestra que sean equivalentes. Solo resultados a corto plazo. Sin valoración GRADE formal."
+   ]
+  },
+  {
+   "id": "ondas-choque-vs-ultrasonido-tendinopatia-ma-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Ondas de choque",
+   "tipo": "Metaanálisis",
+   "titulo": "¿Ondas de choque o ultrasonido para la tendinopatía? Revisión sistemática y metaanálisis",
+   "titulo_original": "Shockwave or Ultrasound Therapy for Tendinopathy? A Systematic Review and Meta-Analysis",
+   "autores": "Dudoń A, Stania M",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985698/",
+   "añadido": "2026-12-14",
+   "mini": "14 ensayos con 639 pacientes, sobre todo epicondilalgia lateral. Las ondas de choque redujeron el dolor en reposo 1,51 puntos más que el ultrasonido, pero la función (PRTEE) no difirió y la certeza es muy baja.",
+   "claves": [
+    "Compara directamente las ondas de choque extracorpóreas con el ultrasonido terapéutico en tendinopatías. Analiza su uso solo, combinado con otros tratamientos conservadores o con analgésicos y antiinflamatorios. La mayoría de estudios trataba epicondilalgia lateral; también hubo manguito rotador, Aquiles y glúteo.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados según PRISMA 2020 (PROSPERO CRD420251113976), con búsqueda hasta agosto de 2025. Se incluyeron 14 ensayos con 639 pacientes: 4 en monoterapia (180), 3 combinados con otros tratamientos conservadores (117) y 7 combinados con fármacos (342). Todos los estudios eran de un solo centro.",
+    "En monoterapia para epicondilalgia, el dolor en reposo fue menor con ondas de choque (MD -1,51; IC 95% -2,71 a -0,31), con heterogeneidad alta (I² 89,8%). Combinadas con fármacos, el dolor también fue menor (SMD -0,6; IC 95% -1,07 a -0,14). La función medida con PRTEE no difirió ni en monoterapia (MD -1,06) ni en combinación (MD 0,46). La certeza GRADE fue muy baja en todas las variables.",
+    "Si hay que elegir entre ondas de choque y ultrasonido en epicondilalgia, las ondas de choque pueden aliviar algo más el dolor, pero no mejoran más la función. Ninguna de las dos sustituye al trabajo de carga progresiva. Los autores piden no usar estos resultados como pauta clínica cerrada.",
+    "Los 14 ensayos tenían alto riesgo de sesgo, sin cegamiento de pacientes ni terapeutas. Muestras pequeñas y heterogeneidad alta. Tratamientos acompañantes muy variados. No se pudo valorar el sesgo de publicación. Solo se incluyeron artículos en inglés y polaco."
+   ]
+  },
+  {
+   "id": "ejercicio-proximal-vs-rodilla-dolor-patelofemoral-ma-2026",
+   "seccion": "ejercicio",
+   "subtema": "Rodilla",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicio no centrado en la rodilla frente a ejercicio centrado en la rodilla para el dolor patelofemoral: revisión sistemática y metaanálisis",
+   "titulo_original": "Non-knee-focused vs. knee-focused exercise for patellofemoral pain: a systematic review and meta-analysis",
+   "autores": "Zhu Y, Xu M, Tan R, Miao X, Huang P",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812396",
+   "añadido": "2026-12-14",
+   "mini": "11 ensayos con 821 participantes con dolor patelofemoral. Ejercicio de cadera y tronco y ejercicio de rodilla dieron el mismo dolor (MD 0,02 sobre 10) y la misma función (g 0,04).",
+   "claves": [
+    "En el dolor patelofemoral se suele recomendar trabajar cadera y tronco además de la rodilla. Esta revisión compara programas centrados fuera de la rodilla (cadera, lumbopélvico o distal) con programas centrados en la rodilla, para ver si alguno reduce más el dolor o mejora más la función.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados (PROSPERO CRD420261373541). Se incluyeron 13 ensayos con 877 participantes; 11 entraron en el metaanálisis (821 en el análisis global y 809 en el de ejercicio proximal). Los resultados se midieron al final del tratamiento, entre 3 semanas y 3 meses.",
+    "Dolor (0-10): MD 0,02 (IC 95% -0,65 a 0,68) en el análisis global y -0,05 (IC 95% -0,75 a 0,66) en el proximal, con heterogeneidad alta (I² 83-86%). Función: g de Hedges 0,04 (IC 95% -0,05 a 0,13) global y 0,03 proximal, sin heterogeneidad. Certeza GRADE muy baja para dolor y baja para función.",
+    "No hay una ventaja media clara de trabajar cadera y tronco frente a la rodilla, ni al revés. En la práctica se puede elegir el enfoque según la tolerancia del paciente, las debilidades encontradas en la exploración y sus preferencias, o combinar ambos. El ejercicio en sí sigue siendo la base del tratamiento.",
+    "Certeza muy baja para el dolor y heterogeneidad alta sin explicar. El grupo «no centrado en la rodilla» mezcla programas de cadera, lumbopélvicos y distales. Escalas de función distintas. Solo 11 ensayos y sin datos a largo plazo. Los autores avisan de que los resultados no demuestran equivalencia."
+   ]
+  },
+  {
+   "id": "mcid-ejercicio-artrosis-cadera-phoenix-2026",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Análisis secundario de ensayo clínico",
+   "titulo": "Cambio mínimo importante y diferencia mínima clínicamente importante en dolor y función con ejercicio en artrosis de cadera",
+   "titulo_original": "Minimal Important Change and Minimal Clinically Important Difference in Pain and Function With Exercise in Hip Osteoarthritis",
+   "autores": "Guerrero Y, Dobson F, Venkatesha V, Allison K, Knox G, Spiers L, Haber T, Hunter DJ, Hall M",
+   "revista": "Arthritis Care & Research",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13613260",
+   "añadido": "2026-12-14",
+   "mini": "Con datos de 196 pacientes con artrosis de cadera que hicieron ejercicio en casa, el cambio mínimo importante en dolor NRS fue de 2,17 puntos a 3 meses. En la función WOMAC fue de 8,73 puntos a 3 meses y 8,25 a 9 meses.",
+   "claves": [
+    "Para saber si un paciente ha mejorado de verdad hace falta conocer cuánto debe cambiar una escala para que el propio paciente lo note. Este estudio calcula esos umbrales (cambio mínimo importante y diferencia mínima clínicamente importante) para dolor y función en personas con artrosis de cadera que hacen ejercicio.",
+    "Análisis secundario del ensayo aleatorizado PHOENIX (Australia) con 196 adultos con artrosis de cadera; 186 con datos a 3 meses y 174 a 9 meses. Programa de 9 meses en casa con 9 consultas en línea con fisioterapeuta en los 3 primeros meses. Ambos grupos hicieron fuerza progresiva de miembro inferior y uno añadió actividad aeróbica moderada de 150 minutos semanales. Se usaron métodos basados en un ancla de percepción global.",
+    "Cambio mínimo importante a 3 y 9 meses: dolor NRS 2,17 y 2,43; WOMAC dolor 2,82 y 3,02; WOMAC función 8,73 y 8,25; PSFS -2,07 y -2,04. Diferencia mínima clínicamente importante: NRS 1,95 y 2,36; WOMAC dolor 3,16 y 3,19; WOMAC función 9,15 y 8,33.",
+    "Da cifras concretas para valorar la evolución de un paciente con artrosis de cadera en un programa de ejercicio: una bajada de unos 2 puntos en el dolor NRS (0-10) o de unos 8-9 puntos en WOMAC función ya es un cambio que el paciente percibe. Útil para fijar objetivos y para interpretar ensayos.",
+    "Análisis secundario con solo métodos basados en ancla. La percepción global de cambio puede tener sesgo de recuerdo. Intervalos amplios para el NRS a 9 meses. La PSFS se correlacionó poco con el ancla a 9 meses. Valores aplicables sobre todo a programas en casa guiados por fisioterapeuta."
+   ]
+  },
+  {
    "id": "tens-alta-frec-ejercicio-artrosis-rodilla-2026",
    "seccion": "electroterapia",
    "subtema": "TENS",
