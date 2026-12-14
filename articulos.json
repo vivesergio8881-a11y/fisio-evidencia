@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-13",
-  "proxima": "2026-12-14"
+  "ultima": "2026-12-14",
+  "proxima": "2026-12-15"
  },
  "articulos": [
+  {
+   "id": "tens-alta-frec-ejercicio-artrosis-rodilla-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "TENS de alta frecuencia durante un programa de ejercicio en artrosis de rodilla: ensayo aleatorizado controlado con placebo",
+   "titulo_original": "Effects of Using High-Frequency TENS During an Exercise Therapy Program in Knee Osteoarthritis: A Randomized Sham-Controlled Trial",
+   "autores": "dos Santos PG, Liebano RE, Verengue BR, da Silva ACB, Miura BG, Girasol CE, Dibai-Filho AV, Fidelis-de-Paula-Gomes CA",
+   "revista": "Physiotherapy Research International",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13598731",
+   "añadido": "2026-12-14",
+   "mini": "96 pacientes con artrosis de rodilla hicieron 10 sesiones de ejercicio con TENS activo o placebo. Añadir TENS no mejoró el dolor (diferencia KOOS Dolor 1,05 puntos tras el tratamiento y 0,40 al mes; MCID 10).",
+   "claves": [
+    "El TENS se usa a veces durante el ejercicio para que el paciente con artrosis tolere mejor la carga. Este ensayo comprueba si aplicar TENS de alta frecuencia durante las sesiones de ejercicio añade beneficio frente a un TENS simulado. La variable principal fue el dolor medido con la subescala KOOS Dolor.",
+    "Ensayo aleatorizado de dos brazos paralelos, controlado con placebo y con evaluadores cegados (NCT06184451). Se aleatorizaron 96 pacientes, 48 por grupo. Ambos grupos hicieron el mismo programa de ejercicio de 5 semanas, 2 sesiones semanales de unos 90 minutos. En el grupo activo la intensidad se ajustaba cada 5 minutos hasta 6-8 sobre 10 en la escala sensorial; en el placebo el aparato se apagaba a los 30 segundos.",
+    "La diferencia ajustada en KOOS Dolor fue de 1,05 puntos (IC 95% -5,19 a 7,29) al terminar y de 0,40 puntos (IC 95% -5,91 a 6,71) al mes. Ningún intervalo alcanzó la diferencia mínima clínicamente importante de 10 puntos. Tampoco hubo diferencias en ninguna variable secundaria. No se registraron efectos adversos.",
+    "En artrosis de rodilla, el TENS durante el ejercicio no mejora el dolor, la función ni la fuerza frente a placebo cuando el programa de ejercicio ya es completo. El tiempo de sesión rinde más dedicado al propio ejercicio. Los autores lo dejan, como mucho, como ayuda puntual para tolerar el movimiento.",
+    "No se comprobó el éxito del cegamiento y el placebo se apagaba a los 30 segundos, así que los pacientes podían notar la diferencia. Seguimiento de solo 1 mes. No hubo grupo de solo ejercicio. Muestra de una sola región. Los parámetros exactos de frecuencia y ancho de pulso están en material suplementario."
+   ]
+  },
+  {
+   "id": "electroestimulacion-no-invasiva-artrosis-rodilla-ma-2026",
+   "seccion": "electroterapia",
+   "subtema": "Varias corrientes",
+   "tipo": "Metaanálisis",
+   "titulo": "Electroestimulación no invasiva sobre dolor y función en artrosis de rodilla en adultos de mediana y avanzada edad: revisión sistemática y metaanálisis",
+   "titulo_original": "Noninvasive electrical stimulation on pain and function in knee osteoarthritis in middle-aged and older adults: systematic review and meta-analysis of randomized clinical trials",
+   "autores": "Cano-Orihuela M, Aibar-Almazán A, Vico-Rodríguez P, Hita-Contreras F, Castellote-Caballero Y",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13106535/",
+   "añadido": "2026-12-14",
+   "mini": "15 ensayos con 1.137 participantes con artrosis de rodilla. La tDCS redujo el dolor de forma más constante (SMD -0,64); el TENS tuvo un efecto menor y heterogéneo (SMD -0,41), sobre todo a corto plazo.",
+   "claves": [
+    "Revisa el efecto de distintas formas de estimulación eléctrica no invasiva sobre el dolor y la función en artrosis de rodilla. Incluye estimulación transcraneal (tDCS), NMES y electroestimulación de cuerpo completo, TENS, y estimulación craneal o vagal. La población son adultos de 47 a 74 años de media.",
+    "Revisión sistemática y metaanálisis según PRISMA 2020, registrada en PROSPERO. Búsqueda en PubMed, Scopus, Web of Science y CINAHL hasta febrero de 2025, con modelo de efectos aleatorios. Se incluyeron 15 ensayos aleatorizados con 1.137 participantes: 6 de tDCS, 4 de NMES, 3 de TENS y 2 de estimulación craneal o vagal.",
+    "El efecto global fue SMD -1,09 (IC 95% -1,79 a -0,39) con heterogeneidad muy alta (I² 95,8%). tDCS: SMD -0,64 (IC 95% -0,87 a -0,42). TENS: SMD -0,41 (IC 95% -0,77 a -0,04). NMES: SMD 0,83 con un intervalo que roza el cero (IC 95% -0,00 a 1,65). Hubo indicios de sesgo de publicación en tDCS.",
+    "La estimulación eléctrica puede ser un complemento dentro de un programa de ejercicio, no un sustituto. El TENS da alivio inconsistente y de corta duración. La NMES parece útil sobre todo en pacientes con cuádriceps débil, para fuerza y movilidad. La tDCS es la que muestra el efecto analgésico más constante, aunque no es una técnica habitual en consulta.",
+    "Heterogeneidad muy alta y protocolos, dosis y escalas muy diferentes. Seguimientos cortos, con efectos que tienden a desaparecer. No se buscó literatura gris. Algunos estudios incluidos eran de pacientes con prótesis de rodilla, no de artrosis. No hay valoración GRADE formal de la certeza."
+   ]
+  },
+  {
+   "id": "puncion-seca-gluteo-medio-lumbalgia-piloto-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico piloto",
+   "titulo": "Punción seca del glúteo medio añadida al tratamiento habitual en lumbalgia crónica: ensayo piloto aleatorizado con placebo",
+   "titulo_original": "Dry needling of the gluteus-medius muscle, combined with standard care, for chronic low back pain: a pilot randomized sham-controlled trial",
+   "autores": "Dar G, Goldberg A",
+   "revista": "Journal of Manual & Manipulative Therapy",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12459158",
+   "añadido": "2026-12-14",
+   "mini": "20 pacientes con lumbalgia crónica inespecífica hicieron ejercicio con punción seca real o simulada en un punto gatillo del glúteo medio. El dolor (EVA) bajó 4,6 puntos con punción real frente a 2,0 con la simulada (p = 0,01).",
+   "claves": [
+    "El glúteo medio suele tener puntos gatillo en pacientes con lumbalgia crónica, pero la punción seca suele dirigirse a la musculatura paravertebral. Este ensayo piloto estudia si añadir punción seca del glúteo medio al ejercicio mejora dolor, discapacidad y movilidad lumbar.",
+    "Ensayo aleatorizado de dos grupos paralelos con control simulado (NCT04498572). Se incluyeron 22 pacientes de 31 a 55 años con lumbalgia crónica inespecífica; terminaron 20, 10 por grupo. Ambos grupos hicieron el mismo programa de ejercicio activo; un grupo recibió punción seca profunda de un punto gatillo del glúteo medio y el otro punción con agujas romas. Seis sesiones, dos por semana.",
+    "El dolor en EVA mejoró 4,6 puntos con punción real y 2,0 con la simulada (p = 0,01). En el subgrupo con discapacidad moderada, el Oswestry (B = 5,25) y la flexión anterior (B = 6,31) mejoraron más con la punción real; en discapacidad mínima no hubo diferencias. El test de Schober y la percepción global de cambio (4,5 frente a 3,5; p = 0,17) no difirieron.",
+    "Vale la pena explorar el glúteo medio en la lumbalgia crónica y, si hay punto gatillo, incluirlo en el tratamiento junto al ejercicio. El beneficio parece mayor en pacientes con discapacidad moderada que en los casi asintomáticos. Es un resultado preliminar que orienta la exploración, no una pauta cerrada.",
+    "Muestra muy pequeña (20 pacientes) y grupos con edad distinta. El evaluador no estaba cegado. No se registró la dosis de agujas por sesión. No se corrigió por comparaciones múltiples y los análisis por subgrupos son exploratorios. La punción simulada puede tener efecto analgésico propio."
+   ]
+  },
+  {
+   "id": "puncion-termica-vs-tens-artrosis-rodilla-12m-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "Punción seca con conducción de calor frente a TENS en artrosis de rodilla inicial e intermedia: ensayo aleatorizado con seguimiento de 12 meses",
+   "titulo_original": "Effects of Heat-Conduction Dry Needling on Pain and Physical Function in Early-to-Mid-Stage Knee Osteoarthritis: A Randomized Controlled Trial with 12-Month Follow-Up",
+   "autores": "Lian J, Jin W, Zhu S, Hao M, Bai Y, Wen B, Liu F, Wang X, Zhang J, Lin R, Xu J",
+   "revista": "Journal of Pain Research",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13729857",
+   "añadido": "2026-12-14",
+   "mini": "47 pacientes con artrosis de rodilla recibieron punción con aguja calentada (4 sesiones) o TENS (12 sesiones). A los 12 meses, el WOMAC dolor fue 2,98 frente a 6,68 y el 69,8% frente al 27,3% redujo su dolor a la mitad o más.",
+   "claves": [
+    "Compara una variante de punción seca, con agujas que conducen calor a 42 °C, frente al TENS en artrosis de rodilla en estadio inicial o intermedio. Mide dolor y función hasta 12 meses y, de forma exploratoria, el volumen de cartílago por resonancia.",
+    "Ensayo aleatorizado de un centro (ChiCTR2400080873), con evaluadores cegados pero sin cegar a pacientes ni terapeutas. Se aleatorizaron 47 pacientes: 24 a punción térmica y 23 a TENS. La punción se aplicó en 4-5 puntos tras infiltrar lidocaína al 0,5%, una vez por semana durante 4 semanas (20 minutos a 42 °C). El TENS se aplicó a 80-110 Hz y 100-200 µs, 30 minutos, tres veces por semana durante 4 semanas.",
+    "A los 12 meses el WOMAC dolor fue 2,98 con punción frente a 6,68 con TENS (diferencia -3,70; IC 95% -5,01 a -2,38) y el WOMAC total 13,56 frente a 23,79 (diferencia -10,23). El dolor NRS fue 1,90 frente a 3,48. Redujo el dolor al menos un 50% el 69,8% frente al 27,3% (RR 2,58). La rigidez y el test de levantarse de la silla no difirieron. Un paciente dejó la punción por una reacción vasovagal.",
+    "Sugiere que una técnica invasiva aplicada en pocas sesiones puede dar un alivio más duradero que el TENS en artrosis de rodilla. La técnica concreta (aguja calentada con anestesia local) no es la punción seca habitual en España, así que el resultado no se puede trasladar directamente. Sirve como señal para comparar técnicas invasivas con electroterapia superficial.",
+    "Muestra pequeña de un solo centro. Sin grupo placebo ni tratamiento habitual. Número de sesiones desigual (4 frente a 12). La lidocaína solo se usó en el grupo de punción y su efecto no se puede separar. No se registraron otros tratamientos tras las 4 semanas. Siete pacientes sin datos posteriores, imputados."
+   ]
+  },
   {
    "id": "nmes-uci-protocolos-rs-2026",
    "seccion": "uci",
