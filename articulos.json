@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "pemf-tendinopatia-aquiles-ensayo-2026",
+   "seccion": "aft",
+   "subtema": "Magnetoterapia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Efectos mantenidos de la magnetoterapia pulsada en la tendinopatía de Aquiles: ensayo aleatorizado",
+   "titulo_original": "Randomised control trial on the sustained carry-over effects of pulsed electromagnetic field therapy for the treatment of Achilles tendinopathy",
+   "autores": "Ko VMC, Fu SC, Yung PSH, Ling SKK",
+   "revista": "Scientific Reports",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932790/",
+   "añadido": "2026-12-14",
+   "mini": "Pacientes con tendinopatía de Aquiles hicieron excéntricos más magnetoterapia (1 mT, 50 Hz) real o simulada. A las 26 semanas el VISA-A subió 20,41 puntos con magnetoterapia y 10,76 con placebo, sin diferencia significativa entre grupos (p = 0,243).",
+   "claves": [
+    "Estudia si añadir campos electromagnéticos pulsados (magnetoterapia) al ejercicio excéntrico mejora la tendinopatía de Aquiles y si el efecto se mantiene meses después de terminar las sesiones. La variable principal fue el cuestionario VISA-A.",
+    "Ensayo aleatorizado doble ciego controlado con placebo en un hospital de Hong Kong (NCT05316961). Se reclutaron 65 pacientes (33 magnetoterapia, 32 placebo), pero solo 34 completaron todos los seguimientos y se analizaron 17 por grupo. Magnetoterapia a 1 mT y 50 Hz, 10 minutos con el pie dentro de un solenoide, dos sesiones semanales durante 8 semanas. Todos hicieron excéntricos en casa a diario durante 12 semanas. Seguimiento hasta la semana 26.",
+    "El VISA-A pasó de 59,00 a 79,41 con magnetoterapia (+20,41) y de 53,65 a 64,41 con placebo (+10,76), sin interacción grupo-tiempo significativa (p = 0,243). El dolor general bajó de 3,53 a 1,53 frente a 5,12 a 2,88 (p = 0,368). El SF-36 tampoco difirió (p = 0,498). No hubo efectos adversos.",
+    "Ambos grupos mejoraron, lo que refuerza que el ejercicio excéntrico es la base del tratamiento. La magnetoterapia no mostró un beneficio añadido estadísticamente demostrado. Los autores la proponen solo como complemento, nunca como sustituto del ejercicio; con estos datos no hay motivo sólido para priorizarla.",
+    "Pérdida de casi la mitad de la muestra en el seguimiento, lo que resta potencia. Grupos desiguales al inicio: el placebo era mayor y con más mujeres (70,6% frente a 29,4%). Dosis óptima de magnetoterapia sin definir. No se estudió el mecanismo biológico."
+   ]
+  },
+  {
+   "id": "tecar-vs-puncion-seca-trapecio-ensayo-2026",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Diatermia capacitiva y resistiva (TECAR) frente a punción seca en puntos gatillo activos del trapecio superior: ensayo aleatorizado",
+   "titulo_original": "Transfer of Energy Capacitive and Resistive Therapy Versus Dry Needling for Active Upper Trapezius Myofascial Trigger Points: Effects on Pain and Cervical Range of Motion, a Randomized Controlled Trial",
+   "autores": "Piętka T, Knapik K, Onik G, Sieroń K",
+   "revista": "Healthcare",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073083/",
+   "añadido": "2026-12-14",
+   "mini": "29 hombres con puntos gatillo activos en el trapecio superior recibieron 2 sesiones de TECAR o de punción seca. Ambos mejoraron; el dolor NRS bajó un 69% tras la primera sesión de TECAR frente a un 19% con punción, y la diferencia en umbral de dolor a la presión no fue significativa.",
+   "claves": [
+    "Compara la diatermia capacitiva y resistiva (TECAR) con la punción seca en puntos gatillo miofasciales activos del trapecio superior en pacientes con dolor cervical mecánico. Mide umbral de dolor a la presión, dolor, fuerza y movilidad cervical.",
+    "Ensayo aleatorizado abierto de grupos paralelos (NCT06273514) en Polonia. 29 hombres de 27 a 45 años: 17 con TECAR y 12 con punción seca. TECAR a 500 kHz con electrodo capacitivo sobre el punto gatillo, 10 minutos al 40-60% de la potencia máxima. Punción seca con técnica de entrada y salida rápida buscando respuesta de espasmo local. Dos sesiones separadas una semana y seguimiento a 30 días.",
+    "El umbral de dolor a la presión mejoró en ambos grupos sin diferencia entre ellos. El dolor NRS bajó un 69% tras la primera sesión de TECAR frente a un 19% con punción, y la diferencia fue significativa tras la primera y la segunda sesión. Al mes, la reducción total fue del 97,1% con TECAR y del 84,5% con punción. En movilidad, solo la inclinación homolateral difirió entre grupos.",
+    "La TECAR puede ser una alternativa no invasiva para aliviar el dolor de puntos gatillo del trapecio, útil en pacientes que no toleran la aguja. Con solo dos sesiones ambos tratamientos redujeron mucho el dolor. Sin grupo placebo, no se sabe qué parte se debe a la técnica y qué parte a la evolución natural.",
+    "Muestra muy pequeña, solo hombres y grupos desiguales asignados con una moneda. Potencia estadística de 0,66. Sin grupo placebo ni control. Estudio abierto en el que el mismo fisioterapeuta trataba y medía. Solo dos sesiones y seguimiento de un mes. El resumen y la conclusión del artículo no coinciden del todo sobre la movilidad."
+   ]
+  },
+  {
+   "id": "ecografia-grosor-gluteos-biceps-femoral-fiabilidad-2026",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad intra e interobservador del grosor muscular ecográfico de los glúteos y la porción larga del bíceps femoral en personas con y sin lesión medular",
+   "titulo_original": "Intra- and inter-observer reliability of ultrasound muscle thickness of gluteal and biceps femoris long head in individuals with and without SCI",
+   "autores": "Wijker BJ, de Groot S, Denneman B, Brouwer P, Tomaras V, Haarler A, Weide G, Mokkink LB, van Dongen JM, Janssen TWJ",
+   "revista": "Clinical Physiology and Functional Imaging",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12780933",
+   "añadido": "2026-12-14",
+   "mini": "En 61 personas, la fiabilidad del mismo observador al medir el grosor de glúteos y bíceps femoral fue moderada-buena (0,57-0,89) y excelente en lesión medular (0,95-0,99). Entre observadores fue pobre-moderada: el cambio mínimo detectable del glúteo medio llegó al 46%.",
+   "claves": [
+    "La ecografía permite medir el grosor muscular en consulta para seguir la atrofia o la respuesta al entrenamiento. Este estudio comprueba si la medición de glúteo mayor, medio y menor y de la porción larga del bíceps femoral es repetible, tanto por el mismo observador como entre observadores distintos.",
+    "Estudio de fiabilidad con análisis de generalizabilidad. 61 participantes: 31 sin lesión y 30 con lesión medular. En los primeros, tres observadores con distinta experiencia midieron en dos días, tres repeticiones por músculo. En lesión medular midió un solo observador experto en una sesión.",
+    "Intraobservador sin lesión: coeficientes de 0,57-0,89 en glúteos y 0,60-0,76 en bíceps femoral. Entre observadores: glúteo mayor 0,72 (cambio mínimo detectable 1,15 cm, 30%), glúteo medio 0,48 (1,07 cm, 46%), glúteo menor 0,65 (0,36 cm, 30%) y bíceps femoral 0,52 (0,88 cm, 41%). En lesión medular el intraobservador fue excelente (0,95-0,99).",
+    "Si se usa la ecografía para seguir el grosor muscular, conviene que mida siempre la misma persona, con experiencia y con un protocolo fijo de posición y localización de la sonda. Comparar medidas tomadas por fisioterapeutas distintos puede dar cambios falsos de hasta un 30-46%. El protocolo de glúteo mayor fue el más reproducible.",
+    "Observadores con experiencia muy desigual y el más experto fue el único que midió a los lesionados medulares, lo que confunde la comparación entre grupos. El mismo investigador adquiría y analizaba las imágenes. Hubo curva de aprendizaje y en algún caso se midió el semitendinoso por error. Grupos distintos en edad y sexo."
+   ]
+  },
+  {
+   "id": "simulacion-digital-formacion-ecografia-estudiantes-2026",
+   "seccion": "ecografia",
+   "subtema": "Formación",
+   "tipo": "Ensayo clínico",
+   "titulo": "Formación en ecografía con simulación digital para estudiantes de fisioterapia: ensayo aleatorizado prospectivo",
+   "titulo_original": "Digital Simulation–Based Ultrasound Training for Physiotherapy Students: Prospective Randomized Controlled Trial",
+   "autores": "Fernández-Carnero S, Diaz-Pulido B, Méndez-Rodriguez J, Pecos-Martin D, Garcia-Miguel S, Achalandabaso-Ochoa A, Cuenca-Zaldívar N, Naranjo-Cinto F",
+   "revista": "JMIR Medical Education",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13327370/",
+   "añadido": "2026-12-14",
+   "mini": "68 estudiantes de fisioterapia de la Universidad de Alcalá aprendieron ecografía con un simulador en línea o en clase presencial con ecógrafo. La nota teórica (4,94 frente a 5,08) y la identificación correcta de estructuras (70,6% frente a 64,7%) no difirieron.",
+   "claves": [
+    "La formación en ecografía exige ecógrafos y profesores, recursos limitados en muchas facultades. Este ensayo español compara aprender con una plataforma de simulación digital en línea frente a la enseñanza presencial con práctica en ecógrafo real.",
+    "Ensayo aleatorizado prospectivo con examinadores cegados, en 68 estudiantes de segundo curso de Fisioterapia de la Universidad de Alcalá, 34 por grupo. El grupo en línea usó la plataforma de simulación sin preguntas al profesor y sin ecógrafo hasta 2 horas antes del examen. El grupo presencial tuvo clases y prácticas con un ecógrafo por cada 2 estudiantes y grupos de 12.",
+    "Nota teórica: 4,94 en línea frente a 5,08 presencial (p = 0,65). Manejo correcto de la sonda: 76,5% frente a 82,4% (p = 0,37). Identificación correcta de estructuras: 70,6% frente a 64,7% (p = 0,19). La concordancia con el experto al medir fue pobre en ambos grupos (CCI del diámetro 0,253 en línea y 0,009 presencial).",
+    "La simulación digital puede servir para la primera toma de contacto con la ecografía cuando faltan ecógrafos o profesores. Pero tras una sola formación ninguno de los dos grupos midió de forma fiable: hace falta práctica supervisada prolongada antes de usar la ecografía para medir en clínica.",
+    "Un solo centro y muestra modesta; los autores lo consideran una validación piloto. No se registró de forma prospectiva. Los estudiantes no podían estar cegados. Varios autores participaron en el desarrollo de la plataforma, posible conflicto de interés. Una sola sesión de formación."
+   ]
+  },
+  {
    "id": "ejercicio-tendinopatia-rotuliana-nma-2026",
    "seccion": "tendinopatias",
    "subtema": "Rotuliana",
