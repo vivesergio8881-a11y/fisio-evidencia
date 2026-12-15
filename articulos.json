@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "microelectrolisis-percutanea-algoritmo-trapecio-2025",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Hacia un algoritmo de microelectrólisis percutánea: ensayo aleatorizado de técnicas invasivas en puntos gatillo del trapecio",
+   "titulo_original": "Toward an algorithm of percutaneous microelectrolysis: a randomized clinical trial on invasive techniques",
+   "autores": "Girasol CE, Escobar Durán N, D'Almeida SM, Ronzio OA",
+   "revista": "São Paulo Medical Journal",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12341435",
+   "añadido": "2026-12-15",
+   "mini": "En 88 personas con puntos gatillo activos del trapecio superior, todas las técnicas de aguja redujeron el dolor frente al placebo salvo la punción seca dinámica. Solo la microelectrólisis guiada por algoritmo (0,6 mA hasta que el paciente deja de notar molestia) llegó a dolor 0 a los 7 días.",
+   "claves": [
+    "Compara punción seca y microelectrólisis percutánea (MEP, corriente galvánica a baja intensidad a través de la aguja) en sus versiones estática, dinámica y guiada por un algoritmo de duración variable, en puntos gatillo activos del trapecio superior.",
+    "Ensayo aleatorizado simple ciego en la Universidad Maimónides de Buenos Aires (NCT05478928) con 88 participantes (55 mujeres) en seis grupos: placebo (14), punción seca dinámica (14), punción seca estática (14), MEP dinámica (17), MEP estática (11) y MEP por algoritmo (18). Punción seca y MEP durante 120 s; MEP a 0,6 mA (dosis total 72 mC) con electrodo dispersivo en el brazo contrario. En la MEP por algoritmo la aguja quedaba quieta y la aplicación seguía hasta que el paciente no notaba molestia durante más de 60 s.",
+    "El dolor (NPRS) bajó más que con placebo en todos los grupos excepto la punción seca dinámica. La MEP por algoritmo fue el único grupo que llegó a dolor 0 a los 7 días. A los 10 minutos, la diferencia entre punción seca estática y MEP por algoritmo fue de 3,5 puntos (p = 0,013). En el umbral de dolor a la presión la MEP no fue superior a las demás técnicas.",
+    "Sugiere que ajustar la duración de la corriente a la respuesta del paciente puede mejorar el alivio del dolor del punto gatillo frente a un tiempo fijo. Es un dato preliminar: todas las técnicas con aguja fueron útiles y la MEP no mejoró la sensibilidad a la presión.",
+    "Muestra pequeña y grupos desiguales (el de MEP estática con 11). Muestreo de conveniencia. Solo el estadístico estaba totalmente cegado. La escala de dolor cambió de EVA a NPRS durante el estudio. Las tablas tienen incoherencias internas (etiquetas, intervalos y signos), por lo que las cifras concretas deben comprobarse en el texto completo."
+   ]
+  },
+  {
+   "id": "microcorriente-cicatriz-quirurgica-ecografia-2026",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Estudio piloto",
+   "titulo": "Microcorriente continua sobre cicatrices quirúrgicas: cambio inmediato en la profundidad medida por ecografía",
+   "titulo_original": "Effects of DC Microcurrent Stimulation on Scar Remodeling and Tissue Recovery",
+   "autores": "Gokal R, Armstrong K, Todorsky W, Durant J",
+   "revista": "Journal of Bodywork & Movement Therapies",
+   "anio": "2026",
+   "fuente": "Nota de prensa (EurekAlert) y DOI del artículo",
+   "url": "https://www.eurekalert.org/news-releases/1139727",
+   "añadido": "2026-12-15",
+   "mini": "En 17 pacientes con cicatriz quirúrgica, una sola sesión de microcorriente continua redujo la profundidad de la cicatriz 0,447 mm de media (23,8%; p < 0,001), medida con ecografía 3D. Es un piloto sin grupo control.",
+   "claves": [
+    "Estudia si la microcorriente continua (DC) aplicada a lo largo de una cicatriz quirúrgica cambia su profundidad medida con ecografía de inmediato.",
+    "Cohorte piloto prospectiva, no aleatorizada y sin grupo control ni placebo, con 17 pacientes con cicatrices quirúrgicas. Una sesión de 15 a 20 minutos con dos dispositivos Dolphin Neurostim, aplicando microcorriente a ambos lados de la cicatriz con polaridades opuestas, 30 segundos por punto cada 1,3 cm aproximadamente. La profundidad se midió antes y después en los mismos puntos con una sonda volumétrica 3D de 17 MHz.",
+    "La profundidad media de la cicatriz bajó 0,447 mm (IC 95% 0,264 a 0,630; p < 0,001), un 23,8% de media. Los participantes refirieron menos dolor y más movilidad, pero no se midió de forma formal.",
+    "Es una señal preliminar de que la microcorriente puede modificar a corto plazo la cicatriz visible en ecografía. No basta para incluirla como tratamiento de cicatrices: falta saber si el cambio se mantiene y si es mayor que el de un placebo o una técnica manual.",
+    "Muestra muy pequeña, sin control ni placebo, y medición solo justo después de una única sesión. La nota de prensa la emite un centro vinculado a los dispositivos usados y no detalla conflictos de interés. Resumen elaborado desde la nota de prensa; artículo en doi.org/10.1016/j.jbmt.2026.07.039."
+   ]
+  },
+  {
+   "id": "acupuntura-puncion-seca-dolor-extremidades-sintesis-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Revisión narrativa",
+   "titulo": "Acupuntura y punción seca en el dolor musculoesquelético de las extremidades: síntesis de la evidencia",
+   "titulo_original": "Acupuncture Therapy for Extremity Musculoskeletal Pain: A Clinically Focused Evidence Synthesis with Therapeutic Implications",
+   "autores": "Zhu F, Chen Y, Zhu Y, Bai Z, Yan H",
+   "revista": "Journal of Pain Research",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12560653/",
+   "añadido": "2026-12-15",
+   "mini": "Revisa 19 estudios (10 ensayos y 9 revisiones) sobre aguja en epicondilalgia, túnel carpiano, dolor femoropatelar y fascitis plantar. El mejor apoyo es para talalgia plantar (punción seca: −2,2 puntos de dolor a 3 meses) y epicondilalgia; para túnel carpiano la evidencia es insuficiente.",
+   "claves": [
+    "Sintetiza la evidencia sobre acupuntura, electroacupuntura y punción seca en cuatro cuadros de dolor de extremidades: epicondilalgia lateral, síndrome del túnel carpiano, dolor femoropatelar y talalgia plantar o fascitis.",
+    "Síntesis narrativa (sin metaanálisis propio) con búsqueda en PubMed, Embase y Cochrane de 2015 a junio de 2024, solo en inglés. De 496 registros se incluyeron 19 estudios: 10 ensayos aleatorizados y 9 revisiones sistemáticas o metaanálisis.",
+    "Epicondilalgia: punción seca más manipulación mejoró el PRTEE 15 puntos a 3 meses (SMD 1,13). Talalgia plantar: punción seca superior a la infiltración de corticoide al año (p = 0,004) y diferencia de −2,2 puntos de dolor a 3 meses en otro ensayo (IC 95% −2,8 a −1,6). Dolor femoropatelar: SMD −0,64 a corto plazo, aunque dos ensayos no hallaron beneficio añadido dentro de un tratamiento multimodal. Túnel carpiano: electroacupuntura más férula, −0,70 puntos, por debajo de lo clínicamente relevante.",
+    "La punción seca tiene su apoyo más claro en talalgia plantar y epicondilalgia, siempre dentro de un tratamiento multimodal con ejercicio. En el túnel carpiano no hay base para recomendarla. Los autores proponen la acupuntura manual para alivio a corto plazo y la punción seca para objetivos a más largo plazo.",
+    "Pocos ensayos de calidad y alto riesgo de sesgo en muchos, sobre todo en túnel carpiano. Gran heterogeneidad de técnicas, dosis y comparadores. Certeza GRADE baja o muy baja en muchos resultados. Solo estudios en inglés. Es una revisión narrativa, no sistemática con metaanálisis."
+   ]
+  },
+  {
+   "id": "ecografia-diafragma-epoc-fiabilidad-2026",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad intra e interexaminador de la ecografía del diafragma en EPOC estable",
+   "titulo_original": "Intra- and Inter-examiner Reliability of Diaphragmatic Ultrasound Parameters in People with Stable Chronic Obstructive Pulmonary Disease",
+   "autores": "Tanaka T, Wu K, Yanagita Y, Morishita T, Toyama S, Nagata F, Shingai K, Ikeuchi T, Mori K, Suyama K, Mathur S, Kozu R",
+   "revista": "Physical Therapy Research",
+   "anio": "2026",
+   "fuente": "J-STAGE (acceso libre)",
+   "url": "https://www.jstage.jst.go.jp/article/ptr/29/2/29_26-E00013/_article",
+   "añadido": "2026-12-15",
+   "mini": "En pacientes con EPOC estable, el grosor diafragmático en capacidad pulmonar total y la excursión diafragmática tuvieron alta fiabilidad entre examinadores (ICC 0,83 y 0,88). El grosor en capacidad residual funcional y en volumen residual solo fue moderado (ICC 0,57 y 0,59).",
+   "claves": [
+    "Estudia qué mediciones ecográficas del diafragma son fiables cuando las repite el mismo fisioterapeuta y cuando las hacen dos distintos, en personas con EPOC estable.",
+    "Estudio transversal prospectivo con pacientes ambulatorios con EPOC estable: 6 para la fiabilidad intraexaminador y 16 para la interexaminador. Dos examinadores formados midieron el mismo día con un protocolo estandarizado el grosor del diafragma en capacidad residual funcional, volumen residual y capacidad pulmonar total, y la excursión diafragmática desde la espiración en reposo hasta la inspiración máxima. Se calcularon ICC, error estándar de medida y cambio mínimo detectable.",
+    "Intraexaminador: ICC de 0,70 a 0,98; el grosor en capacidad pulmonar total y la excursión superaron 0,83 en ambos examinadores. Interexaminador: ICC 0,83 para el grosor en capacidad pulmonar total y 0,88 para la excursión (alta), frente a 0,57 en capacidad residual funcional y 0,59 en volumen residual (moderada). Errores de medida: cifras en el artículo.",
+    "Para valorar y seguir el diafragma en rehabilitación respiratoria conviene usar el grosor en inspiración máxima y la excursión, que son los parámetros más reproducibles. El grosor en reposo o en espiración máxima cambia demasiado entre examinadores para comparar mediciones de distintos fisioterapeutas.",
+    "Muestras muy pequeñas (6 y 16 pacientes). Todas las mediciones se hicieron el mismo día, así que no informa de la fiabilidad entre días. Solo EPOC estable. El resumen disponible no detalla las limitaciones que reconocen los autores."
+   ]
+  },
+  {
    "id": "inyeccion-alto-volumen-aquiles-bmj-2026",
    "seccion": "tendinopatias",
    "subtema": "Aquiles",
