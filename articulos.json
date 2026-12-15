@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "inyeccion-alto-volumen-aquiles-bmj-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Ensayo clínico",
+   "titulo": "Inyecciones de alto volumen, con o sin corticoide, frente a placebo en la tendinopatía aquílea: ensayo a 12 meses",
+   "titulo_original": "",
+   "autores": "",
+   "revista": "The BMJ",
+   "anio": "2026",
+   "fuente": "BMJ (nota de prensa del grupo BMJ)",
+   "url": "https://bmjgroup.com/achilles-injections-show-no-meaningful-benefit-over-sham-treatment/",
+   "añadido": "2026-12-15",
+   "mini": "En 192 adultos con tendinopatía aquílea de porción media, ni la inyección de alto volumen sin corticoide ni con corticoide superaron al placebo en el VISA-A a los 12 meses. Con corticoide hubo una pequeña mejora a las 6 semanas, pero a las 26 semanas iba peor que la inyección sin corticoide.",
+   "claves": [
+    "Estudia si las inyecciones de alto volumen alrededor del tendón de Aquiles, con o sin corticoide, mejoran la tendinopatía de porción media frente a una inyección simulada. La variable principal fue el cuestionario VISA-A a las 52 semanas.",
+    "Ensayo clínico aleatorizado con 192 adultos reclutados en Melbourne (Australia): 64 con inyección simulada, 63 con inyección de alto volumen sin corticoide y 65 con alto volumen más corticoide. Seguimientos a las 6, 26 y 52 semanas. El VISA-A medio al inicio era de 48,7 puntos. Se obtuvieron datos a 12 meses de 181 participantes (94%).",
+    "A los 12 meses no hubo diferencias claras entre el placebo y ninguna de las dos inyecciones. La inyección sin corticoide no fue mejor que el placebo en ningún momento. La de corticoide dio una mejora pequeña y pasajera a las 6 semanas, pero a las 26 semanas los resultados fueron peores que con la inyección sin corticoide. El análisis económico mostró más años de vida ajustados por calidad y menos coste con corticoide, aunque los autores no lo consideran motivo para usarla de rutina. Cifras exactas de diferencias en el artículo.",
+    "Refuerza que en la tendinopatía aquílea las inyecciones no aportan un beneficio duradero y que el corticoide solo da alivio breve con posible empeoramiento a medio plazo. La base del tratamiento sigue siendo el ejercicio de carga progresiva y la educación del paciente.",
+    "Resumen elaborado a partir de la nota de prensa del grupo BMJ, no del texto completo; los autores del ensayo y las cifras de diferencias entre grupos no figuran en ella. Solo incluye tendinopatía de porción media, no insercional. Un solo país de reclutamiento. DOI: 10.1136/bmj-2026-100807."
+   ]
+  },
+  {
+   "id": "educacion-ejercicio-tendon-abductor-cadera-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Glútea",
+   "tipo": "Estudio de cohortes",
+   "titulo": "Educación y ejercicio guiados por fisioterapeuta en la patología del tendón abductor de cadera confirmada por resonancia",
+   "titulo_original": "Physiotherapist-led education and exercise for patients with MRI-verified hip abductor tendon pathology: a prospective cohort study",
+   "autores": "Høgsholt M, Kierkegaard-Brøchner S, Lange J, Lund B, Jørgensen SL, Thorborg K, Bohn MB",
+   "revista": "BMJ Open",
+   "anio": "2026",
+   "fuente": "PubMed (BMJ Open, acceso libre)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42727969/",
+   "añadido": "2026-12-15",
+   "mini": "En 60 mujeres con tendinopatía o rotura del glúteo medio/menor confirmada por resonancia, 3 meses de educación y ejercicio subieron 14,5 puntos el dolor HAGOS. El 64% superó la mejora mínima importante, pero solo el 37% se consideró claramente mejor.",
+   "claves": [
+    "Estudia la evolución de mujeres con dolor lateral de cadera y patología del tendón abductor (tendinopatía o rotura) confirmada por resonancia, tratadas en atención especializada con educación y ejercicio dirigidos por fisioterapeutas. La variable principal fue la subescala de dolor del HAGOS.",
+    "Estudio de cohortes prospectivo de un solo brazo en Dinamarca con 60 mujeres de 18 a 75 años y dolor de más de 6 meses; 55 completaron el programa. Durante 3 meses hicieron 7 sesiones de educación (gestión de carga, cambios de actividad, evitar posturas en aducción) y ejercicio diario en casa con cuatro ejercicios progresivos: abducción isométrica, abducción en carga, puente y sentadilla. Adherencia del 85%.",
+    "El dolor HAGOS pasó de 46,4 a 60,1 (cambio medio 14,5; IC 95% 9,0 a 20,0) y el 64% superó el cambio mínimo importante de 9,3 puntos. El VISA-G mejoró 9,3 puntos y el Oxford Hip Score 5,5. El test de sentarse y levantarse en 30 segundos pasó de 11,7 a 14,2 repeticiones. La fuerza de cadera apenas cambió y solo el 37% refirió una mejora global clara. En un análisis exploratorio, las roturas (n = 27) mejoraron algo más que las tendinopatías (n = 33), sin diferencia significativa. Sin efectos adversos.",
+    "Apoya empezar con educación sobre la carga y ejercicio progresivo incluso cuando la resonancia muestra rotura tendinosa. La mejora es moderada y muchos pacientes no se sienten claramente mejor a los 3 meses, así que conviene ajustar expectativas y valorar programas más largos.",
+    "Sin grupo control, por lo que la mejora no se puede atribuir con seguridad al programa. Educación y ejercicio van juntos y no se separa su efecto. Un solo centro y solo mujeres. La clasificación entre tendinopatía y rotura la hizo un único evaluador. Datos tomados de un resumen secundario del estudio (Physiotutors) y de PubMed."
+   ]
+  },
+  {
+   "id": "tuina-ejercicio-resistencia-cervicalgia-2026",
+   "seccion": "ejercicio",
+   "subtema": "Cervical",
+   "tipo": "Ensayo clínico",
+   "titulo": "Masaje Tuina más ejercicio de resistencia frente a Tuina solo en la cervicalgia mecánica",
+   "titulo_original": "Tuina therapy plus resistance exercise vs. Tuina alone for mechanical neck pain: a randomized controlled trial",
+   "autores": "Zheng S, et al.; autores de correspondencia Wu Z, Sun W",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/articles/10.3389/fmed.2026.1709232/full",
+   "añadido": "2026-12-15",
+   "mini": "En 90 adultos jóvenes con cervicalgia mecánica, añadir isométricos de extensores cervicales al masaje redujo el dolor 0,5 puntos más a las 4 semanas. La diferencia fue significativa (p < 0,001) pero menor que la mínima clínicamente relevante (1,2-1,5).",
+   "claves": [
+    "Estudia si añadir ejercicio de resistencia isométrica de los extensores cervicales a la terapia manual Tuina (masaje chino) mejora el dolor, la discapacidad y la fuerza en la cervicalgia mecánica.",
+    "Ensayo aleatorizado de un solo centro en Shanghái (ChiCTR2300068344) con 90 adultos de 18 a 40 años (45 por grupo, edad media 26,4 años, 54,4% mujeres), sin pérdidas. Ambos grupos recibieron Tuina dos veces por semana durante 4 semanas. El grupo de ejercicio añadió isométricos de extensores tres veces al día: 5 segundos de resistencia y 2 de descanso, de 5 repeticiones la primera semana a 20 la cuarta, con control por vídeo.",
+    "A las 4 semanas el dolor (EVA 0-10) bajó 4,7 puntos con ejercicio y 4,2 sin él: diferencia de 0,5 (IC 95% 0,30 a 0,77; p < 0,001). El índice de discapacidad cervical mejoró 1,5 puntos más (p = 0,001), la fuerza de extensión 2,3 unidades más (p < 0,001) y la flexión 3,7° más (p = 0,035). No hubo diferencias en fuerza de flexión, otras movilidades ni ángulo de Cobb. Sin efectos adversos.",
+    "Un programa isométrico sencillo y casero aporta una mejora adicional pequeña en dolor y discapacidad y aumenta la fuerza de extensión. Es barato y seguro, pero la ganancia en dolor no llega a ser clínicamente relevante a las 4 semanas; su valor real puede estar en el medio plazo, que no se midió.",
+    "Ni pacientes ni terapeutas estaban cegados. Un solo centro y muestra joven y homogénea. Solo 4 semanas, sin seguimiento posterior. No se aísla el efecto del ejercicio sin terapia manual. El resumen y la tabla dan el signo de la diferencia de dolor de forma distinta."
+   ]
+  },
+  {
+   "id": "cochrane-ejercicio-artrosis-rodilla-2024",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Revisión sistemática Cochrane",
+   "titulo": "Ejercicio para la artrosis de rodilla: revisión Cochrane actualizada",
+   "titulo_original": "Exercise for osteoarthritis of the knee",
+   "autores": "Lawford BJ, Hall M, Hinman RS, et al.",
+   "revista": "Cochrane Database of Systematic Reviews (CD004376); resumen en American Family Physician 2026",
+   "anio": "2024",
+   "fuente": "AAFP (resumen de la revisión Cochrane)",
+   "url": "https://www.aafp.org/afp/2026/1000/cochrane-exercise-knee-osteoarthritis",
+   "añadido": "2026-12-15",
+   "mini": "Con 139 ensayos y 12.468 pacientes, el ejercicio mejora el dolor 8,7 puntos (0-100) y la función 11,3 frente a placebo. Aumenta el éxito percibido del tratamiento (RR 1,46; NNT 8), aunque varias mejoras quedan por debajo de la diferencia mínima clínicamente importante.",
+   "claves": [
+    "Revisión Cochrane que evalúa el efecto del ejercicio terapéutico en la artrosis de rodilla sobre dolor, función, calidad de vida, éxito del tratamiento percibido por el paciente y efectos adversos.",
+    "Incluye 139 ensayos aleatorizados con 12.468 participantes de 41 a 81 años. Se analizaron fuerza, aeróbico, cuerpo-mente (yoga, taichí), estiramientos y equilibrio, con duraciones de 2 semanas a 2 años. Comparaciones: ejercicio frente a placebo o control de atención (30 ensayos), frente a no tratamiento o atención habitual (60 ensayos) y ejercicio añadido a otra intervención.",
+    "Frente a placebo: dolor 8,7 puntos mejor en escala 0-100 (certeza baja), función 11,3 (moderada), calidad de vida 6,1 (moderada) y éxito del tratamiento RR 1,46 (IC 95% 1,11 a 1,92; NNT 8; moderada). Frente a no tratamiento: dolor 13,1 (baja), función 12,5 (moderada) y calidad de vida 5,37 (moderada), sin diferencia en éxito percibido. Posible aumento de efectos adversos (certeza baja) y sin más abandonos.",
+    "El ejercicio sigue siendo tratamiento de primera línea en la artrosis de rodilla, sobre todo porque aumenta la probabilidad de que el paciente perciba mejoría (1 de cada 8 tratados). Pero el efecto medio es pequeño y conviene explicarlo así, combinándolo con educación y otras medidas.",
+    "Muchas mejoras son estadísticamente significativas pero no alcanzan la diferencia mínima clínicamente importante (12 en dolor, 13 en función, 15 en calidad de vida). Certeza baja en dolor y efectos adversos. Gran variedad de programas y duraciones. Datos tomados del resumen publicado en American Family Physician."
+   ]
+  },
+  {
    "id": "tens-esclerosis-multiple-marcha-2026",
    "seccion": "electroterapia",
    "subtema": "TENS",
