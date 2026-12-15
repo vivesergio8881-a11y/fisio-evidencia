@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-14",
-  "proxima": "2026-12-15"
+  "ultima": "2026-12-15",
+  "proxima": "2026-12-16"
  },
  "articulos": [
+  {
+   "id": "tens-esclerosis-multiple-marcha-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "El TENS mejora la marcha en personas con esclerosis múltiple y fatiga: ensayo aleatorizado",
+   "titulo_original": "Transcutaneous electrical nerve stimulation improves walking in fatigued persons with multiple sclerosis: A randomized controlled trial",
+   "autores": "Dreijer N, Maffei LB, Veldman MP, Heersema DJ, Meilof JF, Zijdewind I",
+   "revista": "Annals of Physical and Rehabilitation Medicine",
+   "anio": "2026",
+   "fuente": "Universidad de Groningen (ficha del artículo)",
+   "url": "https://research.rug.nl/en/publications/transcutaneous-electrical-nerve-stimulation-improves-walking-in-f/",
+   "añadido": "2026-12-15",
+   "mini": "En 80 personas con esclerosis múltiple, fatiga y problemas de marcha, 12 sesiones de TENS en cuádriceps aumentaron 35 m el test de 6 minutos frente a placebo. El 74% del grupo TENS superó la mejora clínicamente relevante (>21,6 m), frente al 40% del placebo.",
+   "claves": [
+    "Estudia si el TENS aplicado sobre los extensores de rodilla mejora la capacidad de marcha en personas con esclerosis múltiple que tienen fatiga y dificultad para caminar. También compara el TENS en reposo con el TENS combinado con ejercicio. La variable principal fue el test de marcha de 6 minutos.",
+    "Ensayo aleatorizado, doble ciego, controlado con estimulación simulada, de grupos paralelos (NCT05321927). Participaron 80 personas repartidas en cuatro grupos: solo TENS (21), TENS más ejercicio (20), placebo (20) y placebo más ejercicio (19). Cada grupo hizo 12 sesiones de 10 minutos en 4 semanas, con seguimiento a las 2 semanas.",
+    "Hubo interacción tiempo por grupo significativa en el test de 6 minutos (p < 0,05). Frente al placebo, el grupo de solo TENS mejoró 35 m al terminar (IC 95% 23,1 a 46,5) y 35 m a las 2 semanas (IC 95% 22,4 a 48,4). Superaron la mejora clínicamente relevante (>21,6 m) el 74% del grupo TENS, el 44% del combinado, el 40% del placebo y el 28% del ejercicio. La fatiga y la limitación percibida de la marcha mejoraron en todos los grupos sin diferencias entre ellos. No hubo daños relevantes.",
+    "El TENS en reposo sobre el cuádriceps es una opción barata y segura para mejorar la distancia de marcha en esclerosis múltiple con fatiga. Llama la atención que aplicarlo durante el ejercicio no dio el mismo beneficio. Mejora el rendimiento medido, pero no cambia cómo percibe el paciente su fatiga o su marcha.",
+    "Muestra pequeña repartida en cuatro grupos de unos 20 pacientes. Seguimiento corto, de solo 2 semanas tras el tratamiento. No mejoraron las variables subjetivas. Los autores piden estudiar los mecanismos neurofisiológicos que expliquen el efecto. Parámetros de corriente: cifras en el artículo."
+   ]
+  },
+  {
+   "id": "tens-agujetas-gemelo-2025",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "TENS para la recuperación muscular tras agujetas (DOMS) en el gemelo",
+   "titulo_original": "Transcutaneous Electrical Nerve Stimulation for Muscle Recovery: Insights into Delayed Onset Muscle Soreness",
+   "autores": "Szajkowski S, Pasek J, Cieślar G",
+   "revista": "Clinics and Practice",
+   "anio": "2025",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://mdpi.com/2039-7283/15/9/157",
+   "añadido": "2026-12-15",
+   "mini": "En 40 adultos sanos con agujetas inducidas en el gemelo, el TENS a 100 Hz redujo más el dolor que el placebo al cuarto día. No mejoró de forma clara el tono ni la elasticidad muscular medidos con miotonometría.",
+   "claves": [
+    "Estudia si el TENS acelera la recuperación del músculo con dolor muscular de aparición tardía (agujetas o DOMS). Mide el dolor y las propiedades mecánicas del gemelo con un miotonómetro (MyotonPRO): tono, rigidez, decremento, relajación y fluencia.",
+    "Ensayo clínico aleatorizado 1:1 con 40 adultos sanos poco activos de 20 a 50 años (20 por grupo). Las agujetas se provocaron con elevaciones de talón a una pierna hasta el agotamiento. El grupo TENS recibió sesiones de 30 minutos los días 1 a 3: 100 Hz, 100 μs, hasta 30 mA, con electrodos sobre el trayecto del nervio tibial. El placebo recibió corriente por debajo del umbral de sensación. Se midió del día 0 al 4.",
+    "El dolor bajó en ambos grupos (p < 0,001), pero el día 4 fue menor con TENS (p = 0,006 en la tabla; el resumen da p = 0,027). La rigidez el día 4 fue menor con TENS que con placebo (p = 0,008). En tono, decremento, relajación y fluencia no hubo diferencias entre grupos en ningún momento.",
+    "El TENS convencional puede servir para aliviar el dolor de las agujetas, pero no hay que esperar que normalice las propiedades mecánicas del músculo. Es una herramienta sintomática barata y segura, no un acelerador de la recuperación tisular.",
+    "Muestra pequeña y potencia estadística limitada. Personas sanas poco activas, no deportistas. No se midió el grosor de grasa subcutánea, que influye en la corriente y en la miotonometría. No se comprobó si el cegamiento funcionó. Hay una discrepancia de valor p entre el resumen y la tabla."
+   ]
+  },
+  {
+   "id": "pens-femoral-postoperatorio-lca-2025",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico",
+   "titulo": "Neuromodulación percutánea del nervio femoral tras cirugía de ligamento cruzado anterior: efectos a corto plazo",
+   "titulo_original": "Short-term effects of percutaneous electrical nerve stimulation on pain and muscle function in patients undergoing anterior cruciate ligament surgery: a randomized clinical trial",
+   "autores": "Caballero-López J, Navarro-Santana M, Almazán-Polo J, García-Sanz F, Díaz-Arribas MJ, Minaya-Muñoz F, Romero-Morales C",
+   "revista": "Frontiers in Rehabilitation Sciences",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/articles/10.3389/fresc.2025.1501703/full",
+   "añadido": "2026-12-15",
+   "mini": "En 70 operados de LCA, dos sesiones de PENS ecoguiada del nervio femoral añadidas a la rehabilitación bajaron más el dolor a corto plazo y aumentaron la fuerza isométrica del cuádriceps justo tras la primera sesión (p = 0,049). A las 12 semanas no hubo diferencias entre grupos salvo en la extensión de rodilla.",
+   "claves": [
+    "Estudia si la neuromodulación percutánea (PENS) ecoguiada del nervio femoral, añadida a la rehabilitación habitual, mejora el dolor y la función del cuádriceps en las primeras semanas tras una reconstrucción del ligamento cruzado anterior.",
+    "Ensayo clínico aleatorizado en la clínica CEMTRO de Madrid (NCT05606250) con 70 pacientes de 18 a 55 años, entre 2 y 6 semanas tras la cirugía y con dolor de al menos 2/10. El grupo PENS (35) recibió dos sesiones separadas una semana: aguja de 30 x 0,40 mm junto al nervio femoral, 2 Hz y 240 μs, además de la rehabilitación. El control (35) hizo solo la rehabilitación, 5 sesiones semanales durante 12 semanas.",
+    "El dolor (EVA) bajó más en el grupo PENS tras la primera sesión (η²p = 0,14), tras la segunda (p = 0,003; η²p = 0,29) y a las 4 semanas (p = 0,003; η²p = 0,33), aunque la interacción global tratamiento por tiempo no fue significativa (p = 0,216). La fuerza isométrica de extensión de rodilla fue mayor tras la primera sesión (p = 0,049), sin diferencias a largo plazo (p = 0,695). El umbral de dolor a la presión en el tendón rotuliano mejoró más con PENS.",
+    "La PENS femoral puede ser un complemento para aliviar el dolor y facilitar la activación del cuádriceps en las primeras semanas tras la cirugía, cuando la inhibición muscular limita el trabajo de fuerza. No sustituye a la rehabilitación y su efecto es sobre todo inmediato.",
+    "Solo dos sesiones de PENS, posiblemente pocas para efectos duraderos. Seguimiento de 12 semanas. No se valoraron factores psicológicos como el miedo al movimiento. Dosis y parámetros óptimos sin definir. Los propios autores cuestionan si un beneficio a corto plazo justifica una técnica invasiva."
+   ]
+  },
+  {
+   "id": "elastografia-psoas-fiabilidad-2025",
+   "seccion": "ecografia",
+   "subtema": "Elastografía",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Elastografía por ondas de cizalla del psoas mayor en lumbalgia crónica: fiabilidad intra e interexaminador",
+   "titulo_original": "Shear Wave Elastography for measuring the elastic properties of the Psoas Major muscle: An intra- and inter-examiner reliability study",
+   "autores": "Rabanal-Rodríguez G, Fernández-de-las-Peñas C, Álvarez-González J, Roldán-Ruiz A, Buffet-García J, Valera-Calero JA, Nakamura M",
+   "revista": "PLOS ONE",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510488/",
+   "añadido": "2026-12-15",
+   "mini": "En 52 personas con lumbalgia crónica, la elastografía del psoas tuvo una fiabilidad test-retest excelente (ICC 0,97 con examinador experto y 0,90-0,93 con novel). Entre examinadores bajó a ICC 0,85-0,86, y mejora si se promedian dos mediciones.",
+   "claves": [
+    "Estudia si la elastografía por ondas de cizalla (shear wave) mide de forma fiable la rigidez del psoas mayor en personas con lumbalgia crónica, comparando un examinador experto con uno novel.",
+    "Estudio de fiabilidad en un laboratorio de fisioterapia de Madrid (febrero a mayo de 2024) con 52 voluntarios con lumbalgia crónica leve a moderada (35 mujeres), 103 imágenes por examinador. Ecógrafo Canon Aplio A, paciente en decúbito lateral y relajado. Un examinador con más de 10 años de experiencia y otro con menos de 1 año (20 horas de formación) midieron en días alternos, con 24 horas entre repeticiones. Se obtuvo la velocidad de onda y el módulo de Young.",
+    "Test-retest del experto: ICC 0,971 (velocidad) y 0,977 (módulo); error estándar 0,05 m/s y 0,74 kPa; cambio mínimo detectable 0,15 m/s y 2,06 kPa. Novel: ICC 0,930 y 0,904; cambio mínimo detectable 0,43 m/s y 7,24 kPa, con diferencias entre intentos (p = 0,041 y 0,048). Entre examinadores con una medición: ICC 0,854 y 0,858; con la media de dos, ICC 0,857 y 0,925.",
+    "La elastografía del psoas es fiable si la hace siempre la misma persona, sobre todo si tiene experiencia. Para seguir a un paciente en el tiempo conviene que mida el mismo fisioterapeuta y, si hay varios, promediar al menos dos mediciones. Un cambio menor de unos 2 kPa (experto) o 7 kPa (novel) puede ser solo error de medida.",
+    "Muestra pequeña y sin grupo de personas sanas. Solo se valoró el músculo en reposo y en una zona. No se comparó con pruebas clínicas como el test de Thomas o la extensión de cadera. Los valores no son trasladables a otros ecógrafos sin precaución."
+   ]
+  },
   {
    "id": "pemf-tendinopatia-aquiles-ensayo-2026",
    "seccion": "aft",
