@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "nmes-uci-mayores-ensayo-2025",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electroestimulación neuromuscular en pacientes mayores críticos en la UCI: ensayo aleatorizado",
+   "titulo_original": "Effect of Neuromuscular Electrical Stimulation for Older Critically Ill Patients in the ICU: A Randomized Controlled Trial",
+   "autores": "Yokobatake K, Kitaoka H, Morizane A, Kashima K, Nishimori D, Nishimura S, Sakyo Y, Takeuchi S, Kawano Y, Sugimura T",
+   "revista": "Critical Care Explorations",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12657045/",
+   "añadido": "2026-12-16",
+   "mini": "En pacientes de 65 años o más ingresados en UCI, añadir NMES de cinturón a la movilización precoz dio más fuerza de cuádriceps al alta (0,46 frente a 0,30 kgf/kg). También caminaron más en 6 minutos (342 frente a 220 m).",
+   "claves": [
+    "Estudia si añadir electroestimulación neuromuscular (NMES) de tipo cinturón a la movilización precoz evita la pérdida de fuerza de las piernas en pacientes mayores críticos (65 años o más, APACHE II por encima de 20).",
+    "Ensayo aleatorizado de un solo centro en una UCI de 12 camas en Japón, con evaluador cegado (UMIN000042154). Se aleatorizaron 44 pacientes y 32 completaron las mediciones (17 NMES, 15 control); edad media 77,6 años. NMES a 20 Hz, 250 μs, 5 s de trabajo y 2 s de descanso, 60 minutos al día desde las primeras 48 h, a la máxima intensidad con contracción visible y sin dolor, durante una media de 9,6 días.",
+    "Al alta, la fuerza isométrica de cuádriceps fue 0,46 frente a 0,30 kgf/kg (diferencia 0,16; IC 95 % 0,07-0,25; p = 0,002). La distancia en 6 minutos fue 342 frente a 220 m (p = 0,006). Al alta hospitalaria, el Barthel mediano fue 100 frente a 75 (p = 0,008) y la escala de fragilidad 4 frente a 6. La puntuación MRC no cambió entre grupos (p = 0,90).",
+    "Apoya empezar la NMES pronto en el paciente mayor y grave de UCI, cuando todavía no puede moverse activamente, como complemento de la movilización. El beneficio se nota en fuerza, marcha y autonomía al alta.",
+    "Un solo centro, solo pacientes japoneses y muestra pequeña: no se llegó a los 60 previstos por la COVID-19. Solo el 72 % de los aleatorizados tuvo datos finales. Pacientes y terapeutas no estaban cegados. Sin seguimiento después del alta y resultados ligados a un aparato y protocolo concretos."
+   ]
+  },
+  {
+   "id": "proloterapia-manguito-rotador-metaanalisis-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Hombro",
+   "tipo": "Metaanálisis",
+   "titulo": "La proloterapia no es superior a los tratamientos de control o placebo en la tendinopatía del manguito rotador: revisión sistemática y metaanálisis",
+   "titulo_original": "Prolotherapy is not superior to control or placebo-based conservative treatments for rotator cuff tendinopathy: a systematic review and meta-analysis",
+   "autores": "Thamrongskulsiri N, Vitoonpong T, Itthipanichpong T, Limskul D, Tanpowpong T, Kuptniratsaikul S",
+   "revista": "Clinics in Shoulder and Elbow",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698348",
+   "añadido": "2026-12-16",
+   "mini": "Con 8 estudios y 431 pacientes, la proloterapia con dextrosa no redujo el dolor (EVA, p = 0,33) ni la discapacidad (SPADI, p = 0,12) frente a los controles. Solo ganó unos 7° de abducción.",
+   "claves": [
+    "Revisa si la proloterapia, sobre todo inyecciones de dextrosa hiperosmolar, mejora el dolor, la función y la movilidad en la tendinopatía del manguito rotador frente a suero fisiológico, lidocaína, fisioterapia o no inyectar.",
+    "Revisión sistemática y metaanálisis según PRISMA 2020 registrada en PROSPERO, con búsqueda en PubMed, Ovid y Scopus hasta abril de 2025. Incluyó 8 estudios comparativos con 431 participantes. La dextrosa se usó en la mayoría de ensayos al 12,5-25 %.",
+    "Dolor (EVA): sin diferencias (DM −0,57; IC 95 % −1,70 a 0,56; p = 0,33). SPADI: sin diferencias (DM −8,57; p = 0,12). Abducción: mejora de 7,08° (IC 2,49 a 11,66; p = 0,002). Flexión, rotación interna y externa sin diferencias significativas. Los resultados de imagen fueron contradictorios entre ensayos.",
+    "Para el fisioterapeuta, refuerza que la proloterapia no aporta más que el tratamiento conservador habitual en la tendinopatía del manguito. Los autores no la recomiendan como primera opción y solo la plantean si otras alternativas fallan o están contraindicadas.",
+    "Protocolos, seguimientos y variables muy distintos entre estudios. Pocos estudios por análisis y sin subgrupos posibles. Solo artículos en inglés. Calidad metodológica de regular a buena. Las concentraciones de dextrosa de un ensayo aparecen de forma incoherente en las tablas."
+   ]
+  },
+  {
+   "id": "bfr-vs-hsr-tendinopatia-rotuliana-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Rotuliana",
+   "tipo": "Ensayo clínico",
+   "titulo": "Entrenamiento de baja carga con restricción del flujo sanguíneo frente a entrenamiento pesado y lento en la tendinopatía rotuliana unilateral: ensayo aleatorizado",
+   "titulo_original": "Effect of Low-Load Blood-Flow Restricted Training Versus Heavy Slow Resistance Training in Unilateral Patellar Tendinopathy: A Randomized Clinical Trial",
+   "autores": "Hjortshoej MH, … Couppé C (15 autores)",
+   "revista": "Scandinavian Journal of Medicine and Science in Sports",
+   "anio": "2025",
+   "fuente": "Universidad de Copenhague (resumen)",
+   "url": "https://www.ucviden.dk/en/publications/effect-of-low-load-blood-flow-restricted-training-versus-heavy-sl/",
+   "añadido": "2026-12-16",
+   "mini": "En 36 pacientes con tendinopatía rotuliana crónica, 12 semanas de entrenamiento con restricción de flujo (BFR) o pesado y lento (HSR) bajaron el dolor en sentadilla declinada de unos 4 a 2,2 puntos. Al año, 1,8 con BFR y 1,1 con HSR.",
+   "claves": [
+    "Compara dos programas de 12 semanas para la tendinopatía rotuliana crónica unilateral: fuerza con cargas bajas y restricción del flujo sanguíneo (BFR) frente al clásico entrenamiento pesado y lento (HSR).",
+    "Ensayo aleatorizado de la Universidad de Copenhague y hospitales daneses (NCT04550013) con 16 pacientes en BFR y 20 en HSR. Variable principal: dolor NRS 0-10 en sentadilla monopodal en plano declinado a las 3, 6, 12 (principal) y 52 semanas. Secundarias: VISA-P, fuerza isométrica de extensores, ecografía (engrosamiento y vascularización) y resonancia.",
+    "BFR: dolor 3,9 al inicio, 2,2 a las 12 semanas y 1,8 a las 52. HSR: 4,2 al inicio, 2,2 a las 12 semanas y 1,1 a las 52. Los autores describen mejoras clínicas comparables a corto y largo plazo. Cifras de VISA-P y fuerza en el artículo.",
+    "La BFR es una alternativa válida al HSR cuando el paciente no tolera cargas altas en la rodilla o el tendón. Ambas opciones dan resultados parecidos a las 12 semanas.",
+    "Muestra pequeña y, según las conclusiones, solo hombres. Lo leído es el resumen, sin los detalles de las variables secundarias. Con este tamaño no se puede afirmar que sean equivalentes, solo que los resultados fueron parecidos."
+   ]
+  },
+  {
+   "id": "pilates-lumbalgia-subaguda-ensayo-2025",
+   "seccion": "ejercicio",
+   "subtema": "Lumbar",
+   "tipo": "Ensayo clínico",
+   "titulo": "Prevenir la lumbalgia crónica: el papel del Pilates en la fase subaguda. Ensayo aleatorizado",
+   "titulo_original": "Preventing chronic low back pain: investigating the role of Pilates in subacute management—a randomized controlled trial",
+   "autores": "Asik HK, Sahbaz T",
+   "revista": "Irish Journal of Medical Science",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12276093/",
+   "añadido": "2026-12-16",
+   "mini": "En 66 adultos con lumbalgia subaguda (6-12 semanas), 8 semanas de Pilates supervisado redujeron más el dolor y la discapacidad que un programa de ejercicios en casa. A los 3 meses, EVA 2,12 frente a 3,09 (p = 0,002).",
+   "claves": [
+    "Estudia si un programa de Pilates supervisado en la fase subaguda de la lumbalgia inespecífica (6 a 12 semanas de evolución) mejora el dolor, la discapacidad y la calidad de vida más que el ejercicio en casa, con la idea de prevenir la cronificación.",
+    "Ensayo aleatorizado simple ciego (evaluadores cegados, NCT06699511) en Estambul con 66 adultos de 18 a 65 años, 33 por grupo. Pilates supervisado por fisioterapeuta, sesiones de unos 60 minutos, 3 veces por semana durante 8 semanas (24 sesiones), frente a un programa en casa sin supervisión con control semanal y registro de ejercicios. Mediciones al inicio, a las 8 semanas y a los 3 meses.",
+    "Los dos grupos mejoraron. El Pilates redujo más el dolor al final (p = 0,010) y a los 3 meses (EVA 2,12 frente a 3,09; p = 0,002). La discapacidad Roland-Morris también fue menor con Pilates al final (p = 0,009) y a los 3 meses (p = 0,002). En el SF-36 mejoraron más la función física y la salud general; no hubo diferencias en vitalidad, función social ni salud mental.",
+    "En la lumbalgia subaguda, un ejercicio supervisado y progresado como el Pilates puede rendir más que dar ejercicios para casa. Es una ventana útil para intervenir antes de que el dolor se haga crónico.",
+    "Muestra pequeña y seguimiento de solo 3 meses, así que no demuestra que prevenga la lumbalgia crónica a largo plazo. Variables autoinformadas. El grupo en casa no tenía ejercicios individualizados y recibía menos atención directa. No se analizó el coste."
+   ]
+  },
+  {
    "id": "mstim-vs-tens-lumbalgia-2025",
    "seccion": "electroterapia",
    "subtema": "TENS",
@@ -20,7 +108,7 @@
    "mini": "En 159 adultos con lumbalgia moderada o intensa, un dispositivo de calor, presión y vibración (M-Stim) alivió igual que el TENS al inicio, pero a los 3 meses pasaron a dolor crónico el 31,8 % frente al 72,7 % con TENS. El uso de opioides bajó un 44,6 % con M-Stim y subió con TENS.",
    "claves": [
     "Compara un dispositivo portátil de estimulación mecánica multimodal (M-Stim: calor, presión y vibración a varias frecuencias) con un TENS de 8 canales y 4 electrodos en adultos con lumbalgia. Mira el dolor, la interferencia del dolor, el paso de lumbalgia aguda a crónica y el consumo de opioides.",
-    "Ensayo aleatorizado doble ciego con control activo (NCT04494698) en dos clínicas quiropráctica de Estados Unidos, financiado por el programa HEAL de los NIH. Incluyó 159 adultos con dolor NRS de 4 o más (87 M-Stim, 72 TENS), 44 con dolor agudo y 115 con dolor crónico. Ambos grupos añadieron 30 minutos diarios del aparato a su tratamiento habitual.",
+    "Ensayo aleatorizado doble ciego con control activo (NCT04494698) en dos clínicas quiroprácticas de Estados Unidos, financiado por el programa HEAL de los NIH. Incluyó 159 adultos con dolor NRS de 4 o más (87 M-Stim, 72 TENS), 44 con dolor agudo y 115 con dolor crónico. Ambos grupos añadieron 30 minutos diarios del aparato a su tratamiento habitual.",
     "El alivio inicial del M-Stim no fue inferior al del TENS y con el tiempo mejoró más el dolor y la discapacidad. A los 3 meses progresaron a dolor crónico el 31,8 % con M-Stim y el 72,7 % con TENS (RR 0,44; IC 95 % 0,23-0,85; NNT 2,4; p = 0,015). En crónicos graves, el 23,9 % con M-Stim frente al 7,1 % con TENS no tenía discapacidad a las 26 semanas (p = 0,04). El uso de opioides a 28 días cayó un 44,6 % con M-Stim (p = 0,02) y aumentó con TENS.",
     "Para la clínica, el TENS doméstico como único complemento puede quedarse corto para evitar la cronificación de la lumbalgia aguda. Es un ensayo con un comparador activo, no un placebo, así que no dice si el TENS funciona o no frente a nada.",
     "Se hizo solo en clínicas quiroprácticas y con muchos pacientes de accidentes de tráfico. Los subgrupos pueden tener poca potencia y no se corrigió por comparaciones múltiples. El cegamiento fue imperfecto según los índices de Bang y James. El primer autor trabajaba para la empresa que fabrica el M-Stim."
