@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "pure-covid-rehabilitacion-pulmonar-ensayo-2025",
+   "seccion": "respiratorio",
+   "subtema": "COVID persistente",
+   "tipo": "Ensayo clínico",
+   "titulo": "Mejora de la capacidad funcional de ejercicio tras rehabilitación pulmonar en atención primaria en pacientes con COVID persistente (PuRe-COVID)",
+   "titulo_original": "Improved functional exercise capacity after primary care pulmonary rehabilitation in patients with long COVID (PuRe-COVID): a pragmatic randomised controlled trial",
+   "autores": "Volckaerts T, Ruttens D, Quadflieg K, Burtin C, Cops D, De Soomer K, Roelant E, Verhaegen I, Daenen M, Criel M, Vissers D, Lapperre T",
+   "revista": "BMJ Open Respiratory Research",
+   "anio": "2025",
+   "fuente": "BMJ Open Respiratory Research (acceso libre)",
+   "url": "https://doi.org/10.1136/bmjresp-2025-003653",
+   "añadido": "2026-12-16",
+   "mini": "En 76 pacientes con COVID persistente, 12 semanas de rehabilitación pulmonar individual con un fisioterapeuta de atención primaria aumentaron la prueba de marcha de 6 minutos en 39 m frente a no hacer rehabilitación. También bajó la fatiga a las 12 semanas, pero el efecto no se mantuvo a las 36.",
+   "claves": [
+    "Estudia si un programa individual y progresivo de rehabilitación pulmonar, hecho por fisioterapeutas de atención primaria, mejora la capacidad de ejercicio, la fatiga y la disnea en personas con COVID persistente.",
+    "Ensayo aleatorizado pragmático, abierto, en dos centros de Bélgica (2022-2024), con evaluador cegado para la prueba de marcha. 76 pacientes (39 intervención, 37 control), edad media unos 49 años, con síntomas más de 6 semanas tras la infección. La intervención fueron 36 sesiones individuales de 30 minutos (3 por semana, 12 semanas) con educación, resistencia, fuerza, ejercicios respiratorios y entrenamiento de músculos inspiratorios. El control no hizo rehabilitación.",
+    "Prueba de marcha de 6 minutos: +39 m a las 12 semanas (IC 95 % 18-59; p < 0,001) y +47 m a las 24 semanas. Fatiga (CIS): unos 6 puntos menos a las 12 semanas (p = 0,011), sin diferencia a las 36. Más probabilidad de mejora clínicamente relevante en marcha (OR 5,7), fatiga (OR 3,8), disnea mMRC (OR 5,2) y presión inspiratoria máxima (OR 3,7). Sin diferencias en calidad de vida, ansiedad-depresión, fuerza de prensión ni pasos diarios.",
+    "Un programa escalonado e individual en atención primaria es seguro y mejora la capacidad de esfuerzo y la disnea en COVID persistente. Hay que vigilar el malestar postesfuerzo y progresar por fases.",
+    "El ensayo se paró antes de llegar a los 134 pacientes previstos, así que no es definitivo. Solo entraron pacientes dispuestos a un programa intensivo. El malestar postesfuerzo se cribó con una pregunta de sí o no. El modelo individual y presencial puede no trasladarse a grupos o telerrehabilitación."
+   ]
+  },
+  {
+   "id": "rehabilitacion-cardiaca-hibrida-metaanalisis-2026",
+   "seccion": "cardio",
+   "subtema": "Rehabilitación cardiaca híbrida",
+   "tipo": "Metaanálisis",
+   "titulo": "Modelos híbridos de rehabilitación cardiaca, concentrados al inicio o mixtos: revisión sistemática y metaanálisis",
+   "titulo_original": "Front-loaded and mixed delivery models in hybrid cardiac rehabilitation: a systematic review and meta-analysis",
+   "autores": "Li R, Zhang Z, Pierce GL, Bin Suhaimi A, Khoo S",
+   "revista": "BMC Cardiovascular Disorders",
+   "anio": "2026",
+   "fuente": "BMC (acceso libre)",
+   "url": "https://doi.org/10.1186/s12872-026-06388-2",
+   "añadido": "2026-12-16",
+   "mini": "En 12 ensayos (1.383 pacientes), la rehabilitación cardiaca híbrida (parte en el centro y parte en casa) consiguió la misma capacidad funcional que la hecha solo en el centro (g = 0,13; p = 0,09). Tampoco hubo diferencias en abandonos, lípidos ni tensión arterial.",
+   "claves": [
+    "Estudia si la rehabilitación cardiaca híbrida, que combina sesiones en el centro y en casa, es igual de eficaz que la tradicional en el centro, y si importa cómo se reparte: un bloque intensivo en el centro al principio (concentrado al inicio) o sesiones alternas a la vez (mixto).",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados. Búsqueda en PubMed, Cochrane CENTRAL, CINAHL y EMBASE hasta octubre de 2025, con modelos de efectos aleatorios. 12 ensayos con 1.383 pacientes.",
+    "Capacidad funcional: sin diferencia global (g de Hedges 0,13; IC 95 % −0,02 a 0,27; p = 0,09). Concentrado al inicio g = 0,16 y mixto g = 0,07, ninguno significativo. Abandonos, lípidos y tensión arterial sin diferencias. Calidad de vida similar, salvo un único estudio de modelo mixto con peor resultado (g = −0,86). Certeza alta para la prueba de marcha de 6 minutos y baja para el VO2 pico.",
+    "La rehabilitación híbrida es una alternativa válida para pacientes que no pueden acudir a todas las sesiones presenciales, sin perder capacidad funcional. Con los datos actuales no hay un modelo de reparto mejor que otro.",
+    "Certeza baja o muy baja para calidad de vida y factores cardiometabólicos. El hallazgo negativo del modelo mixto en calidad de vida viene de un solo estudio. Faltan ensayos que comparen directamente los distintos formatos híbridos."
+   ]
+  },
+  {
+   "id": "rehabilitacion-cardiaca-fa-ablacion-cohorte-2026",
+   "seccion": "cardio",
+   "subtema": "Fibrilación auricular",
+   "tipo": "Estudio de cohortes retrospectivo",
+   "titulo": "Impacto de la rehabilitación cardiaca en la recurrencia de fibrilación auricular tras el aislamiento de venas pulmonares",
+   "titulo_original": "The impact of cardiac rehabilitation on atrial fibrillation recurrence after pulmonary vein isolation: results of a large retrospective study",
+   "autores": "Önder R, Geebelen G, Scherrenberg M, Dendale P, Desteghe L, Heidbuchel H, Vijgen J",
+   "revista": "Frontiers in Cardiovascular Medicine",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://doi.org/10.3389/fcvm.2025.1717749",
+   "añadido": "2026-12-16",
+   "mini": "En 1.765 pacientes tras ablación de FA, la rehabilitación cardiaca no redujo la recurrencia al año (18,9 % frente a 15,9 %). A partir del primer año sí se asoció a un 32 % menos de probabilidad de recurrencia, junto con pérdida de peso y más VO2 máx.",
+   "claves": [
+    "Estudia si la rehabilitación cardiaca basada en ejercicio después del aislamiento de venas pulmonares (ablación) reduce la recurrencia de fibrilación auricular.",
+    "Cohorte retrospectiva de un centro (Hasselt, Bélgica) con 1.765 adultos con una primera ablación entre 2007 y 2020: 588 hicieron rehabilitación y 1.177 solo seguimiento cardiológico. Edad mediana 64 años, 68,9 % hombres. El programa era de hasta 45 sesiones supervisadas de 1 hora, 2-3 por semana, empezando 1-3 semanas tras la ablación; la mediana conocida fue de 32 sesiones. Seguimiento mediano de 1.516 días.",
+    "Recurrencia al año: 18,9 % con rehabilitación y 15,9 % sin ella (p = 0,198). En todo el seguimiento no fue un predictor significativo (OR 0,876). Desde el año hasta el final se asoció a menos recurrencia (OR 0,677; IC 95 % 0,514-0,891; p = 0,005). En el grupo de rehabilitación el IMC bajó de 28,3 a 27,8 y el VO2 máx subió de 19,9 a 22,3 ml/kg/min.",
+    "El ejercicio tras la ablación es seguro y mejora la capacidad aeróbica y el peso, pero no protege frente a la recurrencia precoz. Su posible beneficio sería a largo plazo, probablemente a través de la pérdida de peso y la mejor forma física.",
+    "No aleatorizado, de un solo centro y con grupos desiguales, con probable sesgo de selección. Las recurrencias se sacaron de la historia clínica sin monitorización continua del ritmo. No se registraron actividad física, dieta ni adherencia, y muchos pacientes no completaron las sesiones."
+   ]
+  },
+  {
+   "id": "empress-asistentes-fisio-uci-factibilidad-2025",
+   "seccion": "uci",
+   "subtema": "Movilización precoz",
+   "tipo": "Ensayo clínico de factibilidad",
+   "titulo": "Mejorar la función física tras el ingreso en UCI con asistentes de fisioterapia (EMPRESS): ensayo aleatorizado de factibilidad",
+   "titulo_original": "Improving physical function with physiotherapy assistants following intensive care unit admission (EMPRESS): A randomised controlled feasibility study",
+   "autores": "Cusack RJ, et al.; Beauchamp N, Reading I, Grocott M",
+   "revista": "Journal of the Intensive Care Society",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12084218/",
+   "añadido": "2026-12-16",
+   "mini": "En 46 pacientes ventilados, dos sesiones diarias de rehabilitación con asistentes de fisioterapia (una de cicloergómetro en cama) duplicaron el tiempo de terapia: 45 frente a 22,5 minutos al día. Solo hubo 2 eventos adversos leves en 433 sesiones (0,69 %).",
+   "claves": [
+    "Estudia si es factible ofrecer rehabilitación precoz protocolizada en la UCI con asistentes de fisioterapia supervisados, para aumentar la dosis de ejercicio en pacientes ventilados, como paso previo a un ensayo grande.",
+    "Ensayo aleatorizado de factibilidad en UCI médico-quirúrgicas del Reino Unido. 46 pacientes (22 intervención, 24 cuidados habituales), mayores de 42 años, intubados menos de 72 horas y con ventilación prevista de 48 horas más. La intervención fueron dos sesiones de 30 minutos cada día laborable, la segunda con cicloergómetro en cama, durante 28 días o hasta el alta de UCI.",
+    "El 90 % de los pacientes empezó en las primeras 72 horas. Se hicieron 166 de 264 sesiones previstas (63 %), sobre todo por falta de personal. Mediana diaria de terapia: 45 minutos frente a 22,5 en cuidados habituales. Reclutamiento de 0,9 pacientes al mes por centro. Mortalidad a 3 meses del 33 %. 2 eventos adversos en 433 sesiones (0,69 %), ninguno grave.",
+    "Los asistentes de fisioterapia pueden aumentar de forma segura la cantidad de rehabilitación en UCI sin depender solo del fisioterapeuta. La falta de personal es la principal barrera para dar la dosis prevista.",
+    "No buscaba medir eficacia. Muestra pequeña, sin cálculo formal del tamaño, y el reclutamiento se quedó corto por la COVID-19 y la financiación. Solo la mitad de las valoraciones fueron cegadas y solo 16 pacientes tuvieron datos a 3 meses."
+   ]
+  },
+  {
    "id": "mecanismos-isquios-sprint-scoping-2026",
    "seccion": "roturas",
    "subtema": "Isquiotibiales",
