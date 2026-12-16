@@ -377,12 +377,16 @@ function vis(e){
   default:return items(e.items);
   }
 }
+function vExtra(V){
+  const L=(V.maq||[]).map(q=>{const m=maqs.find(x=>x.id===q.id),i=m&&m.ind.find(x=>x.p===q.p);return m&&i?{m,i,n:q.n||i.n}:null}).filter(Boolean);
+  return `<dl>${V.resumen?`<dt>Resumen</dt><dd>${esc(V.resumen)}</dd>`:''}<dt>Máquinas y agentes físicos (AFT)</dt><dd>${L.map(x=>`<div class="mi"><div><b>${esc(x.m.n)}</b><small>${esc(x.i.p)}${x.n?' · '+esc(x.n):''}</small></div><span class="${evc(x.i.e)}">${esc(x.i.e)}</span></div>`).join('')}${V.maqNota?`<p class="dnum" style="margin:8px 0 0">${esc(V.maqNota)}</p>`:''}${L.length?`<div class="acts" style="margin-top:8px">${L.map(x=>`<button class="btn" data-maq="${esc(x.m.id)}">Ver ${esc(x.m.n.split(' (')[0])}</button>`).join('')}</div>`:''}</dd></dl>`;
+}
 function openVid(id){
   V=vids.find(x=>x.id===id);if(!V)return;vi=0;
   $('#panel').innerHTML=`<button class="close" id="cls" aria-label="Cerrar">×</button>
    <div class="meta"><span class="pill">${esc(V.zona)}</span><span>Vídeo con evidencia</span></div>
    <h2 id="dTit">${esc(V.t)}</h2>
-   ${V.mp4?`<video class="mp4" src="${esc(V.mp4)}" poster="${esc(V.poster||'')}" controls playsinline preload="metadata"></video><p class="dnum" style="margin-top:8px">Cada escena del vídeo muestra abajo el artículo que la respalda. Lista completa:</p>`:`<div class="stage" id="stage"></div>
+   ${V.mp4?`<video class="mp4" src="${esc(V.mp4)}" poster="${esc(V.poster||'')}" controls playsinline preload="metadata"></video>${vExtra(V)}<p class="dnum" style="margin-top:8px">Cada escena del vídeo muestra abajo el artículo que la respalda. Lista completa:</p>`:`<div class="stage" id="stage"></div>
    <div class="bar" id="vbar">${V.escenas.map(()=>'<span><i></i></span>').join('')}</div>
    <div class="ctr"><button class="btn" data-vc="prev" aria-label="Anterior">⏮</button><button class="btn pri" data-vc="play" id="vpl">▶ Reproducir</button><button class="btn" data-vc="next" aria-label="Siguiente">⏭</button><button class="btn" data-vc="voz" aria-pressed="${vvoz}" id="vvz">${vvoz?'Voz: sí':'Voz: no'}</button></div>
    <p class="sub2" id="vsub"></p>
