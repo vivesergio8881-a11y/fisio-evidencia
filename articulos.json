@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "tecar-artrosis-rodilla-ensayo-2024",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Eficacia de la terapia capacitiva-resistiva (TECAR) en pacientes con artrosis de rodilla",
+   "titulo_original": "Evaluation of the efficacy of transfer energy capacitive and resistive therapy in patients with knee osteoarthritis",
+   "autores": "Tezen Ö, Bilir EE, Uzun Ö, Yaniktaş D, Şentürk B, Yaşar E",
+   "revista": "Turkish Journal of Medical Sciences",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11673620",
+   "añadido": "2026-12-16",
+   "mini": "En 54 pacientes con artrosis de rodilla, añadir 6 sesiones de TECAR a TENS, calor y ejercicio no mejoró más el WOMAC (p = 0,973) ni la fuerza de cuádriceps. Solo hubo menos dolor nocturno al mes (p = 0,034).",
+   "claves": [
+    "Estudia si la diatermia capacitiva-resistiva (TECAR) añade beneficio al tratamiento convencional de fisioterapia en la artrosis de rodilla, en dolor, función, movilidad y fuerza de cuádriceps.",
+    "Ensayo aleatorizado de un centro en Ankara con evaluador cegado y sin grupo simulado. 54 pacientes de 40 a 75 años con artrosis Kellgren-Lawrence 2-4: 28 con tratamiento convencional (TENS 80 Hz 20 min, calor 20 min y ejercicio isométrico y con banda elástica, 10 sesiones en 2 semanas) y 26 con lo mismo más TECAR a 0,5 MHz (6 sesiones; 5 min capacitivo, 10 resistivo y 5 capacitivo). Mediciones al inicio, al final y a 1 y 3 meses.",
+    "El WOMAC bajó en los dos grupos (p < 0,001) sin diferencia entre ellos (p = 0,973). La fuerza isométrica de cuádriceps subió en ambos sin diferencia (p = 0,525). La única diferencia entre grupos fue menos dolor nocturno con TECAR al mes (p = 0,034).",
+    "En la artrosis de rodilla, la TECAR no aporta una mejora clara sobre un tratamiento convencional que ya incluye ejercicio. Puede tener un papel menor en el dolor nocturno, pero no sustituye al ejercicio.",
+    "Sin grupo simulado, muestra pequeña y seguimiento de solo 3 meses. Sin pruebas de imagen antes y después. El resumen y los métodos no coinciden en el tamaño de los grupos y no se dan los valores de movilidad."
+   ]
+  },
+  {
+   "id": "ondas-choque-dolor-tendinopatias-metaanalisis-2024",
+   "seccion": "aft",
+   "subtema": "Ondas de choque",
+   "tipo": "Metaanálisis",
+   "titulo": "Efecto de las ondas de choque extracorpóreas sobre el dolor en distintas tendinopatías: revisión sistemática y metaanálisis de ensayos aleatorizados",
+   "titulo_original": "The effect of extracorporeal shock-wave therapy on pain in patients with various tendinopathies: a systematic review and meta-analysis of randomized control trials",
+   "autores": "Majidi L, Khateri S, Nikbakht N, Moradi Y, Nikoo MR",
+   "revista": "BMC Sports Science, Medicine and Rehabilitation",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11041007",
+   "añadido": "2026-12-16",
+   "mini": "Con 45 ensayos, las ondas de choque redujeron el dolor en fascitis plantar (SMD −1,63), epicondilalgia lateral (SMD −0,63), Aquiles (SMD −1,38) y manguito rotador (SMD −2,37). Las focales superaron a las radiales en fascitis y epicondilalgia.",
+   "claves": [
+    "Revisa el efecto de las ondas de choque radiales y focales sobre el dolor en cinco tendinopatías: fascitis plantar, epicondilalgia lateral, tendinopatía aquílea crónica, manguito rotador y tendinopatía rotuliana.",
+    "Revisión sistemática y metaanálisis registrada en PROSPERO, con búsqueda de 1990 a marzo de 2023 y RoB 2. Incluyó 45 ensayos: 13 de fascitis plantar, 22 de epicondilalgia, 3 de Aquiles, 3 de manguito y 5 de rotuliana. Los parámetros variaron mucho (unos 1.000-4.000 impulsos, 1-20 Hz) y los comparadores fueron placebo, corticoides, plasma rico en plaquetas, excéntricos, ejercicio, ultrasonido, vendaje y proloterapia.",
+    "Reducción del dolor (EVA, SMD): fascitis plantar −1,63 (IC 95 % −3,04 a −0,21), epicondilalgia −0,63 (−1,11 a −0,16), Aquiles −1,38 (−1,66 a −1,10) y manguito −2,37 (−3,58 a −1,15). En rotuliana no hubo beneficio. Las focales fueron mejores que las radiales en fascitis (−1,98 frente a −0,26) y epicondilalgia (−1,48 frente a −0,49). El efecto fue mayor frente a placebo que frente a otros tratamientos activos.",
+    "Apoya las ondas de choque para aliviar el dolor en fascitis plantar, epicondilalgia, Aquiles y manguito, con más respaldo para las focales. En la tendinopatía rotuliana los datos no las apoyan.",
+    "Heterogeneidad muy alta (I² de hasta el 98 %). Pocos ensayos en Aquiles, manguito y rotuliana. Sesgo de publicación en fascitis y epicondilalgia. Varios dominios de riesgo de sesgo poco claros. El texto es incoherente sobre la dirección del efecto en rotuliana."
+   ]
+  },
+  {
+   "id": "experiencia-examinador-fiabilidad-ecografia-muscular-2025",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "La experiencia del examinador modula la fiabilidad de la ecografía muscular del miembro inferior: estudio de error de medición doble ciego",
+   "titulo_original": "Examiner experience moderates reliability of human lower extremity muscle ultrasound measurement – a double blinded measurement error study",
+   "autores": "Warneke K, Siegel SD, Drabow J, Lohmann LH, Jochum D, Freitas SR, Afonso J, Konrad A",
+   "revista": "The Ultrasound Journal",
+   "anio": "2025",
+   "fuente": "The Ultrasound Journal (acceso libre)",
+   "url": "https://doi.org/10.1186/s13089-025-00424-6",
+   "añadido": "2026-12-16",
+   "mini": "Con 39 personas y 1.248 imágenes, el grosor muscular se midió de forma fiable tanto por examinadores expertos como novatos. En el ángulo de peneación la experiencia pesó mucho: los novatos tuvieron errores 2 a 3 veces mayores.",
+   "claves": [
+    "Estudia si la experiencia del examinador cambia la fiabilidad de la ecografía para medir la arquitectura de los músculos de la pierna (grosor muscular y ángulo de peneación), una alternativa más barata y accesible que la resonancia.",
+    "Estudio de error de medición doble ciego. Un examinador muy experimentado y varios con menos experiencia midieron a 39 personas físicamente activas en dos días distintos, con un total de 1.248 imágenes. Cifras de fiabilidad por músculo en el artículo.",
+    "El grosor muscular fue fiable con todos los examinadores, salvo la comparación entre días del gastrocnemio lateral hecha por los menos experimentados. La fiabilidad del ángulo de peneación fue de insuficiente a excelente y dependió mucho de la experiencia. Los examinadores sin experiencia tuvieron errores unas dos o tres veces mayores.",
+    "Para el fisioterapeuta que usa ecografía para seguir la evolución muscular, el grosor es una medida robusta incluso con poca experiencia. El ángulo de peneación y las comparaciones entre sesiones exigen formación y un protocolo estandarizado.",
+    "Personas sanas y activas, no pacientes. Lo leído es el resumen, sin las cifras de ICC y error por músculo. Los resultados dependen de los músculos y del protocolo usados."
+   ]
+  },
+  {
+   "id": "ecografia-electrodiagnostico-fisio-atencion-primaria-2025",
+   "seccion": "ecografia",
+   "subtema": "Práctica profesional",
+   "tipo": "Artículo de perspectiva",
+   "titulo": "Avanzar en la fisioterapia de primer contacto y atención primaria: el valor de integrar herramientas diagnósticas a pie de consulta",
+   "titulo_original": "Advancing first-contact, primary care physiotherapist practice: the value of integrating point-of-care diagnostic tools",
+   "autores": "Savage NJ, Nielsen RP, Nitz A, Rawat M, Steiner BUK",
+   "revista": "Frontiers in Rehabilitation Sciences",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/rehabilitation-sciences/articles/10.3389/fresc.2025.1704822/full",
+   "añadido": "2026-12-16",
+   "mini": "Cinco fisioterapeutas especialistas defienden integrar la ecografía y el electrodiagnóstico en la consulta de primer contacto. Citan una encuesta en 49 países en la que el 38 % de los fisioterapeutas usaba ecografía de alguna forma.",
+   "claves": [
+    "Artículo de opinión sobre el papel de la ecografía y del electrodiagnóstico (electromiografía y conducción nerviosa) como herramientas a pie de consulta para fisioterapeutas de primer contacto y atención primaria.",
+    "No es un estudio con datos propios. Los autores, especialistas con más de 143 años de experiencia conjunta en estas técnicas, revisan la situación en Estados Unidos y la literatura. Citan que en 46 estados el electrodiagnóstico está permitido o no regulado para fisioterapeutas.",
+    "Recogen datos de otras fuentes: en una encuesta de 2020 a fisioterapeutas de 49 países, el 38 % usaba ecografía de alguna forma. Las quejas neuromusculoesqueléticas suponen cerca del 27 % de las consultas de atención primaria. Se prevé un déficit de más de 40.000 médicos de primaria en EE. UU. para 2036.",
+    "La idea clave es hacer pruebas más adecuadas y precisas cuando persiste la duda diagnóstica, no hacer más pruebas. Piden más formación reglada y por competencias, normas claras sobre el ámbito profesional y cambios en la financiación.",
+    "Es una opinión de especialistas que defienden estas herramientas, sin datos nuevos. Está muy centrado en Estados Unidos y el propio texto reconoce que faltan datos formales de uso. No hay evidencia de que estas competencias se evalúen en los exámenes de acceso a la profesión."
+   ]
+  },
+  {
    "id": "nmes-uci-mayores-ensayo-2025",
    "seccion": "electroterapia",
    "subtema": "NMES",
