@@ -5,6 +5,116 @@
  },
  "articulos": [
   {
+   "id": "epi-epicondilalgia-vs-puncion-2020",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electrólisis percutánea frente a punción seca en la epicondilalgia lateral: ensayo aleatorizado simple ciego",
+   "titulo_original": "Percutaneous Electrolysis in the Treatment of Lateral Epicondylalgia: A Single-Blind Randomized Controlled Trial",
+   "autores": "Rodríguez-Huguet M, Góngora-Rodríguez J, Lomas-Vega R, Martín-Valero R, Díaz-Fernández Á, Obrero-Gaitán E, Ibáñez-Vera AJ, Rodríguez-Almagro D",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2020",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7408752/",
+   "añadido": "2026-12-16",
+   "mini": "32 pacientes con epicondilalgia lateral: la EPI ecoguiada más ejercicio excéntrico redujo más el dolor que la punción seca más excéntrico. La diferencia se mantuvo a 1 y 3 meses (p<0,001).",
+   "claves": [
+    "La epicondilalgia lateral es una tendinopatía de los extensores de la muñeca en el epicóndilo, frecuente y a menudo persistente. Hay pocos estudios sobre la electrólisis percutánea (EPI) en esta patología. Este ensayo compara la EPI con la punción seca de puntos gatillo, ambas combinadas con ejercicio excéntrico. Mide dolor, umbral de dolor a la presión, calidad de vida y movilidad.",
+    "Ensayo clínico aleatorizado simple ciego con 32 adultos, 16 por grupo. El grupo EPI recibió 350 µA durante 1,2 minutos con aguja de 0,3 mm guiada por ecografía en la inserción del tendón. El grupo de punción seca se trató en el supinador y el extensor radial largo del carpo. Ambos grupos hicieron 4 sesiones semanales y ejercicio excéntrico diario. Las mediciones se hicieron al inicio, al terminar el tratamiento y al mes y a los 3 meses.",
+    "Al terminar el tratamiento hubo diferencias entre grupos a favor de la EPI en el dolor (escala NPRS, p<0,001) y en la flexión (p=0,006). Al mes, la EPI fue mejor en dolor (p<0,001), umbral de dolor a la presión (p=0,021) y flexión (p=0,036). A los 3 meses se mantuvieron las diferencias en dolor (p<0,001), umbral a la presión (p=0,004) y flexión (p=0,003).",
+    "Según los autores, la EPI añadida al ejercicio excéntrico puede ser más eficaz que la punción seca para reducir el dolor y la sensibilidad a la presión a corto y medio plazo en la epicondilalgia lateral. El protocolo usado es de baja intensidad (350 µA durante 72 segundos), con 4 sesiones semanales. En la clínica apoya combinar la EPI con un programa de carga del tendón, no usarla sola.",
+    "No hubo grupo placebo, así que no se puede separar el efecto de la expectativa. La muestra es pequeña y de un solo centro. La adherencia al ejercicio se registró con un diario del propio paciente y no pudo comprobarse. No se midieron resultados en actividades de la vida diaria."
+   ]
+  },
+  {
+   "id": "epi-supraespinoso-vs-puncion-2020",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electrólisis percutánea en la tendinopatía del supraespinoso: ensayo aleatorizado simple ciego frente a punción seca",
+   "titulo_original": "Effectiveness of Percutaneous Electrolysis in Supraspinatus Tendinopathy: A Single-Blinded Randomized Controlled Trial",
+   "autores": "Rodríguez-Huguet M, Góngora-Rodríguez J, Rodríguez-Huguet P, Ibañez-Vera AJ, Rodríguez-Almagro D, Martín-Valero R, Díaz-Fernández Á, Lomas-Vega R",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2020",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7356532/",
+   "añadido": "2026-12-16",
+   "mini": "36 pacientes con tendinopatía del supraespinoso: con EPI y excéntrico el dolor bajó de 7,7 a 1,3 al año, frente a 6,6 a 2,9 con punción seca y excéntrico. La EPI también mejoró más el umbral de dolor a la presión.",
+   "claves": [
+    "La tendinopatía del supraespinoso es una causa frecuente de dolor de hombro. Este ensayo compara la electrólisis percutánea (EPI) ecoguiada con la punción seca de puntos gatillo, ambas junto a ejercicio excéntrico. El objetivo principal es el dolor; también mide umbral de dolor a la presión y movilidad del hombro, con seguimiento hasta un año.",
+    "Ensayo aleatorizado simple ciego con 36 adultos de 25 a 60 años, 18 por grupo (registro NCT03184181). La EPI se aplicó en el tendón lesionado con 350 µA durante 1,2 minutos, guiada por ecografía. La punción seca se hizo en el trapecio superior hacia el supraespinoso con la técnica de entrada y salida rápida de Hong. Ambos grupos recibieron 4 sesiones semanales e hicieron ejercicio excéntrico; se midió al inicio, al terminar, al mes y al año.",
+    "El grupo EPI mejoró más el dolor (interacción tiempo por grupo p=0,002). Al año, el dolor medio bajó de 7,67 a 1,28 con EPI y de 6,55 a 2,93 con punción seca. Los umbrales de dolor a la presión en los tres puntos medidos favorecieron a la EPI (p<0,001), igual que la flexión, la extensión y la rotación externa. No hubo diferencias en abducción (p=0,058) ni en rotación interna (p=0,202), y no hubo reacciones vasovagales.",
+    "Los autores concluyen que la EPI combinada con ejercicio excéntrico puede ser más eficaz que la punción seca a corto y largo plazo para el dolor, la movilidad y la sensibilidad a la presión en el hombro. Es uno de los pocos ensayos de EPI con seguimiento a un año. El protocolo es de baja intensidad y solo 4 sesiones.",
+    "No hubo grupo placebo y se midieron pocos resultados funcionales. No se registró la adherencia al ejercicio, y como ambos grupos lo hacían, no se sabe cuánto aportó. La punción seca solo se aplicó en una zona, lo que puede infravalorar su efecto. Algunas diferencias, incluida la del dolor, fueron pequeñas y cercanas al cambio mínimo detectable."
+   ]
+  },
+  {
+   "id": "epi-ppn-supraespinoso-estructura-2024",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Cambios estructurales y funcionales en la tendinopatía del supraespinoso con EPI, neuromodulación percutánea y ejercicio excéntrico",
+   "titulo_original": "Structural and Functional Changes in Supraspinatus Tendinopathy through Percutaneous Electrolysis, Percutaneous Peripheral Nerve Stimulation and Eccentric Exercise Combined Therapy: A Single-Blinded Randomized Clinical Trial",
+   "autores": "Góngora-Rodríguez J, Rosety-Rodríguez MÁ, Rodríguez-Almagro D, Martín-Valero R, Góngora-Rodríguez P, Rodríguez-Huguet M",
+   "revista": "Biomedicines",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11048338/",
+   "añadido": "2026-12-16",
+   "mini": "50 pacientes con tendinopatía del supraespinoso: EPI + neuromodulación + excéntrico redujo el dolor unos 3 puntos más que TENS + ultrasonido + excéntrico, hasta las 24 semanas (p<0,001). A las 24 semanas, solo el 8 % tenía hipervascularización en la ecografía, frente al 56 %.",
+   "claves": [
+    "El estudio compara un tratamiento invasivo combinado con un tratamiento de electroterapia convencional en la tendinopatía del supraespinoso. Además del dolor y la función, mide cambios en la ecografía del tendón (ecogenicidad, grosor y vascularización) y en la actividad muscular con electromiografía. Ambos grupos hacían ejercicio excéntrico.",
+    "Ensayo aleatorizado simple ciego con 50 adultos, 25 por grupo. Grupo 1: 4 sesiones semanales de EPI ecoguiada (350 µA durante 72 segundos, agujas de 0,30 × 40 mm) y neuromodulación del nervio supraescapular (10 Hz durante 90 segundos). Grupo 2: 10 sesiones de TENS (150 Hz, 100 µs, 20 minutos) y ultrasonido (1 MHz, 1,5 W/cm², 5 minutos). Ambos hicieron excéntrico dos veces al día durante 4 semanas; seguimiento a las 4, 12 y 24 semanas.",
+    "La diferencia de dolor entre grupos a favor del tratamiento invasivo fue de −2,96 puntos al terminar, −2,74 a las 12 semanas y −3,08 a las 24 semanas (todas p<0,001). La discapacidad (DASH) mejoró entre 33 y 37 puntos más. El éxito clínico (mejora del dolor de al menos el 50 %) fue del 80 % frente al 32 % al terminar y del 92 % frente al 72 % a las 24 semanas, aunque el intervalo de confianza de esta última diferencia incluye el cero. A las 24 semanas tenían tendón engrosado el 12 % frente al 64 %, e hipervascularización el 8 % frente al 56 %.",
+    "Los autores concluyen que la combinación de EPI, neuromodulación y ejercicio excéntrico es una opción eficaz a corto y largo plazo en la tendinopatía del supraespinoso. Es interesante que mida cambios estructurales en la ecografía, no solo dolor. Al terminar el tratamiento, la única diferencia ecográfica significativa fue la vascularización; las diferencias en grosor aparecieron más tarde.",
+    "No hubo grupo placebo ni grupo sin tratamiento, y no se analizó cada técnica por separado, así que no se sabe qué aporta la EPI sola. La ecografía se valoró de forma cualitativa y depende del evaluador. La DASH inicial era distinta entre grupos (se ajustó en el análisis). El resultado depende del fisioterapeuta que aplica la técnica y de que el paciente haga el ejercicio."
+   ]
+  },
+  {
+   "id": "epi-intensidades-metaanalisis-2023",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Metaanálisis",
+   "titulo": "Eficacia de las distintas intensidades de electrólisis percutánea en el dolor musculoesquelético: revisión sistemática y metaanálisis",
+   "titulo_original": "Efficacy of different intensities of percutaneous electrolysis for musculoskeletal pain: A systematic review and meta-analysis",
+   "autores": "Sánchez-González JL, Navarro-López V, Cañada-Sánchez P, Juárez-Vela R, Ruiz de Viñaspre-Hernández R, Varela-Rodríguez S",
+   "revista": "Frontiers in Medicine",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9932994/",
+   "añadido": "2026-12-16",
+   "mini": "13 ensayos y 673 pacientes: la EPI de baja intensidad redujo el dolor 1,9 puntos más que el control, y la de alta intensidad 0,7 puntos. La evidencia es escasa y con mucha heterogeneidad.",
+   "claves": [
+    "La EPI se aplica con protocolos muy distintos de intensidad y tiempo. Esta revisión compara el efecto sobre el dolor musculoesquelético de la EPI de baja intensidad frente a la de alta intensidad, sola o añadida a otros tratamientos. Incluye tendinopatías, latigazo cervical, dolor temporomandibular y lesión muscular crónica.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados con modelos de efectos aleatorios. Búsqueda en 7 bases de datos hasta septiembre de 2022: 13 ensayos con 673 participantes (6 de baja intensidad y 7 de alta). Los autores describen la alta intensidad como aplicaciones cortas de alrededor de 1 mA durante 3-10 segundos, y la baja como aplicaciones largas de 0,3-1 mA durante 50-80 segundos. La certeza se valoró con GRADE.",
+    "Baja intensidad: menos dolor que el control, con diferencia de medias de −1,89 (IC 95 %: −2,69 a −1,10; p<0,001), tanto a corto plazo (−1,73) como a largo plazo (−2,10). Alta intensidad: menos dolor que el control (−0,74; IC 95 %: −1,36 a −0,11; p=0,02), significativo solo a largo plazo (−0,92), con efecto pequeño. La heterogeneidad fue muy alta (I² 87 % en baja y 71 % en alta intensidad).",
+    "Los autores concluyen, con poca evidencia, que la EPI de baja intensidad podría funcionar mejor que la de alta intensidad para el dolor musculoesquelético. En la práctica apoya los protocolos de baja intensidad y más tiempo, como 350 µA durante 72 segundos. Faltan estudios que comparen las dos intensidades directamente.",
+    "Certeza de la evidencia baja según GRADE, sobre todo por riesgo de sesgo e inconsistencia. Alrededor del 92 % de los estudios tenían alto riesgo por falta de cegamiento del terapeuta. Hay mucha variación en las dosis y no hay consenso en los parámetros. Los gráficos de embudo sugieren posible sesgo de publicación, y solo se agruparon escalas de dolor, no la función."
+   ]
+  },
+  {
+   "id": "epi-revision-rehabilitacion-2025",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Revisión sistemática",
+   "titulo": "Electrólisis percutánea para los trastornos musculoesqueléticos en rehabilitación: revisión sistemática",
+   "titulo_original": "Percutaneous Electrolysis for Musculoskeletal Disorders Management in Rehabilitation Settings: A Systematic Review",
+   "autores": "Pirri C, Manocchio N, Sorbino A, Pirri N, Foti C",
+   "revista": "Healthcare",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12346845/",
+   "añadido": "2026-12-16",
+   "mini": "Revisión de 38 estudios sobre EPI en tendinopatías, fascitis plantar, hombro, latigazo y pubalgia. Parece reducir el dolor y mejorar la función, sobre todo junto a ejercicio excéntrico o estiramientos, pero los protocolos son muy variados.",
+   "claves": [
+    "La EPI usa corriente galvánica a través de una aguja y se emplea cada vez más en trastornos musculoesqueléticos, aunque con poca evidencia. Esta revisión recoge todos los estudios de intervención publicados para ver en qué patologías se ha usado, con qué protocolos y qué resultados.",
+    "Revisión sistemática según PRISMA en PubMed, Web of Science, Scopus y PEDro, desde el inicio hasta julio de 2025. De 181 artículos se incluyeron 38: 31 en pacientes con trastornos musculoesqueléticos, 2 en animales y 5 en cadáveres. Las patologías incluyen tendinopatía rotuliana, fascitis plantar, epicondilalgia, dolor subacromial, tendinopatía del supraespinoso, latigazo cervical y dolor inguinal. El riesgo de sesgo se valoró con herramientas distintas según el tipo de estudio.",
+    "Según los autores, la EPI parece eficaz para reducir el dolor y mejorar la función, sobre todo cuando se combina con ejercicio excéntrico o estiramientos. Los protocolos (intensidad, tipo de aguja, número de sesiones) y las características de los pacientes son muy distintos entre estudios. Solo alrededor de un tercio de los estudios en pacientes informó de efectos adversos.",
+    "Los autores la consideran una estrategia prometedora, pero piden investigación más rigurosa para estandarizar los protocolos, aclarar cómo funciona y comprobar si compensa su coste. Para la clínica, la revisión sirve como mapa de en qué patologías hay estudios y refuerza la idea de usarla siempre junto a ejercicio.",
+    "Muchos de los estudios incluidos son series de casos, casos clínicos o estudios en animales y cadáveres, lo que debilita las conclusiones. No se hizo metaanálisis ni se da un grado de certeza de la evidencia. Los mecanismos de acción siguen sin estar claros y hay pocos datos de coste-efectividad."
+   ]
+  },
+  {
    "id": "nordico-volumen-isquios-futbol-metaanalisis-2025",
    "seccion": "roturas",
    "subtema": "Isquiotibiales (prevención)",
