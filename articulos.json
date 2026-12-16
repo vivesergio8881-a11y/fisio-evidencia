@@ -5,6 +5,50 @@
  },
  "articulos": [
   {
+   "id": "nordico-volumen-isquios-futbol-metaanalisis-2025",
+   "seccion": "roturas",
+   "subtema": "Isquiotibiales (prevención)",
+   "tipo": "Metaanálisis",
+   "titulo": "Volumen alto frente a bajo del curl nórdico en la arquitectura muscular y la fuerza excéntrica de los isquiotibiales en futbolistas",
+   "titulo_original": "Effect of high vs. low volume of the nordic hamstring curl on hamstring muscle architecture and eccentric strength in soccer players: a systematic review and meta-analysis",
+   "autores": "Cholp J, Zemková E",
+   "revista": "Frontiers in Physiology",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12572617/",
+   "añadido": "2026-12-16",
+   "mini": "En 11 estudios con futbolistas, el nórdico a volumen alto (2-3 series de 8-12, 2-3 veces por semana) mejoró la fuerza excéntrica (g = 0,77) y alargó los fascículos (g = 0,43). El volumen bajo mejoró la fuerza (g = 0,46) pero no cambió la arquitectura.",
+   "claves": [
+    "Estudia si el volumen del ejercicio nórdico de isquiotibiales cambia sus efectos en la fuerza excéntrica y en la arquitectura del músculo (longitud de fascículo, grosor y ángulo de penación) en futbolistas, factores ligados al riesgo de rotura.",
+    "Revisión sistemática y metaanálisis según PRISMA, con búsqueda en PubMed, Web of Science y Scopus. 11 estudios con futbolistas aficionados, semiprofesionales y profesionales de ambos sexos, de 7 a 50 jugadores por estudio. Volumen alto: 2-3 series de 8-12 repeticiones, 2-3 veces por semana. Volumen bajo: 1-2 series de 3-5 repeticiones, 1-2 veces por semana.",
+    "Volumen alto: fuerza excéntrica g = 0,77 (IC 95 % 0,49-1,06), longitud de fascículo g = 0,43 (0,20-0,65) y grosor muscular g = 0,48 (0,28-0,68); el ángulo de penación no cambió. Volumen bajo: fuerza excéntrica g = 0,46 (0,06-0,87), sin cambios en la arquitectura. El pico de par excéntrico en isocinético no mejoró con ninguno (g ≈ 0,04).",
+    "Si el objetivo es alargar fascículos y engrosar el bíceps femoral (por ejemplo, en prevención o tras una rotura), hace falta volumen alto. El volumen bajo puede servir para mantener la fuerza excéntrica en temporada, cuando hay poco tiempo.",
+    "Calidad media moderada (TESTEX 8/15) y riesgo de sesgo con algunas dudas. Solo 3 estudios probaron volumen bajo y 5 midieron arquitectura. Los métodos de medida variaron (NordBord frente a isocinético), 3 estudios no tenían grupo control y el artículo no es coherente en el número de estudios analizados."
+   ]
+  },
+  {
+   "id": "rehabilitacion-tras-alta-uci-metaanalisis-2024",
+   "seccion": "uci",
+   "subtema": "Síndrome post-UCI",
+   "tipo": "Metaanálisis",
+   "titulo": "Eficacia de la rehabilitación intensificada iniciada tras el alta hospitalaria para mejorar la calidad de vida en supervivientes de UCI",
+   "titulo_original": "Efficacy of Enhanced Rehabilitation Initiated After Hospital Discharge to Improve Quality of Life in Survivors of Critical Care: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "autores": "Shimizu M, Yoshihiro S, Watanabe S, Aikawa G, Fujinami Y, Kawamura Y, Matsuoka A, Nakanishi N, Shida H, Sugimoto K, Taito S, Inoue S",
+   "revista": "Cureus",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11700221",
+   "añadido": "2026-12-16",
+   "mini": "En 9 ensayos (573 supervivientes de UCI), la rehabilitación intensificada tras el alta no mejoró el componente físico de la calidad de vida (SF-36 PCS +3,0; p = 0,18). Sí mejoró el componente mental (+7,3 puntos; p = 0,006), con certeza baja.",
+   "claves": [
+    "Estudia si una rehabilitación más intensa, frecuente o larga que la habitual, empezada después del alta hospitalaria, mejora la calidad de vida, la función física y la salud mental de los supervivientes de UCI.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados, registrada en PROSPERO, con búsqueda hasta enero de 2024, riesgo de sesgo con RoB 2 y certeza con GRADE. 9 ensayos con 573 adultos (288 intervención, 285 control) de cinco países. Programas físicos, ocupacionales, de deglución, respiratorios o cognitivos de 4 semanas a 6 meses, en casa o en el hospital.",
+    "SF-36 componente físico: +3,03 (IC 95 % −1,37 a 7,43; p = 0,18). SF-36 componente mental: +7,27 (2,08 a 12,46; p = 0,006). Función física: SMD 0,14 (p = 0,43). Depresión HADS-D: −1,26 (p = 0,26). Mortalidad RR 1,42 (0,62 a 3,27), sin diferencia clara. Siete estudios no tuvieron eventos adversos; uno tuvo un evento grave que requirió ingreso.",
+    "La rehabilitación tras el alta de UCI no ha demostrado mejorar la función física medida a corto plazo, aunque puede ayudar a la salud mental. Es segura, pero conviene individualizarla y monitorizar a estos pacientes frágiles.",
+    "Pocos estudios y muestras pequeñas (los análisis de calidad de vida se basan en 2 estudios y 79 pacientes). Intervenciones y escalas muy distintas, medición casi siempre justo al terminar y búsqueda limitada a inglés y japonés. Certeza baja o muy baja en todos los resultados."
+   ]
+  },
+  {
    "id": "pure-covid-rehabilitacion-pulmonar-ensayo-2025",
    "seccion": "respiratorio",
    "subtema": "COVID persistente",
