@@ -236,6 +236,528 @@
    "mp4": "videos/esguince-lateral-de-tobillo.mp4",
    "poster": "videos/esguince-lateral-de-tobillo.jpg",
    "voz": "Narración: voz de ElevenLabs (Lauli)"
+  },
+  {
+   "id": "tendinopatia-aquilea",
+   "t": "Tendinopatía aquílea",
+   "zona": "Tobillo y pie",
+   "intro": "Qué es, cómo se reconoce y cómo se trata, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "achilles",
+     "txt": "¿Te duele el tendón de Aquiles, unos centímetros por encima del talón? Es la tendinopatía aquílea, muy típica en corredores. Aparece cuando el tendón recibe más carga de la que tolera.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "chips",
+     "txt": "Las pistas: rigidez y dolor al levantarte por la mañana, dolor al apretar el tendón, y dolor al correr o saltar que va a más con la carga.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "La base: ejercicio de carga",
+     "vis": "heelraise",
+     "txt": "La base del tratamiento es el ejercicio de carga: elevaciones de talón, de pie, con peso y de forma lenta.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Excéntricos o fuerza lenta",
+     "vis": "compare",
+     "txt": "En un ensayo, los excéntricos y la fuerza pesada y lenta mejoraron igual a las doce semanas y al año. Con la fuerza lenta, los pacientes quedaron más satisfechos.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "¿Puedo seguir corriendo?",
+     "vis": "painM",
+     "txt": "¿Puedes seguir corriendo? Sí, si el dolor no pasa de cinco sobre diez y al día siguiente no ha empeorado. Así se vio en un ensayo.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "En resumen",
+     "vis": "checks",
+     "txt": "En resumen: carga progresiva, controla el dolor y ten paciencia: suele llevar doce semanas o más.",
+     "cita": [
+      1
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "Martin RL, et al. Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision 2018. JOSPT 2018;48(5):A1-A38.",
+     "tipo": "Guía clínica",
+     "url": "https://doi.org/10.2519/jospt.2018.0302"
+    },
+    {
+     "t": "Beyer R, et al. Heavy Slow Resistance Versus Eccentric Training as Treatment for Achilles Tendinopathy: A Randomized Controlled Trial. Am J Sports Med 2015;43(7):1704-11.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26018970/"
+    },
+    {
+     "t": "Silbernagel KG, et al. Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy. Am J Sports Med 2007;35(6):897-906.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://doi.org/10.1177/0363546506298279"
+    }
+   ],
+   "mp4": "videos/tendinopatia-aquilea.mp4",
+   "poster": "videos/tendinopatia-aquilea.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
+  },
+  {
+   "id": "epicondilalgia-lateral",
+   "t": "Epicondilalgia lateral",
+   "zona": "Codo",
+   "intro": "El «codo de tenista»: qué es y cómo se trata, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "elbow",
+     "txt": "¿Te duele la parte de fuera del codo al coger una taza o al dar la mano? Es la epicondilalgia lateral, el famoso codo de tenista. Afecta a los tendones que extienden la muñeca.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "chips",
+     "txt": "Duele al agarrar con fuerza, al presionar el epicóndilo y al extender la muñeca contra resistencia.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "¿Y la infiltración?",
+     "vis": "compare",
+     "txt": "¿Y la infiltración de corticoide? Alivia rápido, pero al año los resultados son peores y hay más recaídas que con una inyección placebo.",
+     "cita": [
+      2,
+      3
+     ]
+    },
+    {
+     "tit": "Fisioterapia que funciona",
+     "vis": "wrist",
+     "txt": "La fisioterapia con ejercicio de fuerza de muñeca y movilización con movimiento mejoró más que esperar durante las primeras semanas.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "Ajusta la carga",
+     "vis": "checks",
+     "txt": "Ajusta la carga: evita lo que más duele, pero sigue usando el brazo.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Buena noticia",
+     "vis": "timeline",
+     "txt": "Buena noticia: la mayoría mejora en un año. Mejor ejercicio y paciencia que infiltraciones.",
+     "cita": [
+      3
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "Coombes BK, Bisset L, Vicenzino B. Management of lateral elbow tendinopathy: one size does not fit all. JOSPT 2015;45(11):938-49.",
+     "tipo": "Revisión clínica",
+     "url": "https://doi.org/10.2519/jospt.2015.5841"
+    },
+    {
+     "t": "Coombes BK, et al. Effect of corticosteroid injection, physiotherapy, or both on clinical outcomes in patients with unilateral lateral epicondylalgia. JAMA 2013;309(5):461-9.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23385272/"
+    },
+    {
+     "t": "Bisset L, et al. Mobilisation with movement and exercise, corticosteroid injection, or wait and see for tennis elbow: randomised trial. BMJ 2006;333:939.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://doi.org/10.1136/bmj.38961.584653.AE"
+    }
+   ],
+   "mp4": "videos/epicondilalgia-lateral.mp4",
+   "poster": "videos/epicondilalgia-lateral.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
+  },
+  {
+   "id": "sindrome-subacromial",
+   "t": "Dolor de hombro subacromial",
+   "zona": "Hombro",
+   "intro": "El antiguo «pinzamiento»: qué es y cómo se trata, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "shoulder",
+     "txt": "¿Te duele el hombro por fuera al levantar el brazo? Es el dolor de hombro subacromial, lo que antes se llamaba pinzamiento. Implica sobre todo al manguito rotador.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "chips",
+     "txt": "Lo típico: dolor al elevar el brazo, al dormir sobre ese lado y al hacer fuerza por encima de la cabeza.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "¿Operar?",
+     "vis": "compare",
+     "txt": "¿Operar? La cirugía de descompresión no fue mejor que una cirugía placebo. Por eso una guía de la BMJ recomienda no hacerla.",
+     "cita": [
+      2,
+      1
+     ]
+    },
+    {
+     "tit": "Lo que funciona: ejercicio",
+     "vis": "extrot",
+     "txt": "Lo que funciona es el ejercicio específico: fuerza del manguito rotador y control de la escápula, con cargas progresivas.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "Menos cirugías",
+     "vis": "bars",
+     "txt": "En un ensayo, tras este programa solo el veinte por ciento quiso operarse, frente al sesenta y tres por ciento del grupo control.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "En resumen",
+     "vis": "checks",
+     "txt": "En resumen: ejercicio específico y progresivo primero. La cirugía de descompresión no aporta beneficio.",
+     "cita": [
+      1
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "Vandvik PO, et al. Subacromial decompression surgery for adults with shoulder pain: a clinical practice guideline. BMJ 2019;364:l294.",
+     "tipo": "Guía clínica",
+     "url": "https://doi.org/10.1136/bmj.l294"
+    },
+    {
+     "t": "Beard DJ, et al. Arthroscopic subacromial decompression for subacromial shoulder pain (CSAW): a placebo-controlled randomised surgical trial. Lancet 2018;391:329-38.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29169668/"
+    },
+    {
+     "t": "Holmgren T, et al. Effect of specific exercise strategy on need for surgery in patients with subacromial impingement syndrome: randomised controlled study. BMJ 2012;344:e787.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://www.bmj.com/content/344/bmj.e787"
+    }
+   ],
+   "mp4": "videos/sindrome-subacromial.mp4",
+   "poster": "videos/sindrome-subacromial.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
+  },
+  {
+   "id": "fascitis-plantar",
+   "t": "Fascitis plantar",
+   "zona": "Tobillo y pie",
+   "intro": "Dolor de talón: qué es y cómo se trata, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "plantar",
+     "txt": "¿Te duele el talón al dar los primeros pasos de la mañana? Puede ser una fascitis plantar: la fascia que va del talón a los dedos se irrita por exceso de carga.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "chips",
+     "txt": "Duele en la parte interna del talón, sobre todo al levantarte o tras estar sentado, y al presionar esa zona.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Ejercicio clave",
+     "vis": "towel",
+     "txt": "Un ejercicio clave: elevación de talón a una pierna, con una toalla enrollada bajo los dedos, lento y con carga. En un ensayo, a los tres meses mejoró más el dolor que solo estirar.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "Qué más ayuda",
+     "vis": "cards",
+     "txt": "También ayudan los estiramientos de la fascia y del gemelo, y el vendaje y las plantillas a corto plazo. Si no mejora, las ondas de choque son una opción.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Buena noticia",
+     "vis": "timeline",
+     "txt": "La buena noticia: la mayoría de los casos se resuelve en menos de un año.",
+     "cita": [
+      3
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "Koc TA Jr, et al. Heel Pain – Plantar Fasciitis: Revision 2023. JOSPT 2023;53(12):CPG1-CPG39.",
+     "tipo": "Guía clínica",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38037331/"
+    },
+    {
+     "t": "Rathleff MS, et al. High-load strength training improves outcome in patients with plantar fasciitis: a randomized controlled trial with 12 months follow-up. Scand J Med Sci Sports 2015;25(3):e292-300.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25145882/"
+    },
+    {
+     "t": "Buchbinder R. Plantar fasciitis. N Engl J Med 2004;350:2159-66.",
+     "tipo": "Revisión clínica",
+     "url": "https://doi.org/10.1056/NEJMcp032745"
+    }
+   ],
+   "mp4": "videos/fascitis-plantar.mp4",
+   "poster": "videos/fascitis-plantar.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
+  },
+  {
+   "id": "lumbalgia-inespecifica",
+   "t": "Lumbalgia inespecífica",
+   "zona": "Columna",
+   "intro": "Dolor lumbar sin una causa concreta: qué hacer, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "spine",
+     "txt": "¿Te duele la parte baja de la espalda sin una causa concreta? Es la lumbalgia inespecífica: así son nueve de cada diez lumbalgias.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "¿Hace falta una resonancia?",
+     "vis": "cards",
+     "txt": "¿Hace falta una resonancia? Casi nunca. Si no hay signos de alarma, no cambia el tratamiento.",
+     "cita": [
+      2,
+      1
+     ]
+    },
+    {
+     "tit": "Signos de alarma",
+     "vis": "cards",
+     "txt": "Consulta pronto si hay fiebre, pérdida de fuerza en las piernas o problemas para orinar.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "Mantente activo",
+     "vis": "walk",
+     "txt": "Lo que ayuda: seguir con tu día a día y evitar el reposo en cama.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "Si el dolor dura: ejercicio",
+     "vis": "trio",
+     "txt": "Si el dolor dura, el ejercicio es lo que más respaldo tiene. El tipo importa menos que hacerlo.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "Buena noticia",
+     "vis": "timeline",
+     "txt": "Buena noticia: la mayoría mejora mucho en las primeras seis semanas.",
+     "cita": [
+      4
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "Maher C, Underwood M, Buchbinder R. Non-specific low back pain. Lancet 2017;389:736-47.",
+     "tipo": "Revisión clínica",
+     "url": "https://doi.org/10.1016/S0140-6736(16)30970-9"
+    },
+    {
+     "t": "NICE. Low back pain and sciatica in over 16s: assessment and management (NG59). 2016, actualizada 2020.",
+     "tipo": "Guía clínica",
+     "url": "https://www.nice.org.uk/guidance/ng59"
+    },
+    {
+     "t": "Hayden JA, et al. Exercise therapy for chronic low back pain. Cochrane Database Syst Rev 2021;9:CD009790.",
+     "tipo": "Revisión sistemática",
+     "url": "https://doi.org/10.1002/14651858.CD009790.pub2"
+    },
+    {
+     "t": "da C Menezes Costa L, et al. The prognosis of acute and persistent low-back pain: a meta-analysis. CMAJ 2012;184(11):E613-24.",
+     "tipo": "Metaanálisis",
+     "url": "https://doi.org/10.1503/cmaj.111271"
+    }
+   ],
+   "mp4": "videos/lumbalgia-inespecifica.mp4",
+   "poster": "videos/lumbalgia-inespecifica.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
+  },
+  {
+   "id": "sindrome-de-dolor-femoropatelar",
+   "t": "Dolor femoropatelar",
+   "zona": "Rodilla",
+   "intro": "Dolor alrededor de la rótula: qué es y cómo se trata, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "kneePF",
+     "txt": "¿Te duele alrededor o detrás de la rótula? Es el dolor femoropatelar, muy común en corredores y en jóvenes activos.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "chips",
+     "txt": "Empeora al ponerte en cuclillas, al subir o bajar escaleras y tras mucho rato sentado.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "La base: ejercicio",
+     "vis": "hipknee",
+     "txt": "El tratamiento con más respaldo es el ejercicio de fuerza de cadera y de rodilla, mejor las dos juntas.",
+     "cita": [
+      1,
+      2
+     ]
+    },
+    {
+     "tit": "Qué más ayuda",
+     "vis": "cards",
+     "txt": "Las plantillas y el vendaje de rótula pueden ayudar a corto plazo, siempre junto al ejercicio.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "En resumen",
+     "vis": "checks",
+     "txt": "En resumen: ejercicio de cadera y rodilla, ajusta la carga y ten constancia.",
+     "cita": [
+      2
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "Crossley KM, et al. 2016 Patellofemoral pain consensus statement from the 4th International Patellofemoral Pain Research Retreat, Manchester. Part 2. BJSM 2016;50:844-52.",
+     "tipo": "Consenso",
+     "url": "https://doi.org/10.1136/bjsports-2016-096268"
+    },
+    {
+     "t": "Willy RW, et al. Patellofemoral Pain. Clinical Practice Guidelines. JOSPT 2019;49(9):CPG1-CPG95.",
+     "tipo": "Guía clínica",
+     "url": "https://doi.org/10.2519/jospt.2019.0302"
+    },
+    {
+     "t": "Collins NJ, et al. 2018 Consensus statement on exercise therapy and physical interventions to treat patellofemoral pain. BJSM 2018;52:1170-8.",
+     "tipo": "Consenso",
+     "url": "https://doi.org/10.1136/bjsports-2018-099397"
+    }
+   ],
+   "mp4": "videos/sindrome-de-dolor-femoropatelar.mp4",
+   "poster": "videos/sindrome-de-dolor-femoropatelar.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
+  },
+  {
+   "id": "lesion-de-isquiotibiales",
+   "t": "Lesión de isquiotibiales",
+   "zona": "Muslo y pierna",
+   "intro": "El «pinchazo» detrás del muslo: recuperación y prevención, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "thigh",
+     "txt": "¿Un pinchazo detrás del muslo al esprintar? Es una lesión de isquiotibiales, de las más frecuentes en el deporte.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "chips",
+     "txt": "Suele pasar al esprintar. Duele al contraer el músculo, al estirarlo y al tocar la zona.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "Ejercicios en alargamiento",
+     "vis": "bars",
+     "txt": "En un ensayo con futbolistas, los ejercicios en alargamiento les devolvieron al juego en veintiocho días, frente a cincuenta y uno.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "Volver a correr",
+     "vis": "steps",
+     "txt": "Para volver, progresa la carrera poco a poco hasta esprintar sin dolor, y recupera toda la fuerza.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "Prevención",
+     "vis": "nordic",
+     "txt": "Para prevenirla, el ejercicio nórdico reduce estas lesiones casi a la mitad.",
+     "cita": [
+      4
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "Ekstrand J, et al. Hamstring injuries have increased by 4% annually in men’s professional football, since 2001. BJSM 2016;50:731-7.",
+     "tipo": "Estudio de cohortes",
+     "url": "https://doi.org/10.1136/bjsports-2015-095359"
+    },
+    {
+     "t": "Askling CM, et al. Acute hamstring injuries in Swedish elite football: a prospective randomised controlled clinical trial comparing two rehabilitation protocols. BJSM 2013;47:953-9.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://doi.org/10.1136/bjsports-2013-092165"
+    },
+    {
+     "t": "van der Horst N, et al. Return to play after hamstring injuries in football (soccer): a worldwide Delphi procedure. BJSM 2017;51:1583-91.",
+     "tipo": "Consenso",
+     "url": "https://doi.org/10.1136/bjsports-2016-097206"
+    },
+    {
+     "t": "van Dyk N, et al. Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries. BJSM 2019;53:1362-70.",
+     "tipo": "Metaanálisis",
+     "url": "https://doi.org/10.1136/bjsports-2018-100045"
+    }
+   ],
+   "mp4": "videos/lesion-de-isquiotibiales.mp4",
+   "poster": "videos/lesion-de-isquiotibiales.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
   }
  ]
 }
