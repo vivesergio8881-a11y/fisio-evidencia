@@ -133,6 +133,7 @@ main.list{padding-top:18px;padding-bottom:70px}
 .ctr .btn{min-width:48px}
 .sub2{font-size:16px;line-height:1.6;margin:12px 0 4px;min-height:5em}
 .cit{border:0;background:var(--soft);color:var(--ac);border-radius:6px;padding:2px 8px;font-size:12.5px;font-weight:600;cursor:pointer;min-height:28px}
+.mp4{width:100%;aspect-ratio:1/1;border-radius:14px;background:#06122a;margin-top:12px;display:block}
 .fte{padding:10px 0;border-top:1px solid var(--line);font-size:14px}
 .fte b{color:var(--ac);margin-right:6px}
 .fte.hl{background:var(--soft);border-radius:8px;padding:10px}
@@ -314,7 +315,7 @@ function open(id){
    <button class="btn" data-sav="${esc(a.id)}" aria-pressed="${!!st.guard[a.id]}">${st.guard[a.id]?'Guardado':'Guardar'}</button></div>`;
   $('#sheet').hidden=false;$('#panel').scrollTop=0;$('#cls').focus();
 }
-const shut=()=>{vplay=false;stopV();V=null;$('#sheet').hidden=true;if(view==='articulos')renderArt()};
+const shut=()=>{vplay=false;stopV();document.querySelectorAll('video').forEach(x=>x.pause());V=null;$('#sheet').hidden=true;if(view==='articulos')renderArt()};
 const EVO=['Alta','Moderada','Baja','Muy baja','Sin efecto demostrado'];
 const evc=e=>'ev ev-'+norm(e).replace(/\s+/g,'-');
 const evr=e=>{const i=EVO.indexOf(e);return i<0?9:i};
@@ -358,7 +359,7 @@ let vids=[],vnota='',V=null,vi=0,vplay=false,vvoz=true,vT=null,vStart=0,vDur=0,v
 const synth=window.speechSynthesis;
 function renderVid(){
   $('#vnota').textContent=vnota;
-  $('#vlist').innerHTML=vids.length?vids.map(v=>`<button class="mq vid" data-vid="${esc(v.id)}"><span class="th">▶</span><span><span class="meta"><span class="pill">${esc(v.zona)}</span><span>${v.escenas.length} escenas · ${v.fuentes.length} fuentes</span></span><h3>${esc(v.t)}</h3><p>${esc(v.intro)}</p></span></button>`).join(''):'<div class="empty">Cargando…</div>';
+  $('#vlist').innerHTML=vids.length?vids.map(v=>`<button class="mq vid" data-vid="${esc(v.id)}">${v.poster?`<img class="th" src="../${esc(v.poster)}" alt="" style="object-fit:cover">`:'<span class="th">▶</span>'}<span><span class="meta"><span class="pill">${esc(v.zona)}</span><span>${v.escenas.length} escenas · ${v.fuentes.length} fuentes</span></span><h3>${esc(v.t)}</h3><p>${esc(v.intro)}</p></span></button>`).join(''):'<div class="empty">Cargando…</div>';
 }
 const items=(a,d=.3)=>`<ul class="sitems">${(a||[]).map((x,i)=>`<li style="animation-delay:${(.4+i*1.1).toFixed(1)}s">${esc(x)}</li>`).join('')}</ul>`;
 const half=(svg,it)=>`<div class="half">${svg}${items(it)}</div>`;
@@ -383,14 +384,14 @@ function openVid(id){
   $('#panel').innerHTML=`<button class="close" id="cls" aria-label="Cerrar">×</button>
    <div class="meta"><span class="pill">${esc(V.zona)}</span><span>Vídeo con evidencia</span></div>
    <h2 id="dTit">${esc(V.t)}</h2>
-   <div class="stage" id="stage"></div>
+   ${V.mp4?`<video class="mp4" src="../${esc(V.mp4)}" poster="../${esc(V.poster||'')}" controls playsinline preload="metadata"></video><p class="dnum" style="margin-top:8px">Cada escena del vídeo muestra abajo el artículo que la respalda. Lista completa:</p>`:`<div class="stage" id="stage"></div>
    <div class="bar" id="vbar">${V.escenas.map(()=>'<span><i></i></span>').join('')}</div>
    <div class="ctr"><button class="btn" data-vc="prev" aria-label="Anterior">⏮</button><button class="btn pri" data-vc="play" id="vpl">▶ Reproducir</button><button class="btn" data-vc="next" aria-label="Siguiente">⏭</button><button class="btn" data-vc="voz" aria-pressed="${vvoz}" id="vvz">${vvoz?'Voz: sí':'Voz: no'}</button></div>
    <p class="sub2" id="vsub"></p>
-   <div id="vcit"></div>
+   <div id="vcit"></div>`}
    <dl><dt>Fuentes del vídeo</dt><dd id="vfte">${V.fuentes.map((f,i)=>`<div class="fte" id="f${i+1}"><b>[${i+1}]</b>${esc(f.t)} <span class="pill">${esc(f.tipo)}</span> ${safeUrl(f.url)?`<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener" style="color:var(--ac)">Abrir</a>`:''}</div>`).join('')}</dd></dl>
    <p class="aviso">${esc(vnota)}</p>`;
-  $('#sheet').hidden=false;$('#panel').scrollTop=0;scene(false);$('#cls').focus();
+  $('#sheet').hidden=false;$('#panel').scrollTop=0;if(!V.mp4)scene(false);$('#cls').focus();
 }
 function stopV(){clearTimeout(vT);vT=null;if(synth)synth.cancel()}
 function bar(){document.querySelectorAll('#vbar i').forEach((x,i)=>{x.style.transition='none';x.style.width=i<vi?'100%':'0'})}
