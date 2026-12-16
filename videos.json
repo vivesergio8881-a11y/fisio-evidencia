@@ -126,7 +126,19 @@
    ],
    "mp4": "videos/tendinopatia-rotuliana.mp4",
    "poster": "videos/tendinopatia-rotuliana.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor en el tendón rotuliano, bajo la rótula, por más carga de la que tolera. El reposo calma pero no cura: lo que funciona es la carga progresiva en fases (isométricos, fuerza pesada y lenta, ejercicios rápidos y saltos), aceptando dolor de hasta 3/10. Suele llevar 3 meses o más.",
+   "maq": [
+    {
+     "id": "ondas-choque",
+     "p": "Tendinopatía rotuliana"
+    },
+    {
+     "id": "epi",
+     "p": "Tendinopatía rotuliana"
+    }
+   ],
+   "maqNota": "Evidencia baja en ambos. Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   },
   {
    "id": "esguince-lateral-de-tobillo",
@@ -235,7 +247,10 @@
    ],
    "mp4": "videos/esguince-lateral-de-tobillo.mp4",
    "poster": "videos/esguince-lateral-de-tobillo.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Lesión del ligamento peroneoastragalino anterior al torcer el pie hacia dentro. Las reglas de Ottawa dicen cuándo hacer radiografía. Mejor soporte funcional (ortesis o vendaje) que inmovilizar, y ejercicio de equilibrio para recuperar función y evitar recaídas.",
+   "maq": [],
+   "maqNota": "Ningún aparato ha demostrado una ventaja clara (ultrasonido y alto voltaje: evidencia muy baja). La base es el soporte funcional y el ejercicio de equilibrio."
   },
   {
    "id": "tendinopatia-aquilea",
@@ -311,7 +326,19 @@
    ],
    "mp4": "videos/tendinopatia-aquilea.mp4",
    "poster": "videos/tendinopatia-aquilea.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor en el tendón de Aquiles, unos centímetros sobre el talón, con rigidez por la mañana. El tratamiento base es el ejercicio de carga (elevaciones de talón lentas y con peso). Se puede seguir corriendo si el dolor no pasa de 5/10 y no empeora al día siguiente. Suele llevar 12 semanas o más.",
+   "maq": [
+    {
+     "id": "ondas-choque",
+     "p": "Tendinopatía aquílea de porción media e insercional"
+    },
+    {
+     "id": "laser",
+     "p": "Tendinopatías (epicondilalgia, Aquiles)"
+    }
+   ],
+   "maqNota": "Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   },
   {
    "id": "epicondilalgia-lateral",
@@ -388,7 +415,19 @@
    ],
    "mp4": "videos/epicondilalgia-lateral.mp4",
    "poster": "videos/epicondilalgia-lateral.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor en la cara externa del codo («codo de tenista») por sobrecarga de los extensores de la muñeca. La infiltración de corticoide alivia rápido pero empeora el resultado al año. Funcionan el ejercicio de fuerza de muñeca, la movilización con movimiento y ajustar la carga. La mayoría mejora en un año.",
+   "maq": [
+    {
+     "id": "laser",
+     "p": "Tendinopatías (epicondilalgia, Aquiles)"
+    },
+    {
+     "id": "neuromodulacion",
+     "p": "Dolor musculoesquelético (hombro, lumbalgia, epicondilalgia)"
+    }
+   ],
+   "maqNota": "Evidencia baja en ambos. Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   },
   {
    "id": "sindrome-subacromial",
@@ -465,7 +504,25 @@
    ],
    "mp4": "videos/sindrome-subacromial.mp4",
    "poster": "videos/sindrome-subacromial.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor en la parte externa del hombro al elevar el brazo (antes «pinzamiento»). La cirugía de descompresión no es mejor que una cirugía placebo. Lo que funciona es el ejercicio específico y progresivo de manguito rotador y escápula.",
+   "maq": [
+    {
+     "id": "neuromodulacion",
+     "p": "Dolor musculoesquelético (hombro, lumbalgia, epicondilalgia)"
+    },
+    {
+     "id": "ondas-choque",
+     "p": "Tendinopatía calcificante del hombro",
+     "n": "Solo si hay calcificación en el tendón (tendinopatía calcificante)."
+    },
+    {
+     "id": "ultrasonido",
+     "p": "Tendinopatía calcificante del hombro",
+     "n": "Solo si hay calcificación; hoy se prefieren las ondas de choque."
+    }
+   ],
+   "maqNota": "Sin calcificación, ningún aparato ha demostrado un beneficio claro. Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   },
   {
    "id": "fascitis-plantar",
@@ -533,7 +590,28 @@
    ],
    "mp4": "videos/fascitis-plantar.mp4",
    "poster": "videos/fascitis-plantar.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor en la parte interna del talón, sobre todo en los primeros pasos de la mañana. Base: fuerza con elevación de talón (toalla bajo los dedos), estiramientos de fascia y gemelo, y plantillas o vendaje a corto plazo. La mayoría se resuelve en menos de un año.",
+   "maq": [
+    {
+     "id": "ondas-choque",
+     "p": "Fascitis plantar crónica",
+     "n": "Opción si no mejora tras unos meses de ejercicio. Mejor que placebo a 3-6 meses."
+    },
+    {
+     "id": "laser",
+     "p": "Fascitis plantar"
+    },
+    {
+     "id": "epi",
+     "p": "Fascitis plantar"
+    },
+    {
+     "id": "iontoforesis",
+     "p": "Fascitis plantar (dexametasona o ácido acético)"
+    }
+   ],
+   "maqNota": "Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   },
   {
    "id": "lumbalgia-inespecifica",
@@ -615,7 +693,39 @@
    ],
    "mp4": "videos/lumbalgia-inespecifica.mp4",
    "poster": "videos/lumbalgia-inespecifica.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor lumbar sin una causa concreta (9 de cada 10 lumbalgias). Sin signos de alarma no hace falta resonancia. Lo que ayuda: seguir activo, evitar el reposo en cama y, si dura, hacer ejercicio. La mayoría mejora mucho en 6 semanas.",
+   "maq": [
+    {
+     "id": "calor",
+     "p": "Lumbalgia aguda y subaguda"
+    },
+    {
+     "id": "tens",
+     "p": "Dolor crónico (lumbalgia, artrosis)"
+    },
+    {
+     "id": "interferenciales",
+     "p": "Lumbalgia y dolor musculoesquelético"
+    },
+    {
+     "id": "tecar",
+     "p": "Dolor musculoesquelético (lumbalgia, tendinopatías, artrosis)"
+    },
+    {
+     "id": "neuromodulacion",
+     "p": "Dolor musculoesquelético (hombro, lumbalgia, epicondilalgia)"
+    },
+    {
+     "id": "rpms",
+     "p": "Dolor lumbar y musculoesquelético"
+    },
+    {
+     "id": "hidroterapia",
+     "p": "Lumbalgia crónica"
+    }
+   ],
+   "maqNota": "La tracción y el ultrasonido no han demostrado beneficio. Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   },
   {
    "id": "sindrome-de-dolor-femoropatelar",
@@ -684,7 +794,21 @@
    ],
    "mp4": "videos/sindrome-de-dolor-femoropatelar.mp4",
    "poster": "videos/sindrome-de-dolor-femoropatelar.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor alrededor o detrás de la rótula que empeora en cuclillas, escaleras y tras mucho rato sentado. El tratamiento con más respaldo es el ejercicio de fuerza de cadera y rodilla juntas. Plantillas y vendaje de rótula ayudan a corto plazo, siempre con ejercicio.",
+   "maq": [
+    {
+     "id": "biofeedback",
+     "p": "Activación del cuádriceps o del vasto medial",
+     "n": "Ayuda a activar el cuádriceps durante el ejercicio."
+    },
+    {
+     "id": "nmes",
+     "p": "Debilidad del cuádriceps tras cirugía de rodilla (LCA, prótesis)",
+     "n": "Evidencia en cirugía de rodilla, no en dolor femoropatelar."
+    }
+   ],
+   "maqNota": "No hay aparatos con evidencia específica en el dolor femoropatelar. Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   },
   {
    "id": "lesion-de-isquiotibiales",
@@ -757,7 +881,10 @@
    ],
    "mp4": "videos/lesion-de-isquiotibiales.mp4",
    "poster": "videos/lesion-de-isquiotibiales.jpg",
-   "voz": "Narración: voz de ElevenLabs (Lauli)"
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Lesión muscular detrás del muslo, típica al esprintar. Los ejercicios en alargamiento acortaron la vuelta al juego (28 frente a 51 días). Para volver: progresar la carrera hasta esprintar sin dolor y recuperar toda la fuerza. El ejercicio nórdico reduce las lesiones casi a la mitad.",
+   "maq": [],
+   "maqNota": "Ningún aparato ha demostrado acelerar la recuperación (tecarterapia y EPI: evidencia muy baja). La base es el ejercicio en alargamiento y la vuelta progresiva a correr."
   }
  ]
 }
