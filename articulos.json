@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "mecanismos-isquios-sprint-scoping-2026",
+   "seccion": "roturas",
+   "subtema": "Isquiotibiales",
+   "tipo": "Revisión de alcance",
+   "titulo": "Mecanismos de la rotura de isquiotibiales en el sprint: revisión de alcance de factores intrínsecos, biomecánicos y modificables",
+   "titulo_original": "Mechanisms of hamstring strain injuries in sprinting: an integrative scoping review",
+   "autores": "Zhu J, Huang S, Luo S, Zeng Y, Zheng L, Peng X",
+   "revista": "Frontiers in Physiology",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1943228/full",
+   "añadido": "2026-12-16",
+   "mini": "Revisión de 32 estudios (507 participantes) sobre por qué se rompe el isquiotibial al esprintar. El bíceps femoral cabeza larga es el más vulnerable, sobre todo al final de la fase de oscilación, cuando la fuerza puede llegar a 8 veces el peso corporal.",
+   "claves": [
+    "Estudia los mecanismos de la rotura de isquiotibiales durante el sprint: factores intrínsecos (anatomía), biomecánicos y modificables. Parte de que estas lesiones son el 12-16 % de las lesiones musculoesqueléticas y recidivan en el 22-34 % de los casos.",
+    "Revisión de alcance según PRISMA-ScR, registrada en OSF. Se buscó en PubMed, Web of Science y Cochrane hasta octubre de 2025 sin límite de fecha. Se incluyeron 32 estudios con 507 participantes en total (de 1 a 61 por estudio, de 18 a 30 años), sobre todo velocistas y futbolistas, más estudios en cadáver. La calidad fue alta en 24, moderada en 6 y baja en 2.",
+    "La fuerza del isquiotibial alcanza 3-4,2 veces el peso corporal en el apoyo y hasta 8 veces al final de la oscilación. Un estudio con captura de movimiento identificó una ventana de 130 ms al final de la oscilación en la que el bíceps femoral cabeza larga se alargaba un 12 % sobre su longitud en bipedestación. La incidencia citada es del 24 % en fútbol, 17 % en atletismo y 22 % en rugby.",
+    "Los isquiotibiales no funcionan como una sola unidad: el bíceps femoral cabeza larga es el punto débil, sobre todo con una aponeurosis proximal estrecha. Los factores modificables son los déficits de flexibilidad, el parón o la irregularidad en el entrenamiento, la lesión previa y el control lumbopélvico, que son objetivos razonables para la prevención y la readaptación.",
+    "Es una revisión de alcance, sin metaanálisis. La mayoría de estudios son transversales y con muestras pequeñas (uno usó solo 5 muslos de cadáver), por lo que no prueban causalidad. Los diseños son muy heterogéneos y el valor predictivo del cociente isquios-cuádriceps sigue en debate."
+   ]
+  },
+  {
+   "id": "ejercicio-chino-parkinson-metaanalisis-2026",
+   "seccion": "neuro",
+   "subtema": "Parkinson",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicios tradicionales chinos (Tai Chi, Qigong) en la función motora, el equilibrio, la marcha y la calidad de vida en la enfermedad de Parkinson",
+   "titulo_original": "Effect of traditional Chinese exercises on motor function, balance, gait, and quality of life in patients with Parkinson's disease: a systematic review and meta-analysis",
+   "autores": "Song Y, Li L, Fan T, Huang X, Zhao C",
+   "revista": "Frontiers in Neurology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12847013",
+   "añadido": "2026-12-16",
+   "mini": "En 13 ensayos (859 pacientes), Tai Chi y Qigong mejoraron la UPDRS-III en 4,3 puntos y la escala de Berg en 2,6 puntos. No mejoraron la marcha ni la calidad de vida de forma significativa.",
+   "claves": [
+    "Estudia si los ejercicios tradicionales chinos (Tai Chi, Qigong y similares) mejoran la función motora, el equilibrio, la marcha y la calidad de vida en personas con enfermedad de Parkinson, comparados con cuidados habituales o sin ejercicio.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados, según PRISMA y registrada en PROSPERO. Siete bases de datos hasta octubre de 2025. Se incluyeron 13 ensayos con 859 pacientes en estadios Hoehn-Yahr 1-4: 4 de Tai Chi, 8 de Qigong y el resto de otros ejercicios tradicionales.",
+    "UPDRS-III: diferencia de medias −4,30 (IC 95 % −5,90 a −2,70). Escala de Berg: +2,63 (IC 1,30 a 3,96). Timed Up and Go: −1,19 s (IC −2,03 a −0,35). Longitud de paso, cadencia y velocidad de marcha sin diferencia significativa. PDQ-39: −6,31 sin significación (p = 0,11), con heterogeneidad muy alta (I² = 96 %).",
+    "Tai Chi y Qigong son un complemento útil para la parte motora y el equilibrio en Parkinson leve-moderado. Los autores proponen empezar con Qigong, en programas de 12 semanas o menos y más de 3 sesiones por semana. No esperar mejoras claras en parámetros de marcha ni en calidad de vida.",
+    "La mayoría de ensayos tenía alto riesgo de sesgo de realización y detección; solo uno fue doble ciego. Hay asimetría en el gráfico de embudo (posible sesgo de publicación), heterogeneidad alta y muestras pequeñas. Algunas cifras de la discusión no coinciden con las de los resultados."
+   ]
+  },
+  {
+   "id": "entrenamiento-combinado-em-metaanalisis-2025",
+   "seccion": "neuro",
+   "subtema": "Esclerosis múltiple",
+   "tipo": "Metaanálisis",
+   "titulo": "Efectos del entrenamiento combinado en la capacidad funcional, la fatiga y la calidad de vida en la esclerosis múltiple",
+   "titulo_original": "A systematic review and meta-analysis of combined training's effects on functional capacity, fatigue, and quality of life in people with multiple sclerosis",
+   "autores": "",
+   "revista": "BMC Neurology",
+   "anio": "2025",
+   "fuente": "PubMed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41340103/",
+   "añadido": "2026-12-16",
+   "mini": "En 20 estudios (577 personas con EM), combinar varias modalidades de ejercicio mejoró la fuerza de piernas (SMD 1,04), el equilibrio (SMD 1,20) y redujo la fatiga (SMD 0,82). También mejoraron la velocidad y la resistencia de la marcha.",
+   "claves": [
+    "Estudia el efecto del entrenamiento combinado (varias modalidades de ejercicio juntas, por ejemplo fuerza y aeróbico) en la fuerza, el equilibrio, la marcha, la fatiga y la calidad de vida de personas con esclerosis múltiple.",
+    "Revisión sistemática y metaanálisis registrada en PROSPERO. Ocho bases de datos hasta el 25 de julio de 2025. Calidad valorada con la escala PEDro y efectos expresados como diferencias de medias estandarizadas (SMD). Se incluyeron 20 estudios con 577 participantes.",
+    "Fuerza de miembros inferiores: SMD 1,04 (IC 95 % 0,59-1,49). Equilibrio: SMD 1,20 (0,76-1,64). Velocidad de marcha: SMD 0,77 (0,35-1,18). Resistencia de marcha: SMD 0,96 (0,46-1,46). Calidad de vida: SMD 0,69 (0,43-0,96). Reducción de la fatiga: SMD 0,82 (0,57-1,08). Todos con p = 0,001.",
+    "Apoya prescribir programas que combinen modalidades de ejercicio en la EM, con efectos de moderados a grandes en fuerza, equilibrio y fatiga. La fatiga, uno de los síntomas más limitantes, mejora con ejercicio y no es motivo para evitarlo.",
+    "El resumen no detalla qué programas concretos se combinaron, ni dosis ni grado de discapacidad. No se informan limitaciones en el resumen. Con 577 participantes repartidos en 20 estudios, las muestras de cada ensayo son pequeñas. Cifras completas en el artículo."
+   ]
+  },
+  {
+   "id": "canto-diafragma-epoc-ensayo-2026",
+   "seccion": "respiratorio",
+   "subtema": "EPOC",
+   "tipo": "Ensayo clínico piloto",
+   "titulo": "El canto como modalidad de entrenamiento en la rehabilitación pulmonar de la EPOC: efecto en la movilidad y el grosor del diafragma",
+   "titulo_original": "Singing as training modality within pulmonary rehabilitation for COPD patients may enhance diaphragmatic function: a pilot RCT exploring impact on diaphragmatic mobility and thickness",
+   "autores": "Lv D, Qiao Z, Zhang J, Xin J, Liu K",
+   "revista": "Frontiers in Physiology",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1728597/full",
+   "añadido": "2026-12-16",
+   "mini": "En 40 pacientes con EPOC estable, 12 semanas de canto en grupo aumentaron la movilidad diafragmática en 0,6 cm y la distancia en la prueba de marcha de 6 minutos en 47 m frente a educación sanitaria. La espirometría no cambió.",
+   "claves": [
+    "Estudia si el entrenamiento con canto, como parte de la rehabilitación pulmonar, mejora la función del diafragma (movilidad y grosor medidos con ecografía), la capacidad de ejercicio y la calidad de vida en la EPOC estable.",
+    "Ensayo aleatorizado piloto de un centro en Qingdao (China). 40 pacientes: 20 a canto y 20 a educación sanitaria; se analizaron 33. Ambos con tratamiento habitual. El canto fueron 12 semanas de sesiones en grupo de 60 minutos, 2 por semana, con ejercicios respiratorios y vocales y práctica de canciones. El control recibió 12 sesiones semanales de educación sin ejercicio.",
+    "Diferencias entre grupos a favor del canto: movilidad diafragmática dinámica +0,6 cm (IC 95 % 0,1-1,3; p = 0,03), prueba de marcha de 6 minutos +47 m (18-76), SGRQ −10,8 puntos, CAT −7,3 puntos, HADS-ansiedad −2,0 y HADS-depresión −2,3. La fracción de engrosamiento diafragmático (+22 %) no fue significativa, ni el FEV1.",
+    "El canto es una opción barata y motivadora para trabajar el patrón respiratorio dentro de un programa de rehabilitación pulmonar. Mejora síntomas, tolerancia al esfuerzo y estado de ánimo, aunque no cambia la función pulmonar.",
+    "Piloto pequeño de un solo centro y 12 semanas. Pérdidas de 5 de 20 en el control y 2 de 20 en el canto, con imputación por última observación. Pacientes y monitores no cegados, solo los evaluadores. El artículo describe de forma contradictoria la distribución por sexo de los grupos."
+   ]
+  },
+  {
    "id": "tecar-artrosis-rodilla-ensayo-2024",
    "seccion": "aft",
    "subtema": "Diatermia",
