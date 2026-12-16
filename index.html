@@ -105,6 +105,37 @@ main.list{padding-top:18px;padding-bottom:70px}
 .panel dd{margin:6px 0 0;font-size:16px;line-height:1.65;max-width:68ch}
 .close{float:right;border:0;background:var(--soft);border-radius:50%;width:44px;height:44px;font-size:22px;cursor:pointer}
 .src{font-size:13.5px;color:var(--mut);margin:14px 0}
+/* vídeos */
+.vid{display:flex;gap:14px;align-items:center}
+.vid .th{flex:none;width:92px;aspect-ratio:16/10;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--ac);font-size:26px}
+.stage{position:relative;aspect-ratio:16/10;background:#06122a;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:12px 0 0}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.stage .half svg{left:54%;width:44%;top:18%;height:80%}
+.half .sitems{right:47%}
+.panel .sitems{padding:0;margin:0}
+@media (max-width:560px){.stage{aspect-ratio:1/1}.half .sitems{font-size:13px}.sitems li{padding:6px 8px;margin-bottom:6px}}
+.scn{position:absolute;inset:0;animation:fin .6s ease-out}
+@keyframes fin{from{opacity:0;transform:scale(.98)}}
+.stit{position:absolute;left:16px;top:12px;right:16px;font-family:Spectral,serif;font-size:clamp(18px,4.4vw,26px);font-weight:600}
+.snum{position:absolute;right:12px;bottom:10px;font-size:12px;color:var(--mut)}
+.sitems{position:absolute;left:16px;right:16px;top:58px;margin:0;padding:0;list-style:none;font-size:clamp(13px,3.3vw,16px)}
+.sitems li{opacity:0;transform:translateX(-10px);animation:it .5s ease-out forwards;padding:7px 10px;margin:0 0 7px;background:rgba(141,177,255,.1);border-left:3px solid var(--ac);border-radius:6px}
+@keyframes it{to{opacity:1;transform:none}}
+.pulse{animation:pu 1.4s ease-in-out infinite}
+@keyframes pu{50%{opacity:.35}}
+.grow{transform-origin:bottom;animation:gr 1s ease-out both}
+@keyframes gr{from{transform:scaleY(0)}}
+.bar{display:flex;gap:4px;margin:10px 0 0}
+.bar span{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.bar span i{display:block;height:100%;width:0;background:var(--ac)}
+.ctr{display:flex;gap:8px;align-items:center;margin:10px 0 0;flex-wrap:wrap}
+.ctr .btn{min-width:48px}
+.sub2{font-size:16px;line-height:1.6;margin:12px 0 4px;min-height:5em}
+.cit{border:0;background:var(--soft);color:var(--ac);border-radius:6px;padding:2px 8px;font-size:12.5px;font-weight:600;cursor:pointer;min-height:28px}
+.mp4{width:100%;aspect-ratio:1/1;border-radius:14px;background:#06122a;margin-top:12px;display:block}
+.fte{padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+.fte b{color:var(--ac);margin-right:6px}
+.fte.hl{background:var(--soft);border-radius:8px;padding:10px}
 </style>
 </head>
 <body>
@@ -119,6 +150,7 @@ main.list{padding-top:18px;padding-bottom:70px}
     <button class="opt" data-go="articulos"><span class="k">Evidencia</span><h2>Artículos</h2><p>Estudios recientes resumidos en español, ordenados por secciones.</p><div class="n"><b id="mTot">–</b> artículos · <b id="mNew">–</b> sin leer</div></button>
     <button class="opt" data-go="definiciones"><span class="k">Diccionario</span><h2>Patologías</h2><p>Qué es cada patología, ordenadas por zona del cuerpo.</p><div class="n"><b id="mDef">–</b> patologías</div></button>
     <button class="opt" data-go="maquinas"><span class="k">Agentes físicos y electroterapia</span><h2>Uso de máquinas</h2><p>Qué aparato usar en cada patología: efectos, parámetros, sesiones y contraindicaciones.</p><div class="n"><b id="mMaq">–</b> aparatos</div></button>
+    <button class="opt" data-go="videos"><span class="k">Aprende en vídeo</span><h2>Vídeos de patologías</h2><p>Qué es cada patología y cómo se trata, en vídeo. Cada escena cita su artículo.</p><div class="n"><b id="mVid">–</b> vídeos</div></button>
   </div>
 </div>
 
@@ -145,7 +177,7 @@ main.list{padding-top:18px;padding-bottom:70px}
   <header class="top"><div class="wrap">
     <button class="back" data-go="">← Inicio</button>
     <h1>Patologías</h1>
-    <p>Qué es cada patología, ordenadas por zona del cuerpo.</p>
+    <p>Qué es cada patología, ordenadas por zona del cuerpo. Las que tienen ▶ incluyen vídeo con evidencia.</p>
   </div></header>
   <nav class="nav"><div class="wrap">
     <div class="tabs" id="dcats" role="toolbar" aria-label="Categorías"></div>
@@ -166,6 +198,16 @@ main.list{padding-top:18px;padding-bottom:70px}
     <div class="tools"><input id="mq" type="search" placeholder="Buscar: TENS, fascitis, rodilla…" aria-label="Buscar máquina o patología"></div>
   </div></nav>
   <main class="wrap list" aria-live="polite"><div id="mlist"></div></main>
+</div>
+
+<!-- VÍDEOS -->
+<div id="vVid" hidden>
+  <header class="top"><div class="wrap">
+    <button class="back" data-go="">← Inicio</button>
+    <h1>Vídeos de patologías</h1>
+    <p id="vnota"></p>
+  </div></header>
+  <main class="wrap list" aria-live="polite"><div id="vlist"></div></main>
 </div>
 
 <div class="sheet" id="sheet" hidden><div class="panel" role="dialog" aria-modal="true" aria-labelledby="dTit" id="panel"></div></div>
@@ -202,6 +244,7 @@ function counts(){
   $('#sSav').textContent=arts.filter(a=>st.guard[a.id]).length;
   $('#mDef').textContent=defs.length;
   $('#mMaq').textContent=maqs.length||'–';
+  $('#mVid').textContent=vids.length||'–';
 }
 function tabs(){
   $('#tabs').innerHTML=SEC.map(s=>{const c=s.id==='todo'?arts.length:arts.filter(a=>a.seccion===s.id).length;
@@ -251,7 +294,7 @@ function dlist(){
   let h='',last='';
   if(!L.length)h=`<div class="empty">${defs.length?'No hay ninguna con esa búsqueda.':'Cargando definiciones…'}</div>`;
   for(const d of L){if(!ql&&!dcat&&d.cat!==last){h+=`<div class="letra">${esc(d.cat)}</div>`;last=d.cat}
-    h+=`<article class="def">${ql?`<div class="meta"><span class="pill">${esc(d.cat)}</span></div>`:''}<h3${ql?' style="margin-top:6px"':''}>${esc(d.t)}</h3><p>${esc(d.d)}</p></article>`}
+    h+=`<article class="def">${ql?`<div class="meta"><span class="pill">${esc(d.cat)}</span></div>`:''}<h3${ql?' style="margin-top:6px"':''}>${esc(d.t)}</h3><p>${esc(d.d)}</p>${vids.some(v=>v.id===d.id)?`<div class="acts" style="margin-top:10px"><button class="btn pri" data-vid="${esc(d.id)}">▶ Vídeo: qué es y cómo se trata</button></div>`:''}</article>`}
   $('#dlist').innerHTML=h;
 }
 function open(id){
@@ -270,7 +313,7 @@ function open(id){
    <button class="btn" data-sav="${esc(a.id)}" aria-pressed="${!!st.guard[a.id]}">${st.guard[a.id]?'Guardado':'Guardar'}</button></div>`;
   $('#sheet').hidden=false;$('#panel').scrollTop=0;$('#cls').focus();
 }
-const shut=()=>{$('#sheet').hidden=true;if(view==='articulos')renderArt()};
+const shut=()=>{vplay=false;stopV();document.querySelectorAll('video').forEach(x=>x.pause());V=null;$('#sheet').hidden=true;if(view==='articulos')renderArt()};
 const EVO=['Alta','Moderada','Baja','Muy baja','Sin efecto demostrado'];
 const evc=e=>'ev ev-'+norm(e).replace(/\s+/g,'-');
 const evr=e=>{const i=EVO.indexOf(e);return i<0?9:i};
@@ -310,14 +353,75 @@ function openMaq(id){
    <p class="aviso">${esc(mnota)} Niveles de evidencia orientativos, resumidos de revisiones y ensayos; no sustituyen al juicio clínico.</p>`;
   $('#sheet').hidden=false;$('#panel').scrollTop=0;$('#cls').focus();
 }
+let vids=[],vnota='',V=null,vi=0,vplay=false,vvoz=true,vT=null,vStart=0,vDur=0,vEl=0;
+const synth=window.speechSynthesis;
+function renderVid(){
+  $('#vnota').textContent=vnota;
+  $('#vlist').innerHTML=vids.length?vids.map(v=>`<button class="mq vid" data-vid="${esc(v.id)}">${v.poster?`<img class="th" src="${esc(v.poster)}" alt="" style="object-fit:cover">`:'<span class="th">▶</span>'}<span><span class="meta"><span class="pill">${esc(v.zona)}</span><span>${v.escenas.length} escenas · ${v.fuentes.length} fuentes</span></span><h3>${esc(v.t)}</h3><p>${esc(v.intro)}</p></span></button>`).join(''):'<div class="empty">Cargando…</div>';
+}
+const items=(a,d=.3)=>`<ul class="sitems">${(a||[]).map((x,i)=>`<li style="animation-delay:${(.4+i*1.1).toFixed(1)}s">${esc(x)}</li>`).join('')}</ul>`;
+const half=(svg,it)=>`<div class="half">${svg}${items(it)}</div>`;
+const SVG=b=>`<svg viewBox="0 0 320 200" aria-hidden="true">${b}</svg>`;
+function vis(e){
+  const A='#8db1ff',R='#ff6b6b',M='#a8b5cf',L='#233a62';
+  switch(e.vis){
+  case 'rodilla':return SVG(`<path d="M150 40 L150 95" stroke="${M}" stroke-width="22" stroke-linecap="round"/><ellipse cx="160" cy="100" rx="16" ry="20" fill="#cfd8ea"/><path d="M164 118 Q170 140 166 160" stroke="${R}" stroke-width="7" fill="none" class="pulse"/><path d="M150 120 L150 185" stroke="${M}" stroke-width="20" stroke-linecap="round"/><circle cx="164" cy="122" r="11" fill="none" stroke="${R}" stroke-width="2" class="pulse"/><text x="190" y="126" fill="${R}" font-size="11">polo inferior</text><text x="190" y="152" fill="${A}" font-size="11">tendón rotuliano</text><text x="186" y="104" fill="${M}" font-size="11">rótula</text>`);
+  case 'tobillo':return SVG(`<path d="M120 30 L120 120" stroke="${M}" stroke-width="20" stroke-linecap="round"/><path d="M150 30 L150 125" stroke="${M}" stroke-width="10" stroke-linecap="round"/><path d="M110 130 Q120 150 150 150 L250 160 Q262 166 250 172 L110 172 Q96 160 110 130Z" fill="#cfd8ea"/><path d="M152 128 L172 142" stroke="${R}" stroke-width="6" stroke-linecap="round" class="pulse"/><text x="178" y="132" fill="${R}" font-size="11">peroneoastragalino anterior</text><text x="158" y="40" fill="${M}" font-size="11">peroné</text><path d="M60 100 q20 -30 40 -10" stroke="${A}" stroke-width="2" fill="none" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="${A}"/></marker></defs><text x="40" y="122" fill="${A}" font-size="11">inversión</text>`);
+  case 'balanza':return SVG(`<path d="M160 70 L160 170 M120 170 L200 170" stroke="${M}" stroke-width="4"/><g style="transform-origin:160px 70px;animation:tl 3s ease-in-out infinite alternate"><path d="M70 70 L250 70" stroke="${A}" stroke-width="4"/><rect x="50" y="78" width="60" height="34" rx="6" fill="${R}"/><text x="80" y="100" text-anchor="middle" fill="#fff" font-size="12">Carga</text><rect x="212" y="78" width="70" height="34" rx="6" fill="${A}"/><text x="247" y="100" text-anchor="middle" fill="#06122a" font-size="12">Capacidad</text></g><style>@keyframes tl{from{transform:rotate(-8deg)}to{transform:rotate(4deg)}}</style>`);
+  case 'fases':{const n=e.fase||1,lab=['Isom.','Fuerza','Veloc.','Salto'];return half(SVG(lab.map((l,i)=>`<rect class="grow" style="animation-delay:${i*.2}s" x="${30+i*70}" y="${180-(i+1)*30}" width="54" height="${(i+1)*30}" rx="5" fill="${i<n?A:L}" opacity="${i+1===n||(n===4&&i>=2)?1:.55}"/><text x="${57+i*70}" y="196" text-anchor="middle" fill="${M}" font-size="16">${l}</text>`).join('')),e.items)}
+  case 'dolor':return SVG(`${[...Array(11)].map((_,i)=>`<rect x="${20+i*26}" y="110" width="22" height="30" rx="4" fill="${i<=3?'#2f9e44':i<=6?'#e8a10c':R}" opacity="${i<=3?1:.45}"/><text x="${31+i*26}" y="156" text-anchor="middle" fill="${M}" font-size="10">${i}</text>`).join('')}<path d="M20 100 L118 100" stroke="#2f9e44" stroke-width="3"/><text x="20" y="92" fill="#8ce99a" font-size="12">Aceptable: 0-3 / 10</text><text x="20" y="180" fill="${M}" font-size="11">Revisa al día siguiente con la prueba de carga</text>`);
+  case 'ottawa':return half(SVG(`<path d="M130 20 L130 110 M165 20 L165 112" stroke="${M}" stroke-width="12" stroke-linecap="round"/><path d="M110 120 Q125 140 160 140 L280 150 Q292 156 280 162 L110 162 Q96 150 110 120Z" fill="#cfd8ea"/>${[[165,108],[128,106],[238,150],[190,128]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="7" fill="${R}" class="pulse" style="animation-delay:${i*.3}s"/>`).join('')}`),e.items);
+  case 'calendario':return SVG([...Array(7)].map((_,i)=>`<rect x="${18+i*42}" y="70" width="36" height="50" rx="6" fill="${i===4||i===5?A:L}"/><text x="${36+i*42}" y="100" text-anchor="middle" fill="${i===4||i===5?'#06122a':M}" font-size="14">${i+1}</text>`).join('')+`<text x="160" y="150" text-anchor="middle" fill="${A}" font-size="13">Día 4-5: cajón anterior más fiable</text>`);
+  case 'ortesis':return SVG(`<path d="M135 20 L135 120" stroke="${M}" stroke-width="22" stroke-linecap="round"/><path d="M118 125 Q130 150 165 150 L260 158 Q272 164 260 170 L118 170 Q102 158 118 125Z" fill="#cfd8ea"/><path d="M112 70 L158 70 L162 150 L112 152Z" fill="none" stroke="${A}" stroke-width="5" class="pulse"/><text x="175" y="80" fill="${A}" font-size="12">ortesis / vendaje</text><text x="175" y="98" fill="${M}" font-size="11">permite cargar y moverse</text>`);
+  case 'equilibrio':return SVG(`<ellipse cx="80" cy="170" rx="50" ry="8" fill="${L}"/><g style="transform-origin:80px 165px;animation:sw 2s ease-in-out infinite alternate"><circle cx="80" cy="60" r="10" fill="${A}"/><path d="M80 72 L80 120 L80 165 M80 120 L98 140 M80 85 L55 95 M80 85 L105 95" stroke="${A}" stroke-width="5" stroke-linecap="round" fill="none"/></g><style>@keyframes sw{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}</style>`)+`<ul class="sitems" style="left:46%">${(e.items||[]).map((x,i)=>`<li style="animation-delay:${(.4+i*1.1).toFixed(1)}s">${esc(x)}</li>`).join('')}</ul>`;
+  default:return items(e.items);
+  }
+}
+function openVid(id){
+  V=vids.find(x=>x.id===id);if(!V)return;vi=0;
+  $('#panel').innerHTML=`<button class="close" id="cls" aria-label="Cerrar">×</button>
+   <div class="meta"><span class="pill">${esc(V.zona)}</span><span>Vídeo con evidencia</span></div>
+   <h2 id="dTit">${esc(V.t)}</h2>
+   ${V.mp4?`<video class="mp4" src="${esc(V.mp4)}" poster="${esc(V.poster||'')}" controls playsinline preload="metadata"></video><p class="dnum" style="margin-top:8px">Cada escena del vídeo muestra abajo el artículo que la respalda. Lista completa:</p>`:`<div class="stage" id="stage"></div>
+   <div class="bar" id="vbar">${V.escenas.map(()=>'<span><i></i></span>').join('')}</div>
+   <div class="ctr"><button class="btn" data-vc="prev" aria-label="Anterior">⏮</button><button class="btn pri" data-vc="play" id="vpl">▶ Reproducir</button><button class="btn" data-vc="next" aria-label="Siguiente">⏭</button><button class="btn" data-vc="voz" aria-pressed="${vvoz}" id="vvz">${vvoz?'Voz: sí':'Voz: no'}</button></div>
+   <p class="sub2" id="vsub"></p>
+   <div id="vcit"></div>`}
+   <dl><dt>Fuentes del vídeo</dt><dd id="vfte">${V.fuentes.map((f,i)=>`<div class="fte" id="f${i+1}"><b>[${i+1}]</b>${esc(f.t)} <span class="pill">${esc(f.tipo)}</span> ${safeUrl(f.url)?`<a href="${esc(safeUrl(f.url))}" target="_blank" rel="noopener" style="color:var(--ac)">Abrir</a>`:''}</div>`).join('')}</dd></dl>
+   <p class="aviso">${esc(vnota)}</p>`;
+  $('#sheet').hidden=false;$('#panel').scrollTop=0;if(!V.mp4)scene(false);$('#cls').focus();
+}
+function stopV(){clearTimeout(vT);vT=null;if(synth)synth.cancel()}
+function bar(){document.querySelectorAll('#vbar i').forEach((x,i)=>{x.style.transition='none';x.style.width=i<vi?'100%':'0'})}
+function scene(go){
+  stopV();const e=V.escenas[vi];
+  $('#stage').innerHTML=`<div class="scn">${vis(e)}<div class="stit">${esc(e.tit)}</div><div class="snum">${vi+1}/${V.escenas.length}</div></div>`;
+  $('#vsub').textContent=e.txt;
+  $('#vcit').innerHTML=`<span class="dnum">Respaldo: </span>${(e.cita||[]).map(n=>`<button class="cit" data-cit="${n}">[${n}] ${esc((V.fuentes[n-1]?.t||'').split('.')[0].split(',')[0])} · ${esc(V.fuentes[n-1]?.tipo||'')}</button> `).join('')}`;
+  bar();$('#vpl').textContent=vplay?'⏸ Pausa':'▶ Reproducir';
+  if(!go)return;
+  const dur=Math.max(6500,e.txt.split(/\s+/).length*420);
+  const cur=document.querySelectorAll('#vbar i')[vi];
+  requestAnimationFrame(()=>{cur.style.transition=`width ${dur}ms linear`;cur.style.width='100%'});
+  let done=false;const nx=()=>{if(done||!vplay)return;done=true;if(vi<V.escenas.length-1){vi++;scene(true)}else{vplay=false;vi=V.escenas.length-1;bar();document.querySelectorAll('#vbar i').forEach(x=>x.style.width='100%');$('#vpl').textContent='↺ Repetir'}};
+  if(vvoz&&synth&&window.SpeechSynthesisUtterance){const u=new SpeechSynthesisUtterance(e.txt);u.lang='es-ES';u.rate=1;const es=synth.getVoices().find(v=>/^es[-_]ES/i.test(v.lang));if(es)u.voice=es;u.onend=()=>setTimeout(nx,700);synth.speak(u);vT=setTimeout(nx,dur+15000)}
+  else vT=setTimeout(nx,dur);
+}
+function vctl(c){
+  if(c==='play'){if($('#vpl').textContent.startsWith('↺')){vi=0}vplay=!vplay;if(vplay)scene(true);else{stopV();scene(false)}}
+  else if(c==='next'&&vi<V.escenas.length-1){vi++;scene(vplay)}
+  else if(c==='prev'&&vi>0){vi--;scene(vplay)}
+  else if(c==='voz'){vvoz=!vvoz;const b=$('#vvz');b.setAttribute('aria-pressed',vvoz);b.textContent=vvoz?'Voz: sí':'Voz: no';if(vplay)scene(true)}
+}
 function route(){
   const h=location.hash.slice(1);
   const [v,s]=h.split('/');
-  view=['articulos','definiciones','maquinas'].includes(v)?v:'';
+  view=['articulos','definiciones','maquinas','videos'].includes(v)?v:'';$('#vVid').hidden=view!=='videos';
   $('#vMenu').hidden=view!=='';$('#vArt').hidden=view!=='articulos';$('#vDef').hidden=view!=='definiciones';$('#vMaq').hidden=view!=='maquinas';
   if(view==='articulos'){const ns=SEC.some(x=>x.id===s)?s:'todo';if(ns!==sec){sec=ns;subF=''}renderArt()}
   else if(view==='definiciones')renderDef();
   else if(view==='maquinas')renderMaq();
+  else if(view==='videos')renderVid();
   else counts();
   window.scrollTo({top:0});
 }
@@ -329,6 +433,9 @@ document.addEventListener('click',e=>{
   if(t.dataset.s){location.hash='articulos'+(t.dataset.s==='todo'?'':'/'+t.dataset.s);return}
   if(t.dataset.mv){mv=t.dataset.mv;renderMaq();return}
   if(t.dataset.maq)return openMaq(t.dataset.maq);
+  if(t.dataset.vid)return openVid(t.dataset.vid);
+  if(t.dataset.vc)return vctl(t.dataset.vc);
+  if(t.dataset.cit){const f=document.getElementById('f'+t.dataset.cit);if(f){document.querySelectorAll('.fte').forEach(x=>x.classList.remove('hl'));f.classList.add('hl');f.scrollIntoView({behavior:'smooth',block:'center'})}return}
   if(t.dataset.dcat!==undefined){dcat=t.dataset.dcat;renderDef();return}
   if(t.dataset.sub!==undefined){subF=t.dataset.sub;renderArt();return}
   if(t.dataset.f){filt=t.dataset.f;document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b===t));list();return}
@@ -341,6 +448,7 @@ $('#q').addEventListener('input',e=>{q=e.target.value;list()});
 $('#dq').addEventListener('input',e=>{dq=e.target.value;dlist()});
 $('#mq').addEventListener('input',e=>{mq=e.target.value;renderMaq()});
 fetch('maquinas.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{maqs=Array.isArray(d.maquinas)?d.maquinas:[];mnota=d.nota||'';if(view==='maquinas')renderMaq();else counts()}).catch(()=>{});
+fetch('videos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(d=>{vids=Array.isArray(d.videos)?d.videos:[];vnota=d.nota||'';if(view==='videos')renderVid();else if(view==='definiciones')dlist();else counts()}).catch(()=>{});
 window.addEventListener('hashchange',route);
 route();
 
