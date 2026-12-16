@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-15",
-  "proxima": "2026-12-16"
+  "ultima": "2026-12-16",
+  "proxima": "2026-12-17"
  },
  "articulos": [
+  {
+   "id": "mstim-vs-tens-lumbalgia-2025",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "Estimulación mecánica multimodal frente a TENS para tratar y prevenir la lumbalgia crónica: ensayo aleatorizado",
+   "titulo_original": "Novel multimodal mechanical stimulation is superior to TENS to treat and prevent chronic low back pain: a randomized controlled trial",
+   "autores": "Baxter AL, Etnoyer-Slaski JL, Tucker O, Williams JAR, Swartout K, Cohen LL, Lawson ML",
+   "revista": "Frontiers in Pain Research",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/pain-research/articles/10.3389/fpain.2025.1625420/full",
+   "añadido": "2026-12-16",
+   "mini": "En 159 adultos con lumbalgia moderada o intensa, un dispositivo de calor, presión y vibración (M-Stim) alivió igual que el TENS al inicio, pero a los 3 meses pasaron a dolor crónico el 31,8 % frente al 72,7 % con TENS. El uso de opioides bajó un 44,6 % con M-Stim y subió con TENS.",
+   "claves": [
+    "Compara un dispositivo portátil de estimulación mecánica multimodal (M-Stim: calor, presión y vibración a varias frecuencias) con un TENS de 8 canales y 4 electrodos en adultos con lumbalgia. Mira el dolor, la interferencia del dolor, el paso de lumbalgia aguda a crónica y el consumo de opioides.",
+    "Ensayo aleatorizado doble ciego con control activo (NCT04494698) en dos clínicas quiropráctica de Estados Unidos, financiado por el programa HEAL de los NIH. Incluyó 159 adultos con dolor NRS de 4 o más (87 M-Stim, 72 TENS), 44 con dolor agudo y 115 con dolor crónico. Ambos grupos añadieron 30 minutos diarios del aparato a su tratamiento habitual.",
+    "El alivio inicial del M-Stim no fue inferior al del TENS y con el tiempo mejoró más el dolor y la discapacidad. A los 3 meses progresaron a dolor crónico el 31,8 % con M-Stim y el 72,7 % con TENS (RR 0,44; IC 95 % 0,23-0,85; NNT 2,4; p = 0,015). En crónicos graves, el 23,9 % con M-Stim frente al 7,1 % con TENS no tenía discapacidad a las 26 semanas (p = 0,04). El uso de opioides a 28 días cayó un 44,6 % con M-Stim (p = 0,02) y aumentó con TENS.",
+    "Para la clínica, el TENS doméstico como único complemento puede quedarse corto para evitar la cronificación de la lumbalgia aguda. Es un ensayo con un comparador activo, no un placebo, así que no dice si el TENS funciona o no frente a nada.",
+    "Se hizo solo en clínicas quiroprácticas y con muchos pacientes de accidentes de tráfico. Los subgrupos pueden tener poca potencia y no se corrigió por comparaciones múltiples. El cegamiento fue imperfecto según los índices de Bang y James. El primer autor trabajaba para la empresa que fabrica el M-Stim."
+   ]
+  },
+  {
+   "id": "puncion-seca-fascitis-plantar-metaanalisis-2024",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Metaanálisis",
+   "titulo": "Eficacia de la punción seca en la fascitis plantar: revisión sistemática y metaanálisis",
+   "titulo_original": "The effectiveness of dry needling for plantar fasciitis: a systematic review and meta-analysis",
+   "autores": "Yang A, Lin R, Xia M, Su H, He Y",
+   "revista": "Frontiers in Neurology",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11688614",
+   "añadido": "2026-12-16",
+   "mini": "Con 12 ensayos y 781 pacientes, añadir punción seca al tratamiento habitual redujo el dolor de la fascitis plantar unos 2 puntos más y mejoró la función (FFI). El efecto parece necesitar al menos un mes.",
+   "claves": [
+    "Revisa si la punción seca mejora el dolor y la función en la fascitis plantar, sola frente a otros tratamientos (infiltración de corticoides, ondas de choque, plasma rico en plaquetas, simulación) o añadida al tratamiento habitual.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados según PRISMA, con búsqueda hasta diciembre de 2022. Incluyó 12 ensayos con 781 participantes (de 20 a 111 por estudio). Las variables fueron dolor (EVA o NPRS) y función con el Foot Function Index (FFI).",
+    "Punción seca más tratamiento habitual frente a tratamiento habitual: menos dolor (IC 95 % de la diferencia de medias −2,12 a −1,76; p < 0,0001) y mejor FFI (IC −12,57 a −3,58; p = 0,004). Frente a otros tratamientos mejoró el FFI (p = 0,006) pero no el dolor (p = 0,10). El dolor al mes y después del mes favoreció a la punción seca.",
+    "Apoya la punción seca como complemento del tratamiento habitual en la fascitis plantar, con efecto que se nota a partir del primer mes. Frente a otras técnicas activas no demuestra menos dolor, así que no sustituye a otras opciones. Los efectos adversos fueron leves (dolor y hematoma) en 6 estudios.",
+    "Mucha variabilidad en los controles, los puntos tratados, la frecuencia y la técnica. La mayoría de ensayos eran pequeños y con riesgo de sesgo de selección; solo 3 cegaron al paciente y 3 al evaluador. El texto tiene una incoherencia en el FFI más allá del mes, que conviene comprobar en el artículo."
+   ]
+  },
+  {
+   "id": "estimulacion-percutanea-tibial-equilibrio-2025",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico",
+   "titulo": "Efecto agudo de la estimulación percutánea del nervio tibial sobre el control postural: ensayo aleatorizado",
+   "titulo_original": "Acute Effect of Percutaneous Tibial Nerve Stimulation on Postural Control: A Randomized Controlled Trial",
+   "autores": "Rodríguez-Rosal M, Sánchez-Sixto A, Álvarez-Barbosa F, de Hoyo Lora M",
+   "revista": "Physiotherapy Research International",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12370166",
+   "añadido": "2026-12-16",
+   "mini": "En 94 hombres sanos, la neuromodulación percutánea ecoguiada del nervio tibial redujo el área de oscilación en apoyo monopodal con ojos cerrados a las 24 y 48 h. La punción sin corriente logró lo mismo y no hubo diferencias entre grupos.",
+   "claves": [
+    "Estudia si una sesión de estimulación eléctrica percutánea del nervio tibial guiada por ecografía cambia el equilibrio en apoyo sobre una pierna, comparada con la misma punción sin corriente y con no intervenir.",
+    "Ensayo aleatorizado 1:1:1 con evaluadores cegados, registrado en ISRCTN, con 94 hombres jóvenes sanos (edad media 22,9 años): experimental 34, simulado 34 y control 28. Corriente bifásica a 10 Hz y 250 μs a la máxima intensidad tolerable durante 1,5 minutos. Se midió el centro de presiones en plataforma de fuerza con ojos abiertos y cerrados antes y a las 0, 2, 24 y 48 h.",
+    "Con ojos cerrados, el grupo experimental y el simulado redujeron el área del centro de presiones a las 24 y 48 h respecto al inicio; el control no cambió. El tamaño del efecto con ojos cerrados fue medio (eta parcial al cuadrado 0,125). Con ojos abiertos no hubo cambios. No hubo diferencias significativas entre grupos.",
+    "El efecto sobre el equilibrio no se puede atribuir a la corriente, porque la punción profunda sin estimular dio el mismo resultado. Para la clínica, no justifica usar esta técnica para mejorar el control postural en personas sanas.",
+    "Solo hombres sanos, así que no se sabe qué pasa en mujeres ni en personas con inestabilidad de tobillo. La punción simulada puede tener efecto propio. Intensidad y tiempo fijos y sin seguimiento a largo plazo. El cálculo del tamaño muestral es poco coherente en el texto."
+   ]
+  },
+  {
+   "id": "ejercicio-mhealth-cervicalgia-metaanalisis-2025",
+   "seccion": "ejercicio",
+   "subtema": "Cervical",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicio mediante salud móvil frente a ejercicio tradicional en la cervicalgia crónica: revisión sistemática y metaanálisis",
+   "titulo_original": "Comparison of Mobile Health-Based Exercise vs Traditional Exercise for Chronic Neck Pain: A Systematic Review and Meta-Analysis",
+   "autores": "He X, Zhou H, Jiang YS, Liu DC, Qi F, Wang Z",
+   "revista": "Journal of Pain Research",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12425653",
+   "añadido": "2026-12-16",
+   "mini": "Con 6 ensayos y 381 pacientes, el ejercicio pautado por aplicación o telerrehabilitación dio resultados similares al ejercicio tradicional en dolor, discapacidad y calidad de vida. Frente al ejercicio sin supervisión fue mejor en dolor (SMD −0,76) y función (SMD −0,66).",
+   "claves": [
+    "Compara el ejercicio guiado por salud móvil (telerrehabilitación, vídeos, programas por internet, a veces con supervisión en directo) con el ejercicio tradicional, presencial supervisado o hecho por el paciente por su cuenta, en adultos con cervicalgia crónica.",
+    "Revisión sistemática y metaanálisis de efectos aleatorios registrada en PROSPERO, con búsqueda hasta diciembre de 2024, RoB 2 y GRADE. Incluyó 6 ensayos con 381 participantes (191 salud móvil, 190 tradicional), edad media 41 años y un 57 % mujeres.",
+    "No hubo diferencias globales en dolor (SMD −0,31; p = 0,16; certeza moderada), discapacidad (SMD −0,33; p = 0,06; certeza baja) ni calidad de vida (p = 0,34). Frente al ejercicio tradicional sin supervisión, la salud móvil redujo más el dolor (SMD −0,76; IC 95 % −1,06 a −0,45) y la discapacidad (SMD −0,66).",
+    "Un programa de ejercicio a distancia bien estructurado puede sustituir al presencial cuando el acceso es limitado. Lo que más rinde es evitar dejar al paciente con una hoja de ejercicios sin seguimiento.",
+    "Solo seis ensayos pequeños, varios sin cegamiento y algunos de baja calidad. Posible sesgo de publicación en función y calidad de vida. Solo estudios en inglés. Hay discrepancias de cifras entre el resumen y los resultados que conviene revisar en el texto completo."
+   ]
+  },
   {
    "id": "microelectrolisis-percutanea-algoritmo-trapecio-2025",
    "seccion": "aft",
