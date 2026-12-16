@@ -7,21 +7,126 @@
    "zona": "Rodilla",
    "intro": "Qué es, cómo se reconoce y cómo se trata con carga progresiva.",
    "escenas": [
-    {"tit": "Qué es", "vis": "rodilla", "txt": "La tendinopatía rotuliana es dolor en el tendón rotuliano, justo debajo de la rótula. Es típica de deportes de salto, como baloncesto o voleibol, y está ligada a la carga que recibe el tendón.", "cita": [1]},
-    {"tit": "Cómo se reconoce", "vis": "lista", "items": ["Dolor localizado en el polo inferior de la rótula", "Aparece al cargar: saltar, sentadilla, escaleras", "Más carga, más dolor (depende de la dosis)", "Prueba útil: sentadilla a una pierna en plano inclinado"], "txt": "El dolor está muy localizado en el polo inferior de la rótula. Aparece al cargar el tendón, por ejemplo al saltar o hacer sentadilla, y aumenta cuanto mayor es la carga.", "cita": [1]},
-    {"tit": "Por qué no basta con reposar", "vis": "balanza", "txt": "El problema aparece cuando la carga supera lo que el tendón tolera. El reposo calma el dolor, pero no mejora la capacidad del tendón. Lo que funciona es ajustar la carga y aumentarla poco a poco.", "cita": [1]},
-    {"tit": "Fase 1: isométricos para el dolor", "vis": "fases", "fase": 1, "items": ["Ej.: 5 series de 45 s en prensa o extensión de rodilla", "Carga alta, sin dolor intenso", "Varias veces al día si hay mucho dolor"], "txt": "Primera fase: ejercicios isométricos, sin movimiento, por ejemplo cinco series de cuarenta y cinco segundos. En un ensayo pequeño redujeron el dolor justo después del ejercicio.", "cita": [1, 2]},
-    {"tit": "Fase 2: fuerza pesada y lenta", "vis": "fases", "fase": 2, "items": ["Sentadilla, prensa, extensión de rodilla", "Unos 3 s de subida y 3 s de bajada", "3 días por semana, cargas cada vez mayores"], "txt": "Segunda fase: fuerza pesada y lenta. En un ensayo, este entrenamiento consiguió resultados parecidos a los excéntricos a las doce semanas, y mejores a los seis meses.", "cita": [3]},
-    {"tit": "Fases 3 y 4: velocidad y salto", "vis": "fases", "fase": 4, "items": ["Fase 3: ejercicios más rápidos y pliometría suave", "Fase 4: saltos y gestos del deporte", "Vuelta progresiva al entrenamiento"], "txt": "Después se añaden ejercicios más rápidos, saltos y gestos del propio deporte, hasta volver a entrenar con normalidad.", "cita": [1, 4]},
-    {"tit": "Cómo controlar el dolor", "vis": "dolor", "txt": "Durante el ejercicio se acepta un dolor leve, de hasta tres sobre diez. Si al día siguiente la prueba de carga duele más de lo habitual, se baja la carga.", "cita": [1]},
-    {"tit": "Lo que dice la evidencia", "vis": "resumen", "items": ["Programa de carga progresiva: mejoró más la función que los excéntricos solos (24 semanas)", "La recuperación suele llevar 3 meses o más"], "txt": "En un ensayo de 2021, un programa de carga progresiva en cuatro fases mejoró más la función que los excéntricos solos a las veinticuatro semanas. La recuperación suele llevar tres meses o más.", "cita": [4]}
+    {
+     "tit": "Qué es",
+     "vis": "rodilla",
+     "txt": "La tendinopatía rotuliana es dolor en el tendón rotuliano, justo debajo de la rótula. Es típica de deportes de salto, como baloncesto o voleibol, y está ligada a la carga que recibe el tendón.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "lista",
+     "items": [
+      "Dolor localizado en el polo inferior de la rótula",
+      "Aparece al cargar: saltar, sentadilla, escaleras",
+      "Más carga, más dolor (depende de la dosis)",
+      "Prueba útil: sentadilla a una pierna en plano inclinado"
+     ],
+     "txt": "El dolor está muy localizado en el polo inferior de la rótula. Aparece al cargar el tendón, por ejemplo al saltar o hacer sentadilla, y aumenta cuanto mayor es la carga.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Por qué no basta con reposar",
+     "vis": "balanza",
+     "txt": "El problema aparece cuando la carga supera lo que el tendón tolera. El reposo calma el dolor, pero no mejora la capacidad del tendón. Lo que funciona es ajustar la carga y aumentarla poco a poco.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Fase 1: isométricos para el dolor",
+     "vis": "fases",
+     "fase": 1,
+     "items": [
+      "Ej.: 5 series de 45 s en prensa o extensión de rodilla",
+      "Carga alta, sin dolor intenso",
+      "Varias veces al día si hay mucho dolor"
+     ],
+     "txt": "Primera fase: ejercicios isométricos, sin movimiento, por ejemplo cinco series de cuarenta y cinco segundos. En un ensayo pequeño redujeron el dolor justo después del ejercicio.",
+     "cita": [
+      1,
+      2
+     ]
+    },
+    {
+     "tit": "Fase 2: fuerza pesada y lenta",
+     "vis": "fases",
+     "fase": 2,
+     "items": [
+      "Sentadilla, prensa, extensión de rodilla",
+      "Unos 3 s de subida y 3 s de bajada",
+      "3 días por semana, cargas cada vez mayores"
+     ],
+     "txt": "Segunda fase: fuerza pesada y lenta. En un ensayo, este entrenamiento consiguió resultados parecidos a los excéntricos a las doce semanas, y mejores a los seis meses.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "Fases 3 y 4: velocidad y salto",
+     "vis": "fases",
+     "fase": 4,
+     "items": [
+      "Fase 3: ejercicios más rápidos y pliometría suave",
+      "Fase 4: saltos y gestos del deporte",
+      "Vuelta progresiva al entrenamiento"
+     ],
+     "txt": "Después se añaden ejercicios más rápidos, saltos y gestos del propio deporte, hasta volver a entrenar con normalidad.",
+     "cita": [
+      1,
+      4
+     ]
+    },
+    {
+     "tit": "Cómo controlar el dolor",
+     "vis": "dolor",
+     "txt": "Durante el ejercicio se acepta un dolor leve, de hasta tres sobre diez. Si al día siguiente la prueba de carga duele más de lo habitual, se baja la carga.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Lo que dice la evidencia",
+     "vis": "resumen",
+     "items": [
+      "Programa de carga progresiva: mejoró más la función que los excéntricos solos (24 semanas)",
+      "La recuperación suele llevar 3 meses o más"
+     ],
+     "txt": "En un ensayo de 2021, un programa de carga progresiva en cuatro fases mejoró más la función que los excéntricos solos a las veinticuatro semanas. La recuperación suele llevar tres meses o más.",
+     "cita": [
+      4
+     ]
+    }
    ],
    "fuentes": [
-    {"t": "Malliaras P, Cook J, Purdam C, Rio E. Patellar Tendinopathy: Clinical Diagnosis, Load Management, and Advice for Challenging Case Presentations. J Orthop Sports Phys Ther. 2015;45(11):887-98.", "tipo": "Revisión clínica", "url": "https://pubmed.ncbi.nlm.nih.gov/26390269/"},
-    {"t": "Rio E, Kidgell D, Purdam C, et al. Isometric exercise induces analgesia and reduces inhibition in patellar tendinopathy. Br J Sports Med. 2015;49(19):1277-83.", "tipo": "Ensayo pequeño (n=6)", "url": "https://doi.org/10.1136/bjsports-2014-094386"},
-    {"t": "Kongsgaard M, Kovanen V, Aagaard P, et al. Corticosteroid injections, eccentric decline squat training and heavy slow resistance training in patellar tendinopathy. Scand J Med Sci Sports. 2009;19(6):790-802.", "tipo": "Ensayo aleatorizado", "url": "https://doi.org/10.1111/j.1600-0838.2009.00949.x"},
-    {"t": "Breda SJ, Oei EHG, Zwerver J, et al. Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial. Br J Sports Med. 2021;55(9):501-9.", "tipo": "Ensayo aleatorizado", "url": "https://bjsm.bmj.com/content/55/9/501"}
-   ]
+    {
+     "t": "Malliaras P, Cook J, Purdam C, Rio E. Patellar Tendinopathy: Clinical Diagnosis, Load Management, and Advice for Challenging Case Presentations. J Orthop Sports Phys Ther. 2015;45(11):887-98.",
+     "tipo": "Revisión clínica",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26390269/"
+    },
+    {
+     "t": "Rio E, Kidgell D, Purdam C, et al. Isometric exercise induces analgesia and reduces inhibition in patellar tendinopathy. Br J Sports Med. 2015;49(19):1277-83.",
+     "tipo": "Ensayo pequeño (n=6)",
+     "url": "https://doi.org/10.1136/bjsports-2014-094386"
+    },
+    {
+     "t": "Kongsgaard M, Kovanen V, Aagaard P, et al. Corticosteroid injections, eccentric decline squat training and heavy slow resistance training in patellar tendinopathy. Scand J Med Sci Sports. 2009;19(6):790-802.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://doi.org/10.1111/j.1600-0838.2009.00949.x"
+    },
+    {
+     "t": "Breda SJ, Oei EHG, Zwerver J, et al. Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial. Br J Sports Med. 2021;55(9):501-9.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://bjsm.bmj.com/content/55/9/501"
+    }
+   ],
+   "mp4": "videos/tendinopatia-rotuliana.mp4",
+   "poster": "videos/tendinopatia-rotuliana.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)"
   },
   {
    "id": "esguince-lateral-de-tobillo",
@@ -29,18 +134,104 @@
    "zona": "Tobillo y pie",
    "intro": "Cuándo pedir radiografía, qué hacer en la fase aguda y cómo evitar recaídas.",
    "escenas": [
-    {"tit": "Qué es", "vis": "tobillo", "txt": "El esguince lateral de tobillo ocurre al torcer el pie hacia dentro, en inversión. El ligamento que más se lesiona es el peroneoastragalino anterior.", "cita": [1]},
-    {"tit": "¿Hace falta radiografía?", "vis": "ottawa", "items": ["Dolor al presionar el borde posterior o la punta de un maléolo", "Dolor en la base del 5.º metatarsiano o en el escafoides", "No poder dar 4 pasos, ni al momento ni en urgencias"], "txt": "Las reglas de Ottawa indican cuándo hacer radiografía. Si no se cumple ninguna, se puede descartar fractura con una sensibilidad cercana al cien por cien.", "cita": [2]},
-    {"tit": "Explorar a los 4-5 días", "vis": "calendario", "txt": "La exploración del ligamento, con el cajón anterior, es más fiable si se repite a los cuatro o cinco días, cuando han bajado el dolor y la hinchazón.", "cita": [1]},
-    {"tit": "Fase aguda", "vis": "lista", "items": ["Hielo, reposo, compresión y elevación solos: evidencia insuficiente", "AINE: pueden usarse para dolor e inflamación", "Evitar inmovilizar mucho tiempo", "Esguinces graves: inmovilización corta, menos de 10 días"], "txt": "El hielo, reposo, compresión y elevación por sí solos no tienen evidencia suficiente. Se pueden usar antiinflamatorios. Se evita inmovilizar mucho tiempo; en esguinces graves, como mucho unos diez días.", "cita": [1]},
-    {"tit": "Soporte funcional", "vis": "ortesis", "txt": "Es mejor un soporte funcional, como una ortesis o un vendaje, que una inmovilización rígida. Permite moverse y cargar antes.", "cita": [1, 3]},
-    {"tit": "Ejercicio: la clave", "vis": "equilibrio", "items": ["Equilibrio a una pierna", "Propiocepción en superficies inestables", "Fuerza de peroneos y gemelos", "Gestos del deporte"], "txt": "El ejercicio terapéutico, sobre todo de equilibrio y propiocepción, mejora la función y reduce el riesgo de volver a lesionarse.", "cita": [1, 3]},
-    {"tit": "Prevenir recaídas", "vis": "resumen", "items": ["Ejercicio de equilibrio y propiocepción", "Ortesis o vendaje al hacer deporte tras un esguince previo", "El mayor factor de riesgo es un esguince anterior"], "txt": "Para prevenir recaídas: ejercicio de equilibrio y, en deportistas con un esguince previo, ortesis o vendaje al hacer deporte.", "cita": [1, 3]}
+    {
+     "tit": "Qué es",
+     "vis": "tobillo",
+     "txt": "El esguince lateral de tobillo ocurre al torcer el pie hacia dentro, en inversión. El ligamento que más se lesiona es el peroneoastragalino anterior.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "¿Hace falta radiografía?",
+     "vis": "ottawa",
+     "items": [
+      "Dolor al presionar el borde posterior o la punta de un maléolo",
+      "Dolor en la base del 5.º metatarsiano o en el escafoides",
+      "No poder dar 4 pasos, ni al momento ni en urgencias"
+     ],
+     "txt": "Las reglas de Ottawa indican cuándo hacer radiografía. Si no se cumple ninguna, se puede descartar fractura con una sensibilidad cercana al cien por cien.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "Explorar a los 4-5 días",
+     "vis": "calendario",
+     "txt": "La exploración del ligamento, con el cajón anterior, es más fiable si se repite a los cuatro o cinco días, cuando han bajado el dolor y la hinchazón.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Fase aguda",
+     "vis": "lista",
+     "items": [
+      "Hielo, reposo, compresión y elevación solos: evidencia insuficiente",
+      "AINE: pueden usarse para dolor e inflamación",
+      "Evitar inmovilizar mucho tiempo",
+      "Esguinces graves: inmovilización corta, menos de 10 días"
+     ],
+     "txt": "El hielo, reposo, compresión y elevación por sí solos no tienen evidencia suficiente. Se pueden usar antiinflamatorios. Se evita inmovilizar mucho tiempo; en esguinces graves, como mucho unos diez días.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Soporte funcional",
+     "vis": "ortesis",
+     "txt": "Es mejor un soporte funcional, como una ortesis o un vendaje, que una inmovilización rígida. Permite moverse y cargar antes.",
+     "cita": [
+      1,
+      3
+     ]
+    },
+    {
+     "tit": "Ejercicio: la clave",
+     "vis": "equilibrio",
+     "items": [
+      "Equilibrio a una pierna",
+      "Propiocepción en superficies inestables",
+      "Fuerza de peroneos y gemelos",
+      "Gestos del deporte"
+     ],
+     "txt": "El ejercicio terapéutico, sobre todo de equilibrio y propiocepción, mejora la función y reduce el riesgo de volver a lesionarse.",
+     "cita": [
+      1,
+      3
+     ]
+    },
+    {
+     "tit": "Prevenir recaídas",
+     "vis": "resumen",
+     "items": [
+      "Ejercicio de equilibrio y propiocepción",
+      "Ortesis o vendaje al hacer deporte tras un esguince previo",
+      "El mayor factor de riesgo es un esguince anterior"
+     ],
+     "txt": "Para prevenir recaídas: ejercicio de equilibrio y, en deportistas con un esguince previo, ortesis o vendaje al hacer deporte.",
+     "cita": [
+      1,
+      3
+     ]
+    }
    ],
    "fuentes": [
-    {"t": "Vuurberg G, Hoorntje A, Wink LM, et al. Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline. Br J Sports Med. 2018;52(15):956.", "tipo": "Guía clínica", "url": "https://pubmed.ncbi.nlm.nih.gov/29514819/"},
-    {"t": "Bachmann LM, Kolb E, Koller MT, et al. Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot: systematic review. BMJ. 2003;326(7386):417.", "tipo": "Revisión sistemática", "url": "https://doi.org/10.1136/bmj.326.7386.417"},
-    {"t": "Doherty C, Bleakley C, Delahunt E, Holden S. Treatment and prevention of acute and recurrent ankle sprain: an overview of systematic reviews with meta-analysis. Br J Sports Med. 2017;51(2):113-25.", "tipo": "Revisión de revisiones", "url": "https://pubmed.ncbi.nlm.nih.gov/28053200/"}
+    {
+     "t": "Vuurberg G, Hoorntje A, Wink LM, et al. Diagnosis, treatment and prevention of ankle sprains: update of an evidence-based clinical guideline. Br J Sports Med. 2018;52(15):956.",
+     "tipo": "Guía clínica",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29514819/"
+    },
+    {
+     "t": "Bachmann LM, Kolb E, Koller MT, et al. Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot: systematic review. BMJ. 2003;326(7386):417.",
+     "tipo": "Revisión sistemática",
+     "url": "https://doi.org/10.1136/bmj.326.7386.417"
+    },
+    {
+     "t": "Doherty C, Bleakley C, Delahunt E, Holden S. Treatment and prevention of acute and recurrent ankle sprain: an overview of systematic reviews with meta-analysis. Br J Sports Med. 2017;51(2):113-25.",
+     "tipo": "Revisión de revisiones",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28053200/"
+    }
    ]
   }
  ]
