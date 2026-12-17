@@ -1,9 +1,141 @@
 {
  "meta": {
-  "ultima": "2026-12-16",
-  "proxima": "2026-12-17"
+  "ultima": "2026-12-17",
+  "proxima": "2026-12-18"
  },
  "articulos": [
+  {
+   "id": "campos-magneticos-pulsados-pie-tobillo-revision-2026",
+   "seccion": "aft",
+   "subtema": "Magnetoterapia",
+   "tipo": "Revisión sistemática",
+   "titulo": "Efectos de la terapia con campos electromagnéticos pulsados sobre el dolor y la función en lesiones de partes blandas: revisión sistemática de ensayos aleatorizados",
+   "titulo_original": "The effects of pulsed electromagnetic field therapy on pain and physical functions in patients with soft tissue injuries: a systematic review of randomised controlled trials",
+   "autores": "Chia CSM, Fu SC, Ko VMC, Lai JWH, Zhou M, Yung PSH, Ling SKK",
+   "revista": "Frontiers in Sports and Active Living",
+   "anio": "2026",
+   "fuente": "PMC / Frontiers (acceso libre)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12916110/",
+   "añadido": "2026-12-17",
+   "mini": "4 ensayos con 243 pacientes con lesiones de partes blandas de pie y tobillo: 3 de 4 encontraron menos dolor al añadir campos electromagnéticos pulsados (PEMF). La función solo mejoró en 1 de 3 estudios y la certeza de la evidencia es baja.",
+   "claves": [
+    "La revisión analiza si la magnetoterapia con campos electromagnéticos pulsados (PEMF) reduce el dolor y mejora la función en lesiones de partes blandas del pie y el tobillo. Incluye esguince lateral de tobillo, tendinopatía aquílea y espolón calcáneo. Los autores parten de que el PEMF se usa para el dolor, pero su beneficio en estas patologías no está claro.",
+    "Revisión sistemática registrada en PROSPERO (CRD420251076499), con búsqueda en cinco bases de datos, Google Scholar y registros de ensayos hasta el 15 de mayo de 2025. Se incluyeron 4 ensayos aleatorizados con 243 participantes, de edad media 48,8 años. Tres compararon PEMF más otro tratamiento conservador frente a ese tratamiento solo, y uno comparó PEMF frente a placebo. No se hizo metaanálisis por la heterogeneidad de medidas y protocolos.",
+    "En tendinopatía aquílea, PEMF (3 Hz, 80 mT, 20 min, 2 veces por semana durante 4 semanas) más talonera dio un dolor en reposo de 3,61 frente a 4,88 (EVA, p<0,05). En espolón calcáneo, añadir PEMF (10-100 Hz, 2 mT, 5 sesiones) a las ondas de choque dio una mediana de dolor de 1 frente a 7 (p<0,001). En el esguince de tobillo, 16 de 25 pacientes mejoraron con PEMF frente a 8 de 25 controles. En el ensayo con placebo y ejercicio excéntrico en tendinopatía aquílea (50 Hz, 1 mT) no hubo diferencias (3,60 frente a 4,30; p=0,253).",
+    "El PEMF parece seguro: no hubo efectos adversos graves y solo se describió enrojecimiento leve de la piel. Puede considerarse como complemento para el dolor, pero no sustituye al ejercicio ni a otros tratamientos de base. El único ensayo con placebo y ejercicio excéntrico no encontró ventaja añadida, lo que invita a prudencia. Los parámetros usados varían mucho, así que no hay una dosis de referencia.",
+    "Solo 4 ensayos pequeños y con protocolos muy distintos. La certeza de la evidencia (GRADE) fue baja para dolor y función. Varios estudios no cegaron a pacientes, terapeutas o evaluadores, y algunos no describen bien la aleatorización. La función se midió solo con cuestionarios, el seguimiento máximo fue de 12 semanas y no se controló el uso de antiinflamatorios."
+   ]
+  },
+  {
+   "id": "alto-voltaje-bimodal-ulceras-presion-revision-2019",
+   "seccion": "aft",
+   "subtema": "Alto voltaje",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Eficacia de la corriente monopulsada bimodal de alto voltaje en el tratamiento de las úlceras por presión: revisión sistemática",
+   "titulo_original": "Efficacy of Bimodal High-Voltage Monopulsed Current in the Treatment of Pressure Ulcer: A Systematic Review",
+   "autores": "Zhang Z, Li B, Wang Z, Wu L, Song L, Yao Y",
+   "revista": "",
+   "anio": "2019",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6961193/",
+   "añadido": "2026-12-17",
+   "mini": "4 ensayos con 176 pacientes con úlceras por presión: añadir corriente pulsada de alto voltaje al tratamiento estándar redujo más el área de la herida (IC 95% de la diferencia 24,59 a 47,76; p<0,001; I²=0%). La curación completa no mostró una diferencia clara en 2 de 3 ensayos.",
+   "claves": [
+    "La revisión estudia la corriente pulsada de alto voltaje (HVPC), monofásica y bimodal, como complemento en las úlceras por presión. Es una de las aplicaciones clásicas del alto voltaje en fisioterapia. Analiza la reducción del área de la úlcera y la curación completa.",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados, con búsqueda en PubMed, Cochrane Library, Elsevier y EMBASE hasta enero de 2019. Se incluyeron 4 ensayos con 176 pacientes: 92 con HVPC y 84 controles, publicados entre 2010 y 2017. Tres ensayos usaron 100 Hz y 100 V; el cuarto usó 50-150 V con ciclos de 100/10/0 Hz en bloques de 20 minutos. La frecuencia de sesiones varió entre una diaria y cinco por semana de 50 minutos.",
+    "La reducción del área de la úlcera fue mayor con HVPC más tratamiento estándar (IC 95% 24,59 a 47,76; p<0,001; I²=0%). La curación completa no se agrupó: en un ensayo curaron 11 de 23 pacientes con HVPC frente a 0 de 20 controles (p=0,013), pero en otros dos no hubo diferencia clara. Un ensayo describió una reducción del área del 70±25% con HVPC frente al 36±61% en controles (p=0,048). Solo un ensayo describió dermatitis de contacto.",
+    "Apoya el uso del alto voltaje como complemento, no como sustituto, del tratamiento estándar de las úlceras por presión (descargas, cuidado local de la herida). Los parámetros más repetidos fueron 100 Hz y 100 V. El efecto más consistente es la reducción del tamaño de la úlcera, no tanto la curación completa. Los efectos adversos fueron escasos.",
+    "Solo 4 ensayos pequeños, lo que puede introducir sesgo de selección. No se buscó literatura gris. Dos artículos son del mismo autor en distintos centros y podrían solaparse datos. No se pudo analizar por estadio de la úlcera y un ensayo no describía bien la aleatorización. Es una revisión de 2019, anterior a los últimos ensayos."
+   ]
+  },
+  {
+   "id": "tens-dolor-postoperatorio-metaanalisis-2024",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Impacto del TENS sobre el dolor agudo y otros resultados postoperatorios: revisión sistemática con metaanálisis",
+   "titulo_original": "The Impact of Transcutaneous Electrical Nerve Stimulation (TENS) on Acute Pain and Other Postoperative Outcomes: A Systematic Review with Meta-Analysis",
+   "autores": "Viderman D, Nabidollayeva F, Aubakirova M, Sadir N, Tapinova K, Tankacheyev R, Abdildin YG",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10816585/",
+   "añadido": "2026-12-17",
+   "mini": "40 ensayos con 2.265 pacientes operados: el TENS redujo el dolor en reposo (DME −0,51) y el consumo de morfina (−7,82 mg). También bajó las náuseas y vómitos (RR 0,52), pero no el dolor al caminar.",
+   "claves": [
+    "La revisión estudia si el TENS reduce el dolor agudo tras una cirugía y mejora otros resultados de la recuperación. Analiza dolor en reposo, al toser y al caminar, consumo de opioides, efectos adversos, estancia hospitalaria y tensión arterial. Es útil para el fisioterapeuta que trabaja en planta quirúrgica o en la rehabilitación precoz.",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados, registrada en PROSPERO (CRD42022333335). Se buscó en PubMed, Scopus y Cochrane Library hasta diciembre de 2022. Se incluyeron 40 estudios con 2.265 pacientes: 1.137 con TENS y 1.128 controles. Las sesiones duraban entre unos 15 y 60 minutos, con colocación de electrodos y parámetros muy variables.",
+    "El TENS redujo el dolor en reposo (DME −0,51; IC 95% −0,61 a −0,41; 29 estudios) y al toser (DME −1,28; IC 95% −2,46 a −0,09). No hubo diferencia en el dolor al caminar. El consumo de morfina bajó 7,82 mg (IC 95% −13,48 a −2,16). Las náuseas y vómitos (RR 0,52) y el mareo y el prurito (RR 0,42) fueron menos frecuentes. La estancia hospitalaria no cambió de forma significativa (−1,16 días; IC 95% −2,35 a 0,02).",
+    "El TENS es una opción barata y no farmacológica para complementar la analgesia en el postoperatorio inmediato. Su mayor apoyo está en el dolor precoz, el ahorro de opioides y la reducción de efectos adversos. Puede facilitar la tos y la movilización temprana. No hay un protocolo estándar, así que conviene ajustar la intensidad y la colocación a la herida y al paciente.",
+    "La certeza de la evidencia fue de muy baja a moderada. Solo 10 estudios tenían bajo riesgo de sesgo, 29 algunas dudas y 1 alto riesgo. La heterogeneidad fue alta en la mayoría de resultados y algunos efectos dependían de excluir estudios concretos. No hay datos a largo plazo y el texto da dos cifras distintas para el dolor en reposo (−0,51 en el resumen y −0,79 en resultados)."
+   ]
+  },
+  {
+   "id": "tens-dismenorrea-primaria-cruzado-2024",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "El papel del TENS en el alivio del dolor menstrual: ensayo controlado aleatorizado",
+   "titulo_original": "The role of transcutaneous electrical nerve stimulation for menstrual pain relief: A randomized control trial",
+   "autores": "McLagan B, Dexheimer J, Strock N, Goldstein S, Guzman S, Erceg D, Schroeder ET",
+   "revista": "Women's Health (London)",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11282568/",
+   "añadido": "2026-12-17",
+   "mini": "26 mujeres con dismenorrea primaria: el TENS de alta frecuencia redujo el dolor unos 2,1-2,2 puntos sobre 10, menos que los AINE (−3,52), pero por encima del umbral clínico. Con TENS tomaron menos AINE por ciclo (1,1-1,5 dosis frente a 3,5).",
+   "claves": [
+    "El ensayo estudia si un TENS portátil de alta frecuencia alivia el dolor de la dismenorrea primaria. Compara una y dos unidades de estimulación con el uso de antiinflamatorios (AINE) a demanda. Mide la reducción del dolor y el número de dosis de AINE por ciclo.",
+    "Ensayo aleatorizado cruzado sin cegamiento: cada participante probó tres ciclos menstruales consecutivos en orden aleatorio (TENS con 1 unidad, TENS con 2 unidades y AINE). Se reclutaron 47 mujeres de 18 a 35 años, se analizaron 34 y 26 completaron los tres ciclos. El TENS (50-100 Hz, 100 µs) se aplicó con un programa para dolor menstrual, al menos 30 minutos por uso. Cada mujer eligió intensidad, duración y número de usos.",
+    "En las 26 que completaron el estudio, el dolor bajó 3,52 puntos con AINE, 2,10 con TENS de 1 unidad y 2,19 con 2 unidades (escala 0-10). Los AINE fueron más eficaces (p=0,007), pero ambos TENS superaron el umbral de 2 puntos de relevancia clínica. Con TENS se tomaron menos dosis de AINE por ciclo: 1,5 y 1,1 frente a 3,5 (p=0,004). No hubo diferencias entre 1 y 2 unidades (p=0,711).",
+    "El TENS de alta frecuencia es una alternativa o complemento con pocos efectos adversos para mujeres que no toleran o quieren reducir los AINE. Usar una sola unidad fue igual de útil que dos. Se puede enseñar para uso domiciliario autónomo. No iguala el efecto analgésico de los AINE.",
+    "Muestra pequeña y abandono de 8 participantes antes de completar los tres ciclos. El dolor se midió de forma retrospectiva y sin medidas objetivas. No hubo cegamiento ni seguimiento a largo plazo. Cada participante autoajustó el tratamiento y el dolor de partida era mayor en el ciclo control."
+   ]
+  },
+  {
+   "id": "puncion-seca-excentrico-vs-aine-epicondilalgia-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "Punción seca con ejercicio excéntrico frente a AINE orales o tópicos en la epicondilalgia lateral: ensayo controlado aleatorizado",
+   "titulo_original": "Efficacy of Dry Needling Combined with Eccentric Exercise Versus Oral and Topical NSAID Treatment in Patients with Tennis Elbow: A Randomized Controlled Trial",
+   "autores": "Sánchez-Milá Z, Abuín-Porras V, Fidalgo-Gómez H, Mínguez-Esteban I, Almazán-Polo J, Velázquez-Saornil J",
+   "revista": "Journal of Evidence-Based Integrative Medicine",
+   "anio": "2025",
+   "fuente": "Repositorio Universidad Europea (acceso libre)",
+   "url": "https://abacus.universidadeuropea.com/entities/publication/538b5fe5-69d8-416f-a5f6-a814471306a4/full",
+   "añadido": "2026-12-17",
+   "mini": "111 pacientes con codo de tenista y 30 días de ejercicio excéntrico: el grupo que añadió punción seca mejoró más en dolor, umbral de dolor a la presión y función que los que añadieron AINE tópicos u orales. Cifras en el artículo.",
+   "claves": [
+    "El ensayo compara tres formas de acompañar el ejercicio excéntrico en la epicondilalgia lateral (codo de tenista). Una añade punción seca, otra antiinflamatorios (AINE) orales y otra AINE tópicos. Es un estudio de un grupo español de la Universidad Europea y la Universidad Católica de Ávila.",
+    "Ensayo controlado aleatorizado con 3 grupos y 111 participantes con epicondilalgia lateral. El tratamiento duró 30 días y todos los grupos hicieron ejercicio excéntrico. Se midió dolor con escala visual analógica, umbral de dolor a la presión en cuatro puntos y función con el cuestionario HAND10. El análisis se hizo con ANOVA de medidas repetidas.",
+    "Los tres grupos mejoraron. El grupo de punción seca obtuvo la mayor reducción del dolor y las mayores ganancias en umbral de dolor a la presión y función, seguido del grupo de AINE tópicos. El grupo de AINE orales fue el que menos mejoró. Las diferencias entre grupos fueron significativas; las cifras concretas están en el artículo.",
+    "Apoya añadir punción seca al ejercicio excéntrico en la epicondilalgia lateral como alternativa a los AINE. Encaja con el enfoque de carga progresiva del tendón como base del tratamiento. También sugiere que, si se usan AINE, la vía tópica sería preferible a la oral en este cuadro.",
+    "En el resumen disponible no se detallan tamaños del efecto ni limitaciones; conviene revisar el texto completo. El seguimiento fue de solo 30 días, sin datos a medio o largo plazo. No hubo grupo de punción simulada, así que no puede separarse el efecto específico de la aguja del efecto placebo."
+   ]
+  },
+  {
+   "id": "neuromodulacion-percutanea-revision-sistematica-2022",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Revisión sistemática",
+   "titulo": "Efectos de la neuromodulación percutánea en patologías neuromusculoesqueléticas: revisión sistemática",
+   "titulo_original": "Effects of percutaneous neuromodulation in neuromusculoskeletal pathologies: A systematic review",
+   "autores": "Fidalgo-Martin I, Ramos-Álvarez JJ, Murias-Lozano R, Rodríguez-López ES",
+   "revista": "Medicine (Baltimore)",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9575779",
+   "añadido": "2026-12-17",
+   "mini": "15 estudios (14 ensayos aleatorizados) sobre neuromodulación percutánea: todos los que midieron dolor encontraron mejoría y los 5 que midieron función también. El rango de movimiento solo mejoró en 3 de 6 estudios.",
+   "claves": [
+    "La neuromodulación percutánea (NMP) aplica corriente eléctrica a través de una aguja colocada cerca de un nervio periférico o de un músculo, normalmente con guía ecográfica. Esta revisión, de un grupo español, recoge sus efectos en patologías neuromusculoesqueléticas. Analiza dolor, función, umbral de dolor a la presión, rango de movimiento, consumo de fármacos y calidad de vida.",
+    "Revisión sistemática según PRISMA con búsqueda en PubMed, Cochrane, Scopus y Web of Science. Se incluyeron 15 estudios: 14 ensayos aleatorizados y 1 estudio observacional prospectivo. La calidad media en la escala PEDro fue de 7,06±1,84. Las frecuencias usadas fueron de 2 a 100 Hz y la duración de las sesiones de 90 segundos a 30 minutos.",
+    "Todos los estudios que midieron dolor encontraron una mejoría significativa. La función mejoró en los 5 estudios que la evaluaron. El umbral de dolor a la presión mejoró, sin diferencias frente a la punción seca. El rango de movimiento mejoró solo en 3 de 6 estudios y el consumo de fármacos bajó donde se midió. La calidad de vida no fue distinta de la punción seca y los efectos adversos fueron leves y duraron de 1 a 4 días.",
+    "La NMP puede ser una alternativa en lesiones de partes blandas con pocos efectos adversos. Su ventaja más clara es sobre el dolor y la función, menos sobre la movilidad. Frente a la punción seca no mostró superioridad en sensibilidad a la presión ni en calidad de vida. La gran variedad de parámetros obliga a consultar los protocolos de cada estudio antes de aplicarla.",
+    "Hay pocos estudios previos sobre la técnica y no se hizo metaanálisis. Los protocolos (frecuencia, duración, diana nerviosa) fueron muy distintos. La revisión no da un número total de participantes en la información disponible. Faltan datos sobre consumo de opioides y se necesita más evidencia para conclusiones firmes."
+   ]
+  },
   {
    "id": "epi-epicondilalgia-vs-puncion-2020",
    "seccion": "aft",
