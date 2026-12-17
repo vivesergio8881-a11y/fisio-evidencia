@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "carga-alta-isometrica-aquiles-rigidez-2022",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Ensayo clínico",
+   "titulo": "El ejercicio tendinoso de carga alta durante 12 semanas aumenta la rigidez y el área transversal del tendón en la tendinopatía aquílea: ensayo clínico controlado",
+   "titulo_original": "Evidence-Based High-Loading Tendon Exercise for 12 Weeks Leads to Increased Tendon Stiffness and Cross-Sectional Area in Achilles Tendinopathy: A Controlled Clinical Trial",
+   "autores": "Radovanović G, Bohm S, Peper KK, Arampatzis A, Legerlotz K",
+   "revista": "Sports Medicine - Open",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9768072/",
+   "añadido": "2026-12-17",
+   "mini": "39 hombres con tendinopatía aquílea crónica: solo la carga isométrica alta (90% de la contracción máxima) aumentó la rigidez del tendón un 20,1% y su área un 8,98%. La mejoría clínica (VISA-A +19,8 puntos) fue similar a la del excéntrico de Alfredson y la terapia pasiva.",
+   "claves": [
+    "El ensayo compara tres tratamientos en la tendinopatía aquílea crónica: un programa de carga alta basado en la evidencia, el excéntrico de Alfredson y una terapia pasiva sin carga. Además de síntomas, mide la fuerza de flexión plantar y las propiedades mecánicas y morfológicas del tendón. Busca saber si la carga alta produce adaptaciones del tendón que los otros programas no consiguen.",
+    "Ensayo clínico controlado de tres brazos paralelos (NCT02732782), con 39 hombres de 20 a 55 años y análisis de datos cegado. El grupo de carga alta hizo 5 series de 4 contracciones isométricas al 90% de la contracción voluntaria máxima, de 3 segundos, 4 veces por semana (unos 4 minutos de carga semanal). El grupo Alfredson hizo descensos excéntricos de talón 2 veces al día (unos 63 minutos semanales). La terapia pasiva consistió en hasta 12 sesiones de tratamiento manual. La intervención duró 12 semanas, con seguimiento a 6 meses.",
+    "Solo el grupo de carga alta aumentó la fuerza máxima de flexión plantar (+7,2%), la rigidez del tendón (+20,1%) y el área transversal media (+8,98%), y redujo la deformación máxima del tendón (−12,4%). La terapia pasiva redujo la rigidez un 7,7%. En todos los grupos el VISA-A subió unos 19,8 puntos y el dolor bajó unos 0,55 puntos, sin diferencias clínicas entre grupos. La vascularización no cambió de forma significativa.",
+    "Un programa isométrico de carga alta, con muy poco tiempo semanal, logra adaptaciones del tendón que el excéntrico clásico no produjo. Es una alternativa eficiente cuando el paciente tiene poco tiempo. Sin embargo, la mejoría de síntomas fue similar en los tres grupos, así que los cambios estructurales no se tradujeron en más alivio a corto plazo. La elección puede basarse en preferencias del paciente y adherencia.",
+    "Solo participaron hombres, así que los resultados pueden no aplicarse a mujeres. Se mezclaron tendinopatías insercionales y de porción media. Pacientes y terapeutas no estaban cegados y un evaluador conocía la secuencia de asignación. La adherencia en los grupos de ejercicio fue baja (30-35%) frente al 83% en terapia pasiva. El seguimiento fue corto y no midió la vuelta al deporte."
+   ]
+  },
+  {
+   "id": "ejercicio-adyuvantes-tendinopatias-mmii-red-2023",
+   "seccion": "tendinopatias",
+   "subtema": "Ejercicio",
+   "tipo": "Metaanálisis en red",
+   "titulo": "Eficacia del ejercicio con o sin tratamientos añadidos en las tendinopatías frecuentes del miembro inferior: revisión sistemática viva y metaanálisis en red",
+   "titulo_original": "Effectiveness of Exercise Treatments with or without Adjuncts for Common Lower Limb Tendinopathies: A Living Systematic Review and Network Meta-analysis",
+   "autores": "Challoumas D, Crosbie G, O'Neill S, Pedret C, Millar NL",
+   "revista": "Sports Medicine - Open",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/10409676/",
+   "añadido": "2026-12-17",
+   "mini": "68 ensayos en tendinopatía aquílea, rotuliana y dolor trocantéreo: ningún tratamiento añadido superó de forma convincente al ejercicio solo. En la rotuliana, sumar ondas de choque al excéntrico no mejoró frente a placebo (dolor −0,09; VISA-P −1,8).",
+   "claves": [
+    "La revisión estudia si añadir tratamientos al ejercicio mejora los resultados en tres tendinopatías del miembro inferior: aquílea, rotuliana y síndrome de dolor trocantéreo mayor. Los añadidos analizados son ondas de choque, plasma rico en plaquetas, inyección de alto volumen con o sin corticoide, nitroglicerina tópica, ácido hialurónico y láser. También compara tipos de ejercicio: excéntrico, concéntrico, isométrico y resistencia lenta.",
+    "Revisión sistemática viva con metaanálisis en red de ensayos aleatorizados, registrada en PROSPERO (CRD42021289534), con búsqueda hasta el 15 de marzo de 2022. Se incluyeron 68 ensayos: 31 en tendinopatía aquílea (1.792 pacientes, edad media 46 años), 31 en rotuliana (1.109, edad media 28) y 6 en dolor trocantéreo (907, edad media 55). Las medidas principales fueron dolor (EVA) y función (VISA) a corto, medio y largo plazo.",
+    "En la tendinopatía rotuliana, añadir ondas de choque al excéntrico frente a placebo no cambió el dolor (−0,09; IC 95% −1 a 0,84) ni el VISA-P (−1,8; IC 95% −8 a 4,4), con evidencia moderada. En la aquílea, el PRP más excéntrico mejoró el VISA-A 5,05 puntos a medio plazo, probablemente sin relevancia clínica. En el dolor trocantéreo, el corticoide alivió más que el ejercicio a corto plazo (1,57 puntos), con evidencia baja. Todos los resultados del análisis en red fueron de certeza baja o muy baja.",
+    "Los autores recomiendan el ejercicio solo como tratamiento de primera línea durante al menos 3 meses antes de añadir otra cosa. Desaconsejan las ondas de choque en la tendinopatía rotuliana. Ningún tipo de ejercicio se impuso claramente a otro. Para el clínico, la prioridad es un buen programa de carga y su adherencia, más que sumar técnicas.",
+    "La mayoría de resultados tienen certeza baja o muy baja y muchos estudios alto riesgo de sesgo. Muchas intervenciones no estaban conectadas en la red. El placebo se trató como equivalente a no tratar. No se analizaron subgrupos de pacientes y algunas medias se estimaron a partir de gráficos. Solo se incluyeron ensayos en inglés."
+   ]
+  },
+  {
+   "id": "ecografia-estadiaje-tendinopatia-aquilea-continuo-2020",
+   "seccion": "ecografia",
+   "subtema": "Tendón",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Estadiaje de la tendinopatía aquílea con ecografía: desarrollo y estudio de nuevos criterios ecográficos basados en el modelo continuo de patología tendinosa",
+   "titulo_original": "Staging achilles tendinopathy using ultrasound imaging: the development and investigation of a new ultrasound imaging criteria based on the continuum model of tendon pathology",
+   "autores": "Matthews W, Ellis R, Furness JW, Rathbone E, Hing W",
+   "revista": "BMJ Open Sport & Exercise Medicine",
+   "anio": "2020",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7173997",
+   "añadido": "2026-12-17",
+   "mini": "Nuevos criterios ecográficos para clasificar la tendinopatía aquílea según el modelo continuo (reactiva, desestructuración, degenerativa): la concordancia entre evaluadores fue de 0,75 a 0,81 (kappa ponderado) en 31 imágenes. La vascularización fue el parámetro más fiable.",
+   "claves": [
+    "El estudio crea y prueba unos criterios ecográficos para clasificar la tendinopatía aquílea según el modelo continuo de patología tendinosa. Este modelo, muy usado en fisioterapia, distingue fases reactiva, de desestructuración temprana y degenerativa. Hasta ahora no había criterios de imagen alineados con esa clasificación clínica.",
+    "Primero, un panel de dos fisioterapeutas, dos radiólogos y un ecografista revisó el borrador de criterios. Después dos ecografistas recibieron 2 horas de formación y clasificaron, a ciegas y en orden aleatorio, 31 imágenes de tendones de Aquiles de adultos con dolor (edad media 60,9 años). Repitieron la clasificación 8 semanas después. Se puntuaron grosor, ecogenicidad y vascularización, y la fiabilidad se midió con kappa ponderado cuadrático.",
+    "La concordancia intraevaluador en el estadiaje global fue de 0,77 y 0,70, considerada sustancial. La concordancia entre evaluadores fue de 0,75 en la primera ronda y 0,81 en la segunda. Los parámetros individuales fueron de sustanciales a casi perfectos. La vascularización fue el más fiable y el grosor el menos fiable entre evaluadores en la primera ronda (0,65).",
+    "Ofrece una forma reproducible de describir con ecografía en qué fase del continuo está un tendón de Aquiles. Usa el mismo lenguaje que el fisioterapeuta en la clínica, lo que facilita la comunicación con radiología. Puede ayudar a orientar la carga según la fase, aunque aún falta demostrar que mejore las decisiones o los resultados del tratamiento.",
+    "Diseño retrospectivo con imágenes estáticas de archivo, sin control de equipos ni ajustes, cuando la ecografía real es dinámica. Muestra pequeña, solo tendón de Aquiles y solo dos evaluadores. No hubo un patrón de referencia clínico para validar la clasificación. Puede haber efecto aprendizaje entre rondas y la fiabilidad real en consulta podría ser menor."
+   ]
+  },
+  {
+   "id": "palpacion-supraespinoso-verificada-ecografia-2020",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad inter e intraexaminador de la palpación del tendón del supraespinoso: estudio transversal con ecografía",
+   "titulo_original": "Inter- and Intra-Examiner Reliability of Supraspinatus Muscle Tendon Palpation: A Cross-Sectional Study by Ultrasonography",
+   "autores": "Naranjo-Cinto F, Falcon-Machado G, Garrido-Marin A, Senin-Camargo FJ, Jacome-Pumar MA, Fernandez-Matias R, Pecos-Martin D, Gallego-Izquierdo T",
+   "revista": "Medicina (Kaunas)",
+   "anio": "2020",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7073570/",
+   "añadido": "2026-12-17",
+   "mini": "Dos fisioterapeutas palparon el tendón del supraespinoso en 36 adultos sanos y la ecografía confirmó la localización en el 91,6-97,2% de los casos. Los valores kappa fueron bajos (0,25 y 0,57) pese al alto porcentaje de acuerdo.",
+   "claves": [
+    "El estudio usa la ecografía como referencia para comprobar si los fisioterapeutas localizan bien el tendón del supraespinoso al palparlo. La palpación de este tendón es clave en la exploración y en técnicas manuales o invasivas del hombro. Es un trabajo de un grupo español de fisioterapia.",
+    "Estudio transversal descriptivo (STROBE) con 36 adultos sanos de 22 a 35 años; no se llegó a los 45 previstos. Dos fisioterapeutas con 3 años de experiencia en hombro palparon el tendón con el brazo en posición de Cyriax (antebrazo detrás de la espalda) y marcaron el punto sin ver la marca del otro. Un experto en ecografía comprobó si la marca coincidía con el tendón y un tercer examinador midió la distancia entre marcas. La palpación se repitió a los 30 minutos.",
+    "La concordancia de cada examinador con la ecografía fue del 91,7% y 95,8% (examinador 1) y del 91,6% y 97,2% (examinador 2). El acuerdo entre examinadores fue del 93,05% en el hombro derecho y del 94,4% en el izquierdo. El acuerdo real (marcas a ≤15 mm y confirmadas por ecografía) fue del 92,9% y 92,8%. Solo el peso corporal influyó (p=0,02). Los valores kappa totales fueron bajos: 0,25 en el derecho y 0,57 en el izquierdo.",
+    "En personas sanas, la palpación del supraespinoso en posición de Cyriax localiza el tendón en la gran mayoría de los casos, según la ecografía. Es una referencia útil para la exploración y para procedimientos sobre el tendón. En pacientes con más peso corporal la palpación puede ser menos precisa. Cuando se vaya a intervenir sobre el tendón, la ecografía sigue siendo la forma de confirmar la localización.",
+    "Solo participaron personas sanas y la posición de Cyriax puede no ser posible en hombros dolorosos o rígidos, así que no se puede extrapolar a pacientes. La muestra fue menor de la prevista. Los kappa bajos contrastan con los porcentajes altos de acuerdo, lo que limita la interpretación de la fiabilidad. No se evaluó la percepción palpatoria de los examinadores."
+   ]
+  },
+  {
    "id": "campos-magneticos-pulsados-pie-tobillo-revision-2026",
    "seccion": "aft",
    "subtema": "Magnetoterapia",
