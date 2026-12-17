@@ -5,6 +5,50 @@
  },
  "articulos": [
   {
+   "id": "fuerza-dosis-respuesta-artrosis-rodilla-cadera-2025",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Metaanálisis",
+   "titulo": "Optimizar el entrenamiento de fuerza para el dolor en la artrosis de rodilla y cadera: metaanálisis por pares y de dosis-respuesta",
+   "titulo_original": "Optimizing resistance training for pain management in knee and hip osteoarthritis: a pairwise and dose–response meta-analysis",
+   "autores": "Liu W, Yin M, Li H",
+   "revista": "Frontiers in Public Health",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpubh.2025.1623679/full",
+   "añadido": "2026-12-17",
+   "mini": "28 ensayos con 2.164 personas con artrosis de rodilla o cadera: el entrenamiento de fuerza redujo el dolor frente a no hacer ejercicio (g=−0,57). La dosis óptima estimada fue de 680 MET-min/semana (g=−0,73) y por encima de unos 1.180 el efecto fue menor.",
+   "claves": [
+    "El metaanálisis estudia cuánto reduce el dolor el entrenamiento de fuerza en la artrosis de rodilla y cadera y qué dosis semanal funciona mejor. Incluye ejercicio con pesas, bandas elásticas o peso corporal. Lo compara con controles sin ejercicio: atención habitual, educación sanitaria o lista de espera.",
+    "Revisión sistemática con metaanálisis bayesiano por pares y de dosis-respuesta, registrada en PROSPERO (CRD42024622698). Se incluyeron 28 ensayos aleatorizados con 2.164 adultos, 1.259 de ellos en grupos de fuerza. La dosis semanal se expresó en MET-minutos por semana para poder comparar programas distintos.",
+    "El entrenamiento de fuerza redujo el dolor frente a los controles (g de Hedges −0,57; IC creíble 95% −0,65 a −0,49). La relación dosis-respuesta tuvo forma de U: el mayor efecto se vio con 680 MET-min/semana (g=−0,73) y las dosis por encima de unos 1.180 fueron menos eficaces. El beneficio se mantuvo hasta 6 meses después de la intervención. La edad mayor se asoció a menos beneficio y una mayor proporción de mujeres a más; el entrenamiento sin supervisión tuvo un efecto incierto.",
+    "Refuerza el entrenamiento de fuerza como tratamiento de base no farmacológico para el dolor artrósico. Da una referencia de dosis moderada: más volumen no es mejor. La supervisión parece importante, porque el trabajo sin supervisión no mostró un efecto claro. Conviene ajustar la prescripción a la edad y al perfil de cada paciente.",
+    "La calidad de la evidencia fue baja y solo 4 de 28 ensayos tenían bajo riesgo de sesgo. Se detectó sesgo de publicación (p<0,001), así que el efecto puede estar sobreestimado. No se buscó en Scopus y los MET son valores estándar que no reflejan la variación individual. Falta seguimiento de más de un año y los resultados pueden no aplicarse a personas frágiles o con comorbilidades graves."
+   ]
+  },
+  {
+   "id": "fuerza-artrosis-rodilla-fidelidad-ensayo-2025",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Ensayo clínico",
+   "titulo": "Intervención de entrenamiento de fuerza en adultos con artrosis de rodilla: estableciendo la fidelidad",
+   "titulo_original": "Strength training intervention for adult individuals with knee osteoarthritis: Establishing fidelity",
+   "autores": "Küçük H, Ghadamyari N, Şahin FN, Çiçek G, Ceylan T, Güler Ö, Yaşar OM, Şensoy C, Arslanoğlu C, Doğan E, Arslanoğlu E",
+   "revista": "Frontiers in Physiology",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1583153/pdf",
+   "añadido": "2026-12-17",
+   "mini": "72 adultos con artrosis de rodilla: 4 semanas de fuerza supervisada y 1 mes en casa bajaron la puntuación de dolor KOOS de 49,66 a 41,33, frente a 48,13 a 47,59 con atención habitual (interacción p=0,001).",
+   "claves": [
+    "El ensayo estudia un programa de fuerza para la artrosis de rodilla y, además, si los pacientes realmente lo reciben y lo hacen como está previsto (fidelidad de la intervención). Trabaja cuádriceps, glúteo mayor, musculatura de la pierna, cadera y tronco. Lo compara con la atención habitual.",
+    "Ensayo controlado aleatorizado con métodos cuantitativos y cualitativos. Participaron 72 adultos con artrosis de rodilla (edad media 56,3 años): 37 en el grupo de fuerza y 35 en el control. El grupo de fuerza hizo 4 semanas de sesiones supervisadas en clínica y después un mes de ejercicio en casa con un programa escrito. La fidelidad se midió con un registro semanal autodeclarado de los ejercicios en casa.",
+    "En el grupo de fuerza, la puntuación de dolor del KOOS pasó de 49,66 (DE 8,95) a 41,33 (DE 6,18). En el grupo control pasó de 48,13 (DE 6,58) a 47,59 (DE 5,68). La interacción tiempo por grupo fue significativa (p=0,001). Según el autorregistro, los 37 participantes del grupo de fuerza completaron el trabajo en casa.",
+    "Un programa corto de fuerza supervisada seguido de ejercicio domiciliario es aplicable y se asocia a cambios en el dolor frente a la atención habitual. Combinar sesiones presenciales con un programa escrito para casa es un formato sencillo de reproducir en consulta. El seguimiento semanal de las tareas puede ayudar a mantener la adherencia.",
+    "Muestra pequeña, con artrosis sobre todo leve o moderada, por lo que no representa a todos los pacientes. Solo se usaron sesiones presenciales y los participantes no usaban internet. La fidelidad dependía del autorregistro. El seguimiento fue corto."
+   ]
+  },
+  {
    "id": "carga-alta-isometrica-aquiles-rigidez-2022",
    "seccion": "tendinopatias",
    "subtema": "Aquiles",
