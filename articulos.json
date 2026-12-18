@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "control-motor-extension-lumbar-vs-ejercicio-general-2023",
+   "seccion": "ejercicio",
+   "subtema": "Lumbar",
+   "tipo": "Ensayo clínico",
+   "titulo": "Control motor más fortalecimiento aislado de extensores frente a ejercicio general en la lumbalgia crónica: efectos sobre la morfología y la función paraespinal",
+   "titulo_original": "The Effects of Combined Motor Control and Isolated Extensor Strengthening Versus General Exercise on Paraspinal Muscle Morphology, Composition, and Function in Patients with Chronic Low Back Pain: A Randomized Controlled Trial",
+   "autores": "Fortin M, Rye M, Roussac A, et al.",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532355/",
+   "añadido": "2026-12-18",
+   "mini": "50 personas con lumbalgia crónica, 12 semanas: el control motor con extensión lumbar aislada aumentó más el área del multífido (0,69 cm²) y del erector espinal (hasta 1,90 cm²) que el ejercicio general. Dolor y discapacidad no difirieron entre grupos.",
+   "claves": [
+    "El ensayo compara dos programas de ejercicio supervisado en la lumbalgia crónica inespecífica: control motor combinado con fortalecimiento aislado de extensores lumbares frente a ejercicio general. La variable principal es la morfología de la musculatura paraespinal (área, grosor e infiltración grasa medidos con resonancia y ecografía). También mide dolor, discapacidad (ODI) y calidad de vida (SF-12).",
+    "Ensayo aleatorizado de dos brazos (1:1) con 50 participantes, 25 por grupo; completaron 25 y 22. Ambos programas duraron 12 semanas, con 2 sesiones supervisadas semanales de unos 45 minutos. El grupo experimental progresó desde la activación de la musculatura profunda a tareas funcionales y usó una máquina MedX de extensión lumbar (2 series de 15-20 repeticiones al 55% de 1RM). El grupo control hizo calentamiento aeróbico y fuerza en máquinas para glúteos, cadera y espalda alta.",
+    "El grupo de control motor con extensión aislada ganó más área: multífido L4/L5 0,69 cm² (IC 95% 0,38-1,00), erector espinal L4/L5 1,17 cm², multífido L5/S1 0,69 cm² y erector espinal L5/S1 1,90 cm² (IC 95% 1,06-2,73). El grosor del multífido aumentó solo en este grupo (p<0,001). La infiltración grasa no cambió en ninguno. No hubo diferencias entre grupos en dolor, ODI ni SF-12.",
+    "Un programa específico de control motor y extensión lumbar aislada cambia más la musculatura paraespinal que el ejercicio general. Sin embargo, ese cambio muscular no se tradujo en más mejora de dolor o discapacidad. En la clínica, la elección del programa puede basarse en preferencias y recursos, ya que ambos sirven para los síntomas.",
+    "El reclutamiento se vio limitado por la COVID-19 y la muestra fue mayoritariamente femenina. Los participantes conocían su grupo y solo el evaluador de imagen estaba cegado. Los terapeutas tenían formación y experiencia distintas. El seguimiento previsto a 24 semanas no se completó en la mayoría, y solo se midieron los niveles L4/L5 y L5/S1."
+   ]
+  },
+  {
+   "id": "eco-multifido-iliocostal-fiabilidad-2021",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad de las medidas ecográficas de grosor y ecogenicidad del multífido lumbar y el iliocostal lumbar",
+   "titulo_original": "Reliability of lumbar multifidus and iliocostalis lumborum thickness and echogenicity measurements using ultrasound imaging",
+   "autores": "Farragher J, Pranata A, El-Ansary D, et al.",
+   "revista": "Australasian Journal of Ultrasound in Medicine",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8409444",
+   "añadido": "2026-12-18",
+   "mini": "11 adultos sanos medidos por una técnica radióloga y un fisioterapeuta: el grosor y la ecogenicidad del multífido fueron fiables entre evaluadores (CCI 0,79 y 0,94). El iliocostal lumbar no lo fue (CCI 0,00 para grosor y 0,39 para ecogenicidad).",
+   "claves": [
+    "El estudio analiza la fiabilidad de medir con ecografía el grosor y la ecogenicidad de dos músculos lumbares: el multífido y el iliocostal lumbar. Valora la fiabilidad test-retest entre sesiones separadas una semana y la fiabilidad entre dos evaluadores. Uno de los evaluadores era técnico radiólogo y el otro fisioterapeuta.",
+    "Estudio observacional prospectivo con 11 adultos sanos y 66 imágenes. Cada evaluador midió en dos sesiones separadas una semana y se compararon también sus medidas entre sí. No hubo intervención.",
+    "Para el multífido, la fiabilidad test-retest del grosor fue de CCI 0,89 y 0,98 según el evaluador, y la de la ecogenicidad de 0,93 y 0,95. Entre evaluadores, el grosor del multífido tuvo un CCI de 0,79 y la ecogenicidad de 0,94. El iliocostal fue mucho menos fiable: test-retest del grosor 0,50 y 0,97, y entre evaluadores CCI 0,00 para grosor y 0,39 para ecogenicidad.",
+    "El multífido lumbar se puede medir con ecografía de forma fiable por distintos profesionales, también por fisioterapeutas. El iliocostal lumbar no es un buen objetivo para comparar medidas entre evaluadores. Si se usa la ecografía para seguir la evolución de un paciente, conviene que mida siempre el mismo profesional.",
+    "La muestra es muy pequeña, con solo 11 participantes y 2 evaluadores, lo que limita la generalización. Todos eran sanos, así que los resultados deben aplicarse con cautela a personas con lumbalgia. El resumen y las tablas califican de forma distinta algunos valores de CCI del iliocostal."
+   ]
+  },
+  {
+   "id": "microcorrientes-dolor-musculoesqueletico-rs-2021",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Revisión sistemática",
+   "titulo": "Microcorrientes como modalidad terapéutica para el dolor musculoesquelético: revisión sistemática",
+   "titulo_original": "Microcurrent Therapy as a Therapeutic Modality for Musculoskeletal Pain: A Systematic Review Accelerating the Translation From Clinical Trials to Patient Care",
+   "autores": "Iijima H, Takahashi M",
+   "revista": "Archives of Rehabilitation Research and Clinical Translation",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8463469",
+   "añadido": "2026-12-18",
+   "mini": "9 estudios (4 ensayos aleatorizados): las microcorrientes redujeron más que la simulación el dolor de rodilla (−12,7 mm) y de hombro (−8,0 mm), pero no el lumbar. El placebo explicó el 57% del efecto en rodilla y el 36% en hombro; no hubo efectos adversos graves.",
+   "claves": [
+    "La revisión estudia la eficacia y la seguridad de las microcorrientes (corriente transcutánea de menos de 1 mA que no produce contracción muscular) en el dolor musculoesquelético. Compara la terapia real con la simulada. También estima qué parte del efecto se debe al placebo.",
+    "Revisión sistemática con metaanálisis de 9 estudios: 4 ensayos aleatorizados y 5 no aleatorizados, con búsqueda hasta diciembre de 2020. Los datos de ensayos procedían de 40 pacientes con dolor de hombro, 52 con dolor de rodilla y 10 con dolor lumbar. La seguridad se valoró en 281 pacientes. Un único revisor hizo la selección.",
+    "Frente a la simulación, las microcorrientes redujeron el dolor de hombro en 8,0 mm (IC 95% −14,7 a −1,33) y el de rodilla en 12,7 mm (IC 95% −24,2 a −1,2). En dolor lumbar no hubo diferencia (−1,9 mm; IC 95% −19,6 a 15,8). La diferencia mínima clínicamente importante de referencia era de 19,9 mm. El placebo explicó el 57% del efecto total en rodilla y el 36% en hombro. Solo 1 paciente (0,4%) abandonó por hormigueo en el pie y no hubo efectos adversos graves.",
+    "Las microcorrientes son seguras y muestran un efecto pequeño sobre el dolor de rodilla y hombro, por debajo del umbral clínico de referencia. Los autores consideran útil su uso en rodilla como complemento de autotratamiento. En dolor lumbar no hay pruebas de beneficio.",
+    "Cada resultado se basa en un solo ensayo, con muestras muy pequeñas. La selección la hizo un único revisor. No se comparó con otros tratamientos activos. El estudio tuvo financiación parcial de un fabricante (Omron Healthcare), que según los autores no intervino."
+   ]
+  },
+  {
+   "id": "loadit-intensidad-tiempo-tension-aquiles-2021",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Ensayo de viabilidad",
+   "titulo": "Intensidad de carga y tiempo bajo tensión en ejercicios para hombres con tendinopatía aquílea (ensayo LOADIT): ensayo de viabilidad aleatorizado",
+   "titulo_original": "LOAD-intensity and time-under-tension of exercises for men who have Achilles tendinopathy (the LOADIT trial): a randomised feasibility trial",
+   "autores": "Hasani F, Haines T, Munteanu SE, et al.",
+   "revista": "BMC Sports Science, Medicine and Rehabilitation",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8152048",
+   "añadido": "2026-12-18",
+   "mini": "48 hombres con tendinopatía aquílea repartidos en 4 dosis de ejercicio de gemelo (6RM o 18RM; 2 o 6 s por repetición) durante 12 semanas. El VISA-A mejoró entre 22,0 y 40,3 puntos según el grupo, pero la adherencia fue solo del 49-68%.",
+   "claves": [
+    "El estudio prueba si es viable un ensayo grande que compare distintas dosis de ejercicio de gemelo en hombres con tendinopatía aquílea. Varía dos parámetros: la intensidad de carga (6RM, alta, frente a 18RM, baja) y el tiempo bajo tensión (6 segundos por repetición frente a 2). Mide reclutamiento, retención, adherencia, fidelidad, efectos adversos y resultados clínicos preliminares.",
+    "Ensayo piloto aleatorizado factorial de 4 brazos con 48 hombres de 20 a 65 años (media 43,2), 12 por grupo. Hicieron 4 series, 3 veces por semana durante 12 semanas, en máquina Smith. Una sesión semanal estaba supervisada por videoconferencia. No hubo grupo control.",
+    "La retención fue del 90% (43 de 48): 79% en los grupos de alta intensidad y 100% en los de baja. La adherencia total fue del 49-68% y la fidelidad al tiempo bajo tensión quedó por debajo del 66% en todos los grupos. Hubo 64 efectos adversos en 31 participantes, uno grave no relacionado con el ejercicio. A las 12 semanas el VISA-A mejoró entre 22,0 y 40,3 puntos y el par de flexión plantar entre 16,3 y 48,3 Nm.",
+    "Todas las dosis se asociaron a mejoras clínicas importantes, pero el estudio no está diseñado para decir cuál es mejor. La carga alta (6RM) tuvo más abandonos, algo a vigilar al prescribir. Cumplir el tempo pautado es difícil para los pacientes, así que conviene supervisarlo y simplificarlo.",
+    "Solo incluyó hombres y no tuvo grupo control, así que no separa el efecto del ejercicio de la evolución natural. Ni pacientes ni fisioterapeutas estaban cegados. La mayoría se reclutó por redes sociales y puede no representar a los pacientes de atención primaria. La muestra es pequeña y no se imputaron datos perdidos."
+   ]
+  },
+  {
    "id": "puncion-seca-trapecio-hombro-sham-2021",
    "seccion": "invasiva",
    "subtema": "Punción seca",
