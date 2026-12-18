@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-17",
-  "proxima": "2026-12-18"
+  "ultima": "2026-12-18",
+  "proxima": "2026-12-19"
  },
  "articulos": [
+  {
+   "id": "puncion-seca-trapecio-hombro-sham-2021",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "La punción seca tiene un efecto analgésico duradero en el dolor de hombro: ensayo doble ciego controlado con simulación",
+   "titulo_original": "Dry needling has lasting analgesic effect in shoulder pain: a double-blind, sham-controlled trial",
+   "autores": "Pai MYB, Toma JT, Kaziyama HHS, et al.",
+   "revista": "PAIN Reports",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8240781/",
+   "añadido": "2026-12-18",
+   "mini": "43 pacientes con dolor miofascial de hombro: una sola sesión de punción seca en el punto gatillo del trapecio bajó el dolor de 6,30 a 2,40 (NRS) a los 14 días, frente a 6,04 a 5,14 con punción simulada (p=0,02; d=1,34). El 80% se sintió «muy mejorado» frente al 33,3% con simulación.",
+   "claves": [
+    "El ensayo estudia si una única sesión de punción seca sobre el punto gatillo más doloroso del trapecio reduce el dolor en personas con síndrome de dolor miofascial de hombro. La compara con una punción simulada superficial. Mide el dolor medio, el peor dolor, la interferencia en la vida diaria y la hiperalgesia mecánica.",
+    "Ensayo aleatorizado, doble ciego, controlado con simulación y con dos grupos paralelos 1:1 (NCT02179320). Se cribaron 74 personas y se aleatorizaron 43: 21 al grupo activo y 22 al simulado; se perdió una por grupo. La edad media fue de 58 años y el 82% eran mujeres. La técnica activa y la simulada (intradérmica, sin llegar al punto gatillo) duraron unos 20 segundos.",
+    "En el día 14 el dolor medio (NRS) pasó de 6,30 ± 2,05 a 2,40 ± 2,46 en el grupo activo y de 6,04 ± 1,32 a 5,14 ± 1,49 en el simulado (p=0,02; IC 95% 1,25 a 3,55; d de Cohen 1,34). El peor dolor del BPI fue 4,15 frente a 6,28 (p=0,035) y la interferencia total también mejoró más (p=0,037). El 80% del grupo activo se declaró «muy mejorado» frente al 33,3% del simulado (p=0,030), con un NNT de 2,1. El alivio empezó unos 2 días tras la punción y se mantuvo al menos 7 días.",
+    "Apoya la punción seca del trapecio como técnica útil para el dolor miofascial de hombro, con un efecto que no se explica solo por el placebo de la aguja. El alivio tarda unos días en aparecer, algo que conviene explicar al paciente. Los autores sugieren sesiones semanales como base para protocolos más largos.",
+    "Solo se aplicó una sesión, cuando el dolor miofascial crónico suele tratarse con varias. El seguimiento terminó 7 días después de la punción, así que se desconoce cuánto dura el efecto. La punción seca rara vez se usa aislada en la clínica y no se sabe su aporte dentro de un tratamiento multimodal. La muestra es pequeña y el artículo presenta algún valor estadístico incoherente entre apartados."
+   ]
+  },
+  {
+   "id": "alfredson-vs-silbernagel-aquiles-2021",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Ensayo clínico",
+   "titulo": "Sin diferencias clínicas entre el programa excéntrico de Alfredson y el combinado de Silbernagel en la tendinopatía aquílea: ensayo aleatorizado",
+   "titulo_original": "No Difference in Clinical Effects When Comparing Alfredson Eccentric and Silbernagel Combined Concentric-Eccentric Loading in Achilles Tendinopathy: A Randomized Controlled Trial",
+   "autores": "Habets B, van Cingel REH, Backx FJG, et al.",
+   "revista": "Orthopaedic Journal of Sports Medicine",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8554573",
+   "añadido": "2026-12-18",
+   "mini": "40 deportistas con tendinopatía aquílea de porción media: tras 12 semanas y a 1 año no hubo diferencias en el VISA-A entre Alfredson y Silbernagel (diferencia 2,4; p=0,656). Ambos mejoraron mucho: de 60,7 a 89,4 y de 59,8 a 83,2 puntos.",
+   "claves": [
+    "El ensayo compara dos programas domiciliarios clásicos para la tendinopatía aquílea de porción media: el excéntrico aislado de Alfredson y el concéntrico-excéntrico de Silbernagel. La variable principal es el cuestionario VISA-A. También mide dolor en actividades diarias y en deporte, la percepción global de mejora y la adherencia.",
+    "Ensayo aleatorizado, multicéntrico, simple ciego, con seguimiento de 1 año. Participaron 40 deportistas recreativos: 18 en el grupo Alfredson (dos veces al día, 12 semanas) y 22 en el grupo Silbernagel (una vez al día, 12 semanas). El reclutamiento se paró antes de llegar a los 86 previstos.",
+    "La diferencia ajustada en el VISA-A entre grupos fue de 2,4 puntos (IC 95% −8,5 a 13,3; p=0,656), sin significación. El dolor en actividades diarias (p=0,665) y en deporte (p=0,858) tampoco difirió. Dentro de cada grupo la mejora fue grande (p<0,001): de 60,7 a 89,4 con Alfredson y de 59,8 a 83,2 con Silbernagel. Al año, el 77,3% del grupo Silbernagel frente al 50,0% del Alfredson refirió mejoría global (p=0,04). La adherencia fue del 74,1% y del 77,3%.",
+    "Ambos protocolos hechos en casa con poca supervisión son opciones válidas. Se puede elegir según preferencia, tiempo disponible y tolerancia del paciente; Silbernagel requiere una sesión diaria en lugar de dos. La mejor percepción global con Silbernagel es un dato a tener en cuenta, aunque no se acompañó de diferencias en el VISA-A.",
+    "La muestra fue menor de la prevista, lo que reduce la precisión y aumenta el riesgo de no detectar diferencias reales. El diagnóstico fue solo clínico, sin imagen. Hubo 3 sesiones supervisadas, muchas menos que las 12 del estudio original de Silbernagel. No se controló la carga añadida durante los ejercicios."
+   ]
+  },
+  {
+   "id": "eco-multifido-error-composicion-corporal-2023",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Relación entre composición corporal y error entre examinadores al medir tamaño, forma y calidad del multífido lumbar con ecografía",
+   "titulo_original": "Correlation between Body Composition and Inter-Examiner Errors for Assessing Lumbar Multifidus Muscle Size, Shape and Quality Metrics with Ultrasound Imaging",
+   "autores": "Varol U, Sánchez-Jiménez E, Leloup EAA, et al.",
+   "revista": "Bioengineering",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9952113/",
+   "añadido": "2026-12-18",
+   "mini": "49 voluntarios sanos: la fiabilidad entre un examinador experto y uno novel fue excelente para el área del multífido en L5 (CCI 0,958) y buena para la ecointensidad (0,873). La edad y la masa magra fueron los factores que más se asociaron al error.",
+   "claves": [
+    "El estudio analiza si la composición corporal influye en las diferencias entre examinadores al medir con ecografía el multífido lumbar a nivel de L5. Evalúa el área de sección transversal, el perímetro, la ecointensidad media y descriptores de forma. Compara a un examinador con más de 10 años de experiencia con uno de menos de 1 año.",
+    "Estudio transversal con diseño de precisión diagnóstica en 49 voluntarios sanos sin dolor (98 multífidos, derecho e izquierdo), reclutados en una universidad de Madrid. La composición corporal se correlacionó con el error absoluto entre examinadores.",
+    "La fiabilidad entre examinadores fue excelente para el área (CCI 0,958; IC 95% 0,934-0,973) y el perímetro (0,963), y buena para la ecointensidad (0,873). Los descriptores de forma fueron moderados (CCI 0,707-0,767). El error estándar del área fue de 0,7 cm² y el cambio mínimo detectable de 2,0 cm². El error en el área se correlacionó con la edad (r=0,390), la masa magra total (r=0,411) y la del tronco (r=0,404). La grasa corporal no se asoció al error.",
+    "Un fisioterapeuta novel puede medir el área del multífido con fiabilidad parecida a la de un experto. Para valorar cambios tras un programa de ejercicio, una diferencia de área menor de 2,0 cm² puede ser solo error de medida. En personas mayores o con más masa muscular conviene extremar el cuidado en la medición.",
+    "La muestra es pequeña, con un rango de edad limitado y solo personas sanas sin dolor crónico. Participaron dos examinadores con un único ecógrafo. Solo se midió el multífido en L5. No se estudiaron otros factores del examinador, como la presión del transductor o el tiempo de exploración."
+   ]
+  },
+  {
+   "id": "tecar-resistiva-liberacion-miofascial-lumbalgia-2025",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Liberación miofascial combinada con terapia capacitiva-resistiva en la lumbalgia crónica inespecífica: ensayo aleatorizado",
+   "titulo_original": "Effectiveness of Myofascial Release Combined With Capacitive-Resistive Therapy in Patients With Chronic Nonspecific Low Back Pain: A Randomized Controlled Trial",
+   "autores": "Zhao P, Lu Z, Zou H, et al.",
+   "revista": "Pain Research & Management",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12274100/",
+   "añadido": "2026-12-18",
+   "mini": "67 pacientes con lumbalgia crónica: liberación miofascial, TECAR resistiva o ambas mejoraron dolor y discapacidad, sin diferencias claras entre grupos (interacción p>0,05). En el seguimiento la combinación sacó 1,20 puntos de dolor y 3,11 de RMDQ a la TECAR sola, por debajo de la diferencia mínima clínicamente importante.",
+   "claves": [
+    "El ensayo estudia si añadir diatermia por transferencia de energía capacitiva-resistiva (TECAR, modo resistivo) a la liberación miofascial mejora el dolor y la discapacidad en la lumbalgia crónica inespecífica. Compara tres grupos: liberación miofascial sola, TECAR resistiva sola y la combinación. También mide umbrales de dolor a la presión, síntomas depresivos (PHQ-9) y grosor de la fascia toracolumbar.",
+    "Ensayo aleatorizado de tres brazos con evaluador cegado y análisis por intención de tratar. Se aleatorizaron 67 personas (22, 23 y 22) y 50 (74,6%) completaron el seguimiento de unas 6 semanas. Hubo 2 sesiones semanales de 20 minutos durante 4 semanas. La TECAR se aplicó con un equipo WinBack en modo resistivo a 500 kHz, al 30-60% de 100 W, con electrodo de retorno abdominal y unos 5 minutos por cuadrante lumbar.",
+    "Los tres grupos mejoraron en dolor (NPRS) y discapacidad (RMDQ) con el tiempo (p<0,01), sin interacción grupo × tiempo significativa. En el seguimiento, la combinación superó a la TECAR sola en 1,20 puntos de dolor (IC 95% −2,32 a −0,08) y 3,11 puntos de RMDQ (IC 95% −5,47 a −0,75), por debajo de las diferencias mínimas clínicamente importantes (2 y 5 puntos). El umbral de dolor a la presión del cuadrado lumbar derecho (p=0,01) y el PHQ-9 (p<0,01) favorecieron a la combinación. El grosor de la fascia mejoró en todos sin diferencias.",
+    "Sumar TECAR resistiva a la liberación miofascial no aporta un beneficio clínico claro en dolor o discapacidad frente a cada técnica por separado. Puede tener algún efecto local sobre la sensibilidad muscular. Da parámetros concretos de aplicación resistiva lumbar que sirven de referencia.",
+    "La muestra fue pequeña y el 25% abandonó, lo que reduce la potencia. El tratamiento y el seguimiento fueron cortos (4 semanas y unas 6 semanas después). No hubo grupo placebo ni sin tratamiento. El reclutamiento fue en la comunidad, lo que puede limitar la aplicación a pacientes que buscan tratamiento."
+   ]
+  },
   {
    "id": "fuerza-dosis-respuesta-artrosis-rodilla-cadera-2025",
    "seccion": "ejercicio",
