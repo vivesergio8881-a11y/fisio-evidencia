@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ems-ifc-tens-lumbalgia-cronica-ma-2024",
+   "seccion": "electroterapia",
+   "subtema": "Varias corrientes",
+   "tipo": "Metaanálisis",
+   "titulo": "Efecto de EMS, interferenciales y TENS sobre los resultados referidos por el paciente en la lumbalgia crónica: revisión sistemática y metaanálisis",
+   "titulo_original": "The effect of EMS, IFC, and TENS on patient-reported outcome measures for chronic low back pain: a systematic review and meta-analysis",
+   "autores": "Wolfe D, Rosenstein B, Fortin M",
+   "revista": "Frontiers in Pain Research",
+   "anio": "2024",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://frontiersin.org/journals/pain-research/articles/10.3389/fpain.2024.1346694/pdf",
+   "añadido": "2026-12-18",
+   "mini": "14 estudios en lumbalgia crónica: la TENS no superó a los controles en dolor (frente a pasivos, DME −0,36; IC 95% −1,21 a 0,49) ni en discapacidad. Las interferenciales mostraron evidencia limitada a favor frente a controles activos.",
+   "claves": [
+    "La revisión analiza el efecto de tres corrientes (TENS, interferenciales y estimulación eléctrica muscular o EMS) sobre el dolor, la discapacidad y otros resultados referidos por el paciente en la lumbalgia crónica. Incluye adultos de 18 a 70 años con dolor de al menos 12 semanas. Compara las corrientes con controles activos (ejercicio, crioterapia, masaje) y pasivos (simulación, atención habitual o nada).",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados y cuasialeatorizados (PROSPERO CRD42023452851). Se incluyeron 14 estudios: 6 de TENS, 2 de interferenciales y 6 de EMS (NMES, corriente rusa, Aussie y electroestimulación de cuerpo completo). Solo 6 entraron en los metaanálisis. Los parámetros variaron mucho, por ejemplo TENS de 4 a 120 Hz e interferenciales con portadora de 4.000 Hz.",
+    "La TENS no mejoró el dolor frente a controles activos (DME 0,43; IC 95% −0,67 a 1,53) ni frente a pasivos (DME −0,36; IC 95% −1,21 a 0,49). Tampoco mejoró la discapacidad frente a controles activos (DME 0,60; IC 95% −0,57 a 1,76). Las interferenciales mostraron diferencias significativas frente a atención habitual en dolor (p=0,032) y discapacidad (−13,38 puntos; p=0,002) y frente a masaje superficial en dolor (p=0,001). La EMS fue mejor que controles pasivos en dolor, pero no que activos.",
+    "Con la evidencia actual, la TENS sola no aporta más que otras opciones para el dolor y la discapacidad en la lumbalgia crónica. Las interferenciales y la EMS tienen algún apoyo, pero basado en pocos estudios. Estas corrientes encajan mejor como complemento del ejercicio que como tratamiento principal.",
+    "La heterogeneidad superó el 80% en 5 de los 7 metaanálisis. Todos los estudios tenían al menos riesgo de sesgo moderado. No se pudo metaanalizar interferenciales ni EMS. La definición de lumbalgia crónica varió entre estudios y muchos pacientes tenían discapacidad basal baja (ODI <20%), lo que deja poco margen de mejora."
+   ]
+  },
+  {
+   "id": "hfit-vs-tens-lumbalgia-rodilla-2024",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "Terapia de impulsos de forma híbrida (HFIT) frente a TENS tradicional en dolor crónico lumbar y de rodilla: ensayo aleatorizado",
+   "titulo_original": "Effectiveness of Hybrid Form Impulse Therapy (HFIT) Compared to Traditional Transcutaneous Electronic Nerve Stimulation (TENS) in Patients with Chronic Low Back and Knee Pain: A Randomized Controlled Trial",
+   "autores": "Hong M, Krauss J, Wang G, et al.",
+   "revista": "Journal of Pain Research",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11268852",
+   "añadido": "2026-12-18",
+   "mini": "325 adultos con dolor crónico lumbar o de rodilla: a las 4 semanas logró una mejora clínicamente importante del dolor el 48,8% con HFIT, el 34,7% con TENS y el 35,9% con atención habitual (p=0,126). Solo en el análisis por protocolo la HFIT superó a la TENS (OR 0,42 para TENS).",
+   "claves": [
+    "El ensayo compara un aparato de estimulación eléctrica de forma de onda híbrida (HFIT, dispositivo Enso) con una TENS convencional (iTENS) y con atención habitual sin aparato. Se hizo dentro de un programa digital de ejercicio para dolor musculoesquelético. La variable principal fue alcanzar una mejora mínima clínicamente importante del dolor (al menos 23 puntos o un 34%) a 1, 2 y 4 semanas.",
+    "Ensayo aleatorizado de tres brazos paralelos con 325 adultos con dolor crónico lumbar o de rodilla: 109 con HFIT, 108 con TENS y 108 con atención habitual. Los participantes no estaban cegados; solo el estadístico. Los aparatos se enviaron a domicilio.",
+    "A las 4 semanas alcanzó la mejora clínicamente importante del dolor el 48,81% del grupo HFIT, el 34,67% del TENS y el 35,90% de atención habitual, sin diferencia global significativa (p=0,126). En el análisis por protocolo, la TENS tuvo menos probabilidad de mejora que la HFIT (OR 0,42; IC 95% 0,19-0,92). Por intención de tratar, la diferencia con la TENS no fue significativa. La función no difirió (p=0,887) y no hubo efectos adversos.",
+    "La TENS convencional en casa no superó a la atención habitual dentro de un programa de ejercicio. La ventaja del aparato HFIT es modesta y depende del tipo de análisis. Estas corrientes se plantean como complemento del ejercicio, no como sustituto.",
+    "Los participantes no estaban cegados y los tiempos de seguimiento fueron aproximados por el envío de los aparatos. El análisis por protocolo tenía poca potencia. El estudio lo financió una empresa de salud digital que suministró los aparatos y varios autores eran sus empleados, lo que supone un conflicto de interés relevante."
+   ]
+  },
+  {
+   "id": "epi-modulacion-dolor-endogena-sanos-2022",
+   "seccion": "invasiva",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Modulación endógena del dolor tras una sesión de electrólisis percutánea en población sana: ensayo doble ciego aleatorizado",
+   "titulo_original": "Endogenous Pain Modulation in Response to a Single Session of Percutaneous Electrolysis in Healthy Population: A Double-Blinded Randomized Clinical Trial",
+   "autores": "Varela-Rodríguez S, Sánchez-Sánchez JL, Velasco E, et al.",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143044/",
+   "añadido": "2026-12-18",
+   "mini": "54 adultos sanos: una sesión de electrólisis percutánea ecoguiada en el epicóndilo, a baja (0,3 mA, 90 s) o alta intensidad (3 mA, 3 × 3 s), subió el umbral de dolor a la presión en el hombro frente a la aguja sin corriente (d=0,74 y 0,80). La alta intensidad redujo la sumación temporal en el codo (d=0,87).",
+   "claves": [
+    "El ensayo estudia si una sola sesión de electrólisis percutánea (EPI) modifica los mecanismos endógenos de modulación del dolor en personas sanas. Compara dos intensidades de corriente con la misma carga total y una aguja sin corriente. Mide el umbral de dolor a la presión, la modulación condicionada del dolor y la sumación temporal en codo, hombro y pierna.",
+    "Ensayo aleatorizado doble ciego (NCT05097937) con 54 adultos sanos de 18 a 40 años, 18 por grupo. Se insertó una aguja ecoguiada en el tendón del epicóndilo lateral. El grupo de baja intensidad recibió 0,3 mA durante 90 s; el de alta, 3 pulsos de 3 mA de 3 s; ambos con 27 mC de carga total. El grupo simulado recibió solo la aguja.",
+    "El umbral de dolor a la presión en el hombro subió frente a la simulación con baja intensidad (p=0,031; d=0,74) y con alta (p=0,027; d=0,80). En el grupo simulado la modulación condicionada del dolor en el hombro empeoró (p=0,006) y las dos intensidades lo evitaron. La alta intensidad redujo la sumación temporal en el codo frente a la simulación (p=0,047; d=0,87). En la pierna no hubo diferencias.",
+    "Sugiere que la EPI tiene efectos sobre el procesamiento del dolor más allá del punto tratado. Con la misma carga, baja y alta intensidad dieron resultados parecidos, así que la intensidad podría importar menos que la carga total. Es un dato fisiológico útil, pero no prueba eficacia clínica en pacientes.",
+    "Solo se estudiaron personas sanas y efectos inmediatos, con estímulos mecánicos. El cegado pudo fallar porque las intensidades se perciben distinto. No hubo grupo sin intervención y se hicieron muchos análisis con efectos pequeños. Uno de los autores enseña técnicas de EPI a fisioterapeutas."
+   ]
+  },
+  {
+   "id": "fisioterapia-combinada-vs-unica-hombro-nma-2025",
+   "seccion": "ejercicio",
+   "subtema": "Hombro",
+   "tipo": "Metaanálisis en red",
+   "titulo": "Fisioterapia combinada frente a modalidad única en el dolor de hombro relacionado con el manguito rotador: revisión sistemática y metaanálisis en red",
+   "titulo_original": "Comparative Effectiveness of Combination Versus Single-Modality Physiotherapy for Rotator Cuff-Related Shoulder Pain: A Systematic Review and Network Meta-Analysis",
+   "autores": "Lo CS, Chen KC, Shih JC, et al.",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12250685/",
+   "añadido": "2026-12-18",
+   "mini": "11 ensayos con 548 adultos con dolor de hombro del manguito rotador: la combinación de ejercicio y terapia manual quedó primera en función (DME −1,02) y dolor (DME −1,05) a las 12 semanas. Ninguna comparación fue estadísticamente significativa.",
+   "claves": [
+    "El metaanálisis en red compara la fisioterapia combinada, sobre todo ejercicio más terapia manual, con modalidades aisladas en el dolor de hombro relacionado con el manguito rotador. Las modalidades aisladas incluyen ejercicio, terapia manual y vendaje neuromuscular. Mide función y dolor a las 12 semanas.",
+    "Revisión sistemática con metaanálisis en red frecuentista de efectos aleatorios. Incluyó 11 ensayos aleatorizados con 548 adultos. El riesgo de sesgo se valoró con RoB 2.0.",
+    "En función, la combinación obtuvo DME −1,02 (IC 95% −2,59 a 0,56), el ejercicio −0,77, el vendaje −0,56 y la terapia manual −0,47. En dolor, la combinación obtuvo DME −1,05 (IC 95% −2,41 a 0,30), el vendaje −0,87, el ejercicio −0,52 y la terapia manual −0,42. Ninguna comparación por pares alcanzó significación estadística y no hubo inconsistencia global (p>0,05).",
+    "Apoya el ejercicio como base del tratamiento, con la terapia manual como posible añadido. La combinación ocupa el primer puesto, pero con intervalos tan amplios que no permite afirmar que sea mejor. En la práctica, la decisión debe apoyarse también en preferencias y respuesta del paciente.",
+    "Los intervalos de confianza son muy amplios y cruzan el cero. Solo se incluyeron ensayos en inglés y el seguimiento fue de 12 semanas. Algunas comparaciones se basan en 1 o 2 estudios. Las dosis y técnicas fueron heterogéneas, y el texto del artículo sobrevalora la relevancia clínica de resultados no significativos."
+   ]
+  },
+  {
    "id": "control-motor-extension-lumbar-vs-ejercicio-general-2023",
    "seccion": "ejercicio",
    "subtema": "Lumbar",
