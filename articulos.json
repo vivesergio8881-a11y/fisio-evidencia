@@ -5,6 +5,50 @@
  },
  "articulos": [
   {
+   "id": "cicloergometro-cama-uci-ma-2026",
+   "seccion": "uci",
+   "subtema": "Cicloergómetro en cama",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Cicloergómetro en cama para pacientes adultos en UCI: revisión sistemática y metaanálisis",
+   "titulo_original": "In-bed cycling for adult intensive care patients: A systematic review and meta-analysis",
+   "autores": "Lü D, Sun X, Feng M, Zhao P, Xiao H",
+   "revista": "Medicine (Baltimore)",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12928904/",
+   "añadido": "2026-12-19",
+   "mini": "41 ensayos (3.781 pacientes de UCI): añadir cicloergómetro en cama a la rehabilitación habitual redujo la debilidad adquirida en UCI (OR 0,49) y el delirio (OR 0,50), y acortó la ventilación mecánica y la estancia en UCI. No aumentó la mortalidad (OR 0,95) ni los efectos adversos (OR 0,77).",
+   "claves": [
+    "La revisión estudia si añadir pedaleo en cama (cicloergómetro, activo o pasivo) a la rehabilitación habitual mejora la fuerza, la función y otros resultados en adultos ingresados en UCI. El cicloergómetro permite movilizar desde fases tempranas a pacientes que aún no pueden levantarse. Se compara con la rehabilitación habitual sola.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados (PROSPERO CRD42023475722) con búsqueda hasta julio de 2025. Incluyó 41 ensayos con 3.781 participantes, 40 de ellos en el metaanálisis. La certeza de la evidencia se valoró con GRADE.",
+    "La fuerza (escala MRC) mejoró con SMD 0,53 (IC 95% 0,01 a 1,05; certeza muy baja), el test de 6 minutos con SMD 0,80 y el índice de Barthel con SMD 1,06 (IC 0,66 a 1,46). La debilidad adquirida en UCI bajó (OR 0,49; IC 0,37 a 0,67; certeza moderada) y también el delirio (OR 0,50; IC 0,33 a 0,77). La ventilación mecánica (SMD −0,28), la estancia en UCI (SMD −0,32) y la hospitalaria (SMD −0,22) se acortaron. La mortalidad en UCI (OR 0,95; IC 0,76 a 1,19) y los efectos adversos (OR 0,77; IC 0,53 a 1,14) no cambiaron.",
+    "Apoya incorporar el cicloergómetro en cama como parte de la movilización precoz en UCI, sobre todo para prevenir la debilidad adquirida y ganar independencia funcional. Es seguro: no aumentó los efectos adversos ni la mortalidad. Es una opción útil en pacientes sedados o que todavía no toleran la sedestación o la bipedestación.",
+    "La certeza es de muy baja a moderada, con heterogeneidad alta (I² de hasta el 93%) y ensayos con fallos de aleatorización, ocultación y cegamiento. Los protocolos variaron mucho en momento de inicio, dosis, modo activo o pasivo y combinación con electroestimulación. Casi todo se midió al alta de UCI, sin seguimiento a largo plazo. Hay discrepancias de cifras entre el resumen, el texto y las tablas, por ejemplo en la fuerza de prensión."
+   ]
+  },
+  {
+   "id": "emas-movilizacion-nutricion-precoz-debilidad-uci-2022",
+   "seccion": "uci",
+   "subtema": "Debilidad adquirida en UCI",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Efecto de la movilización precoz combinada con nutrición precoz sobre la debilidad adquirida en pacientes críticos (EMAS): ensayo aleatorizado bicéntrico",
+   "titulo_original": "Effect of early mobilization combined with early nutrition on acquired weakness in critically ill patients (EMAS): A dual-center, randomized controlled trial",
+   "autores": "Zhou W, Yu L, Fan Y, Shi B, Wang X, Chen T, Yu H, Liu J, Wang X, Liu C, Zheng H",
+   "revista": "PLOS ONE",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9135241/",
+   "añadido": "2026-12-19",
+   "mini": "150 pacientes críticos: la movilización precoz en las primeras 24 h, sola o con nutrición precoz, redujo la debilidad adquirida en UCI del 16% al 2% (p=0,005). El índice de Barthel al alta fue 70 frente a 57,5 con atención habitual.",
+   "claves": [
+    "El ensayo estudia si empezar la movilización en las primeras 24 horas de ingreso en UCI, sola o junto a nutrición precoz, reduce la debilidad adquirida en UCI. Esta debilidad es frecuente en pacientes críticos y empeora la función tras el alta. Compara ambas estrategias con la rehabilitación y nutrición habituales.",
+    "Ensayo aleatorizado de tres grupos (1:1:1) en cinco UCI de dos hospitales de China, entre 2020 y 2021, con análisis por intención de tratar. Se incluyeron 150 adultos (50 por grupo) de 1.876 cribados. El grupo de movilización recibió un programa individualizado y progresivo dos veces al día guiado por el índice de Barthel; el grupo combinado añadió nutrición según la guía ESPEN en las primeras 48 horas.",
+    "La debilidad adquirida al alta de UCI fue del 16% en el grupo control frente al 2% en cada grupo de intervención (p=0,005). Las OR ajustadas fueron 0,066 (IC 95% 0,006 a 0,739) para la movilización y 0,065 (IC 0,007 a 0,607) para la combinación. El índice de Barthel al alta fue 70,0 en los grupos de intervención frente a 57,5 en el control (p=0,022). La escala MRC no difirió entre grupos, aunque mejoró dentro del grupo combinado. No hubo diferencias en duración de la ventilación, SOFA ni mortalidad en UCI.",
+    "Refuerza iniciar la movilización progresiva en las primeras 24 horas de UCI con un protocolo estructurado y dos sesiones diarias. Añadir nutrición precoz no redujo más la debilidad, pero mejoró el estado nutricional y la fuerza dentro del grupo. Es un argumento para coordinar fisioterapia y nutrición desde el ingreso.",
+    "Muestra pequeña y sin grupo de nutrición sola, por las restricciones de la COVID-19. Las estancias en UCI fueron cortas, lo que limita la exposición a la intervención. Los evaluadores de MRC y Barthel no estaban cegados y no hubo seguimiento tras el alta de UCI. Los intervalos de confianza de las OR son muy amplios."
+   ]
+  },
+  {
    "id": "icfep-rehabilitacion-cardiaca-calidad-vida-ma-2025",
    "seccion": "cardio",
    "subtema": "Insuficiencia cardiaca con FEVI preservada",
