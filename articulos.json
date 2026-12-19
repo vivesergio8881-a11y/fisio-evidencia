@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "pemf-pinzamiento-hombro-ma-2025",
+   "seccion": "aft",
+   "subtema": "Magnetoterapia",
+   "tipo": "Metaanálisis",
+   "titulo": "Eficacia de la magnetoterapia (campos electromagnéticos pulsados) en el síndrome de pinzamiento del hombro: revisión sistemática y metaanálisis de ensayos aleatorizados",
+   "titulo_original": "The effectiveness of pulsed electromagnetic field therapy in patients with shoulder impingement syndrome: A systematic review and meta-analysis of randomized controlled trials",
+   "autores": "Wang HY, Chen YJ, Huang IC, Lin CR, Lin KL, Chen CH",
+   "revista": "PLOS ONE",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12088032/",
+   "añadido": "2026-12-19",
+   "mini": "4 ensayos (252 pacientes): los campos electromagnéticos pulsados redujeron el dolor a corto plazo (DME −0,34) y mejoraron la función a corto y largo plazo (DME 0,60 a largo plazo). El efecto sobre el dolor a largo plazo no fue significativo.",
+   "claves": [
+    "La revisión estudia si la magnetoterapia con campos electromagnéticos pulsados (PEMF) mejora el dolor y la función en el síndrome de pinzamiento subacromial frente a placebo. En todos los ensayos se añadió a un tratamiento de base, sobre todo ejercicio. Mide resultados a corto plazo (fin del tratamiento) y a largo plazo (2 meses o más).",
+    "Revisión sistemática con metaanálisis según PRISMA (PROSPERO CRD42024532454), con búsqueda hasta junio de 2024. Incluyó 4 ensayos aleatorizados con 252 participantes y calidad PEDro de 8 a 9. Tres usaron 50 Hz (de 30 a 200 G, 25-30 min, de 3 a 5 sesiones por semana durante 3-4 semanas) y uno 3 Hz a 80 mT, 2 veces por semana durante 4 semanas. Las medidas fueron la EVA y la escala de Constant-Murley.",
+    "El dolor a corto plazo bajó con PEMF (DME −0,34; IC 95% −0,66 a −0,01; p=0,04; I²=8%). A largo plazo la reducción no fue significativa (DME −0,47; IC 95% −0,98 a 0,04; p=0,07). La función mejoró a corto plazo (DME 0,40; IC 95% 0,08 a 0,73) y a largo plazo (DME 0,60; IC 95% 0,33 a 0,88; I²=0%). Las intensidades altas (>10 mT) mejoraron la función pero no el dolor; las bajas no tuvieron efecto.",
+    "La magnetoterapia puede ser un complemento del ejercicio en el pinzamiento subacromial, con efectos pequeños a moderados, sobre todo en la función. Si se usa, los datos apuntan a intensidades por encima de 10 mT. No sustituye al ejercicio, que fue la base del tratamiento en los ensayos.",
+    "Solo hay 4 ensayos con muestras pequeñas y protocolos distintos. Los ensayos se concentran en pocos países y el seguimiento máximo fue de 24 semanas. Un ensayo usó ondas de choque como tratamiento de base. Los efectos adversos se recogieron de forma irregular. Cada subgrupo de intensidad tenía solo 2 ensayos."
+   ]
+  },
+  {
+   "id": "ejercicio-inestabilidad-cronica-tobillo-ma-2025",
+   "seccion": "ejercicio",
+   "subtema": "Tobillo",
+   "tipo": "Metaanálisis",
+   "titulo": "Eficacia del ejercicio terapéutico en la inestabilidad crónica de tobillo: metaanálisis",
+   "titulo_original": "Effectiveness of exercise therapy on chronic ankle instability: a meta-analysis",
+   "autores": "Zhang C, Luo Z, Wu D, Fei J, Xie T, Su M",
+   "revista": "Scientific Reports",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11972327/",
+   "añadido": "2026-12-19",
+   "mini": "15 ensayos (586 participantes) con inestabilidad crónica de tobillo: el ejercicio mejoró la FAAM-Deporte en 7,98 puntos frente a no intervenir. Los programas de más de 4 semanas mejoraron la FAAM-AVD en 10,95 puntos.",
+   "claves": [
+    "El metaanálisis evalúa el efecto del ejercicio terapéutico en la inestabilidad crónica de tobillo y compara distintas modalidades. Incluye entrenamiento de fuerza, activación neuromuscular, propiocepción, movilización articular, taichí, vibración de cuerpo completo y caminata meditativa. Los resultados principales son la función referida (FAAM) y el equilibrio dinámico (Star Excursion Balance Test, SEBT).",
+    "Metaanálisis de ensayos aleatorizados registrado en PROSPERO (CRD42024593686), con búsqueda hasta septiembre de 2024. Incluyó 15 ensayos con 586 participantes, todos frente a control sin intervención. El riesgo de sesgo se valoró con RoB 2 y la certeza con GRADE.",
+    "El ejercicio mejoró la FAAM-Deporte (DM 7,98; IC 95% 4,11 a 11,86; I²=30%). En la FAAM-AVD el efecto global fue límite (DM 4,95; IC 95% 0,06 a 9,85), pero con programas de más de 4 semanas llegó a 10,95 (IC 95% 6,60 a 15,29; I²=0%). En el SEBT mejoraron las direcciones posteromedial (DM 7,55), posterolateral (DM 7,01), anterior (DM 3,59) y medial (DM 5,42); la anterolateral y la lateral no. La movilización articular tuvo el mayor efecto en la dirección anterior (DM 7,65).",
+    "Los programas de ejercicio de más de 4 semanas y con varios componentes dan los mejores resultados en la inestabilidad crónica de tobillo. El SEBT puede orientar qué priorizar: fuerza y propiocepción mejoraron más las direcciones posteriores y la movilización la anterior. Es un apoyo para planificar la duración mínima del programa.",
+    "Los pacientes sabían qué tratamiento recibían, lo que puede sesgar la FAAM. Hay pocos datos de seguimiento sobre recaídas. Solo se compararon con no intervenir, no con otros tratamientos activos. La heterogeneidad fue alta en varias direcciones del SEBT y la certeza GRADE fue baja o muy baja en varios resultados. El texto tiene alguna incoherencia en el número de estudios (15 o 16)."
+   ]
+  },
+  {
+   "id": "eco-subluxacion-hombro-ictus-2025",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición",
+   "tipo": "Estudio transversal",
+   "titulo": "Fiabilidad y utilidad de la ecografía para valorar la subluxación de hombro en pacientes con ictus",
+   "titulo_original": "Reliability and utility of ultrasound imaging assessment methods for shoulder subluxation in patients with stroke",
+   "autores": "Okazaki T, Nagai S, Yako U, Nakatani A, Ogami J, Kaji T, Naeshiro Y, Tsuchida Y",
+   "revista": "Journal of Physical Therapy Science",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11957740/",
+   "añadido": "2026-12-19",
+   "mini": "24 pacientes con ictus: la distancia acromion-troquíter medida por ecografía tuvo una fiabilidad intraexaminador de ICC 0,96 en el lado parético. Se relacionó con la palpación por traveses de dedo (rho 0,65), la espasticidad (0,51) y el dolor al movimiento (0,51).",
+   "claves": [
+    "El estudio comprueba si la distancia entre el acromion y el troquíter medida con ecografía es fiable y válida para valorar la subluxación de hombro tras un ictus. También analiza su relación con la espasticidad, el dolor, la recuperación motora y el rango de movimiento. La medición la realizó un fisioterapeuta.",
+    "Estudio transversal en 24 pacientes ingresados con un primer ictus, entre 1 y 5 meses de evolución y parálisis de un miembro superior. Se midió la distancia acromion-troquíter y el grosor del tendón de la porción larga del bíceps con sonda lineal en modo B. Siete pacientes se midieron dos veces en 7 días para la fiabilidad. La validez se comparó con la palpación por traveses de dedo en una escala de 6 niveles.",
+    "La fiabilidad en el lado parético fue ICC 0,96 (IC 95% 0,79 a 0,99) para un examinador y 0,89 (IC 95% 0,56 a 0,98) para el otro, con error de medida de 0,1 cm. La distancia media fue 1,9 ± 0,6 cm en el lado parético y 1,7 ± 0,4 cm en el sano. Se correlacionó con la palpación (rho 0,65), la escala de Ashworth (0,51), el dolor al movimiento (0,51), el estadio de Brunnstrom (−0,40) y la flexión (−0,66) y abducción (−0,64) del hombro. No se relacionó con el dolor en reposo (0,06).",
+    "La ecografía ofrece una medida objetiva y reproducible de la subluxación de hombro en neurorrehabilitación, más precisa que contar traveses de dedo. Una mayor distancia se asocia a más dolor al mover, más espasticidad y menos movilidad. Sirve para seguir la evolución y valorar el efecto de vendajes, ortesis o estimulación eléctrica.",
+    "El diseño transversal no permite saber si la subluxación causa el dolor. La muestra es pequeña y de un solo hospital, y la fiabilidad se calculó con solo 7 pacientes. El dolor no se clasificó en mecánico o neuropático. Los evaluadores no estaban cegados."
+   ]
+  },
+  {
+   "id": "eco-fascia-plantar-experto-novel-2025",
+   "seccion": "ecografia",
+   "subtema": "Formación",
+   "tipo": "Estudio transversal",
+   "titulo": "Medición ecográfica de la fascia plantar: comparación entre un examinador experto y uno novel",
+   "titulo_original": "Comparative Evaluation of Ultrasound Measurement of the Plantar Fascia Between Expert and Novice Technicians",
+   "autores": "Larriba-Pérez A, Ledesma-Alcázar MC, García-Martínez MT, García-Gomariz C, Blasco JM, Cobos-Moreno P",
+   "revista": "Healthcare (MDPI)",
+   "anio": "2025",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2227-9032/13/19/2484",
+   "añadido": "2026-12-19",
+   "mini": "60 personas sanas: el grosor de la fascia plantar fue consistente entre un examinador experto y uno sin experiencia. El experto tardó una mediana de 40 s por medición frente a 1 min 39 s del novel, que bajó de 2 min 12 s a 1 min 31 s a lo largo del estudio.",
+   "claves": [
+    "El estudio compara la medición ecográfica del grosor de la fascia plantar hecha por un podólogo experto (más de 5 años con ecografía) y por uno sin experiencia previa. También mide el tiempo que necesita cada uno y cómo aprende el novel. Es útil para saber cuánta práctica hace falta antes de fiarse de una medida.",
+    "Estudio observacional transversal con 60 personas sanas de 20 a 32 años. Ambos examinadores midieron los dos pies con sonda lineal de 6-12 MHz, tres veces por pie, en la inserción, el cuerpo medio y un punto distal. El novel exploró primero y a solas; después repitió el protocolo el experto. Se usaron pruebas no paramétricas (Wilcoxon).",
+    "Las diferencias entre pie izquierdo y derecho no fueron significativas para ninguno de los dos (p de 0,27 a 0,77). El tiempo de medición sí difirió: mediana de 1 min 39 s el novel frente a 40 s el experto (p<0,001; d de Cohen 0,81). El novel mejoró durante el estudio: de 2 min 12 s de media en los 30 primeros pacientes a 1 min 31 s en los 30 últimos (p<0,001; d=0,62). El artículo no aporta ICC ni intervalos de confianza.",
+    "Con un protocolo estandarizado, un examinador novel puede obtener medidas de grosor parecidas a las de un experto, aunque es más lento y variable. Los autores sugieren que hacen falta más de 60 exploraciones supervisadas para alcanzar soltura. Es una referencia para planificar la formación en ecografía de los fisioterapeutas.",
+    "Solo se estudiaron personas sanas y jóvenes; en fascitis plantar, el edema y las lesiones pueden aumentar la variabilidad. No se calcularon coeficientes de fiabilidad (ICC) ni errores de medida. Los examinadores eran podólogos, no fisioterapeutas. Hay poca literatura previa con la que comparar."
+   ]
+  },
+  {
    "id": "nmes-media-frecuencia-uci-ecc-2025",
    "seccion": "electroterapia",
    "subtema": "NMES",
