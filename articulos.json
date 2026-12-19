@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "icfep-rehabilitacion-cardiaca-calidad-vida-ma-2025",
+   "seccion": "cardio",
+   "subtema": "Insuficiencia cardiaca con FEVI preservada",
+   "tipo": "Metaanálisis",
+   "titulo": "Rehabilitación cardiaca y calidad de vida en la insuficiencia cardiaca con fracción de eyección preservada: metaanálisis",
+   "titulo_original": "Cardiac rehabilitation and health-related quality of life in preserved ejection fraction heart failure: A meta-analysis",
+   "autores": "Ding C, Gao Y, Taylor RS",
+   "revista": "ESC Heart Failure",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12719872/",
+   "añadido": "2026-12-19",
+   "mini": "12 ensayos (1.005 pacientes con IC de FEVI preservada): la rehabilitación cardiaca basada en ejercicio mejoró el MLHFQ en 6,7 puntos y el KCCQ en unos 5,4 puntos, por encima de la diferencia mínima importante de 5. El SF-36 físico y mental no cambió de forma significativa.",
+   "claves": [
+    "La revisión estudia si la rehabilitación cardiaca basada en ejercicio mejora la calidad de vida en la insuficiencia cardiaca con fracción de eyección preservada (ICFEp). Es un tipo de insuficiencia cardiaca frecuente en personas mayores y con pocos tratamientos que cambien su evolución. La calidad de vida es uno de los resultados que más importan al paciente.",
+    "Metaanálisis de ensayos aleatorizados con modelo de efectos aleatorios, siguiendo PRISMA, con búsqueda hasta abril de 2024. Incluyó 12 ensayos con 1.005 pacientes que compararon rehabilitación con ejercicio frente a control sin ejercicio. El seguimiento mediano fue de 16 semanas.",
+    "El Minnesota Living with Heart Failure (MLHFQ total, menor es mejor) mejoró en −6,72 puntos (IC 95% −12,00 a −1,44; 9 estudios, 495 pacientes; I² 71%). El KCCQ global mejoró en 5,44 puntos (IC 95% 1,40 a 9,49; 3 estudios, 411 pacientes); en el resumen figura 5,34. El componente físico del SF-36 (2,20; IC −0,24 a 4,63) y el mental (1,32) no mejoraron de forma significativa en la tabla principal. Las sesiones de menos de 60 minutos se asociaron a más mejora del MLHFQ (−16,05) que las de 60 minutos o más (−2,26), sin diferencias entre programa en centro o en casa.",
+    "Apoya derivar a rehabilitación cardiaca con ejercicio a los pacientes con ICFEp: la mejora en los cuestionarios específicos supera la diferencia mínima importante de 5 puntos. Los programas en casa parecen tan útiles como los de centro. Sesiones más cortas no parecen peores, lo que puede facilitar la adherencia en pacientes mayores.",
+    "Los ensayos son pequeños, abiertos y heterogéneos, por lo que los resultados declarados por el paciente pueden estar sesgados. Todos tenían alto riesgo de sesgo en la medición del resultado. Algunas I² superan el 75% y el EQ-5D no pudo agruparse. Hay pequeñas diferencias de cifras entre el resumen, el texto y las tablas."
+   ]
+  },
+  {
+   "id": "cirugia-valvular-rehabilitacion-mapa-evidencia-2025",
+   "seccion": "cardio",
+   "subtema": "Cirugía valvular",
+   "tipo": "Revisión de revisiones (mapa de evidencia)",
+   "titulo": "Rehabilitación cardiaca basada en ejercicio tras cirugía valvular: revisión sistemática de revisiones con mapa de evidencia",
+   "titulo_original": "Exercise-Based Cardiac Rehabilitation for Patients After Heart Valve Surgery: A Systematic Review and Re-Evaluation With Evidence Mapping Study",
+   "autores": "Zhang R, Zhu C, Chen S, Tian F, Chen Y",
+   "revista": "Clinical Cardiology",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11934209/",
+   "añadido": "2026-12-19",
+   "mini": "10 revisiones sistemáticas sobre rehabilitación con ejercicio tras cirugía o implante valvular: 7 de 10 hallaron mejora en el test de 6 minutos y 6 de 6 en las actividades de la vida diaria. En calidad de vida y mortalidad no hubo beneficio claro y solo 1 de 48 resultados tuvo certeza alta.",
+   "claves": [
+    "El trabajo revisa qué dice la evidencia acumulada sobre la rehabilitación cardiaca con ejercicio después de la cirugía valvular o del implante percutáneo de válvula aórtica (TAVI). Analiza capacidad de esfuerzo, función cardiaca, calidad de vida, actividades diarias, mortalidad, efectos adversos y vuelta al trabajo. Busca ordenar resultados que en revisiones previas eran dispersos.",
+    "Revisión sistemática de revisiones con mapa de evidencia (PRISMA-ScR), con búsqueda hasta mayo de 2024. Incluyó 10 revisiones sistemáticas o metaanálisis con 48 resultados sobre 10 desenlaces; cada revisión reunía de 5 a 22 estudios y de 148 a 2.365 participantes. La calidad de las revisiones se valoró con AMSTAR-2 y la certeza de cada resultado con GRADE.",
+    "El test de marcha de 6 minutos mejoró en 7 de 10 revisiones. El VO2 pico mejoró en 3 revisiones (certeza baja a moderada) y la FEVI en 2 (calidad moderada). Las actividades de la vida diaria mejoraron en las 6 revisiones que las midieron. La calidad de vida física y mental no mejoró en 4 revisiones cada una y la mortalidad no difirió. Por GRADE, 1 resultado tuvo certeza alta, 8 moderada, 19 baja y 20 muy baja; por AMSTAR-2, 2 revisiones fueron de calidad alta, 2 baja y 6 muy baja.",
+    "Respalda incluir ejercicio tras la cirugía o el implante valvular para mejorar la capacidad funcional, el VO2 pico y la autonomía en las actividades diarias. No hay base para prometer mejoras de calidad de vida ni de supervivencia. Conviene recordar que la mayoría de datos procede de pacientes con TAVI.",
+    "No se pudieron combinar tamaños del efecto. Solo se buscaron fuentes en inglés y chino. Los programas variaron mucho en duración e intensidad y los estudios primarios tenían fallos metodológicos y escaso cegamiento. Hay poca evidencia en cirugía mitral, tricuspídea o cirugía abierta."
+   ]
+  },
+  {
+   "id": "guia-ats-rehabilitacion-pulmonar-2023",
+   "seccion": "respiratorio",
+   "subtema": "Guía de práctica clínica (EPOC, intersticial, hipertensión pulmonar)",
+   "tipo": "Guía de práctica clínica",
+   "titulo": "Rehabilitación pulmonar en adultos con enfermedad respiratoria crónica: guía oficial de práctica clínica de la American Thoracic Society",
+   "titulo_original": "Pulmonary Rehabilitation for Adults with Chronic Respiratory Disease: An Official American Thoracic Society Clinical Practice Guideline",
+   "autores": "Rochester CL, Alison JA, Carlin B, Jenkins AR, Cox NS, Bauldoff G, Bhatt SP, Bourbeau J, Burtin C, Camp PG, et al.; Holland AE",
+   "revista": "American Journal of Respiratory and Critical Care Medicine",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10449064/",
+   "añadido": "2026-12-19",
+   "mini": "La ATS recomienda de forma fuerte la rehabilitación pulmonar en EPOC estable (+44 m en el test de 6 minutos; 82 ensayos), tras un ingreso por exacerbación (reingresos OR 0,48) y en enfermedad pulmonar intersticial (+40 m). La telerrehabilitación logró la misma mejora que la presencial, con más pacientes que la completan (93% frente a 70%).",
+   "claves": [
+    "La guía responde a seis preguntas clínicas sobre la rehabilitación pulmonar en adultos con enfermedad respiratoria crónica. Trata la EPOC estable, la EPOC tras un ingreso por exacerbación, la enfermedad pulmonar intersticial, la hipertensión pulmonar, la telerrehabilitación y la rehabilitación de mantenimiento. Es una referencia internacional para decidir a quién derivar y en qué formato.",
+    "Guía de la American Thoracic Society basada en revisiones sistemáticas y metaanálisis, con certeza y recomendaciones graduadas con GRADE y votación anónima de 25 miembros. La evidencia incluyó 82 ensayos (4.674 personas) en EPOC estable, 17 (1.724) tras exacerbación, 21 (909) en enfermedad intersticial, 14 (571) en hipertensión pulmonar, una revisión Cochrane de telerrehabilitación (1.199 personas) y 21 ensayos de mantenimiento.",
+    "En EPOC estable, el test de marcha de 6 minutos mejoró 43,9 m (IC 95% 32,6 a 55,2) y el SGRQ −6,8 puntos, sin efectos adversos graves. Tras una exacerbación con ingreso, la rehabilitación iniciada en las 3 semanas siguientes al alta redujo los reingresos (OR 0,48; IC 95% 0,30 a 0,77) y mejoró el test 57,5 m. En enfermedad intersticial el test mejoró 40,1 m y en hipertensión pulmonar 48,5 m. La telerrehabilitación igualó a la presencial (diferencia 0,06 m) con más finalización (93% frente a 70%). El mantenimiento tras el programa no mejoró de forma significativa el test (25,9 m; IC −1,0 a 52,8).",
+    "Recomendación fuerte de rehabilitación pulmonar en EPOC estable, tras un ingreso por exacerbación y en enfermedad intersticial, y de ofrecer a elegir entre centro y telerrehabilitación. Recomendación condicional en hipertensión pulmonar y para el mantenimiento supervisado. Para el fisioterapeuta, refuerza iniciar la rehabilitación pronto tras el alta por exacerbación y no descartar el formato a distancia.",
+    "La certeza de la evidencia va de muy baja a moderada, con evaluadores no cegados y heterogeneidad. Hay pocos estudios en hipertensión pulmonar y en mantenimiento, y los efectos a largo plazo y la supervivencia están poco estudiados. Los datos de telerrehabilitación proceden sobre todo de EPOC estable y de ensayos pequeños."
+   ]
+  },
+  {
+   "id": "rehabilitacion-pulmonar-cirugia-cancer-pulmon-psm-2024",
+   "seccion": "respiratorio",
+   "subtema": "Cirugía de cáncer de pulmón",
+   "tipo": "Cohorte retrospectiva (emparejamiento por puntuación de propensión)",
+   "titulo": "Efecto de la rehabilitación pulmonar sobre la capacidad de esfuerzo, la calidad de vida y la función cardiopulmonar tras cirugía de pulmón: análisis retrospectivo emparejado por propensión",
+   "titulo_original": "Impact of pulmonary rehabilitation on exercise capacity, health-related quality of life, and cardiopulmonary function in lung surgery patients: a retrospective propensity score-matched analysis",
+   "autores": "Niu C, Lin H, Zhang Z, Wang Q, Wei Y",
+   "revista": "Frontiers in Medicine",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11345222/",
+   "añadido": "2026-12-19",
+   "mini": "En 92 pacientes emparejados operados de cáncer de pulmón no microcítico, los que hicieron rehabilitación pulmonar tuvieron más VO2 pico (1.151 frente a 1.005 ml/min) y mejor FVC posoperatoria (88,8% frente a 68,3% del teórico). El CAT también fue mejor (10,2 frente a 13,2 puntos).",
+   "claves": [
+    "El estudio analiza si un programa de rehabilitación pulmonar alrededor de la cirugía mejora la capacidad de esfuerzo, la calidad de vida y la función cardiopulmonar en pacientes operados de cáncer de pulmón no microcítico. La cirugía pulmonar reduce la función respiratoria y la masa muscular. La rehabilitación forma parte de los protocolos de recuperación intensificada (ERAS).",
+    "Cohorte retrospectiva de un solo centro con 420 pacientes operados por cirugía mínimamente invasiva (VATS) entre 2022 y 2024: 84 hicieron rehabilitación y 336 no. Tras emparejar 1:1 por puntuación de propensión quedaron 46 por grupo. El programa combinó ejercicio aeróbico, fuerza, flexibilidad y entrenamiento de músculos inspiratorios, con educación en respiración y drenaje de secreciones, 1-3 sesiones semanales de 30-40 minutos, antes de la cirugía y de nuevo a las 2-3 semanas.",
+    "Tras la cirugía, el grupo de rehabilitación tuvo mejor FEV1/FVC (64,2% frente a 50,9%; p<0,001) y FVC teórica (88,8% frente a 68,3%; p<0,001). El VO2 pico fue 1.150,7 frente a 1.004,7 ml/min (p=0,009) y la carga máxima 104,8% frente a 90,0% del teórico (p=0,017). El CAT fue 10,2 frente a 13,2 puntos (p=0,003) y el dolor de piernas en el esfuerzo menor (3,3 frente a 4,2; p=0,007). La pérdida de masa del erector espinal fue menor con rehabilitación; las cifras están en el artículo.",
+    "Apoya incluir rehabilitación pulmonar antes y después de la cirugía de cáncer de pulmón, con ejercicio aeróbico, fuerza y entrenamiento inspiratorio. Los beneficios aparecen en función pulmonar, capacidad aeróbica y síntomas, y parece limitar la pérdida muscular. Es un argumento para derivar a prehabilitación a los candidatos a resección pulmonar.",
+    "Es retrospectivo y de un solo centro, con riesgo de sesgo de selección pese al emparejamiento. El grupo de rehabilitación era mayor y tenía mejor función pulmonar de partida. El seguimiento fue solo de 12 semanas y un 32% fueron resecciones en cuña. La interpretación del índice cardiaco en el esfuerzo es poco clara en el propio artículo."
+   ]
+  },
+  {
    "id": "aductor-largo-criterios-rtp-futbol-2025",
    "seccion": "roturas",
    "subtema": "Aductores",
