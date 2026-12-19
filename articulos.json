@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-18",
-  "proxima": "2026-12-19"
+  "ultima": "2026-12-19",
+  "proxima": "2026-12-20"
  },
  "articulos": [
+  {
+   "id": "nmes-media-frecuencia-uci-ecc-2025",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico",
+   "titulo": "La NMES de media frecuencia en pacientes críticos mejora más la capacidad funcional que la de baja frecuencia: ensayo clínico aleatorizado",
+   "titulo_original": "Medium-Frequency Neuromuscular Electrical Stimulation in Critically Ill Patients Promoted Larger Functional Capacity Improvement During Recovery than Low-Frequency Neuromuscular Electrical Stimulation: Randomized Clinical Trial",
+   "autores": "Guerra-Vega P, Guzmán R, Betancourt C, Grage M, Vera C, Artigas-Arias M, Muñoz-Cofré R, Vitzel KF, Marzuca-Nassr GN",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347956/",
+   "añadido": "2026-12-19",
+   "mini": "54 pacientes de UCI con más de 72 h de ventilación mecánica: la NMES de media frecuencia (portadora de 2.500 Hz) añadida a la fisioterapia dio un TUG al alta de 16,8 s frente a 22,5 s del grupo control. También mejoró la fuerza (MRC 49,9 frente a 46,0) y acortó la estancia hospitalaria en algo más de un día.",
+   "claves": [
+    "El ensayo compara dos tipos de electroestimulación neuromuscular (NMES) añadidos a la fisioterapia habitual en pacientes críticos. Una es de baja frecuencia (pulsos bifásicos de 100 Hz) y la otra de media frecuencia (ráfagas de 100 Hz sobre una portadora de 2.500 Hz). El objetivo es ver cuál recupera mejor la capacidad funcional.",
+    "Ensayo aleatorizado a simple ciego en un solo centro. Se reclutaron 160 pacientes y se incluyeron 54, de 18 a 80 años y con más de 72 h de ventilación mecánica. Grupos: control con movilización pasiva dos veces al día (n=17), NMES de baja frecuencia (n=18) y NMES de media frecuencia (n=17). Ambas NMES: 5 s de estímulo y 10 s de pausa, 20 min por sesión, dos veces al día.",
+    "Antes del alta, la suma MRC fue 49,9 ± 3,0 con media frecuencia, 48,2 ± 3,2 con baja frecuencia y 46,0 ± 2,5 en el control (media frente a control p<0,001). El Timed Up and Go fue 16,8 ± 1,8 s, 20,0 ± 2,4 s y 22,5 ± 2,5 s respectivamente. La estancia hospitalaria total fue de 25,8 días con media frecuencia frente a 27,0 en el control (p<0,05). En el componente físico del SF-36, solo la media frecuencia superó al control (49,2 frente a 44,0; p<0,001).",
+    "Añadir NMES a la fisioterapia en la UCI parece útil para la recuperación funcional, y la corriente de media frecuencia mostró las mejores cifras. Es una opción a considerar en pacientes sedados o que no pueden hacer ejercicio activo. Los parámetros están bien descritos y se pueden reproducir.",
+    "Es un solo centro con una muestra pequeña (54 pacientes). No hubo seguimiento tras el alta por la pandemia de COVID-19. Los diagnósticos de ingreso, las comorbilidades y la medicación variaron entre pacientes. La intensidad de la NMES se ajustó a cada paciente y el avance en la rehabilitación fue individual. El artículo no da intervalos de confianza."
+   ]
+  },
+  {
+   "id": "tens-analgesia-parto-ma-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Metaanálisis",
+   "titulo": "Eficacia y seguridad de la TENS como analgesia en la primera fase del parto: revisión sistemática y metaanálisis",
+   "titulo_original": "The efficacy and safety of transcutaneous electrical nerve stimulation for labor analgesia in the first stage of labor: a qualitative and quantitative analysis",
+   "autores": "Hu ZY, Tang J, Li XX, Yuan DN, Chen ZY, Lyu YQ, Ma WB, Lan L",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1730360/full",
+   "añadido": "2026-12-19",
+   "mini": "51 ensayos: frente a no hacer nada, la TENS redujo el dolor del parto en 1,98 cm en la EVA (IC 95% −2,6 a −1,35) y acortó la primera fase en unos 47 min. Frente a la epidural, el alivio del dolor fue similar, con certeza baja.",
+   "claves": [
+    "La revisión mide cuánto alivia la TENS el dolor en la primera fase del parto frente a no aplicar nada, y la compara con la analgesia epidural. También analiza la duración de esa fase y los efectos adversos. La mayoría de los ensayos colocaron los electrodos en puntos de acupuntura (LI4, SP6, ST36) o en la zona paravertebral T10-L1 y S2-S4.",
+    "Revisión sistemática con metaanálisis de efectos aleatorios registrada en PROSPERO (CRD420251066439), con búsqueda hasta julio de 2025. Incluyó 51 ensayos aleatorizados: 45 frente a control sin tratamiento y 11 frente a epidural. El resumen indica 10.038 participantes y los resultados 7.096; el artículo no aclara la diferencia. La certeza se valoró con GRADE.",
+    "Frente a control, la TENS redujo el dolor en 1,98 cm en la EVA de 0 a 10 (IC 95% −2,6 a −1,35; 31 ensayos, 3.227 mujeres) y acortó la primera fase en 46,8 min (IC 95% −61,3 a −32,3). Los efectos adversos fueron menos frecuentes (RR 0,51; IC 95% 0,38 a 0,69). Frente a la epidural no hubo diferencia en dolor (−0,22 cm; IC 95% −0,64 a 0,19) y la primera fase fue 62 min más corta. Toda la evidencia se calificó como de certeza baja.",
+    "La TENS es una opción no farmacológica con un alivio del dolor que supera la diferencia mínima importante (1 cm) frente a no hacer nada. Puede ser útil para fisioterapeutas de suelo pélvico y obstetricia que acompañan la preparación al parto. Los resultados frente a la epidural se basan en muy pocos ensayos y no permiten decir que la sustituya.",
+    "La certeza es baja en todos los resultados, sobre todo por falta de cegamiento y posible sesgo de publicación. Hay discrepancia en el número total de participantes. La heterogeneidad fue alta en las comparaciones con epidural (I² de 65% a 75%). La mayoría de los ensayos usaron TENS en puntos de acupuntura, lo que limita su aplicación a otros protocolos."
+   ]
+  },
+  {
+   "id": "puncion-seca-atm-rs-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Revisión sistemática",
+   "titulo": "Punción seca en el tratamiento de los trastornos temporomandibulares: revisión sistemática",
+   "titulo_original": "Dry Needling in Treatment of Temporomandibular Joint Disorders: A Systematic Review",
+   "autores": "Khayamzadeh M, Razmara F, Tavassoli A",
+   "revista": "Clinical and Experimental Dental Research",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12415702/",
+   "añadido": "2026-12-19",
+   "mini": "10 estudios sobre punción seca en músculos masticadores: en uno el dolor bajó un 63,5% frente al 25,7% del control. Los autores la ven eficaz para dolor y función, pero no pudieron hacer metaanálisis por la heterogeneidad.",
+   "claves": [
+    "La revisión recoge lo publicado sobre la punción seca en los trastornos temporomandibulares (TTM), sobre todo los de origen miofascial. Se centra en la punción de los músculos masticadores. Los comparadores fueron muy variados: simulación, láser de baja potencia, manipulación fascial, campos electromagnéticos, férulas, terapia manual o terapia cognitivo-conductual.",
+    "Revisión sistemática según PRISMA con búsqueda en PubMed, Scopus y Google Scholar de 2000 a 2024. De 673 registros se incluyeron 10 estudios, con muestras de 10 a 120 participantes (unos 422 en total). El riesgo de sesgo de los ensayos se valoró con la herramienta Cochrane. Las medidas fueron dolor (EVA, escala verbal), apertura bucal, umbral de dolor a la presión, EMG y ecografía.",
+    "En el estudio de Davydenko, la EVA bajó un 63,5% con punción seca frente al 25,7% del control, y los puntos gatillo un 57,1% frente al 1,3%. En el de Reis, la EVA pasó de 8,3 a 2,3 (p<0,05). Dunning observó mejor apertura bucal sin dolor a los 3 meses (p<0,001). Un estudio encontró menos acúfenos frente a simulación (p=0,041).",
+    "La punción seca de maseteros y otros músculos masticadores parece una opción útil, sola o dentro de un tratamiento combinado, para el dolor y la apertura bucal en los TTM miofasciales. Los efectos adversos descritos fueron mínimos. Encaja como complemento de la terapia manual y el ejercicio mandibular.",
+    "No se hizo metaanálisis por la alta heterogeneidad. Las muestras son pequeñas y el seguimiento no pasa de 6 meses. Casi todas las medidas de dolor son subjetivas y no se usaron pruebas de imagen avanzadas. No se controló bien la experiencia del terapeuta ni otros factores de confusión, y las medidas de resultado no están estandarizadas."
+   ]
+  },
+  {
+   "id": "electrolisis-puncion-placebo-nocebo-rotuliana-2024",
+   "seccion": "invasiva",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Efectos placebo y nocebo de la electrólisis percutánea y la punción seca en la tendinopatía rotuliana: análisis de un ensayo aleatorizado a doble ciego con tres grupos",
+   "titulo_original": "Placebo and nocebo effects of percutaneous needle electrolysis and dry-needling: an intra and inter-treatment sessions analysis of a three-arm randomized double-blinded controlled trial in patients with patellar tendinopathy",
+   "autores": "Doménech-García V, Pecos-Martín D, Blasco-Abadía J, Bellosta-López P, López-Royo MP",
+   "revista": "Frontiers in Medicine",
+   "anio": "2024",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2024.1381515/full",
+   "añadido": "2026-12-19",
+   "mini": "47 deportistas con tendinopatía rotuliana: la electrólisis (3 mA), la punción sin corriente y una punción simulada que no atravesaba la piel redujeron el dolor por igual (interacción p=0,424). La punción real dolió durante la sesión al 80-100% frente al 25-44% con la simulada.",
+   "claves": [
+    "El estudio analiza cuánto del efecto de la electrólisis percutánea (EPI) y de la punción seca en la tendinopatía rotuliana puede deberse al placebo. También mide el efecto nocebo, es decir, el dolor que provoca la propia aguja. Usa los datos sesión a sesión de un ensayo previo del mismo grupo de Zaragoza.",
+    "Análisis secundario de un ensayo aleatorizado a doble ciego con tres grupos (NCT02498795) en deportistas de 18 a 45 años. Se analizaron 47 participantes: EPI ecoguiada con 3 inserciones de 3 s a 3 mA (n=15), el mismo protocolo con el aparato a 0 mA, es decir, punción seca (n=16), y doble simulación con aguja que no penetraba la piel (n=16). Todos hicieron 4 sesiones en 8 semanas más ejercicio excéntrico diario de cuádriceps (3 × 15).",
+    "El dolor clínico bajó con el tiempo en los tres grupos (p<0,001), sin diferencias entre ellos (interacción p=0,424). Tampoco hubo diferencias en el dolor en la sentadilla provocativa (p=0,937). Durante la sesión sintieron dolor por la aguja cerca del 80% con EPI y del 81% al 100% con punción seca, frente al 25% a 44% con la simulación (p≤0,005). La duración del dolor posterior no difirió entre grupos (p≥0,184).",
+    "Con ejercicio excéntrico de base, añadir EPI o punción seca no redujo más el dolor que una simulación convincente. Parte del beneficio percibido de estas técnicas puede ser placebo, mientras que el dolor que causan es real. Antes de usarlas de rutina conviene valorar qué aportan frente al ejercicio solo.",
+    "No se controlaron las expectativas de los participantes ni factores psicológicos como el miedo o la catastrofización. Por eso no se pueden atribuir los efectos placebo y nocebo a causas concretas. Es un análisis secundario con una muestra pequeña por grupo. El artículo no da intervalos de confianza."
+   ]
+  },
   {
    "id": "ems-ifc-tens-lumbalgia-cronica-ma-2024",
    "seccion": "electroterapia",
