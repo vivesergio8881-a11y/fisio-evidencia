@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "tendinopatia-calcificante-hombro-nma-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Hombro",
+   "tipo": "Metaanálisis en red",
+   "titulo": "Eficacia de los tratamientos conservadores sobre el dolor y la función en la tendinopatía calcificante del manguito rotador: revisión sistemática y metaanálisis en red",
+   "titulo_original": "Efficacy of Conservative Approaches on Pain Relief and Function in Patients With Rotator Cuff Calcific Tendinopathy: Which Is the Best Option? A Systematic Review and Network Meta-Analysis",
+   "autores": "Moggio L, Marotta N, de Sire A, Benedetto GL, Gasparini G, Ammendolia A, Parrotta EI, Mercurio M",
+   "revista": "Orthopaedic Surgery",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580237/",
+   "añadido": "2026-12-19",
+   "mini": "19 ensayos (1.160 pacientes) con tendinopatía calcificante del hombro: el PRP (SUCRA 85%), el EDTA y la aspiración ecoguiada encabezan la función; las ondas de choque de energía media quedan en un 57%. Para el dolor, ningún tratamiento destaca con claridad (SUCRA del 53% al 66%).",
+   "claves": [
+    "La revisión busca qué tratamiento conservador alivia mejor el dolor y mejora más la función en la tendinopatía calcificante del manguito rotador. Compara ultrasonido terapéutico, ondas de choque de distinta energía, plasma rico en plaquetas (PRP), corticoides, mesoterapia con EDTA, aspiración ecoguiada (barbotaje) y vendaje neuromuscular. Al ser un metaanálisis en red, ordena los tratamientos aunque no se hayan comparado directamente.",
+    "Revisión sistemática con metaanálisis en red (PROSPERO CRD420250650833) de ensayos aleatorizados en inglés, con riesgo de sesgo valorado con RoB 2. Incluyó 19 ensayos y 1.160 pacientes. La red de función (escala de Constant-Murley) reunió 15 estudios y 895 pacientes, y la de dolor 14 ensayos y 770 pacientes. Las ondas de choque se agruparon por densidad de energía: alta (>0,3 mJ/mm²), media (0,2-0,3) y baja (<0,2).",
+    "En función, el orden por SUCRA fue PRP 85%, EDTA 75%, aspiración 65% y ondas de choque de energía media 57%. En dolor fue EDTA 66%, vendaje neuromuscular 61-62%, aspiración 61% y, con un 53% cada uno, ondas de choque de energía baja, de energía media y PRP. En un ensayo, el 75% de los hombros tratados con ultrasonido tenía una escala de Constant normal al acabar, frente al 34% con simulación. El artículo no muestra intervalos de confianza de las estimaciones en red.",
+    "Las ondas de choque, la aspiración ecoguiada y las infiltraciones de PRP o EDTA son opciones razonables en la tendinopatía calcificante que no mejora. Desde la fisioterapia, las ondas de choque de energía media y el ultrasonido tienen apoyo, aunque no superan con claridad a las técnicas infiltrativas. Las diferencias en dolor entre tratamientos son pequeñas.",
+    "Solo se incluyeron estudios en inglés. Los tratamientos y sus parámetros eran muy variados y 6 de los 19 ensayos tenían alto riesgo de sesgo. Las comparaciones indirectas pueden no cumplir el supuesto de transitividad. El EDTA siempre se dio con ultrasonido y el PRP y los corticoides tras aspiración, por lo que no se conoce su efecto aislado. Hay incoherencias en la fecha de búsqueda entre el resumen y los métodos."
+   ]
+  },
+  {
+   "id": "ejercicio-especifico-dolor-hombro-manguito-ma-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Hombro",
+   "tipo": "Metaanálisis",
+   "titulo": "Modalidades específicas de ejercicio para el dolor de hombro relacionado con el manguito rotador: revisión sistemática y metaanálisis",
+   "titulo_original": "Specific modes of exercise to improve rotator cuff-related shoulder pain: systematic review and meta-analysis",
+   "autores": "Wu D, Wen Z, Ke H, Zhang J, Zhong S, Teng J, Xu L, Li J, Shao Y, Zeng C",
+   "revista": "Frontiers in Bioengineering and Biotechnology",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12011739/",
+   "añadido": "2026-12-19",
+   "mini": "13 ensayos (690 pacientes): el ejercicio específico redujo algo más el dolor (DME −0,31) y mejoró la escala de Constant (DME 0,59) que el ejercicio general o la fisioterapia convencional. El ejercicio de prensión fue el único con efecto sobre el dolor a 2 meses o más (DME −1,11).",
+   "claves": [
+    "La revisión estudia si algunos tipos concretos de ejercicio funcionan mejor que el ejercicio general o la fisioterapia convencional en el dolor de hombro relacionado con el manguito rotador. Los tipos analizados fueron ejercicio de prensión (fuerza de agarre), estabilización escapular, excéntrico, movilización y estiramientos, y propiocepción (FNP). Las medidas fueron dolor (EVA), función (Constant-Murley) y discapacidad (DASH).",
+    "Metaanálisis de ensayos aleatorizados (PROSPERO CRD42024550602) con búsqueda hasta junio de 2024 en cuatro bases de datos. Incluyó 13 estudios con 15 comparaciones y 690 participantes. Los resultados se separaron en menos de 2 meses y 2 meses o más. De los 13 estudios, 7 eran de alta calidad, 4 de calidad media y 2 de baja.",
+    "En conjunto, el ejercicio específico redujo el dolor (DME −0,31; p<0,0001; I²=5%), mejoró la escala de Constant (DME 0,59; IC 95% 0,44 a 0,74) y redujo el DASH (DME −0,60). En el dolor a corto plazo funcionaron la prensión (DME −1,02), la estabilización escapular (−0,36) y la movilización con estiramientos (−0,41); el excéntrico y la propiocepción no. A 2 meses o más, solo la prensión mantuvo efecto sobre el dolor (DME −1,11). El excéntrico mejoró la función a partir de 2 meses.",
+    "El beneficio de elegir un ejercicio concreto frente a un programa general es modesto. Incluir ejercicios de prensión, estabilización escapular y movilidad puede ayudar al dolor a corto plazo. El excéntrico parece aportar más a la función a medio plazo que al dolor. La elección puede ajustarse al objetivo principal de cada paciente.",
+    "Todos los estudios tenían riesgo de sesgo de realización porque los terapeutas no estaban cegados. Varias muestras eran pequeñas y la dosis de ejercicio estaba mal descrita. No se analizaron resultados a más de 6 meses. Las medidas fueron sobre todo subjetivas. No se aportó valoración GRADE de la certeza."
+   ]
+  },
+  {
+   "id": "prescripcion-ejercicio-lumbalgia-cronica-nma-2025",
+   "seccion": "ejercicio",
+   "subtema": "Lumbar",
+   "tipo": "Metaanálisis en red",
+   "titulo": "Prescripción de ejercicio para mejorar la lumbalgia crónica en adultos: metaanálisis en red",
+   "titulo_original": "Exercise prescription for improving chronic low back pain in adults: a network meta-analysis",
+   "autores": "Zhao K, Zhang P, Li H, Li L",
+   "revista": "Frontiers in Public Health",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1512450/full",
+   "añadido": "2026-12-19",
+   "mini": "26 ensayos (1.507 adultos) con lumbalgia crónica: el yoga (DME −1,71) y la estabilización del core (DME −0,81) redujeron el dolor frente a la atención habitual. La mejor dosis fue de 15-30 min por sesión, 3 veces por semana y 16 semanas o más.",
+   "claves": [
+    "El metaanálisis en red compara qué tipo de ejercicio y qué dosis (duración de la sesión, frecuencia semanal y duración del programa) reducen más el dolor en la lumbalgia crónica. Incluye taichí, yoga, qigong, Pilates, estabilización del core, ejercicio en suspensión, fitball, fuerza, ejercicio combinado, ejercicios de perturbación y abdominales. El control fue la atención habitual.",
+    "Revisión sistemática de ensayos aleatorizados con metaanálisis en red (PROSPERO CRD42024595808), con búsqueda hasta junio de 2024. Incluyó 26 estudios con 1.507 participantes. La única medida fue el dolor con EVA. Se calcularon diferencias de medias estandarizadas (DME) y la clasificación SUCRA, y la certeza se valoró con GRADE.",
+    "Frente a la atención habitual, el yoga redujo el dolor (DME −1,71; IC 95% −2,93 a −0,49) y también la estabilización del core (DME −0,81; IC 95% −1,44 a −0,18). El taichí obtuvo la mejor posición en el SUCRA (77,4) seguido del yoga (72,1). Por dosis, destacaron las sesiones de 15-30 min (DME −1,62), 3 sesiones por semana (DME −1,44) y programas de 16 semanas o más (DME −2,75). No hubo inconsistencia global (p=0,520).",
+    "Para la lumbalgia crónica, los ejercicios de cuerpo y mente (taichí, yoga) y la estabilización del core son buenas opciones. La dosis orientativa es de 15-30 min, 3 veces por semana y al menos 16 semanas. Mantener el programa en el tiempo parece pesar tanto como el tipo de ejercicio.",
+    "La mayoría de los ensayos no cegaron adecuadamente. Hay pocos estudios por comparación y casi todos son de Asia, lo que limita la aplicación a otras poblaciones. Solo se analizó el dolor, no la discapacidad. La certeza fue moderada en la mayoría de comparaciones y baja o muy baja en 7. Hay una pequeña incoherencia en un intervalo de confianza entre el resumen y los resultados."
+   ]
+  },
+  {
+   "id": "ondas-choque-radiales-sindrome-miofascial-eca-2025",
+   "seccion": "aft",
+   "subtema": "Ondas de choque",
+   "tipo": "Ensayo clínico",
+   "titulo": "Eficacia de las ondas de choque radiales en el síndrome de dolor miofascial: ensayo aleatorizado a doble ciego controlado con placebo",
+   "titulo_original": "The effectiveness of radial shockwave therapy on myofascial pain syndrome: a two-armed, randomized double-blind placebo-controlled trial",
+   "autores": "Ogbeivor C, AlMubarak H, Akomolafe T, Alkahtani H, AlMugizel H, Marin I, Aldosari H, Aldhwayan N, Mohamed G, Alobthani K",
+   "revista": "BMC Musculoskeletal Disorders",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12023603/",
+   "añadido": "2026-12-19",
+   "mini": "70 adultos con dolor miofascial cervical y dorsal: 6 sesiones de ondas de choque radiales (1,5 bar, 2.000 impulsos) no superaron a la simulación a las 4, 8 ni 12 semanas. Ambos grupos mejoraron el dolor, que a las 12 semanas fue 4,6 con ondas de choque y 3,5 con placebo (p=0,078).",
+   "claves": [
+    "El ensayo compara las ondas de choque radiales con un placebo en personas con síndrome de dolor miofascial en el cuello y la parte alta de la espalda. Mide dolor, discapacidad cervical, umbral de dolor a la presión y calidad de vida. Ambos grupos hicieron además estiramientos y ejercicios en casa.",
+    "Ensayo aleatorizado a doble ciego (paciente y evaluador) en un hospital de Riad (NCT05381987). Se incluyeron 70 adultos (34 con ondas de choque y 36 con placebo), por debajo de los 120 previstos. Ondas de choque: 1,5 bar, 15 Hz y 2.000 impulsos, una sesión semanal durante 6 semanas. Placebo: mismo protocolo a 0,3 bar, una dosis sin efecto terapéutico pero con el mismo sonido. Mediciones a las 0, 4, 8 y 12 semanas.",
+    "No hubo diferencias entre grupos en ningún momento. A las 12 semanas el dolor fue 3,5 con placebo y 4,6 con ondas de choque (diferencia −1,10; IC 95% −2,33 a 0,13; p=0,078). El NDI fue 22,8 frente a 24,5 (p=0,679). Ambos grupos redujeron el dolor de forma significativa (p<0,001), algo más el placebo (3,6 puntos frente a 2,3 a las 12 semanas). En el análisis de cambios, el placebo mejoró más el dolor (diferencia 1,30; p=0,047).",
+    "En el dolor miofascial cervical y dorsal, las ondas de choque radiales añadidas a estiramientos y ejercicio no aportaron más que una simulación. La mejoría observada parece venir del ejercicio, el tiempo o el efecto placebo. Los autores la siguen proponiendo como complemento, pero los datos de este ensayo no lo respaldan.",
+    "El 29% de los participantes se perdió a las 4 semanas y la muestra no llegó a la calculada. La simulación también produce sonido y algo de molestia, por lo que puede no eliminar del todo el efecto placebo. El artículo da dos valores distintos de densidad de energía (0,57 y 0,068 mJ/mm²) sin aclararlo. Las expectativas culturales pudieron influir en los resultados."
+   ]
+  },
+  {
    "id": "pemf-pinzamiento-hombro-ma-2025",
    "seccion": "aft",
    "subtema": "Magnetoterapia",
