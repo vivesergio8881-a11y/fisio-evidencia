@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-19",
-  "proxima": "2026-12-20"
+  "ultima": "2026-12-20",
+  "proxima": "2026-12-21"
  },
  "articulos": [
+  {
+   "id": "tens-vs-interferenciales-lumbalgia-ecc-2011",
+   "seccion": "electroterapia",
+   "subtema": "Interferenciales",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "TENS frente a corrientes interferenciales en la lumbalgia crónica inespecífica: ensayo clínico aleatorizado",
+   "titulo_original": "Effects of transcutaneous electrical nerve stimulation (TENS) and interferential currents (IFC) in patients with nonspecific chronic low back pain: randomized clinical trial",
+   "autores": "Facci LM, Nowotny JP, Tormem F, Trevisani VFM",
+   "revista": "São Paulo Medical Journal",
+   "anio": "2011",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10896016/",
+   "añadido": "2026-12-20",
+   "mini": "150 pacientes con lumbalgia crónica: 10 sesiones de TENS o de interferenciales redujeron el dolor 39 y 45 mm en la EVA frente a 8,5 mm en el grupo control, sin diferencias entre las dos corrientes. Dejaron la medicación el 84% (TENS) y el 75% (interferenciales) frente al 34% de los controles.",
+   "claves": [
+    "El ensayo compara dos corrientes analgésicas muy usadas en consulta, el TENS y las interferenciales, en adultos con lumbalgia crónica inespecífica. Además las compara con un grupo control sin electroterapia. Mide dolor, discapacidad y consumo de analgésicos.",
+    "Ensayo aleatorizado con evaluador cegado en Maringá (Brasil), registrado como NCT01017913. Se aleatorizaron 150 pacientes (50 por grupo) y 137 terminaron. TENS a 20 Hz y 330 µs con dos canales; interferenciales con portadora de 4.000 Hz, modulación de 20 Hz, ΔF 10 Hz y modo tetrapolar. Ambos grupos recibieron 10 sesiones de 30 minutos en dos semanas, con cuatro electrodos de 5×5 cm entre T12 y S1 e intensidad «fuerte pero cómoda»; el control solo recibió un folleto de cuidado de la espalda y esperó 15 días.",
+    "La EVA bajó 39,2 mm con TENS, 44,9 mm con interferenciales y 8,5 mm en el control (p < 0,0001 de ambas corrientes frente al control), sin diferencias entre TENS e interferenciales (p > 0,05). El cuestionario de Roland-Morris bajó 6,6, 7,2 y 0,7 puntos. Dejaron la medicación el 84%, el 75% y el 34%, y el dolor empeoró en el 4%, el 4% y el 38%. La duración de la analgesia tras cada sesión aumentó a lo largo del tratamiento, sin diferencias entre grupos.",
+    "Las dos corrientes, con parámetros parecidos (20 Hz), dieron el mismo alivio, así que la elección puede depender del aparato disponible y su coste. Los autores proponen usar la electroterapia como fase analgésica inicial y añadir después ejercicio. Sirve de referencia de parámetros concretos y reproducibles para la lumbalgia crónica.",
+    "No hubo grupo placebo con aparato apagado, por lo que no se puede separar el efecto placebo, y los pacientes no estaban cegados. No hubo seguimiento a largo plazo ni ejercicio en el protocolo. La EVA inicial difería entre el grupo TENS y el control. Es un estudio de 2011: la evidencia posterior sitúa la electroterapia como complemento del ejercicio, no como tratamiento aislado."
+   ]
+  },
+  {
+   "id": "nmes-lado-sano-lca-ecc-2022",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "NMES domiciliaria en el cuádriceps del lado no operado para prevenir la debilidad tras la reconstrucción del ligamento cruzado anterior",
+   "titulo_original": "Home-Based Nonoperative-Side Quadriceps Neuromuscular Electrical Stimulation Prevents Muscle Weakness Following Anterior Cruciate Ligament Reconstruction",
+   "autores": "Wellauer V, Item JF, Bizzini M, Maffiuletti NA",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781752/",
+   "añadido": "2026-12-20",
+   "mini": "24 pacientes operados de LCA: 18 sesiones de NMES en casa sobre el cuádriceps sano (semanas 2 a 8) evitaron que aumentara el déficit de fuerza entre piernas a las 24 semanas, que sí aumentó con NMES simulada (p < 0,05). La función autopercibida (KOOS) no difirió entre grupos.",
+   "claves": [
+    "El estudio prueba una idea poco habitual: estimular el cuádriceps de la pierna NO operada tras una plastia de LCA para aprovechar la transferencia cruzada de fuerza y frenar la debilidad del lado operado. Se añade a la rehabilitación estándar. Se compara con una NMES simulada.",
+    "Ensayo aleatorizado (NCT01901965) en la Schulthess Klinik de Zúrich: 27 aleatorizados y 24 analizados (12 por grupo). NMES con prenda Kneehab XP de cuatro electrodos, 50 Hz, 150-400 µs, 5-10 s de contracción con rampa de 1 s, 20 minutos, 3 veces por semana durante 6 semanas (18 sesiones), rodilla a 90° e intensidad máxima tolerada con contracción tetánica visible. La primera sesión fue supervisada y el resto en casa; el grupo simulado solo notaba la corriente, sin contracción.",
+    "En el grupo NMES el déficit de fuerza isométrica, concéntrica y excéntrica entre piernas no cambió desde antes de la cirugía hasta la semana 24, mientras que en el grupo simulado aumentó en los tres tipos de contracción (p < 0,05). La fuerza excéntrica del lado estimulado subió de 260 a 286 Nm y el grosor del vasto lateral estimulado aumentó a la semana 8 (p < 0,001). El grosor del lado operado bajó en ambos grupos. El KOOS volvió a valores prequirúrgicos a las 24 semanas sin diferencias entre grupos.",
+    "Ofrece una herramienta fácil de usar en casa en las primeras semanas tras el LCA, cuando la pierna operada tolera poca carga. Estimular el lado sano puede ayudar a que la diferencia de fuerza entre piernas no se agrande. Encaja como complemento de la NMES y el ejercicio sobre el lado operado, no como sustituto.",
+    "La muestra es pequeña y hubo problemas de reclutamiento: se suprimió un tercer grupo previsto de ejercicio excéntrico. El uso en casa no se controló del todo y los pacientes no estaban cegados. El lado operado no se midió hasta las semanas 12-16, así que no se pudo comprobar el efecto cruzado al terminar la intervención. Los resultados dependen de un aparato concreto tipo prenda."
+   ]
+  },
+  {
+   "id": "puncion-seca-cefalea-tensional-ecc-2024",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca de puntos gatillo activos en la cefalea tensional: ensayo clínico aleatorizado",
+   "titulo_original": "Effects of Dry Needling on Active Myofascial Trigger Points and Pain Intensity in Tension-Type Headache: A Randomized Controlled Study",
+   "autores": "Monti-Ballano S, Márquez-Gonzalvo S, Lucha-López MO, Ferrández-Laliena L, Vicente-Pina L, Sánchez-Rodríguez R, Tricás-Vidal HJ, Tricás-Moreno JM",
+   "revista": "Journal of Personalized Medicine",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11051369/",
+   "añadido": "2026-12-20",
+   "mini": "32 pacientes con cefalea tensional: 3 sesiones de punción seca de todos los puntos gatillo activos craneocervicales redujeron 4,5 puntos gatillo activos (p = 0,039) y el consumo de medicación (13 frente a 47 dosis al mes, p = 0,009). La mejora global percibida fue de +3,9 frente a −0,4 en el control (p < 0,001).",
+   "claves": [
+    "El ensayo, de un grupo de Zaragoza, estudia si la punción seca de los puntos gatillo miofasciales activos de cabeza y cuello reduce la intensidad de la cefalea tensional. Se exploraron unos 15 músculos de forma bilateral, entre ellos trapecio superior, suboccipitales, temporal, masetero y elevador de la escápula. Se midieron puntos gatillo, dolor, medicación y cambio global percibido.",
+    "Ensayo aleatorizado con simple ciego (NCT06108180) con 32 pacientes (75% mujeres, edad media 39 años) asignados a punción seca o control sin placebo. Los puntos activos se localizaron con algometría; cada uno se pinchó una sola vez, repartidos en tres sesiones. Se usaron agujas de 0,32 × 40 mm (25 mm en esternocleidomastoideo, cigomático y occipitofrontal/temporal) con técnica de entrada y salida o rotación bidireccional.",
+    "El número de puntos gatillo activos bajó 4,5 en el grupo de punción (IC 95% 0,25 a 8,75; p = 0,039; interacción grupo × tiempo p = 0,034). La EVA tras el tratamiento fue de 10,5 mm frente a 27,9 mm, pero la diferencia directa entre grupos no fue significativa (p = 0,160); el análisis post hoc dio 23,5 mm (p = 0,034). La medicación bajó a 13 dosis al mes frente a 46,6 en el control (p = 0,009) y la escala GROC fue de 3,9 frente a −0,4 (p < 0,001). Solo hubo agujetas leves postpunción que cedieron en 48 horas.",
+    "Apoya buscar y tratar de forma sistemática todos los músculos que refieren dolor a la cabeza, no solo trapecio y temporal. La reducción de la medicación y la mejora percibida son resultados útiles para el paciente. Es una técnica segura en esta zona si se respeta la anatomía.",
+    "La muestra es muy pequeña y no hubo grupo placebo, por lo que no se puede descartar el efecto placebo. La diferencia de dolor entre grupos no fue significativa en la comparación principal. La punción cervical se hizo sin guía ecográfica y no hubo seguimiento a largo plazo. Los autores lo consideran evidencia preliminar."
+   ]
+  },
+  {
+   "id": "puncion-seca-cefalea-tensional-scoping-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Revisión de alcance",
+   "titulo": "Punción seca en la cefalea tensional: revisión de alcance de procedimientos, músculos tratados y resultados",
+   "titulo_original": "Dry Needling for Tension-Type Headache: A Scoping Review on Intervention Procedures, Muscle Targets, and Outcomes",
+   "autores": "Bravo-Vazquez A, Anarte-Lazo E, Rodriguez-Blanco C, Bernal-Utrera C",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12347850/",
+   "añadido": "2026-12-20",
+   "mini": "7 estudios (5 ensayos y 2 casos clínicos, 309 participantes): los músculos más tratados fueron el temporal y el trapecio y la media fue de 3 sesiones (rango 1 a 5). Todos describieron mejoría de la cefalea y ninguno efectos adversos graves.",
+   "claves": [
+    "La revisión, de un grupo de Sevilla, describe cómo se aplica la punción seca en la cefalea tensional: qué músculos se tratan, cómo se diagnostican los puntos gatillo, qué técnica y cuántas sesiones se usan y qué resultados se obtienen. No calcula un efecto conjunto. Busca ordenar la práctica para diseñar mejores ensayos.",
+    "Revisión de alcance según el marco de Arksey y O'Malley y la guía PRISMA-ScR. Incluyó 7 estudios: 5 ensayos aleatorizados y 2 casos clínicos, con 309 participantes en total. Los puntos gatillo se diagnosticaron sobre todo por palpación manual; algunos estudios usaron algómetro (1,5 kg) y uno solo la historia clínica.",
+    "El temporal y el trapecio fueron los músculos más tratados (hasta en cinco estudios); solo un ensayo trató todos los músculos que refieren dolor a cabeza y cara. El número medio de sesiones fue 3 (rango 1 a 5) y el calibre de aguja y la técnica variaron entre estudios. Los 7 estudios describieron mejoría de los síntomas de cefalea y uno también de la calidad de vida. No hubo efectos adversos graves; en un estudio cinco pacientes por grupo refirieron dolor o miedo durante la técnica.",
+    "Para la clínica, la evidencia disponible señala al temporal y al trapecio como músculos clave en la cefalea tensional, con unas 3 sesiones como dosis habitual. La técnica parece segura. Conviene registrar cómo se diagnostica el punto gatillo y qué técnica se usa para poder comparar resultados.",
+    "Son pocos estudios, con protocolos muy diferentes y detalles técnicos mal descritos. Se usaron distintas ediciones de la clasificación ICHD, por lo que las poblaciones pueden no ser comparables. El diagnóstico del punto gatillo es subjetivo y no estandarizado. No se evaluó formalmente el riesgo de sesgo, así que no permite concluir sobre la eficacia."
+   ]
+  },
   {
    "id": "cicloergometro-cama-uci-ma-2026",
    "seccion": "uci",
