@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "epi-alta-baja-intensidad-femoropatelar-piloto-2021",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico aleatorizado piloto",
+   "titulo": "Electrólisis percutánea de alta y baja intensidad en el síndrome de dolor femoropatelar: estudio piloto",
+   "titulo_original": "Short-term effectiveness of high- and low-intensity percutaneous electrolysis in patients with patellofemoral pain syndrome: A pilot study",
+   "autores": "Valera-Calero JA, Sánchez-Mayoral-Martín A, Varol U",
+   "revista": "World Journal of Orthopedics",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8554351/",
+   "añadido": "2026-12-20",
+   "mini": "15 pacientes con dolor femoropatelar: una sesión de EPI de alta o de baja intensidad (misma carga, 6,6 mC) en el punto gatillo del recto femoral aumentó el umbral de dolor a la presión a los 7 días, sin diferencias frente a la punción seca. La EPI dolió menos durante la técnica (EVA 3,2 frente a 5,0; p = 0,005).",
+   "claves": [
+    "El estudio compara dos formas de dosificar la electrólisis percutánea (EPI) con la misma carga total: corriente alta durante poco tiempo o corriente baja durante más tiempo. Se aplica sobre el punto gatillo más activo del recto femoral en pacientes con síndrome de dolor femoropatelar. El control activo es la punción seca con la aguja conectada pero sin corriente.",
+    "Ensayo piloto aleatorizado con triple ciego (NCT04390438) con 15 adultos de 18 a 50 años, 5 por grupo y sin pérdidas. Todos recibieron una sola aplicación de 30 segundos con aguja de 0,30 × 40 mm. Alta intensidad: 660 µA durante 10 s y 20 s sin corriente; baja intensidad: 220 µA durante 30 s; ambas con 6,6 mC. Se midió el umbral de dolor a la presión en el punto gatillo y en el tendón rotuliano y el dolor de rodilla (EVA) antes, justo después y a los 7 días.",
+    "No hubo interacción grupo × tiempo significativa en ningún resultado (p > 0,05). El umbral en el punto gatillo subió a los 7 días con las dos EPI (p < 0,001) y no con la punción seca, pero sin diferencias entre grupos (p = 0,509). El umbral en el tendón rotuliano mejoró en los tres grupos. El dolor durante la técnica fue menor con EPI que con punción seca (EVA 3,2, 3,2 y 5,0; p = 0,005; η² = 0,587) y no hubo efectos adversos.",
+    "Sugiere que, a igual carga, da igual repartirla en alta intensidad corta o baja intensidad larga, lo que permite adaptar la dosis a la tolerancia del paciente. La EPI resultó menos dolorosa que la punción seca en el momento de la aplicación. Es un dato útil para elegir la técnica en pacientes con miedo o poca tolerancia al pinchazo.",
+    "Es un piloto con solo 5 pacientes por grupo, por lo que el riesgo de no detectar diferencias reales es alto; los autores calculan que harían falta unos 39. Fue una sola sesión con seguimiento de 7 días. El resultado principal no mostró diferencias entre grupos. El artículo expresa la intensidad en mA, pero la carga declarada (0,0066 C) corresponde a microamperios."
+   ]
+  },
+  {
+   "id": "alto-voltaje-heridas-revision-2014",
+   "seccion": "aft",
+   "subtema": "Alto voltaje",
+   "tipo": "Revisión crítica",
+   "titulo": "Corriente pulsada de alto voltaje en el tratamiento de heridas crónicas: revisión de los ensayos clínicos",
+   "titulo_original": "High-Voltage Pulsed Current Electrical Stimulation in Wound Treatment",
+   "autores": "Polak A, Franek A, Taradaj J",
+   "revista": "Advances in Wound Care",
+   "anio": "2014",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3928985/",
+   "añadido": "2026-12-20",
+   "mini": "11 estudios sobre úlceras por presión, venosas y diabéticas: el alto voltaje añadido al tratamiento habitual redujo más el área de la herida, por ejemplo 88,9% frente a 44,4% en úlceras por presión (p = 0,00003) y 73,4% frente a 46,9% en úlceras venosas. En úlceras diabéticas el cierre (65% frente a 35%) no fue significativo.",
+   "claves": [
+    "La revisión, de un grupo polaco con varios ensayos propios, analiza la corriente pulsada de alto voltaje (HVPC) para acelerar la cicatrización de heridas crónicas. Incluye úlceras por presión, úlceras venosas de pierna, úlceras de pie diabético y heridas tras cirugía venosa. Describe parámetros, resultados y calidad de los estudios.",
+    "Revisión crítica de 11 estudios publicados entre 1988 y 2012: 10 ensayos aleatorizados (de 16 a 110 pacientes) y un caso clínico. Los parámetros habituales fueron pulsos monofásicos de doble pico de 100 µs, 100-105 pps, 50-200 V, sesiones de 45-60 minutos, casi siempre a diario 5-7 días por semana, con el cátodo sobre la herida al principio en muchos protocolos. La calidad media fue de 9,7 sobre 16.",
+    "Úlceras por presión: reducción del área del 88,9% frente al 44,4% (Franek 2012; p = 0,00003) y curación del 80% frente al 52% (Griffin; p = 0,05). Úlceras venosas: reducción del 73,4% frente al 46,9% (Polak 2000; p < 0,05) y mayor tejido de granulación (p < 0,003). Úlceras de pierna: 44,3% frente a 16% a las 4 semanas (Houghton 2003; p < 0,05). Úlceras diabéticas: cierre del 65% frente al 35% (p = 0,058, no significativo). En lesionados medulares, la reducción ≥50% del área fue del 80% frente al 36% (p = 0,02).",
+    "El alto voltaje es una opción con respaldo para úlceras por presión y venosas como complemento de los cuidados habituales de la herida. Los protocolos eficaces usan sesiones diarias largas (45-60 min) durante semanas, lo que hay que planificar en hospital o domicilio. Sirve de guía de parámetros para el fisioterapeuta que trabaje en heridas.",
+    "Las muestras son pequeñas, los tipos de herida mezclados y el seguimiento corto: solo un estudio trató hasta el cierre completo. La aleatorización, la ocultación y el cegamiento a menudo no estaban claros, y solo cuatro ensayos usaron placebo. En un ensayo la adherencia fue muy baja (unas 67 h frente a 443 h previstas). Los autores firman varios de los ensayos revisados y es una revisión de 2014."
+   ]
+  },
+  {
+   "id": "elastografia-aquiles-propiedades-rs-2023",
+   "seccion": "ecografia",
+   "subtema": "Elastografía",
+   "tipo": "Revisión sistemática",
+   "titulo": "Elastografía para valorar el tendón de Aquiles: revisión sistemática de sus propiedades de medida",
+   "titulo_original": "Elastography in the assessment of the Achilles tendon: a systematic review of measurement properties",
+   "autores": "Mifsud T, Gatt A, Micallef-Stafrace K, Chockalingam N, Padhiar N",
+   "revista": "Journal of Foot and Ankle Research",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10134611/",
+   "añadido": "2026-12-20",
+   "mini": "21 estudios: la fiabilidad entre examinadores de la elastografía del Aquiles fue de moderada a alta (CCI longitudinal 0,51-0,79 en strain y 0,46-0,92 en shear wave). La velocidad de onda de cizalla se correlacionó con el VISA-A (evidencia alta), pero ningún tipo de elastografía demostró ser superior para la clínica.",
+   "claves": [
+    "La revisión estudia si la elastografía mide de forma fiable, válida y sensible al cambio la rigidez del tendón de Aquiles. Compara la elastografía de compresión (strain), la de onda de cizalla (shear wave) y variantes como la continua o la 3D. Interesa a fisioterapeutas que usan ecografía para seguir tendinopatías.",
+    "Revisión sistemática según PRISMA, con la metodología COSMIN y GRADE modificado, y búsqueda hasta enero de 2022. Incluyó 21 estudios con muestras de 3 a 326 personas, casi todos transversales y en sujetos sanos; cinco incluyeron pacientes con tendinopatía de porción media. Siete usaron strain, once shear wave, dos shear wave continua y uno 3D.",
+    "Strain: CCI intraexaminador en el mismo día por encima de 0,7 en corte longitudinal y por debajo de 0,45 en transversal; entre examinadores 0,51-0,79. Velocidad de onda de cizalla entre examinadores: 0,455-0,923 en longitudinal y 0,7-0,87 en transversal; en días distintos 0,54-0,71. La velocidad de onda de cizalla se correlacionó con el VISA-A (evidencia alta, n = 207) y diferenció por edad y postura del pie. Solo un estudio valoró la respuesta al cambio, con mala precisión para seguir la tendinopatía de porción media.",
+    "La elastografía puede aportar información objetiva sobre la rigidez del Aquiles, sobre todo con onda de cizalla en corte longitudinal y siempre con el mismo protocolo (posición del tobillo, zona del tendón). Todavía no está demostrado que sirva para controlar la evolución del tratamiento. Por ahora es una herramienta complementaria, no un criterio para decidir el alta.",
+    "Los métodos variaron mucho entre estudios (posición del tobillo, región medida, material de referencia y procesado). Las muestras eran pequeñas y mayoritariamente de personas sanas, con pocos estudios longitudinales. Muchas propiedades tenían un solo estudio o datos insuficientes, y no se definió el cambio mínimo importante. Solo se incluyeron artículos en inglés."
+   ]
+  },
+  {
+   "id": "ecografia-hombro-fisioterapeutas-concordancia-2021",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y diagnóstico",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Ecografía diagnóstica en pacientes con dolor de hombro: concordancia y fiabilidad entre fisioterapeutas holandeses",
+   "titulo_original": "Diagnostic ultrasound in patients with shoulder pain: An inter-examiner agreement and reliability study among Dutch physical therapists",
+   "autores": "Duijn EAH, Pouliart N, Verhagen AP, Karel YHJM, Thoomes-de Graaf M, Koes BW, Scholten-Peeters GGM",
+   "revista": "Musculoskeletal Science and Practice",
+   "anio": "2021",
+   "fuente": "Repositorio UTS (acceso libre)",
+   "url": "https://opus.lib.uts.edu.au/handle/10453/147009",
+   "añadido": "2026-12-20",
+   "mini": "62 pacientes con dolor de hombro valorados con ecografía por dos fisioterapeutas de atención primaria: la concordancia en roturas del manguito fue del 61,7% al 85,5% y en otras lesiones del 72,6% al 93,6%. La fiabilidad fue sustancial para roturas de cualquier grosor y tendinopatía calcificante, pero solo aceptable para roturas completas y tendinopatía.",
+   "claves": [
+    "El estudio valora si dos fisioterapeutas que usan ecografía musculoesquelética en atención primaria llegan al mismo diagnóstico en pacientes con dolor de hombro. Se analizaron roturas del manguito rotador (completas y parciales), tendinopatía del manguito, otras lesiones del síndrome subacromial, artrosis acromioclavicular y tendinopatía calcificante. En Países Bajos los fisioterapeutas usan la ecografía de forma habitual en esta consulta.",
+    "Estudio transversal de concordancia y fiabilidad entre examinadores con 62 pacientes con dolor de hombro en atención primaria. Cada paciente fue explorado por los dos fisioterapeutas de forma independiente. La concordancia se expresó como porcentaje de acuerdo global, positivo y negativo, y la fiabilidad con categorías de kappa.",
+    "En roturas del manguito el acuerdo global fue del 61,7% al 85,5%, el positivo del 43,9% al 91,4% y el negativo del 44,4% al 79,1%. En otras lesiones el acuerdo global fue del 72,6% al 93,6%. La fiabilidad fue sustancial para roturas de cualquier grosor y tendinopatía calcificante, moderada para roturas parciales y para «sin lesión», y solo aceptable para roturas completas, tendinopatía del manguito y artrosis acromioclavicular.",
+    "Los fisioterapeutas formados se ponen de acuerdo razonablemente en detectar si hay rotura del manguito y tendinopatía calcificante, lo que apoya su uso para orientar la derivación. Cuesta más coincidir en descartar lesión y en clasificar el tipo de rotura o la tendinopatía. Conviene usar protocolos de exploración estandarizados y formación compartida.",
+    "Solo se ha leído el resumen; el texto completo estuvo embargado y no se exponen aquí las limitaciones de los autores. No constan los valores exactos de kappa en el resumen. Participaron solo dos examinadores en un contexto concreto (Países Bajos), lo que limita la generalización. El estudio mide concordancia entre examinadores, no exactitud frente a resonancia o cirugía."
+   ]
+  },
+  {
    "id": "aquiles-insercional-conservador-rs-2021",
    "seccion": "tendinopatias",
    "subtema": "Aquiles",
