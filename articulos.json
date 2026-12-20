@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "aquiles-insercional-conservador-rs-2021",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Revisión sistemática",
+   "titulo": "Tratamiento conservador de la tendinopatía aquílea insercional: revisión sistemática",
+   "titulo_original": "Nonoperative treatment of insertional Achilles tendinopathy: a systematic review",
+   "autores": "Zhi X, Liu X, Han J, Xiang Y, Wu H, Wei S, Xu F",
+   "revista": "Journal of Orthopaedic Surgery and Research",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8008511/",
+   "añadido": "2026-12-20",
+   "mini": "23 estudios: en la tendinopatía aquílea insercional las ondas de choque bajaron el dolor 4,5 puntos en la EVA con un 74% de satisfacción, frente a 2,8 puntos y un 46% con el ejercicio excéntrico solo. La combinación de ondas de choque y excéntricos dio resultados parecidos a las ondas de choque (VISA-A de 48 a 69).",
+   "claves": [
+    "La revisión reúne los tratamientos no quirúrgicos de la tendinopatía aquílea insercional, la que afecta a la inserción del tendón en el calcáneo. Esta forma responde peor que la tendinopatía de porción media a los protocolos clásicos. Analiza ejercicio excéntrico, ondas de choque, su combinación y otras opciones como inyecciones, láser o Astym.",
+    "Revisión sistemática según PRISMA con búsqueda en PubMed, Embase y Web of Science hasta octubre de 2020. Incluyó 23 estudios con 35 grupos de tratamiento, de los que solo 6 eran ensayos aleatorizados. Los resultados se resumieron como medias ponderadas antes y después del tratamiento, sin metaanálisis comparativo.",
+    "Ejercicio excéntrico (7 grupos): la EVA bajó 2,83 puntos, el VISA-A subió de 50,6 a 64 y la satisfacción fue del 45,6%. Ondas de choque (12 grupos): la EVA bajó 4,49 puntos, el VISA-A subió de 47,5 a 76,2 y la satisfacción fue del 73,7%. Ondas de choque más excéntricos (5 grupos): la EVA bajó 4,42 puntos, el VISA-A subió de 47,9 a 69,4 y la satisfacción fue del 74,3%. En el ensayo de Rompe, las ondas de choque de baja energía superaron a la carga excéntrica (EVA 3,0 frente a 5,0; satisfacción 64% frente a 28%).",
+    "En la tendinopatía insercional el excéntrico clásico con caída del talo por debajo del escalón da peores resultados que en la porción media, por lo que conviene adaptarlo (sin dorsiflexión forzada) o combinarlo. Las ondas de choque, solas o con ejercicio, tienen el mejor respaldo disponible (grado B). Para inyecciones y otras técnicas no hay evidencia suficiente.",
+    "El nivel de evidencia es bajo: solo 6 ensayos y muchos estudios comparan antes y después sin grupo control ni placebo. Algunos ensayos tenían alto riesgo de sesgo y muestras de 15-16 pacientes. El diagnóstico a veces fue solo clínico y la terminología inconsistente pudo dejar fuera estudios. No se dan cifras totales de participantes."
+   ]
+  },
+  {
+   "id": "excentrico-epicondilalgia-lateral-ma-2021",
+   "seccion": "tendinopatias",
+   "subtema": "Epicondilalgia lateral",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Ejercicio excéntrico en la tendinopatía lateral del codo: revisión sistemática y metaanálisis",
+   "titulo_original": "The Beneficial Effects of Eccentric Exercise in the Management of Lateral Elbow Tendinopathy: A Systematic Review and Meta-Analysis",
+   "autores": "Yoon SY, Kim YW, Shin IS, Kang S, Moon HI, Lee SC",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8432114/",
+   "añadido": "2026-12-20",
+   "mini": "6 ensayos (429 pacientes): añadir excéntricos a otras terapias redujo el dolor (SMD −0,63) y aumentó la fuerza (SMD 1,05). Frente al ejercicio concéntrico o isotónico, el excéntrico redujo algo más el dolor (SMD −0,30) sin diferencias en fuerza ni en el DASH.",
+   "claves": [
+    "La revisión estudia si el ejercicio excéntrico de extensores de muñeca es útil en la epicondilalgia lateral. Plantea dos preguntas: si añadirlo a otra terapia mejora el resultado y si es mejor que otros tipos de fortalecimiento. Mide dolor, fuerza y función.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados según PRISMA y Cochrane, con búsqueda en PubMed, EMBASE y CENTRAL hasta mayo de 2021. Incluyó 6 ensayos con 429 participantes (de 21 a 120 por estudio). Cuatro compararon excéntrico más terapia adyuvante frente a la terapia adyuvante sola y tres compararon excéntrico frente a concéntrico o isotónico; se usó un modelo de efectos fijos.",
+    "Añadir excéntricos a la terapia adyuvante redujo el dolor (SMD −0,63; IC 95% −0,90 a −0,36) y aumentó la fuerza (SMD 1,05; IC 0,78 a 1,33). Frente al ejercicio concéntrico o isotónico, el excéntrico redujo más el dolor (SMD −0,30; IC −0,58 a −0,02), pero no hubo diferencias en fuerza (SMD −0,09; IC −0,38 a 0,20) ni en función medida con DASH (SMD −0,08; IC −0,35 a 0,20).",
+    "Para la clínica, incluir ejercicio de carga, excéntrico o no, en el tratamiento de la epicondilalgia aporta beneficio en dolor y fuerza. La ventaja del excéntrico sobre otros fortalecimientos es pequeña y solo en dolor. Esto encaja con la idea actual de que lo importante es cargar el tendón de forma progresiva, más que el tipo de contracción.",
+    "Son pocos estudios y pocos participantes, con protocolos, intensidades y supervisión muy distintos. La ocultación de la asignación fue dudosa en los seis ensayos y hubo riesgo de sesgo en varios dominios. En la comparación de adición, el efecto no puede atribuirse solo al excéntrico. No se valoró la certeza con GRADE y los autores califican la evidencia de limitada."
+   ]
+  },
+  {
+   "id": "ejercicio-artrosis-cadera-ma-acumulativo-2023",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Revisión sistemática y metaanálisis acumulativo",
+   "titulo": "Efecto del ejercicio terapéutico en la artrosis de cadera: revisión sistemática y metaanálisis acumulativo",
+   "titulo_original": "Effect of exercise therapy in patients with hip osteoarthritis: A systematic review and cumulative meta-analysis",
+   "autores": "Teirlinck CH, Verhagen AP, van Ravesteyn LM, Reijneveld-van de Vendel EAE, Runhaar J, van Middelkoop M, Ferreira ML, Bierma-Zeinstra SMA",
+   "revista": "Osteoarthritis and Cartilage Open",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9932106/",
+   "añadido": "2026-12-20",
+   "mini": "18 ensayos: el ejercicio en la artrosis de cadera reduce el dolor (SMD −0,38) y mejora la función (SMD −0,31) al terminar el tratamiento, con efectos menores a los 6-9 meses. El efecto es pequeño, en el límite de lo clínicamente relevante, y un nuevo ensayo difícilmente cambiaría la conclusión.",
+   "claves": [
+    "La revisión, del grupo de Rotterdam, estudia cuánto mejora el ejercicio terapéutico el dolor y la función en la artrosis de cadera frente a no tratar o a un tratamiento mínimo. Usa un metaanálisis acumulativo, que muestra cómo ha cambiado la estimación con cada nuevo ensayo desde 1998. Así valora si hacen falta más ensayos del mismo tipo.",
+    "Revisión sistemática y metaanálisis acumulativo de 18 ensayos aleatorizados, con tamaños de 5 a 102 pacientes por grupo. Se compararon programas de ejercicio con ningún tratamiento o con atención mínima. Se usaron gráficos de embudo extendidos para estimar el impacto de un posible nuevo ensayo.",
+    "Al terminar el tratamiento, el dolor bajó con SMD −0,38 y la función mejoró con SMD −0,31 (IC 95% −0,49 a −0,11). A los 6-9 meses el efecto fue de SMD −0,23 en dolor (IC −0,41 a −0,05) y −0,29 en función (IC −0,45 a −0,12). El umbral de relevancia clínica fijado era −0,37, y el intervalo de confianza lo cruzaba. El efecto sobre el dolor ya era significativo con el primer ensayo de 1998; harían falta unos 74.843 participantes nuevos para cambiar la conclusión.",
+    "Confirma que el ejercicio debe ser parte del tratamiento de la artrosis de cadera, aunque el beneficio medio es pequeño y conviene explicárselo al paciente con expectativas realistas. Los autores consideran que no hacen falta más ensayos de ejercicio frente a nada. La pregunta clínica útil ahora es qué pacientes responden mejor y qué tipo y dosis de ejercicio funcionan más.",
+    "El cegamiento de pacientes no es posible en ensayos de ejercicio, así que todos tienen riesgo alto en ese apartado. Tres estudios tenían riesgo alto de sesgo y dos moderado. La intensidad y duración de los programas variaron mucho. No se analizó la calidad de vida y hay una corrección publicada en 2024."
+   ]
+  },
+  {
+   "id": "bfr-baja-carga-artrosis-rodilla-ma-2025",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Entrenamiento de baja carga con restricción del flujo sanguíneo en la artrosis de rodilla: revisión sistemática y metaanálisis",
+   "titulo_original": "Impact of low-load blood flow restriction training on knee osteoarthritis pain and muscle strength: a systematic review and meta-analysis of randomized controlled trials",
+   "autores": "Lin Q, Yu D, Zhang Y, Chen X, Qin J, Wu F",
+   "revista": "Frontiers in Physiology",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2025.1524480/full",
+   "añadido": "2026-12-20",
+   "mini": "11 ensayos (327 pacientes con artrosis de rodilla): la baja carga con oclusión (BFR) superó ligeramente al fortalecimiento convencional en dolor (SMD 0,25), fuerza de cuádriceps (SMD 0,46) y test de sentarse-levantarse en 30 s (+1,7 repeticiones). No hubo diferencias en el Timed Up and Go.",
+   "claves": [
+    "La revisión estudia si entrenar con cargas bajas y un manguito que restringe el flujo sanguíneo (BFR) es mejor que el fortalecimiento convencional en la artrosis de rodilla. El BFR permite ganar fuerza con cargas del 20-30% de 1RM, útil en pacientes que no toleran cargas altas por dolor. Mide dolor, fuerza de cuádriceps y pruebas funcionales.",
+    "Revisión sistemática y metaanálisis de ensayos aleatorizados (PROSPERO CRD42024603542) con búsqueda hasta agosto de 2024. Incluyó 11 ensayos (153 pacientes con BFR y 174 controles; edad media de 49 a 69 años), 10 de ellos en el metaanálisis con efectos aleatorios. Cinco estudios procedían de la misma institución de Indonesia.",
+    "A favor del BFR: dolor SMD 0,25 (IC 95% 0,02 a 0,48; p = 0,03; I² 0%), fuerza de cuádriceps SMD 0,46 (IC 0,04 a 0,88; p = 0,03) y test de sentarse-levantarse en 30 segundos +1,71 repeticiones (IC 0,30 a 3,11; I² 72%). En el Timed Up and Go no hubo diferencias (−0,13 s; IC −0,51 a 0,24; p = 0,49). Al retirar estudios uno a uno, los resultados de dolor, fuerza y sentarse-levantarse dejaban de ser significativos.",
+    "El BFR es una opción razonable para pacientes con artrosis de rodilla que no toleran cargas altas, con resultados al menos similares al fortalecimiento convencional. La ventaja es pequeña, así que la elección puede depender de la tolerancia, el material y la preferencia del paciente. Requiere manguito, control de la presión y cribado de contraindicaciones vasculares.",
+    "Los ensayos son pequeños (menos de 40 participantes la mayoría) y con protocolos muy variados de presión, carga y duración. Cuatro estudios tenían alto riesgo de sesgo (RoB 2) y los resultados son inestables en el análisis de sensibilidad. Algunos datos se extrajeron de gráficos y solo se incluyeron estudios en inglés. No se valoró la certeza con GRADE y existe una corrección publicada del artículo."
+   ]
+  },
+  {
    "id": "tens-vs-interferenciales-lumbalgia-ecc-2011",
    "seccion": "electroterapia",
    "subtema": "Interferenciales",
