@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "dosis-ejercicio-resistencia-tendinopatias-metaanalisis-2023",
+   "seccion": "tendinopatias",
+   "subtema": "Ejercicio",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Efecto de los componentes de la dosis del ejercicio de resistencia en el tratamiento de las tendinopatías: revisión sistemática con metaanálisis",
+   "titulo_original": "Effect of resistance exercise dose components for tendinopathy management: a systematic review with meta-analysis",
+   "autores": "Pavlova AV, Shim JSC, Moss R, et al.",
+   "revista": "British Journal of Sports Medicine",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10579176/",
+   "añadido": "2026-12-21",
+   "mini": "110 estudios y 3.953 pacientes con tendinopatía: el ejercicio con carga externa añadida dio más mejora que el de solo peso corporal (β 0,50) y entrenar menos de una vez al día fue mejor que a diario (β −0,50). El volumen (menos o más de 45 repeticiones) no mostró un efecto claro.",
+   "claves": [
+    "La revisión analiza qué parte de la dosis del ejercicio de resistencia se asocia a mejores resultados en las tendinopatías: intensidad, frecuencia o volumen. Incluye tendinopatía del manguito rotador, Aquiles, epicondilalgia lateral, rotuliana y glútea. Responde a una duda diaria de la consulta: cuánta carga y cada cuánto prescribir.",
+    "Revisión sistemática con metaanálisis y metarregresión de ensayos aleatorizados y no aleatorizados en los que el ejercicio de resistencia era el tratamiento principal. Reunió 110 estudios, 148 brazos de tratamiento y 3.953 participantes. Se compararon intensidad (solo peso corporal frente a carga externa), frecuencia (menos que diaria, diaria, más que diaria) y volumen (menos de 45 frente a 45 o más repeticiones totales). Se agruparon discapacidad, función, dolor, movilidad del hombro, capacidad física y calidad de vida.",
+    "La carga externa añadida se asoció a mayor mejora en los resultados de efecto grande (β 0,50; IC 95 % 0,15 a 0,84). Entrenar menos que a diario fue mejor que a diario (β −0,50; −0,88 a −0,11) y que más de una vez al día (β −0,44; −0,83 a −0,05). En los resultados de efecto pequeño también ganó la frecuencia menor que diaria (β −0,32 y −0,21). El volumen no mostró un patrón consistente (β −0,02 y −0,14).",
+    "Apoya prescribir ejercicio con carga externa (mancuernas, máquinas, lastre) en lugar de quedarse en el peso corporal, y dejar días de descanso entre sesiones. Los protocolos diarios o varias veces al día no parecen aportar más. El número total de repeticiones parece menos importante que la intensidad y la recuperación.",
+    "La intensidad y la carga estaban mal descritas en muchos estudios, y los efectos no estaban controlados, por lo que otros factores pueden influir. La confianza en la evidencia fue mayoritariamente baja por imprecisión e inconsistencia. Solo se extrajo el ejercicio principal de cada estudio y todos procedían de países de desarrollo muy alto."
+   ]
+  },
+  {
+   "id": "programa-4-fases-isometrico-aquiles-piloto-2022",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Estudio de cohorte piloto",
+   "titulo": "Programa de carga progresiva en 4 fases, isométrico y funcional, para la tendinopatía aquílea: estudio piloto a 12 meses",
+   "titulo_original": "An Isometric and Functionally Based 4-Stage Progressive Loading Program in Achilles Tendinopathy: A 12-Month Pilot Study",
+   "autores": "Krogh TP, Jensen TT, Madsen MN, et al.",
+   "revista": "Translational Sports Medicine",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11022783/",
+   "añadido": "2026-12-21",
+   "mini": "10 deportistas con tendinopatía aquílea crónica que habían fracasado con la rehabilitación habitual siguieron un programa domiciliario de 4 fases mensuales. El VISA-A subió de 52,4 a 79,3 a los 6 meses y a 87,8 a los 12 meses, y la zona hipoecoica bajó del 29,1 % al 8,5 %.",
+   "claves": [
+    "El estudio prueba la viabilidad de un programa de carga progresiva en 4 fases para la tendinopatía aquílea de porción media que no ha respondido al tratamiento habitual. Las fases son: isometría para controlar el dolor, fortalecimiento del tríceps sural, carga de almacenamiento de energía y, por último, impulso y vuelta a la carrera. Ofrece una estructura de progresión aplicable en casa.",
+    "Estudio piloto de cohorte sin grupo control con 10 deportistas recreativos (edad media 43,1 años, 1 mujer, 2,7 años de síntomas de media). Cada fase duraba un mes. Para avanzar, el dolor tras la carga no debía superar 3/10 y debía calmarse en horas. Se midió el VISA-A en los meses 1, 2, 3 y 6 y por teléfono a los 12 meses, y la ecografía (Doppler, zona hipoecoica, grosor) al inicio y a los 6 meses.",
+    "El VISA-A pasó de 52,4 a 79,3 a los 6 meses (mejora de 26,9; p = 0,004) y a 87,8 a los 12 meses (mejora de 35,4; p = 0,006). La sensibilidad a la palpación bajó de 5,5 a 2,5 (p < 0,001), el grado Doppler de 2 a 1 aproximadamente (p = 0,023) y la zona hipoecoica del 29,1 % al 8,5 % (p = 0,001). El grosor del tendón no cambió (p = 0,415). No hubo pérdidas ni problemas de seguridad, y un paciente que recibió una infiltración de corticoide recayó.",
+    "Da un esquema claro de progresión por fases y un criterio sencillo de avance (dolor ≤ 3/10 que se calma en horas), útil para pacientes que ya fracasaron con un programa estándar. La mejora en VISA-A supera con margen la diferencia clínicamente relevante y se mantiene al año. La isometría inicial permite empezar a cargar en pacientes con mucho dolor.",
+    "Sin grupo control no se puede atribuir la mejora al programa frente a la evolución natural. Solo 10 pacientes, casi todos hombres. La medida de hipoecogenicidad no está validada, la palpación no se estandarizó y la valoración a 12 meses fue telefónica y en momentos variables. Quien diseñó el programa fue quien lo enseñó a todos los pacientes."
+   ]
+  },
+  {
+   "id": "core-proximal-prevencion-lca-metaanalisis-2025",
+   "seccion": "ejercicio",
+   "subtema": "Rodilla",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Entrenamiento del core proximal para prevenir la lesión del ligamento cruzado anterior: mejoras en cinemática de rodilla y cadera y en fuerza (evidencia de certeza baja)",
+   "titulo_original": "Proximal core strengthening training for anterior cruciate ligament injury prevention with biomechanical improvements in knee/hip kinematics and strength gains: a systematic review and meta-analysis of low-certainty evidence",
+   "autores": "Xiao J, Feng C, Chu J, et al.",
+   "revista": "BMJ Open",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421608/",
+   "añadido": "2026-12-21",
+   "mini": "24 estudios y 749 participantes con riesgo de lesión de LCA: el entrenamiento del core mejoró el pico de par de cuádriceps (DME 0,65) e isquiotibiales (DME 0,53) y la flexión de rodilla al aterrizar (DME 0,58). Toda la evidencia es de certeza baja y ningún estudio midió lesiones de LCA.",
+   "claves": [
+    "La revisión estudia si entrenar la musculatura del tronco y la cadera (core proximal) mejora factores biomecánicos relacionados con la lesión del ligamento cruzado anterior (LCA). Analiza la cinemática de rodilla y cadera en salto, sentadilla monopodal y marcha, la fuerza isocinética y la resistencia del core. Se centra en poblaciones con riesgo alto de lesión de LCA.",
+    "Revisión sistemática con metaanálisis y valoración GRADE (PROSPERO CRD42024532199). Incluyó 24 estudios con 749 participantes, 16 ensayos aleatorizados en el metaanálisis. 15 estudios usaron entrenamiento directo combinado de core y miembro inferior y 9 entrenamiento indirecto (perturbaciones o vibración de cuerpo entero), con programas de 1 a 6 meses.",
+    "Frente al control, el entrenamiento mejoró el pico de par del cuádriceps (DME 0,65; IC 95 % 0,29 a 1,01) y de los isquiotibiales (0,53; 0,14 a 0,92), ambos a 60°/s. Aumentó la flexión máxima de rodilla en el salto (0,58; 0,20 a 0,96) y la flexión de cadera en el salto (0,83; 0,19 a 1,47). El tiempo de plancha mejoró (0,63; 0,12 a 1,13). En la sentadilla monopodal el resultado fue dudoso, con cifras distintas en texto y gráfico, y en la marcha apenas hubo efecto.",
+    "Respalda incluir trabajo de core y cadera en los programas de prevención de LCA, porque mejora la fuerza y favorece aterrizajes con más flexión de rodilla y cadera, un patrón considerado más protector. Encaja como complemento de los programas neuromusculares ya conocidos. No permite afirmar que reduzca el número de lesiones.",
+    "Todos los estudios tenían riesgo de sesgo alto, sobre todo por falta de cegamiento, y la certeza de la evidencia es baja en todos los resultados. Las muestras eran pequeñas y los protocolos muy distintos. Ningún estudio registró tasas de lesión de LCA, así que los resultados son biomecánicos y no clínicos."
+   ]
+  },
+  {
+   "id": "ensayo-beep-ejercicio-artrosis-rodilla-2023",
+   "seccion": "ejercicio",
+   "subtema": "Artrosis",
+   "tipo": "Ensayo clínico aleatorizado pragmático",
+   "titulo": "Mejorar la eficacia del ejercicio en adultos con artrosis de rodilla: ensayo aleatorizado pragmático (ensayo BEEP)",
+   "titulo_original": "Improving the Effectiveness of Exercise Therapy for Adults With Knee Osteoarthritis: A Pragmatic Randomized Controlled Trial (BEEP Trial)",
+   "autores": "Foster NE, Nicholls E, Holden MA, et al.",
+   "revista": "Archives of Rehabilitation Research and Clinical Translation",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258382/",
+   "añadido": "2026-12-21",
+   "mini": "514 adultos con artrosis de rodilla: ni el ejercicio individualizado y supervisado (6-8 sesiones) ni el programa centrado en la adherencia (8-10 contactos en 6 meses) superaron a la fisioterapia habitual de hasta 4 sesiones. Los tres grupos mejoraron de forma moderada, sin diferencias en dolor ni función hasta los 36 meses.",
+   "claves": [
+    "El ensayo BEEP compara tres formas de ofrecer ejercicio en fisioterapia a personas con artrosis de rodilla en el sistema público inglés. Busca saber si más sesiones, más supervisión y progresión individual, o estrategias para mantener la adherencia, mejoran el resultado frente a la atención habitual. Es una pregunta de organización del servicio, no de qué ejercicio hacer.",
+    "Ensayo aleatorizado pragmático de tres brazos con 514 adultos de 45 años o más (252 hombres, 262 mujeres) con artrosis de rodilla diagnosticada clínicamente. Atención habitual: hasta 4 sesiones individuales de consejo y ejercicio en 12 semanas. Ejercicio individualizado: 6-8 sesiones supervisadas y progresadas en 12 semanas. Adherencia dirigida: ejercicio que pasa a actividad física general, con 8-10 contactos en 6 meses. Resultado principal: dolor y función WOMAC a los 6 meses, con seguimiento hasta 36 meses.",
+    "Los tres grupos mejoraron de forma moderada, sin diferencias entre ellos a los 6 meses. Diferencias ajustadas en dolor: habitual frente a individualizado −0,3 (IC 95 % −1,0 a 0,4) y frente a adherencia −0,3 (−1,0 a 0,4). En función: 0,5 (−1,9 a 2,9) y −0,9 (−3,3 a 1,5). Tampoco hubo diferencias a los 3, 9, 18 ni 36 meses. Se obtuvo el resultado principal del 87 % de los participantes.",
+    "Un programa breve de consejo y ejercicio, de hasta 4 sesiones, consiguió lo mismo que programas más largos y supervisados. Para la consulta, sugiere que añadir sesiones por sí solo no mejora el resultado y que hay que buscar otras estrategias para potenciar el ejercicio en la artrosis. Ayuda a dimensionar el número de visitas cuando los recursos son limitados.",
+    "Ni pacientes ni fisioterapeutas pudieron estar cegados. Un 8 % de los participantes no acudió a ninguna sesión y el cumplimiento del protocolo fue bajo en el brazo de adherencia (48 %) frente a la atención habitual (89 %) y al individualizado (62 %). Al ser pragmático, la atención habitual ya incluía ejercicio, lo que reduce las posibles diferencias."
+   ]
+  },
+  {
    "id": "nmes-precoz-protesis-rodilla-fibras-2023",
    "seccion": "electroterapia",
    "subtema": "NMES",
