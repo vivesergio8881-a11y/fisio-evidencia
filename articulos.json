@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-20",
-  "proxima": "2026-12-21"
+  "ultima": "2026-12-21",
+  "proxima": "2026-12-22"
  },
  "articulos": [
+  {
+   "id": "nmes-precoz-protesis-rodilla-fibras-2023",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "La electroestimulación neuromuscular preserva la fuerza en las primeras semanas tras la prótesis de rodilla: efecto sobre el tamaño de las fibras",
+   "titulo_original": "Neuromuscular Electrical Stimulation Preserves Muscle Strength Early after Total Knee Arthroplasty: Effects on Muscle Fiber Size",
+   "autores": "Cheuy VA, Dayton MR, Hogan CA, et al.",
+   "revista": "Journal of Orthopaedic Research",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9852352/",
+   "añadido": "2026-12-21",
+   "mini": "19 pacientes con prótesis total de rodilla: añadir NMES de cuádriceps dos veces al día durante 14 días dejó la fuerza a las 2 semanas un 39 % por encima del grupo con solo fisioterapia habitual (0,68 frente a 0,49 N·m/kg; p = 0,04). Con NMES aumentó el tamaño de las fibras tipo II del vasto lateral.",
+   "claves": [
+    "El estudio analiza si la electroestimulación neuromuscular (NMES) del cuádriceps, empezada justo después de la prótesis total de rodilla, frena la pérdida de fuerza de las primeras semanas. También busca el mecanismo: mide en biopsias del vasto lateral el tamaño de cada tipo de fibra muscular. La pérdida de fuerza precoz tras la prótesis es uno de los principales frenos de la recuperación funcional.",
+    "Ensayo clínico aleatorizado (NCT02281877) con 19 pacientes de 50 a 75 años con artrosis operados de prótesis unilateral entre 2017 y 2020. Un grupo recibió solo la fisioterapia habitual (n = 9) y otro la misma fisioterapia más NMES (n = 10) desde el segundo día postoperatorio. Parámetros: 50 Hz, 400 µs, onda bifásica simétrica, ciclo de trabajo del 25 %, 45 minutos dos veces al día durante 14 días y a la máxima intensidad tolerada. Se midió la fuerza isométrica del cuádriceps y se tomaron biopsias antes y a los 15-17 días.",
+    "Los dos grupos perdieron fuerza, pero la fuerza ajustada a las 2 semanas fue mayor con NMES: 0,68 frente a 0,49 N·m/kg (p = 0,04), un 39 % más. En el grupo de fisioterapia habitual la fuerza cayó un 62 %. Las fibras tipo IIA y IIA/IIX aumentaron de tamaño con NMES, mientras que las IIA/IIX disminuyeron en el grupo control (p = 0,035); en las fibras tipo I no hubo diferencias. La adherencia a la NMES fue del 79 % de las sesiones en los 7 pacientes que la registraron.",
+    "Apoya empezar la NMES del cuádriceps en los primeros días tras la prótesis de rodilla para limitar la caída de fuerza, que en este estudio superó el 60 % sin ella. Los parámetros usados (50 Hz, 400 µs, máxima intensidad tolerada, sesiones largas) sirven de referencia para un protocolo domiciliario. El efecto parece ligado a la protección de las fibras rápidas, las más sensibles al desuso.",
+    "La muestra es muy pequeña y no hubo grupo con estimulación simulada: los pacientes conocían su grupo y los evaluadores no estaban cegados. El seguimiento fue de solo 2 semanas, así que no informa de la función a medio plazo. El IMC medio era bajo, lo que limita la aplicación a pacientes con obesidad, y no se ajustó por la adherencia."
+   ]
+  },
+  {
+   "id": "nmes-protesis-rodilla-metaanalisis-2021",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Efecto de la electroestimulación neuromuscular tras la prótesis total de rodilla: revisión sistemática y metaanálisis de ensayos aleatorizados",
+   "titulo_original": "Effect of Neuromuscular Electrical Stimulation After Total Knee Arthroplasty: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "autores": "Peng L, Wang K, Zeng Y, et al.",
+   "revista": "Frontiers in Medicine",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8677678/",
+   "añadido": "2026-12-21",
+   "mini": "9 ensayos y 691 pacientes: añadir NMES a la rehabilitación tras prótesis de rodilla mejoró la fuerza del cuádriceps desde el primer mes (DME 0,81) hasta los 12-13 meses (DME 0,46). Los cambios en dolor y función fueron pequeños y no alcanzaron la diferencia mínima clínicamente importante.",
+   "claves": [
+    "La revisión reúne los ensayos que comparan la rehabilitación convencional con y sin electroestimulación neuromuscular (NMES) del cuádriceps después de una prótesis total de rodilla. Analiza fuerza, dolor, función, marcha, movilidad y calidad de vida en distintos momentos, desde el primer mes hasta un año. Es útil para saber qué se puede esperar realmente de la NMES en este postoperatorio.",
+    "Revisión sistemática con metaanálisis registrada en PROSPERO (CRD42021265609), con búsqueda en 10 bases de datos hasta junio de 2021. Incluyó 9 ensayos aleatorizados con 691 pacientes (357 con NMES y 334 control), de 30 a 200 participantes por ensayo. Los protocolos variaban: 30-100 Hz, 300 µs a 1 ms y frecuencias de aplicación desde dos veces al día hasta 2-3 veces por semana; 7 ensayos usaron la máxima intensidad tolerada.",
+    "La fuerza del cuádriceps mejoró con NMES al mes (DME 0,81), a 1-2 meses (0,55), a 3-4 meses (0,42) y a 12-13 meses (0,46). El dolor bajó algo a 1-2 meses (DM −0,62) y a 3-6 meses (−0,44), sin diferencia después de los 6 meses. El Timed Up and Go mejoró en el primer mes (DM −2,23 s), la prueba de marcha de 3 minutos a 3-6 meses (DM 28,35) y el WOMAC solo a 3-4 meses (DM −0,43). No hubo efecto sobre el rango de movimiento, la prueba de 6 minutos ni la escala física del SF-36.",
+    "La NMES es un complemento razonable para recuperar fuerza de cuádriceps tras la prótesis, con efecto que se mantiene hasta un año. Sin embargo, el beneficio en dolor y función es pequeño y no llega a ser clínicamente relevante. Conviene plantearla como apoyo al ejercicio, no como sustituto, y explicar al paciente que su principal aporte es la fuerza.",
+    "Todos los ensayos tenían sesgo de realización por falta de cegamiento y en ninguno estaba clara la ocultación de la asignación. Los protocolos de NMES eran muy distintos, lo que aumenta la heterogeneidad e impide recomendar unos parámetros concretos. Las muestras eran pequeñas y la búsqueda termina en 2021."
+   ]
+  },
+  {
+   "id": "puncion-seca-ejercicio-tendinopatias-metaanalisis-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Punción seca más ejercicio frente a ejercicio solo en distintas tendinopatías: revisión sistemática y metaanálisis",
+   "titulo_original": "Effectiveness of Dry Needling Combined With Exercise Versus Exercise Alone in Various Tendinopathies: A Systematic Review and Meta-Analysis",
+   "autores": "Tayyab M, Ahmad Z, Tanveer M, et al.",
+   "revista": "Cureus",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12538665/",
+   "añadido": "2026-12-21",
+   "mini": "4 ensayos y 255 adultos con tendinopatía de codo, rótula o manguito rotador: añadir punción seca al ejercicio redujo el dolor en conjunto (DM −2,14 puntos), pero con heterogeneidad muy alta (I² = 95 %). Por periodos, ninguna diferencia fue concluyente salvo la función en tendinopatía rotuliana a 3-4 semanas.",
+   "claves": [
+    "La revisión estudia si añadir punción seca a un programa de ejercicio mejora el dolor y la función en tendinopatías frente al ejercicio solo. Incluye epicondilalgia lateral, tendinopatía rotuliana y tendinopatía del manguito rotador. La pregunta es clínica y frecuente: si merece la pena sumar la aguja al ejercicio, que es el tratamiento de base.",
+    "Revisión sistemática con metaanálisis de efectos aleatorios registrada en PROSPERO. Incluyó 4 ensayos aleatorizados con 255 adultos: dos de epicondilalgia lateral (Altas 2022; Dunning 2024), uno de tendinopatía rotuliana (López-Royo 2021) y uno de manguito rotador (Pourshaffie). En uno de ellos la punción seca iba junto a manipulación y fisioterapia multimodal. El riesgo de sesgo (RoB 2) fue bajo en un ensayo y con «algunas dudas» en tres, sobre todo por cegamiento.",
+    "Con todos los momentos juntos, el dolor fue menor con punción seca más ejercicio (DM −2,14; IC 95 % −3,50 a −0,78), pero con I² = 95 %. Por periodos, ninguna diferencia fue significativa: inmediato DM −0,44 (−0,87 a 0,00), 3-4 semanas −2,88 (−6,80 a 1,04), 10-12 semanas −1,43 (−3,43 a 0,57) y 22-24 semanas −3,76 (−8,64 a 1,12). En función, solo se pudo agrupar el PTREE a 3-4 semanas, con mejora a favor de la punción (DM −5,24; −6,89 a −3,60). El DASH no se pudo agrupar.",
+    "La punción seca puede sumarse al ejercicio en tendinopatías, pero los datos no permiten asegurar un beneficio claro y estable en el tiempo. Los autores la plantean como complemento del ejercicio, nunca como sustituto. En consulta, el ejercicio progresivo sigue siendo el eje y la aguja queda como opción adicional según respuesta y preferencia del paciente.",
+    "Solo 4 ensayos, pequeños y de un único centro en su mayoría, con tendinopatías y protocolos distintos. La heterogeneidad fue muy alta en casi todos los análisis y no hay valoración formal de la certeza de la evidencia (GRADE). La función se midió con escalas diferentes que no pudieron combinarse."
+   ]
+  },
+  {
+   "id": "puncion-seca-electrica-ondas-artrosis-rodilla-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca eléctrica en puntos gatillo con distintas formas de onda más corticoide intraarticular en la artrosis de rodilla: ensayo aleatorizado",
+   "titulo_original": "Trigger Point Electrical Dry Needling with Different Waveforms Plus Intra-Articular Corticosteroid for Knee Osteoarthritis: A Prospective Randomized Controlled Trial",
+   "autores": "Lin Y, Jia W, Liu C, et al.",
+   "revista": "Journal of Pain Research",
+   "anio": "2026",
+   "fuente": "Dove Medical Press (acceso libre)",
+   "url": "https://www.dovepress.com/trigger-point-electrical-dry-needling-with-different-waveforms-plus-in-peer-reviewed-fulltext-article-JPR",
+   "añadido": "2026-12-21",
+   "mini": "138 pacientes con artrosis de rodilla tratados con infiltración de corticoide: añadir punción seca eléctrica en puntos gatillo redujo más el dolor y el WOMAC que la punción sin corriente en todos los seguimientos. La onda densa-dispersa (2/10 Hz) superó a la continua (2 Hz) a las 12 semanas (EVN 2,33 frente a 2,83).",
+   "claves": [
+    "El ensayo estudia si la punción seca con estimulación eléctrica en puntos gatillo añade alivio del dolor tras una infiltración intraarticular de corticoide en la artrosis de rodilla. También compara dos formas de onda de la corriente: densa-dispersa y continua. La pregunta práctica es si la punción eléctrica prolonga el efecto de la infiltración y qué parámetro elegir.",
+    "Ensayo aleatorizado 1:1:1 con evaluador cegado (ChiCTR2500102033), con 138 pacientes aleatorizados y todos completaron el estudio. Todos recibieron una infiltración ecoguiada de betametasona y lidocaína y 100 mg/día de imrecoxib la primera semana. Grupo simulado: punción sin corriente; grupo D: onda densa-dispersa 2/10 Hz, 0,2 ms; grupo C: onda continua 2 Hz, 0,2 ms. La estimulación duró 20 minutos, una vez por semana durante 2 semanas, a la máxima intensidad tolerada; resultado principal: dolor (EVN) a las 12 semanas.",
+    "Los dos grupos con corriente tuvieron menos dolor (EVN) y menos WOMAC que el grupo simulado en todos los seguimientos (interacción grupo × tiempo p < 0,001). La onda densa-dispersa fue mejor que la continua a las 8 semanas (EVN 2,22 frente a 2,63) y a las 12 semanas (2,33 frente a 2,83), y en WOMAC a las 12 semanas (26,59 frente a 30,54). No hubo diferencias en sueño (PSQI) ni ansiedad (HAMA). Hubo 27 casos de dolor local (19,6 %), 4 hematomas y 1 síncope, todos leves y sin diferencias entre grupos.",
+    "Añadir corriente a la punción seca en puntos gatillo puede alargar el alivio que da la infiltración en la artrosis de rodilla, con efectos adversos leves. Si se usa, la onda densa-dispersa 2/10 Hz parece algo mejor que la continua, aunque la diferencia es pequeña. Son solo dos sesiones, lo que lo hace asumible en consulta.",
+    "Todos los grupos recibieron infiltración y fármaco, y el grupo simulado también tuvo punción mecánica, así que el estudio mide el efecto añadido de la corriente, no el de la punción por sí sola. El cegamiento fue difícil y no se comprobó. El seguimiento es de 12 semanas, no se midió la actividad física y no hay datos de imagen. Se realizó en un único centro de China."
+   ]
+  },
   {
    "id": "epi-alta-baja-intensidad-femoropatelar-piloto-2021",
    "seccion": "aft",
