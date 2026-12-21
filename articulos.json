@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "microcorrientes-dolor-agudo-rodilla-2021",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Eficacia de la terapia con microcorrientes en el dolor agudo de rodilla: ensayo aleatorizado doble ciego controlado",
+   "titulo_original": "Efficacy of microcurrent therapy for treatment of acute knee pain: A randomized double-blinded controlled clinical trial",
+   "autores": "Lawson D, Lee KH, Kang HB, et al.",
+   "revista": "Clinical Rehabilitation",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7944428/",
+   "añadido": "2026-12-21",
+   "mini": "52 adultos con dolor agudo de rodilla usaron en casa un aparato de microcorrientes (50 µA, 0,2 Hz) 3 horas al día durante 4 semanas o un aparato placebo. A la tercera semana el peor dolor había bajado 3,19 puntos con el activo frente a 1,50 con placebo (p = 0,002), sin diferencias en la función (LEFS).",
+   "claves": [
+    "El ensayo estudia si un aparato portátil de microcorrientes, usado en casa, reduce el dolor agudo de rodilla frente a un aparato idéntico sin corriente. Las microcorrientes son corrientes de intensidad muy baja, en el rango de microamperios, que no se perciben. El estudio mide dolor, función, calidad de vida y algunos signos ecográficos.",
+    "Ensayo aleatorizado, doble ciego y controlado con placebo, con 52 adultos (35 mujeres) con dolor agudo de rodilla, 26 por grupo. El aparato se llevaba 3 horas al día durante 4 semanas, con electrodos sobre la zona de dolor. Parámetros: 50 µA, 0,2 Hz, pulsos bipolares cuadrados de corriente constante. Resultado principal: peor dolor en escala numérica (NPRS); secundarios: SF-12, LEFS, ecografía, fuerza manual y movilidad.",
+    "La reducción del peor dolor respecto al inicio fue mayor con el aparato activo: semana 1, 1,81 frente a 1,08 (p = 0,097); semana 2, 2,35 frente a 1,27 (p = 0,040); semana 3, 3,19 frente a 1,50 (p = 0,002, significativo tras la corrección de Bonferroni); semana 4, 2,92 frente a 1,69 (p = 0,021). Las puntuaciones de dolor de cada semana no difirieron entre grupos. El LEFS no cambió y el SF-12 físico solo mostró una tendencia. Los mayores con IMC alto fueron los que más mejoraron.",
+    "Sugiere que las microcorrientes domiciliarias pueden ayudar a bajar el dolor agudo de rodilla, con un efecto que se nota sobre todo a partir de la segunda o tercera semana. Es una opción sin efectos adversos descritos y que el paciente aplica solo. El beneficio en función no se demostró, por lo que debe acompañarse de ejercicio y pautas activas.",
+    "La muestra es pequeña, el seguimiento es de solo 4 semanas y los análisis por subgrupos pueden deberse al azar. El estudio lo financió Omron, fabricante del aparato, y un empleado participó en el diseño y custodió la aleatorización. Los grupos de la valoración ecográfica eran desiguales (7 frente a 17) y hay discrepancias en el número de registro del ensayo."
+   ]
+  },
+  {
+   "id": "tecar-capacitivo-dolor-miofascial-trapecio-2023",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Efecto de añadir la terapia capacitiva-resistiva (TECAR) al tratamiento convencional en el síndrome de dolor miofascial del trapecio superior: ensayo aleatorizado",
+   "titulo_original": "Effect of Adding Transfer Energy Capacitive and Resistive Therapy to Conventional Therapy for Patients With Myofascial Pain Syndrome in Upper Trapezius: A Randomized Clinical Trial",
+   "autores": "Taheri P, Sadri S, Maghroori R",
+   "revista": "Journal of Chiropractic Medicine",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10774611/",
+   "añadido": "2026-12-21",
+   "mini": "50 pacientes con dolor miofascial del trapecio superior: añadir 6 sesiones de TECAR capacitiva (500 kHz) a estiramientos y medicación bajó el dolor a 4,76/10 al mes frente a 6,4 con el tratamiento convencional solo. También mejoró el índice de discapacidad cervical (10,72 frente a 15,4), pero no la discapacidad del hombro.",
+   "claves": [
+    "El ensayo estudia si la diatermia capacitiva-resistiva (TECAR) aporta algo al tratamiento convencional del síndrome de dolor miofascial del trapecio superior. El tratamiento convencional incluía estiramientos diarios, paracetamol y tizanidina. Mide dolor, discapacidad cervical y dolor y discapacidad de hombro.",
+    "Ensayo aleatorizado de grupos paralelos con médico evaluador y estadístico cegados, pero no los pacientes. Se aleatorizaron 62 pacientes de 18 a 60 años y se analizaron 50 (25 por grupo). Grupo TECAR: tratamiento convencional más 6 sesiones de 20 minutos en 3 semanas, modo capacitivo a 500 kHz, electrodo de 60 mm y potencia del 20-50 %. Grupo control: estiramiento del trapecio 30 segundos 9 veces al día, paracetamol 325 mg/día y tizanidina nocturna. Valoración al acabar y al mes.",
+    "El dolor (0-10) pasó de 7,8 a 4,52 al acabar y a 4,76 al mes con TECAR, frente a 7,2, 5,48 y 6,4 con el tratamiento convencional (interacción p < 0,001). El índice de discapacidad cervical bajó de 20,36 a 10,72 con TECAR y de 17,4 a 15,4 sin ella (p < 0,001). El dolor del SPADI mejoró más con TECAR (p = 0,043), pero la discapacidad del SPADI no (p = 0,114).",
+    "Apoya usar TECAR capacitiva como complemento en el dolor miofascial cervical cuando el tratamiento de base no basta, con un efecto que se mantiene al mes. Los parámetros (500 kHz, 20 minutos, 2 sesiones por semana durante 3 semanas) son fáciles de reproducir. El beneficio se ve en el dolor y la discapacidad del cuello más que en la función del hombro.",
+    "Los pacientes no estaban cegados y no hubo TECAR simulada, por lo que no se puede separar el efecto específico del placebo y de la atención añadida. La discapacidad cervical inicial era distinta entre grupos (p = 0,021). El seguimiento es de solo un mes, la muestra es pequeña y procede de una sola ciudad."
+   ]
+  },
+  {
+   "id": "ecografia-biofeedback-transverso-lumbalgia-piloto-2023",
+   "seccion": "ecografia",
+   "subtema": "Ecografía de biofeedback (RUSI)",
+   "tipo": "Ensayo clínico aleatorizado piloto",
+   "titulo": "Ecografía en tiempo real como biofeedback para reeducar el transverso del abdomen en la lumbalgia inespecífica: ensayo aleatorizado piloto",
+   "titulo_original": "Investigation of Real-Time Diagnostic Ultrasound as a Means of Biofeedback Training in Transversus Abdominus Re-Education of Patients with Non-Specific Low Back Pain: A Prospective Randomized Controlled Pilot Study",
+   "autores": "Taxiarchopoulos N, Drakonaki E, Gianniotis M, et al.",
+   "revista": "Healthcare (Basel)",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10218616/",
+   "añadido": "2026-12-21",
+   "mini": "23 adultos con lumbalgia crónica hicieron el mismo programa de control motor con o sin ecografía en tiempo real como feedback del transverso del abdomen. Ambos grupos mejoraron mucho (peor dolor de 7,87 a 2,61; Roland-Morris de 9,91 a 2,43), sin diferencias entre ellos.",
+   "claves": [
+    "El estudio compara dos formas de enseñar la activación del transverso del abdomen en la lumbalgia crónica inespecífica: viendo el músculo en la pantalla del ecógrafo o con las indicaciones táctiles y verbales habituales del fisioterapeuta. Busca saber si la ecografía como biofeedback (RUSI) mejora los resultados del ejercicio de control motor.",
+    "Ensayo aleatorizado piloto con cegamiento simple y 23 adultos de 18 a 60 años con lumbalgia de más de 12 semanas. Grupo ecografía (n = 12): programa de control motor con feedback ecográfico del transverso. Grupo control (n = 11): el mismo programa con feedback táctil y verbal. Unas 7 semanas, 2 sesiones por semana de 30-40 minutos. Se midieron dolor (NPRS), discapacidad (RMDQ), ansiedad y depresión (HADS), activación del transverso con biofeedback de presión y 7 pruebas de control motor.",
+    "En el conjunto de la muestra, el peor dolor bajó de 7,87 a 2,61 y el Roland-Morris de 9,91 a 2,43 (ambos p < 0,001). La depresión (HADS) bajó de 5,39 a 3,91 (p = 0,023) y la ansiedad no cambió. No hubo diferencias entre grupos en ningún resultado (p entre 0,329 y 0,655).",
+    "El ejercicio de control motor mejoró el dolor y la discapacidad tanto con ecografía como sin ella. En pacientes que ya aprenden a activar el transverso con indicaciones manuales, el ecógrafo no parece imprescindible. Puede reservarse para quienes no consiguen la activación con las pistas habituales.",
+    "Es un piloto con muy pocos pacientes y sin seguimiento tras el tratamiento. Los participantes ya activaban razonablemente el transverso al inicio, lo que pudo dejar poco margen al feedback ecográfico. No se usó electromiografía y hay discrepancias en la duración del programa (7 u 8 semanas)."
+   ]
+  },
+  {
+   "id": "ecografia-fija-grosor-aquiles-fiabilidad-2024",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Validación de la ecografía con sonda fija para valorar el tendón de Aquiles: estudio de fiabilidad",
+   "titulo_original": "Validation of Fixed Ultrasonography for Achilles Tendon Assessment: A Reliability Study",
+   "autores": "Alabau-Dasi R, Dominguez-Maldonado G, Ortega-Avila AB, et al.",
+   "revista": "Diagnostics",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11476014/",
+   "añadido": "2026-12-21",
+   "mini": "20 estudiantes sanos: medir el grosor del tendón de Aquiles con la sonda sujeta por un soporte fijo dio una fiabilidad alta, con CCI de 0,926 en reposo a 4 cm de la inserción y 0,894 en carga. Funcionó incluso con un examinador sin experiencia previa.",
+   "claves": [
+    "El estudio valora si sujetar la sonda del ecógrafo con un soporte fijo hace más fiable la medición del grosor del tendón de Aquiles. La medición manual depende de la presión y el ángulo de la sonda, lo que añade variabilidad entre examinadores. Se mide en reposo y en carga, con el tobillo en flexión dorsal máxima.",
+    "Estudio de fiabilidad intraexaminador e interexaminador con 20 estudiantes universitarios sin patología aquílea (14 mujeres, edad media 22,6 años). Se midió el grosor a 4 y 6 cm de la inserción en el calcáneo con sonda lineal de 14 MHz, en decúbito prono y en bipedestación. Un examinador con 5 años de experiencia y otro sin experiencia midieron por separado, y el primero repitió a la semana. El soporte de la sonda es un diseño propio en proceso de patente.",
+    "Con la sonda fija en reposo, el coeficiente de correlación intraclase (CCI) fue 0,926 (IC 95 % 0,882 a 0,957) a 4 cm y 0,909 (0,861 a 0,945) a 6 cm. En carga fue 0,894 (0,826 a 0,940) a 4 cm y 0,876 (0,802 a 0,928) a 6 cm. El alfa de Cronbach fue de 0,996 a 1,000 en todas las condiciones. Las diferencias medias entre mediciones fueron pequeñas, casi todas dentro de ±0,1 cm. No se informan el error estándar de medida ni el cambio mínimo detectable.",
+    "Fijar la sonda reduce la dependencia del operador y permite medir el grosor del Aquiles de forma reproducible, incluso en carga y por un examinador novel. Es útil para seguir cambios en el tendón a lo largo de un tratamiento. En la práctica, cuidar la posición y la presión de la sonda es clave cuando se compara una medición con otra.",
+    "La muestra es pequeña y formada por jóvenes sanos, así que no se sabe cómo se comporta en tendones patológicos. No se pudo cuantificar la presión de la sonda en la medición manual y solo se usaron cortes longitudinales. Falta el error estándar de medida y el cambio mínimo detectable, y el soporte usado aún no está disponible comercialmente."
+   ]
+  },
+  {
    "id": "dosis-ejercicio-resistencia-tendinopatias-metaanalisis-2023",
    "seccion": "tendinopatias",
    "subtema": "Ejercicio",
