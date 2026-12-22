@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ondas-choque-vs-laser-rodilla-2026",
+   "seccion": "aft",
+   "subtema": "Ondas de choque",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Ondas de choque frente a láser de alta intensidad en artrosis de rodilla: ensayo aleatorizado simple ciego",
+   "titulo_original": "Comparison of the effectiveness of extracorporeal shock wave therapy and high-intensity laser therapy in patients with knee osteoarthritis: a single-blind randomized clinical trial",
+   "autores": "Demirtas OF, Altindag O, Akaltun MS, et al.",
+   "revista": "Clinical Rheumatology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13249672/",
+   "añadido": "2026-12-22",
+   "mini": "En 60 pacientes con artrosis de rodilla, 6 sesiones de ondas de choque y 10 de láser de alta intensidad bajaron el dolor de 7 a 5 a las 6 semanas. No hubo diferencias entre los dos tratamientos (p = 0,636).",
+   "claves": [
+    "El ensayo compara dos agentes físicos en la artrosis de rodilla: ondas de choque extracorpóreas y láser de alta intensidad. Los dos se aplican junto a ejercicio en casa. Se miden el dolor (EVA) y la función con los índices WOMAC y Lequesne.",
+    "Ensayo aleatorizado con evaluador cegado y 60 pacientes de 40 a 75 años, 30 por grupo, con artrosis de grado 2-3 de Kellgren-Lawrence. Ondas de choque: 6 sesiones en 2 semanas, 1000 pulsos a 0,05 mJ/mm². Láser: 10 sesiones en 2 semanas, Nd:YAG de 1064 nm, en modo analgésico y después bioestimulante. Se midió al inicio, a las 2 y a las 6 semanas.",
+    "El dolor bajó de 7 a 5 en los dos grupos a las 6 semanas (p = 0,001 en cada uno). El WOMAC total pasó de 56,64 a 41,98 con ondas y de 56,13 a 43,10 con láser. El Lequesne bajó de 12,10 a 9,13 y de 11,90 a 9,14. Ninguna diferencia entre grupos fue significativa.",
+    "Los dos tratamientos se acompañaron de una mejoría parecida a corto plazo. Las ondas de choque necesitaron menos sesiones, 6 frente a 10, lo que puede pesar al elegir. La decisión puede basarse en el equipo disponible y la tolerancia del paciente. El ejercicio en casa formó parte de ambos grupos.",
+    "No hubo grupo sin tratamiento ni placebo, así que no se sabe qué parte de la mejoría se debe a los aparatos. La muestra es pequeña y el seguimiento, de 6 semanas. No se indica la frecuencia de las ondas. El artículo tiene incoherencias en la descripción de los grupos y en algún dato inicial."
+   ]
+  },
+  {
+   "id": "emtt-musculoesqueletico-2025",
+   "seccion": "aft",
+   "subtema": "Magnetoterapia",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Magnetotransducción extracorpórea (EMTT) en trastornos musculoesqueléticos: ensayo doble ciego controlado con placebo",
+   "titulo_original": "Extracorporeal magnetotransduction therapy (EMTT) for management of musculoskeletal disorders: A double-blind, placebo-controlled, randomised trial",
+   "autores": "Hollander K, Burgkart R, von Eisenhart-Rothe R, et al.",
+   "revista": "Journal of Back and Musculoskeletal Rehabilitation",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109596/",
+   "añadido": "2026-12-22",
+   "mini": "En 126 pacientes con artrosis de rodilla, entesopatía del manguito o espondiloartrosis lumbar, 8 sesiones semanales de EMTT dejaron el dolor en 2,2 a las 12 semanas, frente a 4,2 con placebo (p < 0,001). También mejoró el componente físico del SF-12 (45,5 frente a 38,7).",
+   "claves": [
+    "El ensayo valora la magnetotransducción extracorpórea (EMTT), una forma de magnetoterapia de alta energía, en tres problemas con dolor de más de 6 semanas. Son la artrosis de rodilla, la entesopatía del manguito rotador y la espondiloartrosis lumbar. Se miden la calidad de vida (SF-12) y el dolor (EVA).",
+    "Ensayo aleatorizado, doble ciego y controlado con placebo, en un solo centro, con 126 pacientes (63 por grupo). Había 31 con artrosis de rodilla, 43 con entesopatía del manguito y 52 con espondiloartrosis lumbar. La pauta fue 1 sesión semanal durante 8 semanas, a 80 mT, 8 Hz y 10.000 pulsos. El aparato placebo era igual en aspecto y sonido, pero sin campo magnético.",
+    "El dolor a las 6 semanas fue de 2,8 con EMTT y 4,3 con placebo; a las 12 semanas, 2,2 y 4,2 (p < 0,001). El componente físico del SF-12 a las 12 semanas fue de 45,5 frente a 38,7 (p < 0,001). El componente mental no cambió. Hubo más enrojecimiento (49,2 % frente a 9,5 %) y más dolor durante la sesión (42,9 % frente a 17,5 %), sin efectos graves.",
+    "La diferencia de 2 puntos en dolor a las 12 semanas apoya la EMTT como opción complementaria en estos cuadros. La pauta es sencilla: una sesión por semana durante 8 semanas. Conviene avisar al paciente de que puede notar enrojecimiento y molestias durante la aplicación. No equivale a la magnetoterapia de baja intensidad, que usa otros parámetros.",
+    "Es un solo centro, con 12 semanas de seguimiento y tres patologías mezcladas. No se registró de forma prospectiva en un registro internacional. STORZ Medical cedió los aparatos y un autor declara honorarios de esa empresa. Los autores reconocen que la mayoría de los datos sobre EMTT vienen de pocos grupos, incluido el suyo."
+   ]
+  },
+  {
+   "id": "biofeedback-ecografico-suelo-pelvico-2026",
+   "seccion": "ecografia",
+   "subtema": "Ecografía de biofeedback (RUSI)",
+   "tipo": "Revisión sistemática",
+   "titulo": "Biofeedback con ecografía en la rehabilitación del suelo pélvico: revisión sistemática de ensayos aleatorizados",
+   "titulo_original": "Ultrasound-Based Biofeedback for Pelvic Floor Rehabilitation: A Systematic Review of Randomized Controlled Trials",
+   "autores": "Garrido-Fernández C, Lantarón-Caeiro E, Escobio-Prieto I, Hernandez-Lucas P",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13514108/",
+   "añadido": "2026-12-22",
+   "mini": "Solo encontró 2 ensayos, con 75 mujeres, y ninguno demostró que el biofeedback ecográfico supere a la palpación vaginal o al ejercicio solo en los síntomas principales. Con ejercicio redujo el dolor de cintura pélvica frente a solo educación (−2,6 puntos; IC 95 %: −3,9 a −1,2).",
+   "claves": [
+    "La revisión busca qué efecto tiene usar la ecografía como biofeedback en tiempo real para entrenar el suelo pélvico. La paciente ve en pantalla cómo se mueve su musculatura mientras la contrae. Solo se aceptaron ensayos aleatorizados con ese uso terapéutico.",
+    "Revisión sistemática según PRISMA 2020, registrada en PROSPERO, con búsqueda en 5 bases de datos. Se incluyeron 2 ensayos con 75 mujeres: 22 mayores con incontinencia urinaria y 53 con dolor de cintura pélvica relacionado con el embarazo. La calidad se valoró con PEDro, RoB 2 y GRADE. No se hizo metaanálisis porque los estudios eran muy distintos.",
+    "En incontinencia, el biofeedback ecográfico no se diferenció de la palpación vaginal en el peso de la compresa (p = 0,509) ni en los episodios de pérdidas (p = 0,664). En dolor de cintura pélvica, ecografía más ejercicio redujo el dolor frente a educación sola (−2,6; IC 95 %: −3,9 a −1,2). Frente al ejercicio solo no hubo diferencias en dolor ni discapacidad, aunque sí en el tiempo de la prueba de marcha.",
+    "El biofeedback ecográfico es una opción para enseñar la contracción, por ejemplo si la paciente prefiere evitar la palpación interna. No hay pruebas de que mejore los síntomas más que las alternativas habituales. El ejercicio del suelo pélvico sigue siendo la parte central del tratamiento.",
+    "Son solo 2 ensayos pequeños, con poblaciones y protocolos distintos. Ambos tienen riesgo de sesgo alto y la certeza es baja o muy baja. No se cegó a pacientes ni a terapeutas. Tampoco se puede separar el efecto de la ecografía del resto del tratamiento."
+   ]
+  },
+  {
+   "id": "fiabilidad-rusi-anteversion-pelvica-2026",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad de la ecografía para medir el grosor de la musculatura central en personas con anteversión pélvica",
+   "titulo_original": "Inter-Rater and Intra-Rater reliability of rehabilitative ultrasound imaging of core muscle thickness in individuals with Anterior Pelvic Tilt",
+   "autores": "Zia W, Shakil-ur-Rehman S, Bashir MS, Javaid HMW",
+   "revista": "Pakistan Journal of Medical Sciences",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13835388",
+   "añadido": "2026-12-22",
+   "mini": "Dos examinadores midieron transverso, multífido y glúteo mayor en 46 jóvenes, 23 de ellos con anteversión pélvica. La fiabilidad fue alta, con ICC de 0,82 a 0,98 en el grupo con anteversión y de 0,88 a 1,00 en el grupo sin ella.",
+   "claves": [
+    "El estudio comprueba si la ecografía de rehabilitación mide de forma repetible el grosor de la musculatura central en personas con anteversión pélvica. Se valoran el transverso del abdomen, el multífido lumbar y el glúteo mayor. Se analiza la coincidencia entre examinadores y la de cada examinador consigo mismo.",
+    "Estudio de fiabilidad con medidas repetidas en 46 voluntarios de 18 a 28 años: 23 con anteversión pélvica y 23 con alineación normal. Dos examinadores con más de 5 años de experiencia midieron en 2 días, sin conocer las lecturas del otro ni las propias anteriores. Se usó ecografía en modo B con sonda lineal de 8-15 MHz. Se midió en ambos lados, en reposo y en contracción.",
+    "El ICC fue de 0,82 a 0,98 en el grupo con anteversión y de 0,88 a 1,00 en el grupo normal. El error estándar de medida estuvo entre 0,002 y 0,06 cm. El cambio mínimo detectable fue de 0,008 a 0,24 cm. El error fue en general mayor en glúteo mayor y multífido que en el transverso.",
+    "Con un protocolo fijo y examinadores con experiencia, estas medidas sirven para seguir a un paciente en el tiempo. El cambio mínimo detectable ayuda a interpretar los datos: una variación menor puede ser solo error de medida. En glúteo mayor y multífido hay que exigir cambios más grandes que en el transverso.",
+    "La muestra es de conveniencia, joven y casi sin síntomas, por lo que no se puede trasladar a mayores ni a lumbalgia crónica. Solo participaron 2 examinadores expertos. No se estudió la precisión diagnóstica ni la función. El resumen da un rango de ICC (0,930-0,998) más alto que el de las tablas."
+   ]
+  },
+  {
    "id": "nma-epicondilitis-intervenciones-2026",
    "seccion": "tendinopatias",
    "subtema": "Epicondilalgia lateral",
