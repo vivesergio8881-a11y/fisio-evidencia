@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "nma-epicondilitis-intervenciones-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Epicondilalgia lateral",
+   "tipo": "Revisión sistemática y metaanálisis en red",
+   "titulo": "Eficacia a corto plazo de las intervenciones físicas en la epicondilitis lateral: metaanálisis en red",
+   "titulo_original": "Short-term efficacy of physical interventions for lateral epicondylitis: a network meta-analysis based on multidimensional evaluation of pain and function",
+   "autores": "Song YH, Lan JY, Fu HH, Tang LX",
+   "revista": "Frontiers in Pain Research",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/pain-research/articles/10.3389/fpain.2026.1855508/pdf",
+   "añadido": "2026-12-22",
+   "mini": "Reúne 38 ensayos: la electrólisis percutánea fue la mejor situada en dolor frente al tratamiento conservador (−6,00 puntos en EVA; IC 95 %: −9,75 a −2,25). La punción seca fue la única con mejora significativa en la escala PRTEE (−25,04; IC 95 %: −48,29 a −1,79), con una heterogeneidad muy alta.",
+   "claves": [
+    "La revisión compara a la vez varias intervenciones para la epicondilitis lateral a corto plazo. Incluye tratamiento conservador, placebo, acupuntura tradicional, punción seca, electrólisis percutánea, infiltración de corticoide y plasma rico en plaquetas. Mide el dolor (EVA) y la función (PRTEE y DASH).",
+    "Revisión sistemática con metaanálisis en red de 38 ensayos aleatorizados, según PRISMA y registrada en PROSPERO. El análisis en red permite comparar tratamientos que no se han enfrentado directamente. Las opciones se ordenan con el índice SUCRA, que indica la probabilidad de estar entre las mejores.",
+    "En dolor, la electrólisis percutánea superó al tratamiento conservador (−6,00; IC 95 %: −9,75 a −2,25) y quedó primera (SUCRA del 98,5 %). En PRTEE solo la punción seca fue significativamente mejor que el conservador (−25,04; IC 95 %: −48,29 a −1,79). En DASH ninguna intervención mostró diferencias significativas. La heterogeneidad fue muy alta: I² del 97,74 % en EVA y del 96,20 % en DASH.",
+    "Las técnicas con aguja, electrólisis y punción seca, tienen datos a favor en los primeros 3 meses. Los intervalos son muy amplios, así que el tamaño real del efecto es incierto. Sirve para valorar opciones a corto plazo, no para fijar un tratamiento de primera línea ni para recomendar a largo plazo.",
+    "La mayoría de los ensayos duró 3 meses o menos. Los datos de PRTEE salen de unos 5 ensayos. Cerca del 70 % tenía dudas o riesgo alto de sesgo por desviaciones del tratamiento previsto y solo uno estaba registrado de forma prospectiva. Se agruparon técnicas de punción seca distintas. El orden SUCRA es una probabilidad, no una medida del efecto."
+   ]
+  },
+  {
+   "id": "aquiles-ejercicio-nutricion-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Ensayo clínico aleatorizado piloto",
+   "titulo": "¿Mejora el ejercicio en la tendinopatía aquílea si se añade consejo nutricional? Ensayo piloto",
+   "titulo_original": "Can the Effects of Exercise Therapy on Achilles Tendinopathy Be Enhanced by Adding Nutritional Advice—A Randomized Controlled Pilot Study",
+   "autores": "Qiu F, Wolfarth B, Legerlotz K",
+   "revista": "Nutrients",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13209224/",
+   "añadido": "2026-12-22",
+   "mini": "En 16 personas con tendinopatía aquílea, añadir consejo nutricional a 12 semanas de isométricos no dio diferencias entre grupos en VISA-A (p = 0,126) ni en dolor (p = 0,068). En el conjunto de participantes sí mejoraron ambos (p = 0,005 y p = 0,048).",
+   "claves": [
+    "El estudio explora si un consejo nutricional orientado a reducir la inflamación mejora los resultados del ejercicio en la tendinopatía aquílea. Se miden los síntomas y la función con el cuestionario VISA-A y el dolor con escala visual analógica. Es un piloto, pensado para explorar y no para confirmar eficacia.",
+    "Ensayo piloto aleatorizado de 12 semanas con 16 personas de 18 a 60 años, 8 por grupo. Todos hicieron isométricos de flexión plantar en casa al 90 % de la contracción máxima: 4 sesiones por semana, 5 series de 4 repeticiones de 3 segundos con 3 de descanso. También recibieron 12 sesiones de fisioterapia. El grupo experimental tuvo además una sesión de unos 30 minutos con nutricionista y una llamada hacia la semana 6.",
+    "No hubo diferencias significativas entre grupos en VISA-A (p = 0,126) ni en dolor (p = 0,068). Dentro del grupo con consejo nutricional el VISA-A subió de forma significativa (p = 0,013). Con todos los participantes juntos mejoraron el VISA-A (p = 0,005) y el dolor (p = 0,048).",
+    "No hay base para decir que el consejo nutricional añada beneficio al ejercicio en el tendón de Aquiles. El programa de isométricos intensos en casa se acompañó de mejoría en 12 semanas, aunque sin un grupo sin ejercicio no se puede atribuir solo a él. La pauta está bien descrita y se puede reproducir.",
+    "La muestra es muy pequeña y se perdieron 5 participantes, cuyos datos se imputaron. No se corrigió por comparaciones múltiples. El cumplimiento se registró con diarios de los propios pacientes. La intervención nutricional fue breve, con una sola llamada de seguimiento."
+   ]
+  },
+  {
+   "id": "fuerza-cuerpo-entero-lumbalgia-2026",
+   "seccion": "ejercicio",
+   "subtema": "Lumbar",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Entrenamiento de fuerza de cuerpo entero en dolor lumbar crónico: ensayo aleatorizado sobre dolor y fuerza",
+   "titulo_original": "Effects of whole-body strength training on pain and strength in chronic low back pain. A Randomized controlled trial",
+   "autores": "Tomschi F, Meder K, Hilberg T",
+   "revista": "Journal of Back and Musculoskeletal Rehabilitation",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687626",
+   "añadido": "2026-12-22",
+   "mini": "Añadir 45 minutos semanales de fuerza en máquinas al ejercicio en grupo no redujo más el dolor lumbar tras 12 semanas (5,0 a 3,8 frente a 5,1 a 4,3; p = 0,737). Sí subió más el umbral de dolor a la presión lumbar (de 38,2 a 48,1 N/cm² frente a 39,9 a 41,1; p = 0,048).",
+   "claves": [
+    "El ensayo valora si sumar entrenamiento de fuerza de cuerpo entero al ejercicio general en grupo mejora el dolor lumbar crónico. Los resultados principales son la intensidad del dolor (NRS) y el umbral de dolor a la presión en la zona lumbar. También se miden la fuerza del tronco y la discapacidad.",
+    "Ensayo aleatorizado de grupos paralelos con 45 personas, de las que se analizaron 32 (16 por grupo). Los dos grupos hicieron ejercicio en grupo 45 minutos por semana durante 12 semanas. El grupo de intervención añadió 45 minutos semanales en un circuito de 8 máquinas al 40-64 % de 1RM, con series de 60 segundos y 2 vueltas. Hubo seguimiento a las 4 semanas.",
+    "El dolor bajó en ambos grupos (5,0 a 3,8 y 5,1 a 4,3), sin diferencias entre ellos (p = 0,737). El umbral de dolor a la presión subió más con fuerza: de 38,2 a 48,1 N/cm² frente a 39,9 a 41,1 (p = 0,048). La fuerza de extensión del tronco pasó de 60,0 a 74,4 kg con fuerza y de 67,9 a 72,8 kg en el control, sin llegar a la significación (p = 0,071). La discapacidad mejoró por igual.",
+    "Un día semanal de fuerza en máquinas no alivió más que el ejercicio en grupo solo. El cambio en el umbral a la presión apunta a menos sensibilidad local, pero el paciente no lo notó como menos dolor. Si se busca un efecto mayor, puede hacer falta más dosis, ya que esta fue baja.",
+    "La muestra es pequeña, con 13 abandonos, y solo se analizó a quienes completaron el programa. No se pudo cegar a los pacientes. El seguimiento fue de 1 mes y sin medir entonces fuerza ni umbral. El ensayo se registró de forma retrospectiva."
+   ]
+  },
+  {
+   "id": "bandas-marcha-mayores-dolor-2026",
+   "seccion": "ejercicio",
+   "subtema": "Personas mayores",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Bandas elásticas y marcha vigorosa en mujeres mayores con dolor crónico inespecífico: ensayo aleatorizado",
+   "titulo_original": "Effect of Physical Therapy with Combined Resistance Exercises and Vigorous Walking in Older Adult Women with Chronic Non-Specific Pain: A Randomized Controlled Trial",
+   "autores": "Cogollos-de-la-Peña R, Espí-López GV, Arnal-Gómez A, et al.",
+   "revista": "Life",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2075-1729/16/2/341",
+   "añadido": "2026-12-22",
+   "mini": "En mujeres de 60 a 80 años con dolor crónico, 4 semanas de marcha vigorosa redujeron el dolor general 0,9 puntos y el lumbar 1,7 respecto al inicio. Con bandas elásticas más marcha, el umbral de dolor a la presión fue mayor que en el control en el seguimiento (+0,66 kg/cm²; p = 0,004).",
+   "claves": [
+    "El estudio compara dos programas cortos en mujeres mayores con dolor musculoesquelético inespecífico de más de 3 meses. Uno combina bandas elásticas y marcha vigorosa. El otro es solo marcha vigorosa. Se miden dolor, umbral a la presión, expansión torácica y la prueba de levantarse 5 veces de la silla.",
+    "Ensayo aleatorizado con participantes de la Universidad de Valencia y la Universidad Carolina (República Checa). Se asignaron 120 mujeres y se analizaron 102: 40 con bandas y marcha, 32 con marcha y 30 en el control, que siguió con su actividad habitual. Los programas fueron 2 días por semana durante 4 semanas. La marcha duraba 40 minutos, con un esfuerzo objetivo de 16 en la escala de Borg en el grupo de solo marcha.",
+    "El umbral a la presión fue mayor con bandas y marcha que en el control al terminar (p = 0,020) y 4 semanas después (p = 0,004). Dentro de ese grupo mejoró la prueba de la silla (p < 0,001). El dolor general bajó de forma significativa solo en el grupo de marcha (p < 0,001 en el seguimiento), igual que el lumbar (p = 0,001). No se informan diferencias entre grupos en dolor lumbar.",
+    "Dos sesiones semanales de marcha intensa durante 4 semanas se acompañaron de menos dolor en mujeres mayores activas. Añadir bandas se asoció a cambios en sensibilidad a la presión y en levantarse de la silla. Son programas baratos y fáciles de hacer en grupo. Las mejoras de dolor son dentro del grupo, por lo que hay que tomarlas con prudencia.",
+    "El programa y el seguimiento fueron cortos. La muestra era activa y con buena salud, así que no se puede trasladar a mujeres frágiles. No se controló la actividad fuera del estudio ni se dan intervalos de confianza. El resumen habla de 91 participantes que completaron todo y el texto analiza 102."
+   ]
+  },
+  {
    "id": "tens-vs-mens-manguito-2026",
    "seccion": "electroterapia",
    "subtema": "TENS",
