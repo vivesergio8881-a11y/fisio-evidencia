@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-21",
-  "proxima": "2026-12-22"
+  "ultima": "2026-12-22",
+  "proxima": "2026-12-23"
  },
  "articulos": [
+  {
+   "id": "tens-vs-mens-manguito-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "TENS frente a microcorrientes (MENS) combinadas con cinesiterapia en roturas parciales del manguito rotador: ensayo de 12 meses",
+   "titulo_original": "Transcutaneous Electrical Nerve Stimulation (TENS) Versus Microcurrent Electrical Neuromuscular Stimulation (MENS) Combined with Kinesiotherapy in Partial-Thickness Rotator Cuff Tears: A 12-Month Randomized Controlled Trial",
+   "autores": "Vrouva S, Chanopoulos K, Andreou E, et al.",
+   "revista": "Healthcare",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2227-9032/14/19/3290",
+   "añadido": "2026-12-22",
+   "mini": "En 42 pacientes con rotura parcial del manguito, TENS y MENS mejoraron por igual a los 3 meses. A los 12 meses el grupo MENS tenía mejor resultado en dolor SPADI (diferencia de 14,39 puntos; IC 95 %: 7,28 a 21,50).",
+   "claves": [
+    "El ensayo compara dos corrientes añadidas al mismo programa de cinesiterapia en roturas parciales del manguito rotador. Una es el TENS, que se nota como hormigueo. La otra es la microcorriente (MENS), que queda por debajo del umbral sensitivo. Se miden dolor, discapacidad, calidad de vida y profundidad de la rotura por ecografía.",
+    "Ensayo aleatorizado con 42 pacientes (22 hombres y 20 mujeres, edad media de 46,7 años), 21 por grupo y sin pérdidas. Participantes y evaluadores estaban cegados. TENS: 100 Hz, 100 μs, 10-15 mA, 20 minutos. MENS: 50 Hz, 100 μA, 24 minutos. Ambos grupos hicieron 15 sesiones supervisadas en 3 semanas y después el mismo programa de ejercicio en casa.",
+    "A los 3 meses los dos grupos habían mejorado de forma similar. A los 12 meses las diferencias favorecían a MENS: dolor SPADI 14,39 puntos (IC 95 %: 7,28 a 21,50), discapacidad SPADI 13,56 (IC 95 %: 7,71 a 19,42) y dolor NRS 2,33 puntos, todas con p < 0,001. Entre el mes 3 y el 12, la profundidad de la rotura cambió +0,02 mm con MENS y +0,45 mm con TENS.",
+    "A corto plazo, elegir una u otra corriente no cambió el resultado. La ventaja de MENS apareció a los 6 y 12 meses, cuando el tratamiento eléctrico ya había terminado. El ejercicio fue común a los dos grupos, así que la corriente se valora solo como complemento.",
+    "La muestra es pequeña. No hubo grupo de cinesiterapia sola ni corriente simulada, por lo que no se sabe cuánto aporta cada corriente frente a no usarla. Los autores señalan la posible influencia de analgésicos sin receta y de cambios de hábitos no registrados. La ecografía depende del operador y las diferencias medidas son de décimas de milímetro."
+   ]
+  },
+  {
+   "id": "tens-portatil-ejercicio-rodilla-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico aleatorizado de viabilidad",
+   "titulo": "TENS portátil al caminar más ejercicio en casa en artrosis de rodilla: ensayo doble ciego de viabilidad a 6 meses",
+   "titulo_original": "Long-Term Effects of Wearable Transcutaneous Electrical Nerve Stimulation Combined With a Home Exercise Program: A Double-Blind Randomized Feasibility Trial",
+   "autores": "Nakaso Y, Saisu H, Inoue M, et al.",
+   "revista": "Archives of Rehabilitation Research and Clinical Translation",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13874689",
+   "añadido": "2026-12-22",
+   "mini": "48 adultos con artrosis de rodilla caminaron con un TENS portátil activo o simulado, además de hacer ejercicio en casa. A los 6 meses no hubo un beneficio adicional claro en dolor: diferencia de −0,27 puntos sobre 10 (IC 95 %: −1,10 a 0,56; p = 0,519).",
+   "claves": [
+    "El estudio valora si llevar un TENS portátil al caminar mejora los resultados de un programa de ejercicio en casa en la artrosis de rodilla. El resultado principal es el dolor de rodilla a los 6 meses. También se exploran la función, la actividad y la sensibilidad al dolor.",
+    "Ensayo de viabilidad, aleatorizado y doble ciego, en un solo centro. Participaron 48 adultos (30 mujeres, edad media de 67 años): 24 con TENS activo y 24 con un aparato idéntico sin corriente. El aparato se usaba al caminar, 30 minutos por sesión y hasta 2 veces al día. Todos recibieron una sesión de 120 minutos, con 60 de educación y 60 de ejercicio supervisado, y un programa para casa.",
+    "La diferencia ajustada en dolor fue de −0,27 puntos (IC 95 %: −1,10 a 0,56; p = 0,519). No hubo diferencias claras en la marcha de 6 minutos, las escaleras ni el número de pasos. En los análisis exploratorios la sumación temporal del dolor fue menor con TENS activo (−8,96 mm; p = 0,016). El cumplimiento fue del 68,3 % con TENS activo y del 70,7 % con el simulado.",
+    "Con estos datos, añadir TENS portátil al ejercicio no ofrece una ventaja clara en dolor a largo plazo. El uso en casa durante 6 meses resultó viable: cerca del 70 % de cumplimiento y solo una reacción leve en la piel. La base del tratamiento sigue siendo la educación y el ejercicio.",
+    "El tamaño de la muestra no se calculó para el resultado principal, así que puede faltar potencia. Había diferencias iniciales entre grupos en edad, IMC y autoeficacia. No se comprobó si el cegamiento funcionó ni se corrigieron los valores p por comparaciones múltiples. Omron cedió los aparatos y declara no haber intervenido en el estudio."
+   ]
+  },
+  {
+   "id": "puncion-seca-atm-inmediato-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Efectos inmediatos de la punción seca en trastornos temporomandibulares miofasciales: ensayo aleatorizado",
+   "titulo_original": "Immediate Effects of Dry Needling in Patients with Myofascial Temporomandibular Disorders: A Randomized Controlled Trial",
+   "autores": "Durmaz N, Gözler S, Demircioğlu G, Burma K",
+   "revista": "Healthcare",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13410020/",
+   "añadido": "2026-12-22",
+   "mini": "Una sesión de punción seca en masetero o temporal bajó el dolor de 62,3 a 49,5 mm a los 10 minutos; con punción simulada pasó de 62,5 a 61,0 mm (p < 0,001 entre grupos). La actividad eléctrica muscular no cambió de forma significativa.",
+   "claves": [
+    "El ensayo mide el efecto inmediato de una sola sesión de punción seca en personas con trastorno temporomandibular de origen miofascial. Se valoran el dolor, con escala visual analógica, y la actividad de los músculos masticatorios, con electromiografía. Las mediciones se hacen antes y 10 minutos después.",
+    "Ensayo aleatorizado con 44 pacientes, de los que terminaron 40 (20 por grupo). El grupo activo recibió punción profunda en el punto gatillo más sensible del masetero o del temporal anterior, con aguja de 0,20 × 13 mm. El grupo simulado recibió punción superficial en las mismas zonas, sin llegar al músculo. La punción la hizo un fisioterapeuta con 7 años de experiencia.",
+    "El dolor bajó de 62,3 a 49,5 mm con punción seca (p < 0,001) y de 62,5 a 61,0 mm con la simulada (p = 0,37). La diferencia entre grupos fue significativa (p < 0,001). La electromiografía no mostró cambios dentro de ningún grupo. Una diferencia aislada en el temporal izquierdo en reposo (p = 0,04) desapareció al corregir por comparaciones múltiples.",
+    "La punción profunda redujo unos 13 mm el dolor en el momento, más que una punción superficial. Puede servir para abrir una ventana de menos dolor dentro de la sesión. El alivio no se acompañó de cambios en la actividad muscular, así que no conviene explicarlo como una relajación medida del músculo. Solo hubo sangrado leve y molestias pasajeras en algunos pacientes.",
+    "Solo se midió hasta 10 minutos después, por lo que no se sabe cuánto dura el efecto. Se probó una única sesión. No se valoraron la función mandibular ni los factores psicosociales. Los puntos gatillo se localizaron por palpación y no se comprobó si el cegamiento funcionó."
+   ]
+  },
+  {
+   "id": "puncion-seca-paralisis-cerebral-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca añadida a fisioterapia en niños con parálisis cerebral: ensayo aleatorizado sobre espasticidad y función",
+   "titulo_original": "Adjunctive dry needling reduces spasticity and improves functional outcomes in children with cerebral palsy: a single-blind randomized controlled trial",
+   "autores": "Alkhamees NH, Abdelraouf OR, Abdel Ghafar MA, et al.",
+   "revista": "Frontiers in Pediatrics",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1865049/full",
+   "añadido": "2026-12-22",
+   "mini": "En 48 niños con diplejía espástica, añadir punción seca semanal a la fisioterapia durante 12 semanas dio menos espasticidad (Ashworth modificada 1,2 frente a 1,4; p = 0,02). También mejoró la función motora gruesa (55,8 % frente a 50,7 %; p = 0,02).",
+   "claves": [
+    "El estudio valora si la punción seca aporta algo a la fisioterapia habitual en niños con parálisis cerebral de tipo diplejía espástica. Se miden la espasticidad con la escala de Ashworth modificada, la función motora gruesa (GMFM-88, dimensiones D y E) y la prueba Timed Up and Go (TUG).",
+    "Ensayo aleatorizado en 4 centros de Yeda (Arabia Saudí), con evaluador cegado. Se aleatorizaron 55 niños de 6 a 12 años, GMFCS II-III, y se analizaron 48: 23 con punción y 25 con fisioterapia sola. Todos hicieron sesiones de 1 hora, 3 veces por semana, 12 semanas. La punción fue semanal en isquiotibiales, aductores y gemelos, con agujas de 0,16 × 25 mm unos 5 minutos, lidocaína tópica y sin buscar respuesta de espasmo local.",
+    "Al terminar, el grupo de punción tenía menos espasticidad (1,2 frente a 1,4; p = 0,02) y más puntuación en la GMFM-88 (55,8 % frente a 50,7 %; p = 0,02). El TUG fue de 11,9 segundos frente a 13,7. Se describió un único efecto adverso, un hematoma leve en la zona aductora.",
+    "La punción seca puede ser un complemento a la fisioterapia en niños que caminan y tienen espasticidad leve o moderada. La diferencia en Ashworth es pequeña, de 0,2 puntos, y pesa más el cambio en función. El protocolo fue suave, con anestesia tópica y sin provocar espasmos, y ningún niño abandonó por efectos adversos.",
+    "No hubo punción simulada, así que no se puede descartar un efecto placebo o de expectativas. Solo se midió al acabar el tratamiento y no se sabe si el efecto dura. La escala de Ashworth tiene una fiabilidad limitada. El artículo da dos valores p distintos para el TUG (0,002 y 0,04)."
+   ]
+  },
   {
    "id": "microcorrientes-dolor-agudo-rodilla-2021",
    "seccion": "aft",
