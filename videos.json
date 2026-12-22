@@ -885,6 +885,115 @@
    "resumen": "Lesión muscular detrás del muslo, típica al esprintar. Los ejercicios en alargamiento acortaron la vuelta al juego (28 frente a 51 días). Para volver: progresar la carrera hasta esprintar sin dolor y recuperar toda la fuerza. El ejercicio nórdico reduce las lesiones casi a la mitad.",
    "maq": [],
    "maqNota": "Ningún aparato ha demostrado acelerar la recuperación (tecarterapia y EPI: evidencia muy baja). La base es el ejercicio en alargamiento y la vuelta progresiva a correr."
+  },
+  {
+   "id": "gonartrosis",
+   "t": "Artrosis de rodilla",
+   "zona": "Rodilla",
+   "intro": "Qué es, cómo se reconoce y qué funciona, con evidencia científica",
+   "escenas": [
+    {
+     "tit": "¿Qué es?",
+     "vis": "kneeOA",
+     "txt": "¿Te duele la rodilla al caminar o al subir escaleras? A partir de los cuarenta y cinco años, puede ser artrosis de rodilla.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "Cómo se reconoce",
+     "vis": "chips",
+     "txt": "Se reconoce sin pruebas: dolor con la actividad y rigidez por la mañana de menos de media hora. No siempre hace falta radiografía.",
+     "cita": [
+      1
+     ]
+    },
+    {
+     "tit": "La base: ejercicio",
+     "vis": "hipknee",
+     "txt": "El tratamiento base es el ejercicio: fuerza de piernas y ejercicio aeróbico, como caminar o bici. Reduce el dolor y mejora la función.",
+     "cita": [
+      2
+     ]
+    },
+    {
+     "tit": "Si hay sobrepeso",
+     "vis": "cards",
+     "txt": "Si hay sobrepeso, perder peso junto al ejercicio reduce más el dolor que el ejercicio solo.",
+     "cita": [
+      3
+     ]
+    },
+    {
+     "tit": "¿Y la artroscopia?",
+     "vis": "compare",
+     "txt": "La artroscopia para limpiar la rodilla no se recomienda: no aporta un beneficio importante.",
+     "cita": [
+      4
+     ]
+    },
+    {
+     "tit": "En resumen",
+     "vis": "checks",
+     "txt": "En resumen: muévete, fortalece las piernas y, si hace falta, controla el peso.",
+     "cita": [
+      1
+     ]
+    }
+   ],
+   "fuentes": [
+    {
+     "t": "NICE. Osteoarthritis in over 16s: diagnosis and management (NG226). National Institute for Health and Care Excellence, 2022.",
+     "tipo": "Guía clínica",
+     "url": "https://www.nice.org.uk/guidance/ng226"
+    },
+    {
+     "t": "Fransen M, McConnell S, Harmer AR, et al. Exercise for osteoarthritis of the knee. Cochrane Database Syst Rev 2015;(1):CD004376.",
+     "tipo": "Revisión Cochrane",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25569281/"
+    },
+    {
+     "t": "Messier SP, Mihalko SL, Legault C, et al. Effects of intensive diet and exercise on knee joint loads, inflammation, and clinical outcomes among overweight and obese adults with knee osteoarthritis: the IDEA randomized clinical trial. JAMA 2013;310(12):1263-73.",
+     "tipo": "Ensayo aleatorizado",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24065013/"
+    },
+    {
+     "t": "Siemieniuk RAC, Harris IA, Agoritsas T, et al. Arthroscopic surgery for degenerative knee arthritis and meniscal tears: a clinical practice guideline. BMJ 2017;357:j1982.",
+     "tipo": "Guía clínica",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28495492/"
+    }
+   ],
+   "mp4": "videos/gonartrosis.mp4",
+   "poster": "videos/gonartrosis.jpg",
+   "voz": "Narración: voz de ElevenLabs (Lauli)",
+   "resumen": "Dolor de rodilla con la actividad y rigidez matutina breve (menos de 30 minutos), habitual desde los 45 años. Se diagnostica por la clínica, a menudo sin radiografía. Base del tratamiento: ejercicio de fuerza y aeróbico; si hay sobrepeso, perder peso junto al ejercicio reduce más el dolor. La artroscopia de lavado no se recomienda.",
+   "maq": [
+    {
+     "id": "laser",
+     "p": "Artrosis de rodilla"
+    },
+    {
+     "id": "hidroterapia",
+     "p": "Artrosis de rodilla y cadera"
+    },
+    {
+     "id": "tens",
+     "p": "Dolor crónico (lumbalgia, artrosis)"
+    },
+    {
+     "id": "interferenciales",
+     "p": "Artrosis de rodilla"
+    },
+    {
+     "id": "diatermia",
+     "p": "Artrosis de rodilla"
+    },
+    {
+     "id": "magnetoterapia",
+     "p": "Artrosis de rodilla"
+    }
+   ],
+   "maqNota": "Los aparatos son siempre un complemento del ejercicio, no lo sustituyen."
   }
  ]
 }
