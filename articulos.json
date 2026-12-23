@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-22",
-  "proxima": "2026-12-23"
+  "ultima": "2026-12-23",
+  "proxima": "2026-12-24"
  },
  "articulos": [
+  {
+   "id": "nmes-insuficiencia-cardiaca-aguda-metaanalisis-2026",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Metaanálisis",
+   "titulo": "Electroestimulación neuromuscular en pacientes con insuficiencia cardiaca aguda: revisión sistemática y metaanálisis",
+   "titulo_original": "A systematic review and meta-analysis of randomized controlled trials on the effects of neuromuscular electrical stimulation in patients with acute heart failure",
+   "autores": "Yang FA, Hong YH, Tseng YL, Harnod D, Chen HC",
+   "revista": "PeerJ",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13262542/",
+   "añadido": "2026-12-23",
+   "mini": "En 7 ensayos con 256 pacientes, la NMES en las piernas aumentó la distancia en la prueba de 6 minutos en 69,9 m (IC 95% 32,2 a 107,7). No cambió la fracción de eyección y la certeza para la marcha es baja.",
+   "claves": [
+    "La revisión analiza si la electroestimulación neuromuscular (NMES) en las piernas ayuda a pacientes con insuficiencia cardiaca aguda. La medida principal fue la distancia en la prueba de marcha de 6 minutos. También se midieron la calidad de vida, la fuerza de las piernas y la fracción de eyección del ventrículo izquierdo.",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados, registrada en PROSPERO. Buscó en PubMed, Cochrane y Embase hasta el 13 de octubre de 2025. Incluyó 7 ensayos con 256 participantes: 124 con NMES y 132 de control. La mayoría usó frecuencias de 10 a 40 Hz, con sesiones de 30 a 60 minutos, casi siempre 5 o más días por semana.",
+    "La distancia en 6 minutos mejoró 69,92 m más con NMES (IC 95% 32,17 a 107,68; p = 0,0003), con heterogeneidad alta (I² = 71%). La calidad de vida también mejoró (DME 1,53; IC 1,03 a 2,03; 3 ensayos), igual que la fuerza de las piernas (DME 0,77; IC 0,25 a 1,29; 2 ensayos). La fracción de eyección no cambió de forma significativa (1,94%; IC -3,91 a 7,79). Los autores no atribuyen ningún efecto adverso grave a la estimulación.",
+    "La NMES es una opción para pacientes ingresados que aún no toleran el ejercicio convencional. Los datos apoyan un beneficio en la capacidad de marcha, no en la función del corazón. Se aplicó en pacientes agudos y vigilados, así que requiere coordinación con el equipo médico.",
+    "La certeza (GRADE) es baja para la marcha, la fuerza y la fracción de eyección, y moderada para la calidad de vida. La muestra total es pequeña y los protocolos de corriente son muy distintos entre sí. Varios ensayos no tenían cegamiento. Predominan los hombres, por lo que los resultados se trasladan peor a las mujeres."
+   ]
+  },
+  {
+   "id": "nmes-atrofia-cuadriceps-ictus-agudo-2025",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electroestimulación neuromuscular sobre la atrofia muscular en el ictus agudo: ensayo aleatorizado",
+   "titulo_original": "Effect of Neuromuscular Electrical Stimulation on Muscle Atrophy in Patients with Acute Stroke: A Randomized Controlled Trial",
+   "autores": "Yamauchi K, Hayashi Y, Tanaka S, Fujino Y, Kumagae K, Goto K, Harayama E, Arakawa S",
+   "revista": "Progress in Rehabilitation Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12626773/",
+   "añadido": "2026-12-23",
+   "mini": "Diez sesiones de NMES con cinturones no frenaron de forma significativa la pérdida de grosor del cuádriceps parético: -2,65 mm frente a -4,64 mm en el control (p = 0,119). Solo hubo diferencia en el subgrupo con ictus menos grave (NIHSS menor de 12; p = 0,043).",
+   "claves": [
+    "El ensayo estudia si añadir electroestimulación neuromuscular (NMES) a la rehabilitación habitual frena la atrofia del cuádriceps tras un ictus agudo. La medida principal fue el cambio de grosor muscular entre el inicio y el día 14. Se midieron el lado parético y el no parético.",
+    "Ensayo aleatorizado de dos grupos, controlado con placebo y con evaluación cegada, en un hospital de Japón. Se aleatorizaron 63 pacientes, 31 a NMES y 32 a control, con una edad media de 71 y 73 años. La NMES se aplicó con electrodos de cinturón, 30 minutos al día, 10 sesiones en 2 semanas. Los parámetros fueron 20 Hz, 250 μs y la intensidad máxima tolerada, con contracción visible. El control recibió 0,1 mA, sin contracción.",
+    "En el lado parético el grosor bajó 2,65 mm con NMES y 4,64 mm en el control, sin diferencia significativa (p = 0,119). En el lado no parético tampoco la hubo (-0,42 frente a -1,93 mm; p = 0,223). En pacientes con NIHSS menor de 12, el lado parético no perdió grosor con NMES y perdió 3,88 mm en el control (p = 0,043). Con NIHSS de 12 o más no hubo diferencias (p = 0,802). La discapacidad a los 3 meses fue similar (p = 0,470).",
+    "Con estos datos no se puede afirmar que la NMES evite la atrofia en todos los pacientes con ictus agudo. El posible beneficio en los casos menos graves es una hipótesis que hay que confirmar. No se notificaron efectos adversos, lo que apoya que la técnica es viable en esta fase.",
+    "El estudio se quedó sin potencia: se analizaron 50 pacientes y la potencia bajó al 53%. El análisis por gravedad no estaba previsto y es exploratorio. Los electrodos estimulaban toda la pierna, no solo el cuádriceps. Se midió el grosor y no el área muscular, algo que los autores reconocen como limitación importante."
+   ]
+  },
+  {
+   "id": "epi-ecoguiada-vs-puncion-seca-lumbalgia-cronica-2026",
+   "seccion": "invasiva",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electrólisis percutánea ecoguiada frente a punción seca en la lumbalgia crónica: ensayo aleatorizado",
+   "titulo_original": "Ultrasound-guided percutaneous electrolysis versus dry needling in patients with chronic low back pain a double-blind randomized clinical trial",
+   "autores": "Saavedra-Hernández M, Lara-Palomo IC, Sánchez-Ferre C, Fernández-García R, González-Gerez JJ, Castro-Sánchez AM",
+   "revista": "Scientific Reports",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13039414/",
+   "añadido": "2026-12-23",
+   "mini": "En 64 personas con lumbalgia crónica, seis sesiones de electrólisis ecoguiada redujeron el dolor 1,72 puntos más que la punción seca con corriente en el seguimiento (IC 95% 0,64 a 2,80). La diferencia en discapacidad (RMDQ) fue pequeña: 1,59 puntos.",
+   "claves": [
+    "El ensayo compara la electrólisis percutánea ecoguiada con la punción seca con corriente eléctrica en la lumbalgia crónica. Mide dolor, discapacidad, miedo al movimiento, movilidad, calidad de vida y sueño. La electrólisis no se aplicó en el músculo, sino junto a las ramas nerviosas posteriores de L3, L4 y L5.",
+    "Ensayo aleatorizado con evaluadores y estadístico cegados y análisis por intención de tratar. Se reclutaron 70 personas y terminaron 64, 32 por grupo, con 46 años de media y un 65,6% de mujeres. La electrólisis fue de 3 punciones de 3 segundos a 3 mA, en ambos lados. La punción seca dejó las agujas 30 minutos en puntos gatillo con corriente de 2 Hz y 250 µs. Ambos grupos recibieron una sesión semanal durante 6 semanas.",
+    "Tras el tratamiento, la electrólisis redujo más la discapacidad: 1,59 puntos en el RMDQ (IC 95% 0,42 a 2,77; p = 0,004) y 6,5 puntos en el Oswestry (IC 2,45 a 10,55; p = 0,001). En el seguimiento hubo 1,72 puntos menos de dolor (IC 0,64 a 2,80; p = 0,001). El miedo al movimiento bajó 4,94 puntos más (IC 1,16 a 8,71; p = 0,006). No hubo efecto significativo en la puntuación total de ansiedad y depresión.",
+    "La electrólisis junto a las ramas posteriores lumbares es una alternativa a la punción seca en la lumbalgia crónica. La diferencia en dolor es apreciable, pero la del RMDQ es pequeña. Requiere ecografía y formación específica. Solo se describieron molestias pasajeras, resueltas en 72 horas.",
+    "El seguimiento fue de solo un mes tras el tratamiento. La muestra es modesta y los fisioterapeutas sabían qué técnica aplicaban. No hubo un grupo placebo ni uno sin tratamiento, así que no se puede separar el efecto propio de cada técnica. Tampoco se analizó el coste."
+   ]
+  },
+  {
+   "id": "isquio-proximal-quien-responde-fisio-ondas-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Isquiotibial proximal",
+   "tipo": "Análisis secundario de ensayo clínico",
+   "titulo": "Tendinopatía isquiotibial proximal: quién se beneficia más de la fisioterapia y quién de las ondas de choque",
+   "titulo_original": "Identifying who benefits most from physical therapy or shockwave therapy in proximal hamstring tendinopathy: an exploratory effect modifier analysis of a randomized clinical trial",
+   "autores": "Rich AL, Ford JJ, Cook JL, Hahne AJ",
+   "revista": "Physical Therapy",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13831892",
+   "añadido": "2026-12-23",
+   "mini": "En 100 personas con tendinopatía isquiotibial proximal, las más activas respondieron mejor a la fisioterapia a las 52 semanas (interacción de 10,4 puntos en el VISA-H; IC 95% 3,1 a 17,7). Ninguna característica predijo la respuesta a las 12 semanas, el momento principal del estudio.",
+   "claves": [
+    "El estudio busca qué características iniciales del paciente se asocian con responder mejor a la fisioterapia o a las ondas de choque. La patología es la tendinopatía isquiotibial proximal. El resultado se midió con el cuestionario VISA-H, específico de esta lesión.",
+    "Análisis exploratorio de un ensayo aleatorizado hecho en clínicas privadas de Victoria (Australia). Participaron 100 personas, 50 por grupo, con una edad media de 44 a 45 años. La fisioterapia fue individualizada, con 23 fisioterapeutas en 15 clínicas. Las ondas de choque se aplicaron en 4 sesiones semanales de 2000 impulsos a la intensidad máxima tolerada. Los dos grupos recibieron los mismos consejos.",
+    "A las 12 semanas no hubo ningún factor asociado a responder mejor a uno u otro tratamiento. A las 26 semanas, tener 50 años o más se asoció con mejor respuesta a las ondas (16,1 puntos; IC 95% 0,9 a 31,3), pero no se mantuvo a las 52. A las 52 semanas, ser hombre favoreció a las ondas (21,6 puntos; IC 5,9 a 37,2). Más actividad física favoreció a la fisioterapia (10,4 puntos; IC 3,1 a 17,7) y fue el único factor significativo en el modelo global (p = 0,015).",
+    "Puede orientar la conversación con el paciente, no decidir el tratamiento. En una persona activa, los datos apuntan a priorizar la fisioterapia individualizada. En mayores de 50 años o con más miedo al movimiento, las ondas podrían ser una opción a medio plazo.",
+    "Los autores lo definen como exploratorio y con poca potencia. Se hicieron muchas comparaciones, lo que aumenta el riesgo de falsos positivos. No se analizó el efecto de cada fisioterapeuta o clínica. Cada factor se estudió por separado, sin ver cómo se combinan. Hacen falta estudios mayores que lo confirmen."
+   ]
+  },
   {
    "id": "rotura-cuadriceps-rm-vuelta-juego-2026",
    "seccion": "roturas",
