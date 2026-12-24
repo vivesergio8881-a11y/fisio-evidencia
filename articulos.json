@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "epi-fascia-plantar-placebo-2018",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electrólisis percutánea ecoguiada frente a placebo en el dolor crónico de talón",
+   "titulo_original": "Prospective Randomized Trial of Electrolysis for Chronic Plantar Heel Pain",
+   "autores": "Fernández-Rodríguez T, Fernández-Rolle Á, Truyols-Domínguez S, Benítez-Martínez JC, Casaña-Granell J",
+   "revista": "Foot & Ankle International",
+   "anio": "2018",
+   "fuente": "PubMed (resumen)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29771148/",
+   "añadido": "2026-12-24",
+   "mini": "En 73 personas con dolor plantar de talón, la electrólisis percutánea ecoguiada superó a una punción placebo en dolor y función a las 12 y 24 semanas (p menor de 0,001 en dolor). El resumen no detalla cuántos puntos mejoró cada grupo.",
+   "claves": [
+    "El ensayo estudia si la electrólisis percutánea ecoguiada sobre la fascia plantar alivia el dolor crónico de talón. Se compara con una punción placebo. Se miden el dolor, la función en la vida diaria y el grosor de la fascia con ecografía.",
+    "Ensayo aleatorizado y controlado con 73 pacientes: 39 con electrólisis y 34 con placebo. El diagnóstico fue clínico y ecográfico. Nadie había recibido otro tratamiento en ese pie en los 6 meses previos. Se aplicaron cinco sesiones y se midió a las 1, 12 y 24 semanas.",
+    "La evolución fue distinta entre grupos en dolor (p menor de 0,001), en función según la escala FAAM (p menor de 0,002) y en las medidas ecográficas (p menor de 0,002). El grupo de electrólisis estaba mejor a las 12 y a las 24 semanas. Cifras en el artículo: el resumen no da las medias ni el tamaño del efecto.",
+    "La técnica es una opción para el dolor plantar de talón de larga evolución. El efecto se mantuvo hasta los 6 meses frente a una punción placebo. La guía ecográfica formó parte del procedimiento estudiado, así que el resultado no se puede trasladar a la aplicación sin ecógrafo.",
+    "Solo se ha podido leer el resumen, porque el texto completo es de pago. No constan ahí la intensidad, el tiempo de corriente ni las limitaciones que señalan los autores. Sin las medias no se puede saber si la mejora es clínicamente relevante. La muestra es de 73 personas."
+   ]
+  },
+  {
+   "id": "microcorrientes-ulceras-presion-mayores-2022",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Ensayo clínico",
+   "titulo": "Microcorrientes para curar úlceras por presión en personas mayores",
+   "titulo_original": "Effectiveness of Microcurrent Therapy for Treating Pressure Ulcers in Older People: A Double-Blind, Controlled, Randomized Clinical Trial",
+   "autores": "Avendaño-Coy J, Martín-Espinosa NM, Ladriñán-Maestro A, Gómez-Soriano J, Suárez-Miranda MI, López-Muñoz P",
+   "revista": "International Journal of Environmental Research and Public Health",
+   "anio": "2022",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9408011/",
+   "añadido": "2026-12-24",
+   "mini": "En 30 personas mayores con úlceras por presión, 25 días de microcorrientes redujeron el área de la herida un 28,6 % más que un aparato simulado (IC 95 %: 11,9 a 45,3). La curación completa no fue distinta de forma significativa: 3 frente a 0.",
+   "claves": [
+    "El ensayo estudia si las microcorrientes aceleran la curación de úlceras por presión en personas mayores. Se compara con un aparato idéntico que no emite corriente. Se miden la escala PUSH, el área, el grado y la curación completa.",
+    "Ensayo aleatorizado, doble ciego y multicéntrico, con 30 residentes de más de 65 años y úlceras de grado II a IV, 15 por grupo. Dos electrodos se colocaron alrededor de la úlcera 10 horas al día durante 25 días. La corriente fue pulsada monofásica, de 42 µA. Los dos grupos recibieron los mismos cuidados de enfermería.",
+    "La escala PUSH mejoró un 25,3 % más con microcorrientes al final (IC 95 %: 7,6 a 43,0). El área se redujo un 20,1 % más el día 14 y un 28,6 % más al final. El grado de la úlcera también mejoró más (p = 0,027). Curaron del todo 3 personas con corriente y ninguna con simulación, sin diferencia significativa (p = 0,22).",
+    "Las microcorrientes pueden sumarse a los cuidados habituales de la úlcera por presión. El estudio da una pauta concreta: 42 µA, 10 horas diarias y 25 días. No hubo efectos adversos. No sustituyen a los cambios de postura ni a la cura estándar.",
+    "La muestra es pequeña, de 15 personas por grupo. Había más diabéticos en el grupo de microcorrientes: 53,3 % frente a 13,3 %. El seguimiento fue corto para valorar la curación completa. No se pudo medir el dolor por el deterioro cognitivo de los participantes."
+   ]
+  },
+  {
+   "id": "biofeedback-ecografico-multifido-lumbalgia-2025",
+   "seccion": "ecografia",
+   "subtema": "Ecografía de biofeedback (RUSI)",
+   "tipo": "Ensayo clínico",
+   "titulo": "Estabilización lumbar con o sin biofeedback ecográfico en la lumbalgia crónica",
+   "titulo_original": "Lumbar stabilization exercise with and without real-time ultrasound imaging biofeedback in chronic low back pain patients: a randomized controlled trial",
+   "autores": "Sarafadeen R, Ganiyu SO, Ibrahim AA, Akindele MO, Awotidebe AW, Kaka B, Bello B, Wattananon P",
+   "revista": "Scientific Reports",
+   "anio": "2025",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12546621",
+   "añadido": "2026-12-24",
+   "mini": "En 90 personas con lumbalgia crónica, ver el multífido en el ecógrafo durante el ejercicio aumentó más su sección a las 20 semanas (diferencia de 1,61; IC 95 %: 0,79 a 2,42). En dolor y discapacidad no hubo diferencia frente al mismo ejercicio sin pantalla.",
+   "claves": [
+    "El ensayo estudia si el biofeedback con ecografía en tiempo real mejora los ejercicios de estabilización lumbar. Los participantes tenían lumbalgia crónica inespecífica. Se midieron la sección transversal del multífido, el dolor, la discapacidad y la calidad de vida.",
+    "Ensayo aleatorizado, simple ciego, con 90 adultos en tres grupos de 30. Un grupo hizo estabilización mirando el multífido en la pantalla y otro hizo lo mismo sin pantalla. El tercero hizo ejercicios básicos, como rodillas al pecho y puente. Fueron 2 sesiones por semana durante 8 semanas, con contracciones de 10 a 15 segundos.",
+    "Frente al mismo ejercicio sin pantalla, el multífido ganó más sección a las 8 semanas (0,81; IC 95 %: 0,00 a 1,62) y a las 20 (1,61; IC 95 %: 0,79 a 2,42). La salud mental también mejoró más, con 7,34 puntos a las 20 semanas. La salud física fue mejor sin biofeedback, por 4,89 puntos. En dolor y discapacidad no hubo diferencia entre ambos.",
+    "El ecógrafo ayuda a activar y desarrollar el multífido, pero no añade alivio del dolor. Si no se dispone de él, el ejercicio de estabilización por sí solo sigue siendo válido. Puede reservarse para quien no consigue notar la contracción.",
+    "El multífido solo se midió en L5, y la medida depende del explorador. Un único clínico con mucha experiencia dirigió los ejercicios. En el grupo de ejercicios básicos se perdió el 31 % a las 20 semanas. No se valoró el transverso del abdomen."
+   ]
+  },
+  {
+   "id": "ecografia-seguimiento-reparacion-manguito-2026",
+   "seccion": "ecografia",
+   "subtema": "Tendón",
+   "tipo": "Revisión sistemática",
+   "titulo": "Ecografía para seguir la rehabilitación tras la reparación del manguito rotador",
+   "titulo_original": "Application of musculoskeletal ultrasound in postoperative rehabilitation assessment and monitoring after rotator cuff repair: A systematic review",
+   "autores": "Shi Y, Bao Y, Li C",
+   "revista": "PLOS ONE",
+   "anio": "2026",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552740/",
+   "añadido": "2026-12-24",
+   "mini": "En 11 estudios con 673 pacientes, la rigidez del tendón reparado medida con elastografía subió entre un 22 y un 25 % entre la primera semana y el año de la operación. Una rigidez muy alta al principio se asoció a más riesgo de nueva rotura.",
+   "claves": [
+    "La revisión estudia si la ecografía musculoesquelética puede guiar la rehabilitación tras reparar el manguito rotador. Se centra en tres medidas: la velocidad de onda de corte, la sección transversal y la ecointensidad. Busca su relación con la función, la vuelta al deporte y la nueva rotura.",
+    "Revisión sistemática de 11 estudios con 673 participantes, de 39 a 95 por estudio. La búsqueda abarcó de enero de 2020 a abril de 2026 en PubMed, CNKI y Wanfang. Cinco estudios tenían bajo riesgo de sesgo y seis, moderado. No se hizo metaanálisis porque los métodos eran muy distintos.",
+    "En los tendones que curaron bien, la velocidad de onda pasó de 6,20-6,30 m/s en la primera semana a 7,70-7,80 m/s al año. En los que se volvieron a romper, era más alta al mes. La rigidez a las 12 semanas se relacionó con la vuelta al trabajo y al deporte (r = 0,49). Sección y ecointensidad juntas predijeron la recuperación funcional en un estudio (AUC de 0,922).",
+    "La ecografía puede dar información objetiva sobre el tendón, además de los plazos habituales del protocolo. Una rigidez muy alta al inicio invita a ser más prudente. Aún no hay valores de corte validados, así que no debe decidir por sí sola cuándo subir la carga.",
+    "La mayoría de los estudios son observacionales, y los autores consideran bajo el nivel de evidencia. Los parámetros, los métodos y los seguimientos varían mucho. Solo se incluyeron publicaciones en inglés y chino. Falta demostrar con ensayos que guiarse por ecografía mejora los resultados."
+   ]
+  },
+  {
    "id": "fortalecimiento-manguito-frente-conservador-2026",
    "seccion": "tendinopatias",
    "subtema": "Hombro",
