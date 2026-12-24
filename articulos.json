@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "fortalecimiento-manguito-frente-conservador-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Hombro",
+   "tipo": "Metaanálisis",
+   "titulo": "Fortalecimiento frente a otros tratamientos conservadores en la patología del manguito rotador",
+   "titulo_original": "Comparative effectiveness of strengthening-focused exercise versus other conservative treatments for rotator cuff pathology: a systematic review and meta-analysis of randomized controlled trials",
+   "autores": "Yang L, Zhao B, Teng X, Chen Z, Qiu D, Tang D",
+   "revista": "BMC Sports Science, Medicine and Rehabilitation",
+   "anio": "2026",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13884156",
+   "añadido": "2026-12-24",
+   "mini": "En 15 ensayos con 1.084 personas, otros tratamientos conservadores aliviaron 1,54 puntos más que el fortalecimiento en las 3 primeras semanas, por debajo del umbral clínico de unos 2 puntos. Entre los 3 y los 6 meses, el fortalecimiento ganó 25° más de abducción.",
+   "claves": [
+    "La revisión compara el ejercicio centrado en fortalecer con otros tratamientos conservadores en la patología del manguito rotador. Los comparadores incluyen terapia manual, inyecciones o proloterapia, vendaje, láser y ondas de choque. Se valoran dolor, discapacidad (SPADI) y movilidad en distintos plazos.",
+    "Revisión sistemática con metaanálisis de 15 ensayos aleatorizados y 1.084 participantes. Se buscó en siete bases de datos hasta el 28 de noviembre de 2025. Nueve ensayos tenían bajo riesgo de sesgo, dos generaban algunas dudas y cuatro tenían riesgo alto. La certeza se valoró con GRADE.",
+    "Hasta las 3 semanas, el dolor favoreció a los otros tratamientos por 1,54 puntos (IC 95 %: 1,19 a 1,90). Entre las 4 y las 12 semanas no hubo diferencia clara en dolor ni en SPADI. Entre los 3 y los 6 meses, el fortalecimiento ganó 10,22° de flexión, 25,23° de abducción y 2,80° de extensión. En las rotaciones no hubo diferencia concluyente.",
+    "Al empezar, otras modalidades pueden aliviar algo más, pero la diferencia no llega al umbral clínico. El fortalecimiento aporta movilidad a medio plazo. Conviene explicar al paciente que el beneficio del ejercicio puede tardar más de 3 semanas.",
+    "Los comparadores eran muy distintos entre sí y algunos programas de ejercicio incluían otras técnicas. La heterogeneidad fue muy alta en varios resultados, de hasta el 97 %. Solo se incluyeron ensayos en inglés. No se comparó con fármacos orales, como los antiinflamatorios."
+   ]
+  },
+  {
+   "id": "criterios-progresion-carga-tendinopatia-2020",
+   "seccion": "tendinopatias",
+   "subtema": "Ejercicio",
+   "tipo": "Revisión sistemática",
+   "titulo": "Cómo progresar la carga en las tendinopatías de la pierna: criterios usados en los ensayos",
+   "titulo_original": "Load progression criteria in exercise programmes in lower limb tendinopathy: a systematic review",
+   "autores": "Escriche-Escuder A, Casaña J, Cuesta-Vargas AI",
+   "revista": "BMJ Open",
+   "anio": "2020",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7678382/",
+   "añadido": "2026-12-24",
+   "mini": "De 30 ensayos, 20 progresaban la carga buscando provocar cierto dolor. Ningún criterio de progresión tiene un respaldo sólido y solo 12 ensayos tenían buena calidad metodológica.",
+   "claves": [
+    "La revisión estudia qué criterios se usan para subir la carga en los programas de ejercicio para tendinopatías de la extremidad inferior. También analiza qué pruebas respaldan cada criterio. Incluye tendinopatía aquílea de la porción media, rotuliana y glútea.",
+    "Revisión sistemática de 30 ensayos aleatorizados, con búsqueda hasta el 24 de septiembre de 2020 en PubMed, Embase, Scopus y PEDro. La síntesis fue narrativa. Según la escala PEDro, 12 ensayos tenían calidad buena. La mayoría trataba el tendón de Aquiles.",
+    "El criterio más usado fue progresar provocando dolor, en 20 de 30 estudios. Tres estudios progresaban evitando el dolor. Otros usaban etapas de acondicionamiento, fatiga, percepción subjetiva o aumentos lineales de carga. Al comparar el criterio de provocar dolor con las etapas de acondicionamiento no hubo diferencias significativas.",
+    "No hay base para imponer un único criterio de progresión. El dolor puede guiar la carga, pero conviene combinarlo con otras referencias, como la fatiga o la tolerancia del paciente. Los autores piden usar los criterios actuales con cautela.",
+    "No se pudo hacer metaanálisis por la variedad de los estudios y la falta de datos. Solo 10 de 30 ensayos midieron el rendimiento. Casi ninguno cegó a participantes o terapeutas. Sobre el tendón glúteo solo había tres estudios."
+   ]
+  },
+  {
+   "id": "telerrehabilitacion-ia-cervicalgia-2026",
+   "seccion": "ejercicio",
+   "subtema": "Cervical",
+   "tipo": "Ensayo clínico",
+   "titulo": "Ejercicio en casa con inteligencia artificial frente a consulta en la cervicalgia crónica",
+   "titulo_original": "AI-Enabled Telerehabilitation for Chronic Nonspecific Neck Pain: Multicenter Randomized Controlled Trial",
+   "autores": "Zhao Y, Zhang Y, Lin Y, Liu D, Zheng J, Cai S",
+   "revista": "JMIR Formative Research",
+   "anio": "2026",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13671386",
+   "añadido": "2026-12-24",
+   "mini": "En 116 personas con cervicalgia crónica, hacer el ejercicio en casa con una app y un sensor no fue inferior a hacerlo en consulta. A las 24 semanas, la diferencia en discapacidad fue de −2,5 puntos (IC 95 %: −6,2 a 1,2).",
+   "claves": [
+    "El ensayo estudia si un programa de ejercicio en casa, guiado por una app con inteligencia artificial, funciona tan bien como el mismo programa en consulta. Los participantes tenían cervicalgia crónica inespecífica. La medida principal fue la discapacidad cervical (NDI) a las 24 semanas.",
+    "Ensayo aleatorizado de no inferioridad en dos hospitales de Pekín, con 116 personas de unos 40 años, 58 por grupo. Ambos grupos hicieron fuerza y estiramientos, 3 sesiones semanales de unos 30 minutos durante 24 semanas. En casa usaban móvil, sensor corporal, correcciones en tiempo real y supervisión a distancia. En consulta los supervisaba un fisioterapeuta en persona.",
+    "La diferencia en NDI a las 24 semanas fue de −2,5 puntos (IC 95 %: −6,2 a 1,2), dentro del margen fijado de 10. En dolor fue de −0,3 puntos sobre 10 (p = 0,16). La calidad de vida fue similar. Los dos grupos mejoraron de forma clínicamente relevante y no se registraron efectos adversos por la intervención.",
+    "El ejercicio en casa con supervisión remota es una alternativa para quien no puede acudir a consulta. El contenido fue el mismo en ambos grupos: fuerza y estiramientos 3 veces por semana. El resultado vale para un sistema con sensor y terapeuta a distancia, no para dar una hoja de ejercicios.",
+    "Participantes y terapeutas sabían a qué grupo pertenecían. La adherencia se midió de forma distinta en cada grupo y no se puede comparar. El ensayo se registró después de empezar el reclutamiento. Dos autores trabajan en la empresa que creó el sistema."
+   ]
+  },
+  {
+   "id": "ejercicio-electroterapia-mckenzie-cervicalgia-2026",
+   "seccion": "ejercicio",
+   "subtema": "Cervical",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicio con o sin electroterapia y método McKenzie en la cervicalgia crónica",
+   "titulo_original": "Effectiveness of Different Exercise-Based Interventions Combined or Not with Electrotherapy Versus McKenzie Method Alone for Nonspecific Chronic Neck Pain: A Systematic Review and Meta-Analysis",
+   "autores": "Sánchez-Ferre C, Lara-Palomo IC, González-Nula AB, Abad-Querol J, Gómez-García S, Álvarez-López E, Matarán-Peñarrocha GA, Castro-Sánchez AM",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2077-0383/15/5/1689",
+   "añadido": "2026-12-24",
+   "mini": "En 7 ensayos con 441 personas, sumar electroterapia al ejercicio redujo más el dolor a corto plazo (DME −0,76), sobre todo con interferenciales. El método McKenzie alivió más que otros ejercicios (DME −0,61), pero sin diferencia en discapacidad.",
+   "claves": [
+    "La revisión estudia dos cuestiones en la cervicalgia crónica inespecífica. La primera es si añadir electroterapia al ejercicio mejora los resultados del ejercicio solo. La segunda es si el método McKenzie supera a otros ejercicios activos, como la flexión craneocervical.",
+    "Revisión sistemática con metaanálisis de 7 ensayos aleatorizados y 441 participantes. Las corrientes usadas fueron TENS e interferenciales. La puntuación PEDro media fue de 7,86 sobre 10. Cuatro estudios tenían bajo riesgo de sesgo, uno dudoso y dos alto.",
+    "Ejercicio más electroterapia redujo más el dolor que el ejercicio solo (DME −0,76; IC 95 %: −1,36 a −0,16). En discapacidad no hubo diferencia significativa. Los interferenciales mejoraron el dolor (DME −1,18) y el TENS no (p = 0,15). McKenzie redujo más el dolor que otros ejercicios (DME −0,61; IC 95 %: −1,01 a −0,21), sin cambios claros en discapacidad.",
+    "El ejercicio es la base, y los interferenciales se pueden añadir si el dolor limita al principio. McKenzie es una opción válida de ejercicio para aliviar a corto plazo. Los datos no permiten prometer una mejora mayor de la discapacidad con ninguna de las dos estrategias.",
+    "Hay pocos estudios por comparación y las muestras son pequeñas. La heterogeneidad fue alta, del 80 % en dolor con electroterapia. Solo se midió justo al acabar el tratamiento. Los parámetros de corriente y las dosis de ejercicio variaban, y el artículo da valoraciones distintas de la certeza en el resumen y en los resultados."
+   ]
+  },
+  {
    "id": "corriente-rusa-core-lumbalgia-2025",
    "seccion": "electroterapia",
    "subtema": "Corriente rusa",
