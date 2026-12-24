@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-23",
-  "proxima": "2026-12-24"
+  "ultima": "2026-12-24",
+  "proxima": "2026-12-25"
  },
  "articulos": [
+  {
+   "id": "corriente-rusa-core-lumbalgia-2025",
+   "seccion": "electroterapia",
+   "subtema": "Corriente rusa",
+   "tipo": "Ensayo clínico",
+   "titulo": "Corriente rusa añadida a ejercicios de core en la lumbalgia crónica inespecífica",
+   "titulo_original": "Effect of core stability exercises and Russian electrical stimulation on nonspecific low back pain: a single-blinded randomized controlled trial",
+   "autores": "Nayel N, Ezzat H, Ahmed S, Saleh H",
+   "revista": "Scientific Reports",
+   "anio": "2025",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715220/",
+   "añadido": "2026-12-24",
+   "mini": "En 50 jóvenes con lumbalgia crónica, sumar corriente rusa a los ejercicios de core durante 6 semanas redujo el dolor 1,04 puntos más que el ejercicio solo (IC 95 %: 0,29 a 1,79). La discapacidad (ODI) bajó 9,76 puntos porcentuales más, pero no hubo grupo con corriente simulada.",
+   "claves": [
+    "El ensayo estudia si la corriente rusa mejora los resultados de un programa de estabilidad del core. Se dirige a personas con lumbalgia inespecífica de más de 3 meses. Mide dolor, discapacidad, estabilidad lumbar y grosor del transverso del abdomen y del multífido.",
+    "Ensayo aleatorizado, simple ciego, con 50 personas de 20 a 25 años, 25 por grupo. Los dos grupos hicieron ejercicios de core 3 veces por semana durante 6 semanas. Uno añadió corriente rusa: portadora de 2500 Hz, ráfagas de 50 Hz, ciclo de trabajo del 50 % e intensidad de 31 a 58 mA. Cada contracción duraba 10 segundos, con 50 de descanso y 10 repeticiones. No hubo abandonos.",
+    "El dolor bajó 1,04 puntos más con corriente rusa (IC 95 %: 0,29 a 1,79; p = 0,008). La discapacidad (ODI) bajó 9,76 puntos porcentuales más (IC 95 %: 7,39 a 12,13). La estabilidad mejoró un 7,53 % más (p = 0,02). El transverso ganó 0,07-0,08 cm y el multífido 0,31 cm respecto al control.",
+    "La corriente rusa puede servir de complemento al ejercicio activo en adultos jóvenes con lumbalgia crónica. El estudio da parámetros concretos para reproducirla. La ventaja en dolor es de alrededor de 1 punto sobre 10, así que el ejercicio sigue siendo la base del tratamiento.",
+    "No hubo corriente simulada, por lo que no se descarta el efecto placebo. El terapeuta no estaba cegado. La muestra es joven, de 20 a 25 años, y no representa a otros pacientes. No hubo seguimiento a largo plazo ni comparación con otras corrientes como el TENS."
+   ]
+  },
+  {
+   "id": "interferenciales-frecuencia-puntos-gatillo-trapecio-2025",
+   "seccion": "electroterapia",
+   "subtema": "Interferenciales",
+   "tipo": "Ensayo clínico",
+   "titulo": "Interferenciales a 4, 80 o 130 Hz en puntos gatillo del trapecio superior",
+   "titulo_original": "Neuro desensitization of trigger points using interferential current with different amplitude modulated frequencies: A randomized controlled trial",
+   "autores": "Hussein HM, Ibrahim AA, Aloraifi MA, Abotaleb DS, Ali MS, Aldhahi MI, Ansari A, Samir A",
+   "revista": "Medicine (Baltimore)",
+   "anio": "2025",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12073927",
+   "añadido": "2026-12-24",
+   "mini": "En 120 personas con puntos gatillo del trapecio superior, añadir interferenciales a la terapia manual mejoró el dolor, la función y el sueño. Con 4 Hz el dolor pasó de 4,86 a 1,76 sobre 10; con terapia manual sola, de 4,73 a 3,26.",
+   "claves": [
+    "El ensayo compara tres frecuencias de amplitud modulada de la corriente interferencial: 4, 80 y 130 Hz. Se aplicaron sobre puntos gatillo del trapecio superior. Se midieron dolor, movilidad cervical, discapacidad, episodios de dolor y sueño.",
+    "Ensayo aleatorizado con cuatro grupos. Se reclutaron 132 personas y terminaron 120, de unos 29-30 años de media. Tres grupos recibieron interferenciales con portadora de 4 kHz, 30 minutos, 3 veces por semana durante 4 semanas. Los cuatro grupos recibieron terapia manual: liberación posicional, energía muscular y presión progresiva.",
+    "El dolor bajó de 4,86 a 1,76 con 4 Hz, de 4,56 a 2,03 con 130 Hz y de 4,30 a 2,63 con 80 Hz. Con terapia manual sola bajó de 4,73 a 3,26. La discapacidad cervical pasó de 45,36 a 25,93 con 4 Hz y de 45,56 a 38,63 en el control. En sueño, 4 Hz superó a todos los demás grupos (p menor de 0,001).",
+    "Sumar interferenciales a la terapia manual puede dar un alivio mayor que la terapia manual sola en este cuadro. Si se usan, los datos apuntan a 4 Hz como primera opción para dolor y sueño. La pauta probada fue de 12 sesiones de 30 minutos.",
+    "No se describe un grupo con corriente simulada, así que parte del efecto puede ser placebo. No hubo seguimiento tras el tratamiento. No se pudo medir el umbral de dolor a la presión por problemas técnicos. Los resultados no se pueden trasladar sin más a otros músculos o tipos de punto gatillo."
+   ]
+  },
+  {
+   "id": "pens-nervio-radial-epicondilalgia-2026",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Metaanálisis",
+   "titulo": "Neuromodulación percutánea ecoguiada del nervio radial en la epicondilalgia lateral",
+   "titulo_original": "Effectiveness of Ultrasound-Guided Radial Nerve-Targeted Percutaneous Electrical Nerve Stimulation for Lateral Epicondylalgia: A Systematic Review and Meta-Analysis",
+   "autores": "Riquelme-Aguado V, Zabarte-Del Campo A",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804215/",
+   "añadido": "2026-12-24",
+   "mini": "Solo hay 3 publicaciones y 73 participantes en el análisis conjunto, con certeza muy baja. Un ensayo con control simulado vio 2,12 puntos menos de dolor al sumar PENS al ejercicio, pero los autores no recomiendan su uso rutinario.",
+   "claves": [
+    "La revisión estudia la estimulación eléctrica percutánea (PENS) dirigida al nervio radial con guía ecográfica. El objetivo es saber si reduce el dolor y la discapacidad en la epicondilalgia lateral. La búsqueda llegó hasta el 25 de octubre de 2026.",
+    "Revisión sistemática con metaanálisis exploratorio. Incluyó 3 publicaciones: un ensayo cuasialeatorizado con lista de espera y dos con PENS simulada. En el análisis conjunto entraron 73 participantes. Los protocolos iban de 10 Hz durante 1,5 minutos a 2 Hz durante 30 minutos, con entre 1 y 4 sesiones.",
+    "En el ensayo de 2026, PENS más ejercicio bajó el dolor 2,12 puntos más que la simulación más ejercicio (IC 95 %: 1,15 a 3,09). A los 12 meses la diferencia era de 2,55 puntos. En el de 2024, una sola sesión dio 11,55 puntos menos sobre 100, por debajo del umbral clínico de 20. En el conjunto, el dolor bajó 4,00 puntos, pero con el método estadístico más estricto el intervalo incluye el cero.",
+    "La técnica se puede plantear como complemento del ejercicio, no como tratamiento aislado de rutina. No se comunicaron efectos adversos graves. Hubo molestias leves y pasajeras en el 47,8 % con PENS y en el 30,8 % con simulación en el ensayo de 2026.",
+    "Los estudios son muy pocos y pequeños, y dos podrían compartir participantes. El ensayo con lista de espera tiene alto riesgo de sesgo. Los comparadores y las pautas son distintos entre sí. La certeza es baja frente a simulación y muy baja en el análisis conjunto."
+   ]
+  },
+  {
+   "id": "puncion-seca-espasticidad-ictus-cambios-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Revisión sistemática",
+   "titulo": "Punción seca en la espasticidad tras un ictus: qué cambia en el músculo y en los reflejos",
+   "titulo_original": "Neurophysiological and Structural–Mechanical Changes Associated with Dry Needling in Post-Stroke Spasticity: A Systematic Review",
+   "autores": "Eeckhaut B, Truijen S, Leroij C, Dévillé J, Jacobs L, Saeys W",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PubMed Central (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13257613/",
+   "añadido": "2026-12-24",
+   "mini": "En 12 estudios, la punción seca mejoró sobre todo las propiedades mecánicas del músculo espástico: los 8 que midieron el rango pasivo vieron aumentos dentro del grupo tratado. El efecto sobre los reflejos fue moderado y menos constante.",
+   "claves": [
+    "La revisión estudia cómo actúa la punción seca en la espasticidad después de un ictus. Compara dos vías: los cambios mecánicos del músculo y los cambios neurofisiológicos, como el reflejo H. También mira si esos cambios se relacionan con las escalas clínicas de espasticidad.",
+    "Revisión sistemática de 12 estudios, seleccionados entre 226 registros. La mayoría tenía entre 20 y 90 participantes, y uno llegó a 210. Se hicieron de 1 a 20 sesiones, casi siempre 2 o 3 por semana y alrededor de 1 minuto por músculo. Nueve estudios usaron entradas y salidas rápidas.",
+    "Los 8 estudios que midieron el rango de movimiento pasivo encontraron aumentos dentro del grupo de punción. Las diferencias frente al control fueron más variables. El reflejo H y la relación H/M bajaron de forma moderada (d de 0,6 a 1,0). La mejora mecánica apenas se relacionó con el cambio en la escala de Ashworth (r = 0,16).",
+    "La punción seca puede ayudar a ganar movilidad pasiva en el músculo espástico. Conviene medir el rango pasivo y la escala de Tardieu, donde la certeza es moderada. En las escalas de Ashworth la certeza es baja y no siempre reflejan el cambio.",
+    "No se hizo metaanálisis porque los protocolos y las medidas eran muy distintos. Las muestras eran pequeñas, de unas 12 a 21 personas por grupo. El cegamiento fue limitado y algunos efectos muy grandes pueden estar inflados. Dos estudios tenían alto riesgo de sesgo."
+   ]
+  },
   {
    "id": "puncion-seca-tibial-posterior-presion-plantar-2026",
    "seccion": "invasiva",
