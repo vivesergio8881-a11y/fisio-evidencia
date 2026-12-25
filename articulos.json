@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "isquios-elongacion-precoz-vs-tardia-eca-2022",
+   "seccion": "roturas",
+   "subtema": "Isquiotibiales (inicio del trabajo en elongación)",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Ejercicios en elongación precoces frente a tardíos en la lesión aguda de isquiotibiales en deportistas varones: ensayo aleatorizado",
+   "titulo_original": "Early versus delayed lengthening exercises for acute hamstring injury in male athletes: a randomised controlled clinical trial",
+   "autores": "Vermeulen R, Whiteley R, van der Made AD, van Dyk N, Almusa E, Geertsema C, Targett S, Farooq A, Bahr R, Tol JL, Wangensteen A",
+   "revista": "British Journal of Sports Medicine",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252858",
+   "añadido": "2026-12-25",
+   "mini": "90 deportistas aleatorizados: empezar los ejercicios en elongación el día 1 no acortó de forma significativa la vuelta al deporte (mediana de 23 días frente a 33; HR ajustado 0,95; IC 95% 0,56 a 1,60). Tampoco hubo diferencias significativas en recaídas.",
+   "claves": [
+    "El ensayo compara cuándo introducir los ejercicios en elongación tras una lesión aguda de isquiotibiales. Un grupo los empezó el primer día de rehabilitación. El otro esperó a poder correr a más del 70% de su velocidad máxima autopercibida. El resultado principal fue el tiempo hasta la vuelta al deporte.",
+    "Ensayo aleatorizado de superioridad, de un solo centro (Aspetar, Catar), registrado como NCT02104258. Se aleatorizó a 90 varones de 18 a 36 años con lesión confirmada por resonancia. Se analizaron 88, con 44 por grupo. Los dos grupos hicieron el mismo programa de rehabilitación basado en criterios.",
+    "La mediana de vuelta al deporte fue de 23 días en el grupo precoz y 33 en el tardío, con una diferencia mediana de 8 días (IC 95% 0 a 14). El análisis ajustado no mostró diferencia (HR 0,95; IC 95% 0,56 a 1,60; p=0,84). Las recaídas a 2, 6 y 12 meses tampoco difirieron de forma significativa. La fuerza excéntrica a 60°/s fue mayor en el grupo precoz (198 frente a 182 Nm; p=0,029).",
+    "Los autores consideran seguro introducir pronto el trabajo en elongación dentro de un programa por criterios. No se demostró que adelantarlo acelere la vuelta ni reduzca las recaídas. La decisión puede basarse en la tolerancia del deportista y en cómo progresa. No hay motivo en estos datos para prometer una recuperación más corta.",
+    "Se perdió el seguimiento del 19% para el resultado principal, frente al 10% previsto, así que pudo faltar potencia. Solo participaron varones, por lo que no se puede extrapolar a mujeres. Los fisioterapeutas no estaban cegados. Las recaídas no se estudiaron con imagen de forma estandarizada."
+   ]
+  },
+  {
+   "id": "isquios-ejercicio-modalidades-ma-2022",
+   "seccion": "roturas",
+   "subtema": "Isquiotibiales (tipo de ejercicio)",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Ejercicio terapéutico y agentes físicos en deportistas con lesión aguda de isquiotibiales: revisión sistemática y metaanálisis",
+   "titulo_original": "Therapeutic Exercises and Modalities in Athletes With Acute Hamstring Injuries: A Systematic Review and Meta-analysis",
+   "autores": "Jankaew A, Chen JC, Chamnongkich S, Lin CF",
+   "revista": "Sports Health",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10293564",
+   "añadido": "2026-12-25",
+   "mini": "9 ensayos con 396 deportistas: el ejercicio con carga en elongación acortó la vuelta al juego 28,29 días frente al convencional (IC 95% 14,99 a 41,60), con solo 2 estudios. El fortalecimiento con estabilidad de tronco y agilidad redujo las recaídas a 12 meses (diferencia de riesgo −0,41).",
+   "claves": [
+    "La revisión estudia qué ejercicios y agentes físicos ayudan tras una lesión aguda de isquiotibiales en deportistas. Mide el tiempo hasta volver al juego, las recaídas y el dolor. Incluye carga en elongación, fortalecimiento con estabilidad de tronco y agilidad, estiramientos, crioterapia y láser.",
+    "Revisión sistemática con metaanálisis de 9 ensayos aleatorizados y 396 deportistas (PROSPERO CRD42020183035). Cada estudio tenía entre 22 y 80 participantes. Cerca del 94% eran hombres. La puntuación PEDro fue de 3 a 9.",
+    "La carga en elongación acortó la vuelta al juego 28,29 días frente al ejercicio convencional (IC 95% 14,99 a 41,60; 2 estudios), sin reducir de forma significativa las recaídas (p=0,17). El programa de tronco y agilidad no acortó la vuelta (−3,78 días; IC 95% −9,04 a 1,48). Sí redujo las recaídas a 12 meses (diferencia de riesgo −0,41; IC 95% −0,70 a −0,11), pero no a 6 meses. El láser no cambió los días de vuelta en un ensayo (23,82 frente a 23,09; p=0,88).",
+    "Apoya incluir trabajo excéntrico en elongación, con frecuencia e intensidad adaptadas a cada deportista. Añadir estabilidad de tronco y agilidad puede ayudar a prevenir recaídas a largo plazo. La evidencia no respalda un agente físico concreto, como el láser o la crioterapia. El ejercicio activo queda como base del tratamiento.",
+    "Son pocos ensayos, pequeños y en su mayoría de calidad regular o baja. Los dos resultados principales se apoyan en solo 2 estudios cada uno. La lesión aguda se definió de forma distinta entre trabajos, de 2 a 10 días. Hay muy pocas mujeres y solo se buscaron ensayos en inglés."
+   ]
+  },
+  {
+   "id": "ataxia-aerobico-vs-equilibrio-casa-eca-2025",
+   "seccion": "neuro",
+   "subtema": "Ataxia cerebelosa",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Entrenamiento en casa para las ataxias cerebelosas: ensayo aleatorizado de ejercicio aeróbico frente a equilibrio",
+   "titulo_original": "Home Training for Cerebellar Ataxias: A Randomized Clinical Trial",
+   "autores": "Barbuto S, Lee S, Stein J, Kuo SH, Quinn L, Spinner M, Stern Y, et al.",
+   "revista": "JAMA Neurology",
+   "anio": "2025",
+   "fuente": "JAMA Network",
+   "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/10.1001/jamaneurol.2025.3421",
+   "añadido": "2026-12-25",
+   "mini": "62 personas con ataxia cerebelosa: a los 6 meses, la bici en casa bajó la escala SARA 2,4 puntos y el equilibrio 0,9 (diferencia −1,53; IC 95% −2,44 a −0,61). También mejoró más la fatiga y el consumo máximo de oxígeno.",
+   "claves": [
+    "El ensayo compara dos programas en casa para personas con distintos tipos de ataxia cerebelosa. Uno es aeróbico, con bicicleta estática. El otro es de equilibrio, con la misma dosis de tiempo. El resultado principal fue la escala SARA de gravedad de la ataxia a los 6 meses.",
+    "Ensayo aleatorizado de un solo centro (Universidad de Columbia, Nueva York), con evaluador cegado. Participaron 62 personas, 31 por grupo, con edad media de 54,4 años y SARA inicial de 12,1. Los dos grupos entrenaron 30 minutos, 5 días por semana. El aeróbico llegaba hasta el 85% de la frecuencia cardiaca máxima prevista. Hubo llamadas quincenales solo los 6 primeros meses.",
+    "A los 6 meses la SARA bajó 2,4 puntos con aeróbico (IC 95% 1,8 a 3,1) y 0,9 con equilibrio (IC 95% 0,2 a 1,5). La diferencia se mantuvo a los 12 meses (−1,40; p=0,005). La fatiga mejoró más con aeróbico (−9,38 puntos en la FSS) y el VO2 máx. subió 4,26 más a los 6 meses. La marcha y el equilibrio no difirieron entre grupos y la calidad de vida no mejoró en ninguno.",
+    "Apoya añadir ejercicio aeróbico intenso al plan de una persona con ataxia, y no quedarse solo en el equilibrio. El beneficio depende de seguir: quien mantuvo el entrenamiento bajó 3,81 puntos en la SARA al año, y quien lo redujo volvió casi al punto de partida. Conviene planificar apoyo y seguimiento más allá de los 6 meses. No hubo efectos adversos graves relacionados con el entrenamiento.",
+    "La muestra es pequeña y mezcla tipos de ataxia. El 17,7% abandonó antes de los 12 meses, más en el grupo de equilibrio. Al año solo cumplía todos los objetivos el 38,5% del grupo aeróbico y el 24% del de equilibrio. Al entrenar en casa no se pudo comprobar del todo la intensidad ni la técnica."
+   ]
+  },
+  {
+   "id": "demencia-ejercicio-dosis-ma-2026",
+   "seccion": "neuro",
+   "subtema": "Alzheimer y otras demencias",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Ejercicio para la cognición y la función en la demencia: revisión sistemática y metaanálisis sobre dosis y heterogeneidad",
+   "titulo_original": "Exercise Interventions for Cognitive and Functional Outcomes in Dementia: A Systematic Review and Meta-Analysis Exploring Dose Metrics, Heterogeneity, and Implementation-Relevant Factors",
+   "autores": "Lu CW, Ng TC, Cheng YC, Su CH",
+   "revista": "Healthcare (Basel)",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985021/",
+   "añadido": "2026-12-25",
+   "mini": "22 ensayos con 1.889 personas: el efecto global del ejercicio fue pequeño y no significativo con efectos aleatorios (g 0,117; IC 95% −0,021 a 0,254). Ni las semanas, ni los minutos por sesión, ni la dosis total explicaron las diferencias entre estudios.",
+   "claves": [
+    "La revisión estudia si el ejercicio estructurado mejora la cognición y la función en personas mayores con demencia o deterioro cognitivo. También busca si la dosis explica los resultados. Incluye ejercicio aeróbico, de fuerza, multicomponente, de equilibrio, de doble tarea y con videojuegos activos.",
+    "Metaanálisis de 22 ensayos aleatorizados con 1.889 participantes (PROSPERO CRD420251167113). La mediana fue de 86 personas por ensayo. El programa típico fue de 2 sesiones por semana, 50 minutos y 16 semanas. 15 ensayos usaron solo ejercicio físico y 7 lo combinaron con entrenamiento cognitivo.",
+    "Con efectos aleatorios el resultado global no fue significativo (g 0,117; p=0,097). Con efectos fijos fue muy pequeño (g 0,106; IC 95% 0,015 a 0,197). Por áreas, con efectos fijos, la cognición dio g 0,154 y la función g 0,199, pero ninguna fue significativa con el modelo mixto. La dosis no se asoció con el efecto (p=0,787).",
+    "Ayuda a ajustar expectativas: el cambio medio en cognición y función es limitado. Subir minutos o semanas no garantiza más efecto. Los autores proponen dar prioridad a que el programa sea viable, esté supervisado y se adapte a la persona. No fijan una dosis óptima.",
+    "La heterogeneidad fue moderada (I² 52%) y quedó sin explicar. La dosis se calculó con lo prescrito y no con lo realizado, porque la adherencia se describió mal. Un ensayo tuvo un efecto extremo (g 2,035). No se evaluó la certeza con GRADE y solo se incluyeron estudios en inglés."
+   ]
+  },
+  {
    "id": "ondas-choque-vs-puncion-seca-miofascial-2026",
    "seccion": "aft",
    "subtema": "Ondas de choque",
