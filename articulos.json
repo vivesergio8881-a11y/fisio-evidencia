@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "prehabilitacion-cirugia-cardiaca-ma-2026",
+   "seccion": "cardio",
+   "subtema": "Cirugía cardiaca (prehabilitación)",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Prehabilitación en pacientes que se someten a procedimientos cardiacos: revisión sistemática y metaanálisis",
+   "titulo_original": "Prehabilitation in Patients Undergoing Cardiac Procedures: A Systematic Review and Meta-Analysis",
+   "autores": "Steinmetz C, Tran PT, Heinemann S, Arroyo-Ariza D, Jurayj J, Katz NB, Hartog J, et al.",
+   "revista": "JACC: Advances",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12874821/",
+   "añadido": "2026-12-25",
+   "mini": "44 ensayos con 3.925 pacientes: la prehabilitación subió 68,87 m la prueba de 6 minutos antes de operar y redujo la neumonía posterior (OR 0,33; IC 95% 0,15 a 0,72). La estancia hospitalaria bajó 0,95 días, sin cambios en la mortalidad.",
+   "claves": [
+    "La revisión estudia si preparar al paciente antes de una cirugía cardiaca no urgente mejora su recuperación. La prehabilitación debía empezar al menos una semana antes. Podía incluir ejercicio, entrenamiento muscular o respiratorio, nutrición y apoyo psicológico. Se comparó con la atención habitual.",
+    "Metaanálisis de 44 ensayos aleatorizados con 3.925 pacientes, 1.964 en prehabilitación y 1.961 en control (PROSPERO CRD42022346710). Buscó en seis bases de datos hasta agosto de 2024. 32 estudios probaron programas de un solo componente y 12, programas multimodales. La cirugía era de derivación coronaria o valvular.",
+    "Antes de operar, la prueba de 6 minutos subió 68,87 m (IC 95% 12,76 a 124,98; 6 ensayos). La estancia hospitalaria bajó 0,95 días (IC 95% 0,13 a 1,77) y la de UCI 6,03 horas (IC 95% 0,06 a 12,01). La neumonía se redujo (OR 0,33; 5 estudios, 729 pacientes). No hubo efecto significativo en mortalidad, fibrilación auricular, ansiedad, calidad de vida ni fuerza de prensión.",
+    "Apoya usar la espera quirúrgica para trabajar la capacidad funcional y la función respiratoria. El dato más sólido es la reducción de neumonía, con certeza moderada. Los días de estancia y los metros ganados tienen certeza baja. No se puede decir qué componente del programa aporta más.",
+    "Los programas, su duración y las medidas fueron muy distintos entre estudios (I² del 94% en estancia hospitalaria). Hay riesgo de sesgo por falta de cegamiento y asignación poco clara. No se encontraron estudios de procedimientos con catéter, como el TAVI. La seguridad no era un resultado definido de antemano."
+   ]
+  },
+  {
+   "id": "hipertension-pulmonar-ejercicio-domicilio-ma-2025",
+   "seccion": "cardio",
+   "subtema": "Hipertensión pulmonar",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Eficacia y seguridad del ejercicio en casa frente al ejercicio en un centro en la hipertensión pulmonar: revisión sistemática con metaanálisis",
+   "titulo_original": "Effectiveness and safety of home-based versus centre-based exercise programmes for pulmonary hypertension: a systematic review with meta-analysis",
+   "autores": "Ribeiro IC, Sieczkowska SM, Jashchenko R, Jara D, Bos DSG, De Souza R, Carvalho CRF, De Angelis K, Paula-Ribeiro M",
+   "revista": "European Respiratory Review",
+   "anio": "2025",
+   "fuente": "White Rose Research Online (acceso libre)",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/231681/1/PUBLISHED_Eur%20Respir%20Rev-2025-Ribeiro-250102.pdf",
+   "añadido": "2026-12-25",
+   "mini": "19 estudios con 899 adultos: el ejercicio en casa subió 54,85 m la prueba de 6 minutos frente al control (IC 95% 31,54 a 78,16). No hubo diferencia significativa con el ejercicio en un centro (−30,37 m; IC 95% −78,49 a 17,74).",
+   "claves": [
+    "La revisión estudia si el ejercicio en casa funciona y es seguro en personas con hipertensión pulmonar. Lo compara con no hacer ejercicio y con programas en un centro. El formato en casa podía ser completo o híbrido, con una primera fase supervisada. Mide la prueba de 6 minutos, el consumo de oxígeno y la seguridad.",
+    "Revisión de 19 estudios con 899 adultos (PROSPERO CRD42022304934). Solo los 11 estudios aleatorizados entraron en el metaanálisis. Los programas duraban de 6 a 24 semanas, de 3 a 7 días por semana. La mayoría combinaba ejercicio aeróbico, fuerza y entrenamiento respiratorio. La intensidad se guiaba por esfuerzo percibido o por el 50-80% de la frecuencia cardiaca pico.",
+    "Frente al control, la prueba de 6 minutos subió 54,85 m y el VO2 pico mejoró (diferencia estandarizada 0,83; IC 95% 0,38 a 1,27). La pendiente VE/VCO2 bajó 3,93 (IC 95% 0,16 a 7,69). Frente al centro no hubo diferencias significativas en metros ni en VO2 pico. Los abandonos fueron similares y no se comunicaron eventos graves por el ejercicio.",
+    "El ejercicio en casa es una opción para pacientes que no pueden acudir a un centro. El modelo híbrido permite enseñar y ajustar la carga antes de seguir en casa. Conviene dar herramientas de autocontrol, porque la mayoría de estudios no las incluyó. Solo un estudio usó supervisión a distancia.",
+    "El 63,1% de los estudios tenía alto riesgo de sesgo y la heterogeneidad fue alta (I² del 90% en metros frente a control). Que no haya diferencia con el centro puede deberse a falta de potencia. La mayoría de pacientes estaba en clase funcional II-III y del grupo 1. La adherencia y la seguridad se describieron mal."
+   ]
+  },
+  {
+   "id": "asma-ejercicio-calidad-vida-nma-2026",
+   "seccion": "respiratorio",
+   "subtema": "Asma",
+   "tipo": "Revisión sistemática y metaanálisis en red",
+   "titulo": "Programas de ejercicio y calidad de vida en el asma: revisión sistemática y metaanálisis en red",
+   "titulo_original": "Comprehensive exercise program based on optimal physiotherapy for asthma-related quality of life: a systematic review and network meta-analysis",
+   "autores": "Song D, Zhang J, Zhao Z, Feng X, Zhao L, Yang J, Jing X",
+   "revista": "Frontiers in Sports and Active Living",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12865712/",
+   "añadido": "2026-12-25",
+   "mini": "35 estudios con 3.946 personas con asma: el yoga dio la mayor mejora en calidad de vida frente al control (SMD 2,26; IC 95% 1,63 a 2,90), seguido de aeróbico más fuerza (1,63; 0,31 a 2,96). Los ejercicios respiratorios solos no alcanzaron significación.",
+   "claves": [
+    "La revisión compara qué tipo de ejercicio mejora más la calidad de vida en personas de 16 años o más con asma. Incluye ejercicio aeróbico, interválico de alta intensidad, fuerza, yoga y entrenamiento inspiratorio. También valora métodos respiratorios como Buteyko, Papworth, pranayama y respiración diafragmática. El control fue atención habitual o educación sanitaria.",
+    "Metaanálisis en red de 35 estudios con 3.946 participantes (PROSPERO CRD420251110553). La edad media fue de unos 43 años y el 49,5% eran hombres. Cada estudio tenía entre 20 y 255 personas. La búsqueda llegó hasta el 30 de marzo de 2025.",
+    "Frente al control, el yoga obtuvo una SMD de 2,26 y la combinación de aeróbico y fuerza, 1,63. El interválico de alta intensidad dio 1,06 (IC 95% 0,01 a 2,11). El aeróbico moderado solo (0,74) y los ejercicios respiratorios (alrededor de 0,5) no fueron significativos. El entrenamiento inspiratorio quedó último (0,22; IC 95% −1,39 a 1,83).",
+    "Sugiere que los programas combinados rinden más en calidad de vida que un solo tipo de ejercicio. El yoga y el aeróbico con fuerza son las opciones con mejor resultado. Los ejercicios respiratorios pueden formar parte del plan, pero estos datos no apoyan usarlos como única intervención. El resultado mide calidad de vida, no función pulmonar.",
+    "La heterogeneidad fue alta en la mayoría de resultados. Varias comparaciones se basan en pocos ensayos y pequeños. La duración del programa, la edad y los minutos por sesión modificaron el efecto. La supervisión y la adherencia variaron mucho, y la evidencia sobre el interválico es de baja calidad."
+   ]
+  },
+  {
+   "id": "fibrosis-quistica-drenaje-cochrane-2023",
+   "seccion": "respiratorio",
+   "subtema": "Fibrosis quística · drenaje de secreciones",
+   "tipo": "Revisión sistemática (Cochrane)",
+   "titulo": "Técnicas de drenaje de la vía aérea frente a no usarlas en la fibrosis quística: revisión Cochrane",
+   "titulo_original": "Airway clearance techniques compared to no airway clearance techniques for cystic fibrosis",
+   "autores": "Warnock L, Gates A",
+   "revista": "Cochrane Database of Systematic Reviews",
+   "anio": "2023",
+   "fuente": "Cochrane (resumen de acceso libre)",
+   "url": "https://www.cochrane.org/evidence/CD001401_airway-clearance-techniques-compared-no-airway-clearance-techniques-cystic-fibrosis",
+   "añadido": "2026-12-25",
+   "mini": "12 estudios con 194 personas: las técnicas de drenaje pueden aumentar a corto plazo el transporte de moco, con certeza baja o muy baja. En función pulmonar, 6 estudios (84 participantes) no encontraron efecto.",
+   "claves": [
+    "La revisión estudia si las técnicas de drenaje de la vía aérea ayudan a personas con fibrosis quística frente a no hacerlas. Incluye fisioterapia respiratoria convencional, presión espiratoria positiva (PEP), PEP oscilante, drenaje autógeno, ejercicio y oscilación de la pared torácica. Mide función pulmonar, aclaramiento de moco y peso del esputo.",
+    "Revisión Cochrane con 12 estudios y 194 participantes, con búsqueda hasta octubre de 2022. Once estudios eran cruzados, con 153 personas, y uno paralelo, con 41. No se pudo hacer metaanálisis. La PEP fue la técnica más estudiada, con 9 estudios.",
+    "En 5 estudios (55 participantes) el aclaramiento de moco medido con trazador aumentó frente al control. En 4 estudios (46 participantes) la fisioterapia respiratoria sacó más esputo, y otro con 18 no vio diferencias. En función pulmonar, 6 estudios (84 participantes) no hallaron efecto y uno con 14 vio mejoras en algunos grupos.",
+    "Las técnicas pueden mover más moco a corto plazo, pero no se sabe si cambian la evolución a largo plazo. Con estos datos no se puede afirmar un beneficio sostenido, ni tampoco descartarlo. No se encontraron estudios en personas que toman moduladores de CFTR. Los autores piden investigar en ese grupo.",
+    "La certeza es baja o muy baja, por estudios cortos, cruzados y con muestras pequeñas. No se puede cegar a pacientes ni a profesionales. Casi la mitad de los estudios se describió de forma poco clara. La mayoría no indicó si los participantes ya conocían la técnica."
+   ]
+  },
+  {
    "id": "isquios-elongacion-precoz-vs-tardia-eca-2022",
    "seccion": "roturas",
    "subtema": "Isquiotibiales (inicio del trabajo en elongación)",
