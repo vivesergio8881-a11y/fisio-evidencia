@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-24",
-  "proxima": "2026-12-25"
+  "ultima": "2026-12-25",
+  "proxima": "2026-12-26"
  },
  "articulos": [
+  {
+   "id": "nmes-core-lumbar-tres-brazos-2026",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico",
+   "titulo": "Ejercicio de core con o sin electroestimulación multicanal en la lumbalgia crónica inespecífica",
+   "titulo_original": "Core Exercise With or Without Multichannel Neuromuscular Electrical Stimulation in Chronic Nonspecific Low Back Pain: A Three-Arm Randomized Controlled Trial",
+   "autores": "Ataş Timurtaş S, Buğday B, Aydoğan Baykara R, Aydın S, Şevgin Ö",
+   "revista": "Healthcare (2027;15(1):22)",
+   "anio": "2026",
+   "fuente": "MDPI",
+   "url": "https://www.mdpi.com/2227-9032/15/1/22",
+   "añadido": "2026-12-25",
+   "mini": "En 45 adultos con lumbalgia crónica, añadir electroestimulación multicanal al ejercicio de core no mejoró el dolor más que el ejercicio solo. El dolor bajó 4,00 puntos con ejercicio y 3,43 y 3,60 con los dos programas de corriente.",
+   "claves": [
+    "El ensayo comprueba si la electroestimulación neuromuscular multicanal suma algo al ejercicio de core en la lumbalgia crónica inespecífica. Prueba dos programas de corriente: uno de fortalecimiento lumbar y otro de relajación muscular. La medida principal es el dolor en la escala EVA. También mide discapacidad (ODI), función específica (PSFS), calidad de vida e insomnio (ISI).",
+    "Ensayo aleatorizado de tres grupos con evaluador cegado. Participaron 45 adultos, 15 por grupo, y se analizaron 44. Todos hicieron 12 sesiones supervisadas de siete ejercicios de core, dos por semana durante seis semanas. Los grupos de corriente recibieron además 30 minutos en una colchoneta a 40 °C, con portadora de 3 kHz modulada a 50 Hz (fortalecimiento) o a 2 Hz (relajación).",
+    "El dolor bajó en los tres grupos: 4,00 puntos con core solo, 3,43 con el programa de fortalecimiento y 3,60 con el de relajación (p menor de 0,001 en todos). La diferencia frente al ejercicio solo fue de 0,57 puntos (IC 95 %: −1,04 a 2,19) y de 0,40 puntos (IC 95 %: −1,19 a 1,99). Ninguna variable mostró una evolución distinta entre grupos. No se registraron efectos adversos.",
+    "Con estos datos, el ejercicio de core supervisado explica la mejora a seis semanas. La colchoneta de corriente añade 30 minutos por sesión sin un beneficio detectable a corto plazo. Si el tiempo de consulta es limitado, tiene más sentido dedicarlo al ejercicio y a su progresión.",
+    "La muestra es pequeña, y no encontrar diferencias no demuestra que los tratamientos sean equivalentes. No hubo grupo placebo ni grupo solo con calor. Pacientes y fisioterapeuta conocían el tratamiento, y no se registró la intensidad de la corriente. Solo se midió al terminar, en un único centro y con discapacidad inicial baja (ODI medio cercano al 21 %)."
+   ]
+  },
+  {
+   "id": "puncion-seca-lumbalgia-movilidad-cadera-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "Punción seca y movilidad de cadera en la lumbalgia crónica: ensayo frente a punción simulada",
+   "titulo_original": "Effect of dry needling therapy on hip range of motion as a component of functional performance in patients with chronic low back pain: a randomized clinical trial",
+   "autores": "Rajfur JB, Rajfur KJ, Głąb G, Fras-Łabanc B, Taradaj J",
+   "revista": "Reumatologia",
+   "anio": "2026",
+   "fuente": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13267326/",
+   "añadido": "2026-12-25",
+   "mini": "En 46 pacientes con lumbalgia crónica, la punción seca con ejercicio mantuvo a los 3 meses una ganancia de movilidad de cadera de 12,3 en el lado derecho y 10 en el izquierdo. El grupo con punción simulada ganó más justo al terminar (15 y 18), pero no lo conservó.",
+   "claves": [
+    "El ensayo estudia si la punción seca mejora el rango de movimiento de la cadera en personas con lumbalgia crónica. La técnica sigue un modelo propio llamado concepto de los cinco sistemas reguladores (FRSc). Se compara con una punción simulada. Los dos grupos hacen además el mismo programa de ejercicio.",
+    "Ensayo aleatorizado con 46 pacientes, 23 por grupo. Recibieron 8 sesiones de 60 minutos, dos por semana durante 4 semanas. Se punzaron la zona paravertebral L1-L5, los erectores, los glúteos y el piriforme; las agujas se dejaban unos 15 minutos. El ejercicio fue de 45 minutos, 5 días por semana. La movilidad se midió con goniómetro electrónico antes, al acabar, al mes y a los 3 meses.",
+    "El grupo de punción seca ganó 12,3 en la cadera derecha y 10 en la izquierda en la última medición (p menor de 0,001). El grupo simulado alcanzó su máximo nada más terminar, con 15 en la derecha y 18 en la izquierda. Esa ganancia no se mantuvo en el seguimiento. Los propios autores describen los efectos a los 3 meses como inestables.",
+    "La punción seca puede ser un complemento del ejercicio cuando interesa ganar movilidad de cadera en un paciente con lumbalgia. El grupo simulado también mejoró a corto plazo, así que una parte del cambio inicial no se debe a la aguja. El dato útil es la duración de la mejora, y aun así con reservas.",
+    "La muestra es pequeña y el seguimiento corto. Tres pacientes quedaron fuera del análisis por tomar analgésicos. Los autores reconocen que no hay parámetros estandarizados de número, frecuencia y duración, y piden estudios multicéntricos. El artículo no informa de los efectos adversos del ensayo. La movilidad es una medida indirecta: no equivale a menos dolor ni a menos discapacidad."
+   ]
+  },
+  {
+   "id": "neuromodulacion-epi-excentrico-rotuliana-2026",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico",
+   "titulo": "Neuromodulación percutánea del nervio femoral añadida a electrólisis y excéntricos en la tendinopatía rotuliana",
+   "titulo_original": "Effects of Adding Ultrasound-Guided Percutaneous Neuromodulation to a Percutaneous Needle Electrolysis and Eccentric Exercise Intervention in Patellar Tendinopathy: A Randomized Controlled Trial",
+   "autores": "Molina I, Valera-Garrido F, Minaya-Muñoz F, Molina JI, Herrero P, Lapuente-Hernández D, et al.",
+   "revista": "Healthcare",
+   "anio": "2026",
+   "fuente": "MDPI",
+   "url": "https://www.mdpi.com/2227-9032/14/14/2092",
+   "añadido": "2026-12-25",
+   "mini": "En 26 personas con tendinopatía rotuliana, sumar neuromodulación percutánea ecoguiada a electrólisis y excéntricos no dio beneficio adicional a los 21 días. El dolor bajó en los dos grupos (p menor de 0,001), sin diferencias entre ellos (p = 0,844).",
+   "claves": [
+    "El ensayo mira si añadir neuromodulación percutánea ecoguiada del nervio femoral mejora un tratamiento que ya combina electrólisis percutánea y ejercicio excéntrico. La población son personas con tendinopatía rotuliana. Se miden dolor, función (VISA-P), calidad de vida (SF-36), sentadilla a una pierna y ecografía del tendón.",
+    "Ensayo aleatorizado con 26 participantes, 13 por grupo. Todos hicieron 3 series de 15 sentadillas a una pierna en plano inclinado de 25°, dos veces al día durante 4 semanas. Todos recibieron tres sesiones de electrólisis (3 mA durante 3 segundos, tres repeticiones) los días 1, 7 y 14. El grupo experimental sumó neuromodulación femoral a 2 Hz y 250 µs durante 25 minutos tras cada sesión.",
+    "El dolor bajó de forma clara con el tiempo en los dos grupos (p menor de 0,001). No hubo diferencia entre grupos (p = 0,844) ni en la evolución (p = 0,561). Tampoco la hubo en VISA-P (p = 0,181), SF-36 (p = 0,400), capacidad funcional (p = 0,716) ni en las medidas ecográficas (p mayor de 0,05).",
+    "A corto plazo no hay motivo para añadir de rutina la neuromodulación femoral a un plan de electrólisis y excéntricos. Son 25 minutos más por sesión sin mejora medible. El estudio no permite saber cuánto aporta la electrólisis por sí misma, porque los dos grupos la recibieron.",
+    "El seguimiento fue de 21 días, insuficiente para valorar cambios estructurales del tendón. La muestra es pequeña y los grupos partían con diferencias en sexo e índice de masa corporal. No hubo estimulación simulada ni grupo solo con ejercicio. Algunos autores dirigen o asesoran a una empresa de formación en técnicas invasivas; declaran que no influyó."
+   ]
+  },
+  {
+   "id": "estrategias-carga-rotuliana-metaanalisis-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Rotuliana",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Estrategias de carga en la tendinopatía rotuliana: revisión sistemática y metaanálisis",
+   "titulo_original": "Exercise Loading Strategies for Patellar Tendinopathy: A Systematic Review and Meta-Analysis of Clinical Outcomes",
+   "autores": "Bruna-Mejias A, Cañas-Jamett R, Valenzuela Fuenzalida JJ, Moya-Daza MP, Oyanedel G, Cifuentes-Suazo G, et al.",
+   "revista": "Journal of Functional Morphology and Kinesiology",
+   "anio": "2026",
+   "fuente": "MDPI",
+   "url": "https://www.mdpi.com/2411-5142/11/3/348",
+   "añadido": "2026-12-25",
+   "mini": "Al agrupar seis comparaciones entre programas de carga activa, la diferencia media fue de 5,16 puntos sobre 100 en VISA-P (IC 95 %: 2,39 a 7,93). La certeza es baja y ningún método de carga resulta superior en todos los casos.",
+   "claves": [
+    "La revisión reúne los estudios de ejercicio en adultos con tendinopatía rotuliana. Describe cómo se dosifica la carga y compara entre sí los programas activos. La medida principal es la puntuación final de la escala VISA-P, que va de 0 a 100 y recoge dolor y función.",
+    "Revisión sistemática según PRISMA 2020 en cinco bases de datos y con registro en PROSPERO. Se identificaron 942 registros, se leyeron 96 textos completos y se incluyeron 40 informes. Solo seis comparaciones entre programas de carga pudieron agruparse. Las mediciones finales iban de las 8 a las 24 semanas.",
+    "La diferencia media agrupada fue de 5,16 puntos en VISA-P (IC 95 %: 2,39 a 7,93), a favor de la primera intervención de cada comparación, sin heterogeneidad estadística (I² = 0 %). En los ensayos sueltos, la carga progresiva superó al excéntrico a las 24 semanas. La carga pesada y lenta al 90 % de 1RM dio resultados similares a la moderada al 55 % con el mismo volumen. La restricción de flujo con poca carga fue comparable a la carga pesada.",
+    "El ejercicio de carga sigue siendo la base del tratamiento. Como ningún programa gana siempre, se puede elegir según dolor, material y preferencia del paciente. Si no tolera cargas altas, la carga moderada o la restricción de flujo son alternativas con respaldo en ensayos. Alargar el descanso entre sesiones no aportó más en un ensayo de 12 semanas.",
+    "Solo hay seis comparaciones y cada una enfrenta programas distintos, así que la cifra media no indica qué método usar. Los seis ensayos tienen algunas dudas de sesgo, sobre todo por falta de cegamiento. La certeza GRADE es baja. No se buscó en Embase, y la adherencia y la seguridad se comunicaron de forma irregular."
+   ]
+  },
   {
    "id": "epi-fascia-plantar-placebo-2018",
    "seccion": "aft",
