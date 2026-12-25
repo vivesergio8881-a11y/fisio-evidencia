@@ -5,6 +5,50 @@
  },
  "articulos": [
   {
+   "id": "movilizacion-precoz-delirio-uci-ma-2025",
+   "seccion": "uci",
+   "subtema": "Delirio (movilización precoz)",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Efecto preventivo de la movilización precoz sobre el delirio en pacientes críticos: revisión sistemática y metaanálisis",
+   "titulo_original": "Preventive effects of early mobilisation on delirium incidence in critically ill patients: systematic review and meta-analysis",
+   "autores": "Zhou L, Xie F, Zeng Y, Xia X, Wang R, Cai Y, Lei Y, Xu F, Li X, Chen B",
+   "revista": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12708774/",
+   "añadido": "2026-12-25",
+   "mini": "18 estudios con 3.923 pacientes críticos: la movilización precoz se asoció con menos delirio (OR 0,65; IC 95% 0,49 a 0,86). Al mirar solo los ensayos aleatorizados, el resultado no fue significativo (OR 0,55; IC 95% 0,30 a 1,04).",
+   "claves": [
+    "La revisión estudia si movilizar pronto a los pacientes de UCI reduce la aparición de delirio y su duración. La movilización incluía ejercicios en cama, sedestación al borde, marcha y bicicleta estática. Podía aplicarse sola o dentro de un paquete de medidas como el ABCDE. Se comparó con la atención habitual u otro control.",
+    "Metaanálisis de 18 estudios, con búsqueda hasta el 2 de marzo de 2024. Solo 7 eran ensayos aleatorizados. Otros 10 comparaban antes y después, y uno era un proyecto de mejora de calidad. Sumaban 1.794 pacientes en el grupo de intervención y 2.129 en el de control.",
+    "El delirio fue menos frecuente con movilización precoz (OR 0,65; IC 95% 0,49 a 0,86; 17 estudios). En los ensayos aleatorizados no llegó a ser significativo (p=0,07). La duración del delirio tampoco cambió de forma significativa (−1,53; IC 95% −3,48 a 0,41; 2 estudios). En los estudios posteriores a 2018 no hubo efecto (OR 0,97; IC 95% 0,70 a 1,34).",
+    "Apoya incluir la movilización precoz entre las medidas no farmacológicas contra el delirio. La certeza de ese beneficio es limitada, porque se apoya sobre todo en estudios antes-después. En muchos casos iba junto a otras medidas, así que no se puede atribuir todo el efecto al ejercicio. No permite fijar una dosis.",
+    "La heterogeneidad fue considerable (I² 59%) y los autores no pudieron explicarla del todo. La mayoría de estudios no aleatorizados tenía riesgo de sesgo moderado, uno grave y otro crítico. En muchos ensayos la asignación o el cegamiento no estaban claros. El resumen dice que acorta el delirio, pero el dato de duración no es significativo."
+   ]
+  },
+  {
+   "id": "estandar-rehabilitacion-paciente-critico-2026",
+   "seccion": "uci",
+   "subtema": "Rehabilitación durante y después de la UCI",
+   "tipo": "Revisión narrativa",
+   "titulo": "Estándar de atención para la rehabilitación en la enfermedad crítica",
+   "titulo_original": "Standard of care for rehabilitation in critical illness",
+   "autores": "Hodgson CL, Ayre E, Broadley T, et al.",
+   "revista": "Intensive Care Medicine",
+   "anio": "2026",
+   "fuente": "SpringerLink (acceso libre)",
+   "url": "https://link.springer.com/10.1007/s00134-026-08427-0",
+   "añadido": "2026-12-25",
+   "mini": "Revisión de ensayos, metaanálisis y guías: la rehabilitación física en UCI es segura, con muy pocos eventos adversos, y la dosis debe subir de forma gradual. Un metaanálisis citado sobre bicicleta de piernas acortó la estancia en UCI cerca de 1 día y la hospitalaria cerca de 1,5.",
+   "claves": [
+    "El artículo resume cómo debería ser hoy la rehabilitación del paciente crítico, durante la UCI y después del alta. Trata la movilización precoz, la bicicleta en cama y la electroestimulación neuromuscular. También aborda la rehabilitación cognitiva y psicológica, la nutrición, la deglución y las consultas de seguimiento.",
+    "Es una revisión narrativa por invitación, basada en ensayos aleatorizados, metaanálisis y guías de práctica clínica. No es un ensayo ni hace un metaanálisis propio. Tampoco indica un número total de pacientes. Está publicada en el volumen 52 de la revista, páginas 1269 a 1283.",
+    "La movilización se describe como segura, con progresión de tiempo e intensidad según la respuesta cardiorrespiratoria. En el ensayo CYCLE la bicicleta fue segura, pero no mejoró la función física 3 días después de la UCI. Los metaanálisis sobre electroestimulación se contradicen. El edema, la sepsis y los vasopresores pueden reducir su efecto.",
+    "Pide más cautela en pacientes muy graves o con diabetes, insuficiencia cardiaca, enfermedad vascular periférica, infarto o ictus. Propone hablar de los objetivos de movilización en la visita diaria del equipo. Tras el alta, el modelo más habitual es una consulta de recuperación a las 8-12 semanas. Recomienda cribar ansiedad, depresión y estrés postraumático en el primer mes con HADS e IES-R.",
+    "Al ser narrativa, no evalúa de forma sistemática la calidad de cada estudio. No da umbrales concretos de dosis de movilización. Sigue sin saberse qué pacientes se benefician de qué tipo y cantidad de ejercicio. Los ensayos describen mal la dosis y no hay un modelo de seguimiento común entre países."
+   ]
+  },
+  {
    "id": "prehabilitacion-cirugia-cardiaca-ma-2026",
    "seccion": "cardio",
    "subtema": "Cirugía cardiaca (prehabilitación)",
