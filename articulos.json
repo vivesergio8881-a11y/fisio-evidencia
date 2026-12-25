@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ondas-choque-vs-puncion-seca-miofascial-2026",
+   "seccion": "aft",
+   "subtema": "Ondas de choque",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Ondas de choque frente a punción seca en el dolor por puntos gatillo: metaanálisis",
+   "titulo_original": "Efficacy and Safety of Extracorporeal Shock Wave Therapy Versus Dry Needling for Myofascial Trigger Point-Related Pain: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "autores": "Ajibade T, Oyebade F, Ajibade A",
+   "revista": "Cureus",
+   "anio": "2026",
+   "fuente": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13847535",
+   "añadido": "2026-12-25",
+   "mini": "En nueve ensayos, las ondas de choque y la punción seca dieron un alivio del dolor similar en puntos gatillo (DME 0,20; IC 95 %: −0,00 a 0,40). En discapacidad a corto plazo salió mejor la punción seca (DME 0,42; IC 95 %: 0,22 a 0,63).",
+   "claves": [
+    "La revisión compara de forma directa las ondas de choque y la punción seca en el dolor por puntos gatillo miofasciales. Mira la intensidad del dolor, la discapacidad y el umbral de dolor a la presión. También recoge los efectos adversos de las dos técnicas.",
+    "Revisión sistemática y metaanálisis con búsqueda hasta el 18 de abril de 2026. Incluye nueve ensayos aleatorizados. Las ondas fueron radiales, en general de 1 a 2 bares, 10 a 20 Hz y 1.000 a 2.000 impulsos por sesión. La punción fue sobre todo de entrada y salida rápida con agujas de 0,25 a 0,30 mm. Los tratamientos iban de 1 a 10 sesiones.",
+    "No hubo diferencia clara en dolor (7 ensayos, 375 personas; DME 0,20; IC 95 %: −0,00 a 0,40). Tampoco en el umbral de dolor a la presión (4 ensayos, 188 personas; DME 0,15; −0,13 a 0,44). En discapacidad la punción seca fue mejor a corto plazo (6 ensayos, 380 personas; DME 0,42; 0,22 a 0,63). No se identificaron efectos adversos graves; en algunos ensayos hubo molestias tras la punción.",
+    "Las dos técnicas son opciones razonables para aliviar el dolor miofascial. Las ondas de choque encajan en pacientes con miedo a las agujas o en los que la punción está contraindicada. Si el objetivo es recuperar función pronto, los datos se inclinan algo hacia la punción seca, como hallazgo secundario.",
+    "Todos los ensayos de dolor y discapacidad tienen alto riesgo de sesgo, sobre todo por falta de cegamiento. La certeza es baja en dolor y moderada en discapacidad. El resultado de dolor cambia según el supuesto estadístico que se use. El seguimiento llegó como mucho a 3 meses y varios ensayos no informaron de efectos adversos."
+   ]
+  },
+  {
+   "id": "estimulacion-magnetica-periferica-metaanalisis-2026",
+   "seccion": "aft",
+   "subtema": "Magnetoterapia",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Estimulación magnética periférica repetitiva en dolor musculoesquelético y neuropático: metaanálisis",
+   "titulo_original": "Repetitive Peripheral Magnetic Stimulation in Physical and Rehabilitation Medicine: A Systematic Review and Meta-Analysis of Clinical Effectiveness in Musculoskeletal and Peripheral Neuromuscular Disorders",
+   "autores": "Pipernea R, Săvulescu SE, Cernea OG, Stanciu DM, Dumitrescu G, Popa FL, et al.",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "MDPI",
+   "url": "https://www.mdpi.com/2077-0383/15/22/9055",
+   "añadido": "2026-12-25",
+   "mini": "En 37 ensayos con 1.431 participantes, la estimulación magnética periférica bajó el dolor lumbar 1,02 puntos sobre 10 (IC 95 %: 0,03 a 2,01), con certeza baja. En el resto de cuadros la certeza es muy baja y 30 de los 37 ensayos tienen alto riesgo de sesgo.",
+   "claves": [
+    "La revisión evalúa la estimulación magnética periférica repetitiva, que aplica pulsos magnéticos sobre músculo o nervio. Es distinta de la magnetoterapia clásica de baja intensidad. Incluye lumbalgia, dolor cervical y miofascial, dolor neuropático periférico y túnel carpiano. La medida principal es el dolor; las secundarias, discapacidad y función.",
+    "Revisión sistemática con búsqueda en seis bases de datos hasta el 9 de mayo de 2026. Incluye 37 ensayos aleatorizados en adultos, con 1.431 participantes. La frecuencia más usada fue 20 Hz, en 16 ensayos. Cada sesión aplicaba en general de 200 a 8.000 pulsos, y los tratamientos iban de una sola sesión a 20 en cuatro semanas.",
+    "En lumbalgia el dolor bajó 1,02 puntos sobre 10 (7 ensayos; IC 95 %: −2,01 a −0,03). En dolor cervical o miofascial bajó 1,18 puntos (−1,60 a −0,76). En dolor neuropático el intervalo es tan amplio que no permite concluir (−1,41; −5,65 a 2,82). En túnel carpiano no se vio un beneficio claro.",
+    "Puede valorarse como complemento a corto plazo en lumbalgia si ya se dispone del aparato. Un punto sobre 10 es una mejora pequeña, así que no debería desplazar al ejercicio. No hay una dosis de referencia: los ensayos definen la intensidad de formas distintas y no se pueden comparar.",
+    "Ningún ensayo tiene bajo riesgo de sesgo: 30 son de riesgo alto y 7 generan dudas. La mayoría son pequeños, de un solo centro y con un placebo poco creíble. El seguimiento fue corto y los efectos adversos se vigilaron de forma incompleta. El protocolo se registró después de hacer las búsquedas y solo se incluyeron textos en inglés."
+   ]
+  },
+  {
+   "id": "distancia-acromiohumeral-revision-2025",
+   "seccion": "ecografia",
+   "subtema": "Hombro",
+   "tipo": "Revisión sistemática",
+   "titulo": "Distancia acromiohumeral como medida en el hombro doloroso: fiabilidad y valor diagnóstico",
+   "titulo_original": "Acromiohumeral Distance as a Diagnostic and Prognostic Biomarker for Shoulder Disorders: A Systematic Review—Acromiohumeral Distance and Shoulder Disorders",
+   "autores": "Arráez-Aybar LA, García-de-Pereda-Notario CM, Palomeque-Del-Cerro L, Montoya-Miñano JJ",
+   "revista": "Journal of Functional Morphology and Kinesiology",
+   "anio": "2025",
+   "fuente": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12733528/",
+   "añadido": "2026-12-25",
+   "mini": "En 29 estudios, la ecografía fue la forma más reproducible de medir la distancia acromiohumeral, con CCI habituales de 0,88 a 0,98. Una distancia de 6 mm o menos fue muy específica de rotura completa del manguito.",
+   "claves": [
+    "La revisión analiza la distancia acromiohumeral, el espacio entre el acromion y la cabeza del húmero. Estudia si es una medida fiable y si ayuda a diagnosticar y seguir problemas de hombro. Compara tres técnicas: ecografía, resonancia y radiografía.",
+    "Revisión sistemática según PRISMA 2020 en PubMed, Web of Science y SciELO, de enero de 2006 a mayo de 2025. Incluye 29 estudios en adultos. La calidad se valoró con QUADAS-2 en 28 de ellos. La síntesis es narrativa porque las posiciones del brazo y los protocolos eran demasiado distintos para agruparlos.",
+    "La ecografía obtuvo CCI habituales de 0,88 a 0,98 dentro de un mismo examinador y entre examinadores. La resonancia varió de 0,57 a 0,96 y la radiografía de 0,75 a 0,91. Los valores normales fueron de unos 8 a 13 mm en reposo y de 5 a 7 mm al elevar el brazo. En diagnóstico, la sensibilidad fue del 22 al 75 % y la especificidad del 67 al 100 %.",
+    "Es una medida que el fisioterapeuta puede repetir con ecógrafo si fija siempre la misma postura y posición del brazo. Una distancia de 6 mm o menos en reposo hace pensar en rotura completa y apoya derivar para confirmarla. Una distancia normal no descarta lesión, porque la sensibilidad es limitada.",
+    "No hay metaanálisis, por la variedad de posturas, posiciones del brazo y protocolos. Solo se buscaron artículos en inglés y español. Hay pocos datos en personas mayores y en deportistas de élite. La prueba de referencia tuvo riesgo de sesgo alto en el 10,7 % de los estudios y poco claro en el 25 %."
+   ]
+  },
+  {
+   "id": "ecografia-manguito-dolor-tamano-muscular-2026",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de casos y controles",
+   "titulo": "Dolor de hombro y tamaño del manguito rotador medido con ecografía",
+   "titulo_original": "Influence of Pain on Rotator Cuff Muscle Size and Function: A Case-Control Study with Ultrasound Assessment of Cross-Sectional Area and Tendon Thickness",
+   "autores": "Kokmeyer D, Thein Brody L, Brown J, Koppenhaver S, Thigpen C",
+   "revista": "International Journal of Sports Physical Therapy",
+   "anio": "2026",
+   "fuente": "PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13135495/",
+   "añadido": "2026-12-25",
+   "mini": "En 24 personas, el hombro doloroso con manguito íntegro tuvo menos fuerza de rotación externa (p = 0,003), pero el mismo tamaño muscular y grosor de tendón en ecografía (p mayor de 0,19). El dolor explicó entre el 36 y el 56 % de la variación.",
+   "claves": [
+    "El estudio busca por qué hay debilidad en el hombro doloroso cuando el manguito no está roto. Compara con ecografía el área de sección del supraespinoso y del infraespinoso y el grosor del tendón supraespinoso. También mide fuerza y resistencia. La pregunta es si el músculo está atrofiado o si el dolor lo inhibe.",
+    "Estudio transversal de casos y controles con 24 participantes. Doce tenían dolor en un hombro y manguito íntegro en resonancia; los otros doce eran controles de edad y sexo similares. El área se midió con imagen panorámica y el tendón a 5 y 10 mm del bíceps. La fiabilidad del método era alta (CCI de 0,93 a 0,97), con un cambio mínimo detectable de 0,6 mm en el tendón.",
+    "No hubo diferencias de área muscular ni de grosor del tendón entre grupos ni entre lados (p mayor de 0,19). El hombro dominante doloroso tuvo menos fuerza de rotación externa (p = 0,003), menos fuerza en el gesto de lata llena (p = 0,003) y menos resistencia (p = 0,021). Al ajustar por dolor, la diferencia de fuerza desapareció; la de resistencia se mantuvo.",
+    "Una fuerza baja en un hombro doloroso no significa que haya atrofia. La ecografía permite comprobarlo en consulta. Si el tamaño es normal, tiene sentido empezar por bajar el dolor y trabajar el control neuromuscular. La resistencia merece trabajo propio, porque su déficit no se explicaba solo por el dolor.",
+    "La muestra es pequeña y los autores la consideran exploratoria. Es un estudio transversal, así que no demuestra que el dolor cause la debilidad. Un solo examinador hizo todas las ecografías sin cegamiento. Solo se incluyeron síntomas en el lado derecho, y tres personas no pudieron completar la prueba de resistencia."
+   ]
+  },
+  {
    "id": "nmes-calambres-nocturnos-2026",
    "seccion": "electroterapia",
    "subtema": "NMES",
