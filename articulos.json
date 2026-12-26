@@ -1,9 +1,273 @@
 {
  "meta": {
-  "ultima": "2026-12-25",
-  "proxima": "2026-12-26"
+  "ultima": "2026-12-26",
+  "proxima": "2026-12-27"
  },
  "articulos": [
+  {
+   "id": "tens-trabert-cervicalgia-estudiantes-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "¿Influye el tipo de electroterapia en la eficacia de la fisioterapia compleja en personas con dolor cervical?",
+   "titulo_original": "Does the Type of Electrotherapy Impact the Effectiveness of Complex Physiotherapy Administered to Individuals with Neck Pain?",
+   "autores": "Zwolińska J, Kielar A, Kasprzak M",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13206815/",
+   "añadido": "2026-12-26",
+   "mini": "A los seis meses, el dolor bajó más con TENS de baja o alta frecuencia que con corriente de Träbert o placebo (p<0,001). Justo al acabar las 10 sesiones, la diferencia entre grupos no era significativa (p=0,062).",
+   "claves": [
+    "Estudia si cambia el resultado de un programa de fisioterapia cervical según la corriente que se añade. Compara TENS de alta frecuencia, TENS de baja frecuencia, corriente de Träbert y placebo. Mide el dolor con la escala VAS y la movilidad cervical. Evalúa antes, al terminar y a los seis meses.",
+    "Ensayo aleatorizado con 100 estudiantes universitarios con dolor cervical o movilidad limitada desde hacía al menos un mes. Se analizaron 91: 20 con TENS de baja frecuencia, 24 con TENS de alta, 24 con Träbert y 23 con placebo. Todos hicieron 10 sesiones en tres semanas, con 20 minutos de ejercicio, 20 de fototerapia y 20 de electroterapia. Parámetros: TENS baja 2-4 Hz y 50-150 μs, TENS alta 60-100 Hz y 40-250 μs, Träbert 142,8 Hz con impulsos de 2 ms.",
+    "El dolor medio pasó de 4,10 a 1,40 y luego a 0,35 a los seis meses con TENS de baja frecuencia. Con TENS de alta pasó de 3,83 a 1,46 y a 0,08. Con Träbert pasó de 4,25 a 2,38 y a 1,67, y con placebo de 3,22 a 1,52 y a 1,70. El cambio superó la diferencia clínica mínima (1,7 puntos) en todos los grupos menos en el placebo.",
+    "Apoya el TENS como complemento del ejercicio en dolor cervical leve, tanto en baja como en alta frecuencia. La corriente de Träbert no mostró ventaja a largo plazo. El grupo placebo también mejoró, lo que apunta al peso del ejercicio y la educación. Al acabar el tratamiento, la elección de corriente no marcó una diferencia significativa.",
+    "El análisis fue solo por protocolo, sin intención de tratar, y faltan 9 de los 100 incluidos. El placebo partía de menos dolor (3,22 frente a 3,83-4,25), así que tenía menos margen de mejora. La discapacidad se midió una sola vez. Eran jóvenes con afectación leve, por lo que no se puede trasladar sin más a otros pacientes."
+   ]
+  },
+  {
+   "id": "estimulacion-nervio-digital-neurorrafia-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Efectos de la estimulación eléctrica transcutánea en la regeneración nerviosa tras neurorrafia digital: ensayo clínico aleatorizado",
+   "titulo_original": "Effects of transcutaneous electrical stimulation on peripheral nerve regeneration after digital neurorrhaphy: A randomized clinical trial",
+   "autores": "de Mattos ESR, Guedes A, Zana Y, Lessa PIF, Antunes Júnior CR, Barreto ESR, Baptista AF",
+   "revista": "F1000Research",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250519/",
+   "añadido": "2026-12-26",
+   "mini": "Una sola sesión de una hora a 20 Hz tras suturar un nervio digital no mejoró la sensibilidad frente a la simulada. A los 3 meses, la diferencia en discriminación de dos puntos fue de 0,79 mm (IC 95% −0,26 a 1,83).",
+   "claves": [
+    "Estudia si la estimulación eléctrica a través de la piel acelera la recuperación de un nervio digital de la mano recién suturado. La compara con una estimulación simulada. Las medidas principales son los monofilamentos de Semmes-Weinstein y la discriminación estática de dos puntos. También valora sensibilidad al frío y discapacidad por dolor.",
+    "Ensayo doble ciego con 32 adultos de 18 a 60 años, 16 por grupo, en un hospital de Bahía (Brasil). Todos tenían una lesión aguda reparada en las dos primeras semanas. El grupo activo recibió una sesión de 1 hora en las 24 horas posteriores a la cirugía, con corriente bifásica de 20 Hz y 0,4 ms. Después, todos hicieron unas 20 sesiones de fisioterapia y reeducación sensitiva durante unos 3 meses.",
+    "Los dos grupos mejoraron con el tiempo, tanto en monofilamentos (p=0,012) como en dos puntos (p=0,002). No hubo diferencias entre grupos (p=0,150 y p=0,347). A los 3 meses, la diferencia en monofilamentos fue de 0,10 g (IC 95% −0,94 a 1,15). Tampoco cambiaron la sensibilidad al frío (p=0,305) ni la discapacidad por dolor (p=0,477).",
+    "No apoya añadir una sesión única de estimulación transcutánea tras la sutura de un nervio digital. Los dos grupos mejoraron con la rehabilitación, aunque no había un grupo sin ella para medir su efecto. No se comunicaron efectos adversos. El resultado no se aplica a otras dosis ni a la estimulación directa del nervio en quirófano.",
+    "La muestra es pequeña y el seguimiento de solo 3 meses. Se probó una única sesión, sin datos de dosis-respuesta. La anestesia axilar y la resistencia de la piel pudieron reducir la corriente que llegaba al nervio. Eran lesiones distales y aisladas, con buen pronóstico, lo que deja poco margen para ver diferencias."
+   ]
+  },
+  {
+   "id": "puncion-oblicuo-inferior-cefalea-cervicogenica-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca del oblicuo inferior de la cabeza en cefalea cervicogénica con disfunción cervical alta: ensayo exploratorio controlado con simulación",
+   "titulo_original": "Effects of Dry Needling of the Obliquus Capitis Inferior in Patients with Cervicogenic Headache and Upper Cervical Dysfunction: An Exploratory Randomized Sham-Controlled Trial",
+   "autores": "Chys M, De Meulemeester K, De Greef I, De Sloovere M, Cagnie B",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12471241/",
+   "añadido": "2026-12-26",
+   "mini": "Una sesión de punción del oblicuo inferior aumentó la rotación C1-C2 5,44° más que la punción simulada a la semana (IC 95% 2,55 a 8,33). No hubo diferencias en dolor, discapacidad ni impacto de la cefalea.",
+   "claves": [
+    "Estudia el efecto de pinchar el músculo oblicuo inferior de la cabeza en personas con cefalea cervicogénica. Lo compara con una punción simulada que solo atraviesa el tejido subcutáneo. La medida principal es la rotación C1-C2 con el test de flexión-rotación cervical. También mide dolor, umbral de presión, control motor y cuestionarios.",
+    "Ensayo exploratorio con 34 participantes, 17 por grupo, con una media de edad de 34 y 39 años. Debían tener el test de flexión-rotación positivo y cefalea y dolor cervical al menos un día por semana durante tres meses. Fue una sola sesión, con una inserción por lado y 10 movimientos de entrada y salida. Después, ambos grupos recibieron la misma terapia manual y se les siguió una semana.",
+    "La rotación C1-C2 mejoró más con punción real: 4,15° justo después, 4,51° tras la terapia manual y 5,44° a la semana (interacción grupo-tiempo p=0,001). No hubo diferencias en dolor medio (p=0,540), discapacidad cervical (p=0,942) ni HIT-6 (p=0,990). El umbral de dolor a la presión tampoco cambió entre grupos. Hubo rigidez muscular en 4 personas y cefalea o dolor cervical posterior en 9, repartidos entre los dos grupos.",
+    "La punción de este músculo puede servir para ganar rotación cervical alta a corto plazo, combinada con terapia manual. No se debe prometer menos dolor de cabeza con una sesión. Los propios autores avisan de que la diferencia entre grupos no supera los 7° de cambio mínimo detectable. Es una zona profunda que exige formación específica.",
+    "La muestra es pequeña y el estudio es exploratorio. No se corrigió por comparaciones múltiples y los intervalos de confianza son amplios. Solo hubo una sesión y una semana de seguimiento. El terapeuta no estaba cegado, y varios autores cobran por impartir cursos o charlas sobre punción seca o cefalea."
+   ]
+  },
+  {
+   "id": "puncion-soleo-periostitis-tibial-2024",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Eficacia a corto plazo de la punción seca sobre el dolor y la movilidad del tobillo en deportistas con síndrome de estrés tibial medial: ensayo aleatorizado",
+   "titulo_original": "Short-term effectiveness of dry needling on pain and ankle range of motion in athletes with medial tibial stress syndrome- a randomized control trial",
+   "autores": "Singh A, Wadhwani N, Sharma M",
+   "revista": "Journal of Manual & Manipulative Therapy",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11770860/",
+   "añadido": "2026-12-26",
+   "mini": "Tres sesiones de punción seca en el sóleo en una semana bajaron el dolor de 7 a 2 puntos, frente a 7 y 7 en el grupo sin tratamiento (p<0,001). La dorsiflexión del tobillo no cambió (p=0,277 entre grupos).",
+   "claves": [
+    "Estudia si la punción seca del sóleo reduce el dolor en deportistas con síndrome de estrés tibial medial, la llamada periostitis tibial. También mira si mejora la dorsiflexión del tobillo. La compara con no recibir ningún tratamiento específico. El dolor se midió con la escala numérica NPRS.",
+    "Ensayo aleatorizado con 50 deportistas universitarios de 18 a 25 años, 25 por grupo. Todos llevaban más de 3 meses con dolor. El grupo activo recibió 3 sesiones en una semana, en días alternos. En cada una se usaban dos agujas de 0,25 × 40 mm en el punto gatillo, que se dejaban 15 minutos tras la respuesta de espasmo local, y después se estiraba el sóleo.",
+    "La mediana de dolor pasó de 7 a 2 con punción (p<0,001). En el grupo control se mantuvo en 7. La diferencia entre grupos al final fue de 5 puntos (p<0,001). La dorsiflexión pasó de 19° a 20° con punción y de 18° a 19° en el control, sin cambios significativos. No se registraron efectos adversos.",
+    "Sugiere que la punción del sóleo puede bajar el dolor a muy corto plazo en la periostitis tibial. No aporta nada demostrado en movilidad del tobillo. No sustituye el control de la carga, que este ensayo no estudió. Ambos grupos siguieron corriendo y saltando como siempre.",
+    "El grupo control no recibió nada, así que parte de la mejora puede ser efecto placebo o de la atención recibida. El grupo de punción además estiraba el sóleo, y no se puede separar ese efecto. Solo se midió hasta el final de la semana de tratamiento. No se dan intervalos de confianza ni se usó una escala específica de esta lesión."
+   ]
+  },
+  {
+   "id": "aquiles-insercional-menos-compresion-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Eficacia de reducir la compresión del tendón en la rehabilitación de la tendinopatía aquílea insercional: ensayo clínico aleatorizado",
+   "titulo_original": "Effectiveness of reducing tendon compression in the rehabilitation of insertional Achilles tendinopathy: a randomised clinical trial",
+   "autores": "Pringels L, Capelleman R, Van den Abeele A, Burssens A, Planckaert G, Wezenbeek E, Vanden Bossche L",
+   "revista": "British Journal of Sports Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12171478/",
+   "añadido": "2026-12-26",
+   "mini": "Limitar la dorsiflexión y evitar estirar el gemelo mejoró el VISA-A 12,9 puntos más a las 12 semanas que el programa con compresión alta (IC 95% 6,2 a 19,6). A las 24 semanas la ventaja era de 10,4 puntos (IC 95% 3,7 a 17,1).",
+   "claves": [
+    "Estudia si conviene reducir la compresión del tendón contra el calcáneo al rehabilitar la tendinopatía aquílea insercional. Compara un programa de baja compresión con otro de alta compresión. Los dos usan carga progresiva en 4 etapas. La medida principal es el cuestionario VISA-A.",
+    "Ensayo aleatorizado con evaluador cegado y 42 adultos deportistas: 20 con baja compresión y 22 con alta. Llevaban entre 3 meses y 3 años de síntomas y tenían un VISA-A inferior a 80. El grupo de baja compresión limitaba la dorsiflexión, no estiraba, se masajeaba con pelota y usaba taloneras. El de alta compresión trabajaba en dorsiflexión máxima y estiraba el gemelo a diario.",
+    "El VISA-A llegó a 84,2 frente a 71,3 a las 12 semanas y a 88,8 frente a 78,4 a las 24. A las 24 semanas estaba satisfecho el 94,7% frente al 57,9% (p=0,009). La vuelta al deporte deseado fue mayor a las 12 semanas (94,7% frente a 68,4%; p=0,045), pero no de forma significativa a las 24. No hubo diferencia en elevaciones de talón a una pierna (p=0,412) ni efectos adversos.",
+    "En la forma insercional, da motivos para evitar al principio el rango final de dorsiflexión y el estiramiento del gemelo. Las taloneras de 12 mm formaban parte del programa y se retiraban poco a poco. La carga progresiva se mantiene en ambos casos. No se aplica a la tendinopatía de la porción media, que estaba excluida.",
+    "La muestra es pequeña y se perdieron 4 pacientes. Los participantes sabían qué programa hacían, y las medidas principales son cuestionarios. No se puede saber qué componente produjo la mejora: taloneras, masaje, educación o ejercicio. El límite inferior del intervalo queda por debajo de los 10 puntos de cambio relevante, y solo había personas deportistas."
+   ]
+  },
+  {
+   "id": "aquiles-corredores-ondas-laser-2025",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Ejercicio, ondas de presión radiales y fotobiomodulación en la tendinopatía aquílea no insercional en corredores: ensayo aleatorizado de tres brazos sin cegamiento",
+   "titulo_original": "Exercise, radial pressure waves, and photobiomodulation for management of non-insertional Achilles tendinopathy in runners: a three-arm non-blinded randomised control trial",
+   "autores": "Tenforde AS, Pham L, Gaudette LW, Funk MM, Vogel KEL, Bruneau MM, Yuan X, Schroeder JD, Isaacson B, Hagar N, Metzger E, Nolan DC, Tam J, Silbernagel KG",
+   "revista": "BMJ Open Sport & Exercise Medicine",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12506102/",
+   "añadido": "2026-12-26",
+   "mini": "En 46 corredores, sumar ondas de presión radiales al ejercicio mejoró el VISA-A 33 puntos a los 3 meses, frente a 18 con ejercicio solo (p=0,023). Añadir además láser no superó de forma significativa al ejercicio solo (25 puntos; p=0,12).",
+   "claves": [
+    "Estudia si las ondas de presión radiales, solas o con láser (fotobiomodulación), mejoran el resultado del ejercicio en corredores. Se centra en la tendinopatía aquílea no insercional. Las medidas son el VISA-A, un cuestionario de capacidad para correr (UWRI), pruebas de talón y ecografía. El punto principal de comparación son los 3 meses.",
+    "Ensayo de tres grupos sin cegamiento con 46 corredores, de 40 años de media, que corrían más de 16 km por semana. Hubo 16 con ejercicio, 14 con ejercicio y ondas, y 16 con ejercicio, ondas y láser. Las ondas se dieron en 3 sesiones semanales, a 15 Hz y 3.000 impulsos por cabezal. El láser fue de 810 y 980 nm, dos veces por semana durante 3 semanas.",
+    "El VISA-A subió 18 puntos con ejercicio, 33 con ondas añadidas y 25 con ondas y láser. La capacidad para correr mejoró 6 puntos con ejercicio y 15 con ondas (p=0,013). No hubo diferencias en elevaciones de talón, dolor al saltar ni ecografía. Los efectos adversos fueron leves o moderados y similares entre grupos.",
+    "Sugiere que 3 sesiones de ondas radiales pueden sumar al ejercicio progresivo en corredores con dolor de la porción media. El láser no mostró un beneficio añadido claro. El ejercicio solo también mejoró 18 puntos, así que sigue siendo la base. La mejora fue en cuestionarios, no en pruebas de fuerza.",
+    "No hubo cegamiento ni tratamiento simulado, por lo que el efecto placebo puede pesar. Tampoco hubo cálculo de muestra, y el reclutamiento se cortó antes por financiación y por la COVID-19. Desde el tercer mes los pacientes podían cambiar de tratamiento, y eso limita los datos a 6 meses. Los autores señalan un posible caso atípico en el grupo con láser."
+   ]
+  },
+  {
+   "id": "ejercicio-combinado-sarcopenia-meta-2026",
+   "seccion": "ejercicio",
+   "subtema": "Personas mayores",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Efecto del entrenamiento de fuerza, equilibrio y aeróbico en la fuerza, movilidad, equilibrio y calidad de vida de mayores con sarcopenia: revisión sistemática y metaanálisis",
+   "titulo_original": "Effect of resistance, balance, and aerobic training on strength, mobility, balance, and quality of life in older adults with sarcopenia: a systematic review and meta-analysis",
+   "autores": "Alsubaie SF, Nambi G",
+   "revista": "BMC Geriatrics",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13715279",
+   "añadido": "2026-12-26",
+   "mini": "12 ensayos con 652 mayores con sarcopenia: el ejercicio mejoró la fuerza de extensión de rodilla (SMD 0,62; IC 95% 0,41 a 0,83) y la velocidad de marcha (SMD 0,66; IC 95% 0,19 a 1,13). La calidad de vida no cambió de forma significativa (SMD 0,20; IC 95% −0,06 a 0,46).",
+   "claves": [
+    "La revisión estudia qué consigue el ejercicio en personas mayores con sarcopenia. Incluye fuerza sola o combinada con trabajo aeróbico y de equilibrio. Mide fuerza de agarre, fuerza de rodilla, velocidad de marcha, equilibrio, función y calidad de vida.",
+    "Metaanálisis de 12 ensayos aleatorizados con 652 participantes, de 74,1 años de media y un 82,7% mujeres. Buscó en ocho bases de datos estudios desde 2010 hasta julio de 2025, solo en inglés. La mayoría de programas duraba unas 12 semanas. El riesgo de sesgo fue bajo en 4 estudios, con algunas dudas en 7 y alto en 1.",
+    "La fuerza de agarre mejoró (SMD 0,39; IC 95% 0,23 a 0,54), igual que la de extensión de rodilla. El tiempo en el test Timed Up and Go bajó (SMD −0,73; IC 95% −1,06 a −0,39). La capacidad funcional no llegó a ser significativa (SMD 0,55; IC 95% −0,07 a 1,16). La variación entre estudios fue alta en marcha (I² 83%) y equilibrio (I² 64,2%).",
+    "Respalda pautar ejercicio con trabajo de fuerza en la sarcopenia, con mejoras en fuerza, marcha y equilibrio. Un programa de unas 12 semanas es lo más estudiado. No permite decir qué combinación es mejor, porque no hay un metaanálisis en red. Conviene no prometer cambios en calidad de vida en ese plazo.",
+    "Son solo 12 estudios y algunos resultados se apoyan en muy pocos. Los criterios para diagnosticar sarcopenia variaban entre ensayos. Hay posible sesgo de publicación en marcha y equilibrio. La mayoría eran mujeres, así que los datos en hombres son escasos."
+   ]
+  },
+  {
+   "id": "ejercicio-con-o-sin-complementos-revision-2026",
+   "seccion": "ejercicio",
+   "subtema": "Ejercicio con o sin complementos",
+   "tipo": "Revisión sistemática",
+   "titulo": "¿Basta con el ejercicio? Ensayos controlados de rehabilitación con y sin técnicas complementarias en trastornos musculoesqueléticos",
+   "titulo_original": "Is Exercise Enough? Evidence from Controlled Clinical Trials on Rehabilitation with and Without Adjunct Modalities for Musculoskeletal Disorders",
+   "autores": "Rawat B, Rajpoot YS, Saha S, Ciocan VC, Cristuta AM, Choudhary S, Choudhary PK, Gorgan CM, Sufaru C, Voinea NL",
+   "revista": "Life",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13117354/",
+   "añadido": "2026-12-26",
+   "mini": "En 21 ensayos controlados, el ejercicio mejoró dolor y función en distintas lesiones. Añadir ondas de choque, láser, terapia manual o infiltraciones dio ventajas a corto plazo en pocos ensayos y rara vez duraderas.",
+   "claves": [
+    "La revisión se pregunta si el ejercicio basta o si compensa sumarle otras técnicas. Entre ellas hay ondas de choque, fotobiomodulación, terapia manual, biofeedback e infiltraciones. Se fija en dolor, función y rendimiento físico en problemas musculoesqueléticos.",
+    "Revisión sistemática de 21 ensayos controlados, publicados entre 2000 y 2025, con entre 22 y 823 participantes cada uno. Buscó en PubMed, Scopus, Web of Science y CENTRAL. Había 7 ensayos de tendinopatía, 5 de artrosis de rodilla, 3 de dolor de columna, 2 tras cirugía del cruzado anterior, 2 de sarcopenia, 2 de baja masa ósea y 1 laboral. No hizo metaanálisis: el resumen es narrativo.",
+    "El ejercicio mejoró dolor, función y rendimiento de forma consistente. En la tendinopatía aquílea, el excéntrico mantuvo la mejora del dolor a los dos años, y las ondas de choque duraron menos. En la artrosis de rodilla, la terapia manual y las sesiones de refuerzo ayudaron a corto plazo, pero no a largo. Los tamaños del efecto fueron desde −0,14 hasta alrededor de 2,5.",
+    "Refuerza poner el ejercicio como base del tratamiento y usar lo demás como apoyo puntual. Las técnicas complementarias pueden tener sentido para aliviar al principio. En lumbalgia crónica y artrosis de rodilla, el ejercicio digital o en casa dio resultados comparables al presencial. Eso ayuda a organizar programas con menos visitas.",
+    "Los ensayos eran muy distintos entre sí y no hay una cifra global. No se informa de la certeza de la evidencia con GRADE. Varias patologías cuentan con solo 1 o 2 ensayos. El cegamiento y el registro de la adherencia eran limitados, y algunos tamaños de muestra no coinciden entre las tablas del artículo."
+   ]
+  },
+  {
+   "id": "tecar-dolor-inguinal-aductores-2025",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Efectos de la tecarterapia en el dolor, la movilidad, la fuerza y el cuestionario HAGOS en deportistas con dolor inguinal crónico de aductores: ensayo aleatorizado",
+   "titulo_original": "The effects of TECAR therapy on pain, range of motion, strength and subscale of HAGOS questionnaire in athletes with chronic adductor related groin pain: a randomized controlled trial",
+   "autores": "Nazari S, Mansour Sohani S, Sarrafzadeh J, Angoorani H, Tabatabaei A",
+   "revista": "BMC Musculoskeletal Disorders",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11749301/",
+   "añadido": "2026-12-26",
+   "mini": "En 22 deportistas, 10 sesiones de tecar con estiramientos redujeron más el dolor que la tecar simulada en el análisis ajustado (p=0,001). No mejoraron la fuerza ni el cuestionario HAGOS.",
+   "claves": [
+    "Estudia si la tecarterapia ayuda en el dolor inguinal relacionado con los aductores. La compara con una tecar simulada, con el aparato a cero. Los dos grupos hacían además estiramientos. La medida principal es el dolor en la escala VAS, y las secundarias son movilidad, fuerza y HAGOS.",
+    "Ensayo aleatorizado con 22 hombres deportistas profesionales, de unos 21 años, 11 por grupo. El 77% jugaba al fútbol. Fueron 10 sesiones, con unos 7,5 minutos de electrodo capacitivo y otros 7,5 de resistivo, al 30-40% de intensidad. Se midió a las 5 y 10 sesiones y un mes después, y terminaron 20.",
+    "En el análisis ajustado, el dolor fue menor con tecar a las 5 sesiones (p=0,01), a las 10 (p=0,001) y al mes (p=0,001). Sin ajustar, la diferencia no era significativa a las 5 sesiones (p=0,59) ni al mes (p=0,08), y a las 10 quedaba en el límite (p=0,050). La movilidad en aducción solo difirió al mes (p=0,03). No hubo diferencias en fuerza ni en ninguna de las seis subescalas del HAGOS, y no se registraron complicaciones.",
+    "La tecar podría servir como apoyo para bajar el dolor en la pubalgia de aductores. No hay datos de que mejore la fuerza ni la función, que son claves para volver al deporte. El ensayo no la comparó con ejercicio de fuerza de aductores. No debería ocupar el lugar de un programa activo.",
+    "La muestra es muy pequeña y solo incluye hombres jóvenes. El resultado del dolor depende del ajuste estadístico, y eso resta solidez. No se controló la actividad durante el mes de seguimiento ni se midió la recaída. Los parámetros de la tabla no coinciden del todo con los descritos en el texto."
+   ]
+  },
+  {
+   "id": "alto-voltaje-catodico-ulceras-presion-2016",
+   "seccion": "aft",
+   "subtema": "Alto voltaje",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Evolución de la cicatrización de úlceras por presión tratadas con corriente pulsada monofásica de alto voltaje catódica: ensayo aleatorizado doble ciego",
+   "titulo_original": "Evaluation of the Healing Progress of Pressure Ulcers Treated with Cathodal High-Voltage Monophasic Pulsed Current: Results of a Prospective, Double-blind, Randomized Clinical Trial",
+   "autores": "Polak A, Kloth LC, Blaszczak E, Taradaj J, Nawrat-Szoltysik A, Bialek L, Paczula M, Franek A, Kucio C",
+   "revista": "Advances in Skin & Wound Care",
+   "anio": "2016",
+   "fuente": "Marquette University (resumen en abierto)",
+   "url": "https://epublications.marquette.edu/phys_therapy_fac/116",
+   "añadido": "2026-12-26",
+   "mini": "Con alto voltaje catódico, la superficie de la úlcera se redujo un 80,31% en 6 semanas, frente a un 54,65% con corriente simulada (P=0,046). La diferencia ya se veía en la primera semana: 35% frente a 17,07% (P=0,032).",
+   "claves": [
+    "Estudia si la corriente pulsada de alto voltaje, con el cátodo como electrodo activo, ayuda a cerrar úlceras por presión de estadio II y III. Se suma a la cura estándar. Se compara con la misma cura más una corriente simulada. La medida principal es el porcentaje de reducción de la superficie en 6 semanas.",
+    "Ensayo aleatorizado y doble ciego en dos centros de cuidados. Incluyó a 49 pacientes cuyas úlceras no habían respondido a al menos 4 semanas de tratamiento. Eran 25 con corriente (79,9 años de media, úlcera de 10,58 cm²) y 24 en el control (76,3 años, 9,71 cm²). Los parámetros fueron impulsos de 154 μs, 100 por segundo y 0,24 A, 50 minutos al día, 5 días por semana.",
+    "En la primera semana la superficie bajó un 35% (DE 30,5) con corriente y un 17,07% (DE 34,13) sin ella. A las 6 semanas, la reducción fue del 80,31% (DE 29,02) y del 54,65% (DE 42,65). Las dos diferencias fueron estadísticamente significativas. El resumen no indica cuántas úlceras cerraron del todo.",
+    "Apoya el alto voltaje catódico como complemento de la cura en úlceras por presión que no avanzan. Da una pauta concreta: 50 minutos diarios, 5 días por semana, durante 6 semanas. El grupo control también mejoró más de la mitad, así que la cura estándar sigue siendo imprescindible. Los autores señalan que coincide con otros estudios de esta corriente.",
+    "Solo se ha leído el resumen, no el artículo completo. La muestra es de 49 personas de edad avanzada, en dos centros. Las desviaciones son grandes y el resultado final queda cerca del límite de significación (P=0,046). No hay datos en el resumen de cierre completo, recaídas ni efectos adversos."
+   ]
+  },
+  {
+   "id": "ecointensidad-cuadriceps-lca-2026",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de cohortes",
+   "titulo": "Comparación de métodos para seguir la calidad muscular en la rehabilitación temprana tras la reconstrucción del ligamento cruzado anterior",
+   "titulo_original": "A Comparison of Methods for Tracking Muscle Quality During Early-Phase Rehabilitation Following Anterior Cruciate Ligament Reconstruction",
+   "autores": "Stock MS, Fowler HN, Ditmyer AL, Nyberg CE, Hahs-Vaughn DL, Richardson RM",
+   "revista": "Journal of Functional Morphology and Kinesiology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13214610/",
+   "añadido": "2026-12-26",
+   "mini": "En 13 pacientes operados del cruzado anterior, la fuerza del cuádriceps subió más de un 500% entre las semanas 2 y 10. La ecointensidad medida con ecografía no cambió de forma significativa en ese tiempo.",
+   "claves": [
+    "Estudia qué medidas reflejan mejor la evolución del cuádriceps en las primeras semanas tras operar el cruzado anterior. Compara fuerza máxima, sección transversal y ecointensidad por ecografía, y el cuestionario IKDC. También mira si unas medidas cambian a la par que las otras.",
+    "Estudio observacional con 13 pacientes de 16 a 35 años, 9 de ellas mujeres. Las visitas eran a las 2, 6 y 10 semanas de la cirugía, y solo 6 hicieron las tres. Se usó un ecógrafo Logiq e con sonda lineal de 5-13 MHz, a la mitad de la longitud del músculo. Se midieron vasto lateral y recto femoral, y la ecointensidad se corrigió según la grasa subcutánea.",
+    "La fuerza de la pierna operada partía de 0,19 Nm/kg a las 2 semanas, frente a 3,17 en la sana. Subió 0,16 Nm/kg por semana hasta la 6 y 0,05 hasta la 10. La sección del vasto lateral operado bajó un 13,1% entre las semanas 2 y 6, y luego se estabilizó. El recto femoral creció 0,13 cm² por semana entre la 6 y la 10, y la ecointensidad no varió en ninguna pierna.",
+    "La ecointensidad parece poco sensible para tomar decisiones a corto plazo en esta fase. Medir fuerza y sección muscular aporta más información sobre la evolución. Fuerza, tamaño y función percibida no cambian a la vez, así que conviene combinar varias medidas. La pérdida del vasto lateral entre las semanas 2 y 6 merece vigilancia.",
+    "La muestra es muy pequeña y los autores consideran exploratorio el resultado de la ecointensidad. No había medida previa a la operación. No se registraron el contenido de la rehabilitación, la adherencia, el dolor ni el derrame. Quien analizaba las imágenes no estaba cegado."
+   ]
+  },
+  {
+   "id": "rusi-multifido-abdominales-lumbalgia-recurrente-2021",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad intra e interexaminador de la ecografía de rehabilitación del multífido lumbar y los abdominales en mujeres con lumbalgia recurrente",
+   "titulo_original": "Intra-examiner and inter-examiner reliability of rehabilitative ultrasound imaging for lumbar multifidus and anterolateral abdominal muscles in females with recurrent low back pain: an observational, cross-sectional study",
+   "autores": "Zamani H, Dadgoo M, Akbari M, Sarrafzadeh J, Pourahmadi M",
+   "revista": "Journal of Ultrasonography",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8678713/",
+   "añadido": "2026-12-26",
+   "mini": "Dos fisioterapeutas midieron con ecografía los músculos del tronco de 15 mujeres con lumbalgia recurrente, con un ICC entre examinadores de 0,73 a 0,98. El error fue mayor en el multífido, con un cambio mínimo detectable de hasta unos 7,6 mm.",
+   "claves": [
+    "Estudia si las medidas ecográficas de grosor muscular se repiten bien en mujeres con lumbalgia recurrente. Valora el multífido lumbar, el transverso del abdomen y los oblicuos interno y externo. Compara al mismo examinador en distintos momentos y a dos examinadores entre sí.",
+    "Estudio transversal con 15 mujeres de 20 a 49 años, con un dolor medio de 57 sobre 100. Midieron dos fisioterapeutas cegados, con sonda convexa de 4,9 MHz en modo B. Los abdominales se exploraron boca arriba, en la línea axilar media, y el multífido boca abajo, a nivel L5/S1. Cada músculo se midió tres veces en reposo y tres en contracción, y un examinador repitió a las 2 horas y a la semana.",
+    "El ICC del mismo examinador fue de 0,76 a 0,97 en la misma sesión y de 0,73 a 0,93 entre sesiones. Entre examinadores fue de 0,73 a 0,98. En los abdominales, el cambio mínimo detectable fue de unos 0,7 a 1,9 mm. En el multífido llegó a unos 7,6 mm, con límites de acuerdo de unos ±10 a 13 mm.",
+    "La ecografía sirve para medir el grosor de los abdominales profundos en estas pacientes. Para seguir a una persona, es preferible que mida siempre el mismo examinador. En el multífido, un cambio de pocos milímetros puede ser solo error de medida. Por eso ahí conviene interpretar los cambios con más cautela que en los abdominales.",
+    "Son solo 15 participantes y todas mujeres, elegidas por conveniencia. Los examinadores no tenían la misma experiencia en ecografía. Repetir contracciones pudo causar fatiga y cambiar la medida. Los límites de acuerdo del multífido son amplios, y el ICC alto no los compensa."
+   ]
+  },
   {
    "id": "movilizacion-precoz-delirio-uci-ma-2025",
    "seccion": "uci",
