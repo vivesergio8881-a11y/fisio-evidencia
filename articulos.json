@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "de-quervain-isometrico-pulgar-2023",
+   "seccion": "tendinopatias",
+   "subtema": "De Quervain",
+   "tipo": "Ensayo aleatorizado de viabilidad",
+   "titulo": "Ejercicio isométrico de extensión del pulgar en el síndrome de De Quervain: ensayo de viabilidad",
+   "titulo_original": "A randomised feasibility trial of isometric thumb extension exercise within a multimodal intervention for de Quervain's syndrome",
+   "autores": "McBain B, Rio E, Cook J, Sanderson J, Docking S",
+   "revista": "Hand Therapy",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10584067",
+   "añadido": "2026-12-27",
+   "mini": "El programa se pudo hacer con seguridad: adherencia del 86,7 % y ningún abandono tras el sorteo. A las 14 semanas, el QuickDASH bajó 31,0 puntos con carga baja y 33,5 con carga alta, sin diferencia entre grupos.",
+   "claves": [
+    "Comprueba si es viable y seguro el ejercicio isométrico de extensión del pulgar en el síndrome de De Quervain. El ejercicio va dentro de un tratamiento con ortesis, educación y movilidad. De forma secundaria compara carga alta y carga baja.",
+    "Ensayo aleatorizado de viabilidad con 28 personas: 12 con carga baja y 16 con carga alta. Primero todas pasaron dos semanas con ortesis, educación y ejercicios de movilidad. Después hicieron 4 semanas de carga diaria: 5 repeticiones de 20 segundos con 1 minuto de descanso. La carga baja era el 25 % de la contracción voluntaria máxima y la alta el 70 %. El seguimiento llegó a las 14 semanas.",
+    "La adherencia media fue del 86,7 % y no hubo efectos adversos graves. El QuickDASH mejoró 31,0 puntos con carga baja (IC 95 % 12,6 a 49,4) y 33,5 con carga alta (IC 95 % 18,6 a 48,5). La diferencia entre grupos fue de −1,3 puntos (IC 95 % −12,0 a 9,3). La fuerza de agarre, la pinza y la movilidad no mejoraron de forma significativa.",
+    "Ofrece una pauta concreta para introducir carga en De Quervain tras una fase corta con ortesis. La carga se ajustaba cada semana a la fuerza máxima del momento. Con estos datos no se puede decir que la carga alta sea mejor que la baja. Los autores piden un ensayo multicéntrico grande antes de recomendar una de las dos.",
+    "La muestra es pequeña y no está pensada para demostrar eficacia. No hay un grupo sin ejercicio, así que no se sabe cuánto aporta el isométrico frente a la ortesis, la educación o el paso del tiempo. Los fisioterapeutas no estaban cegados y 15 participantes acertaron su grupo. La COVID-19 interrumpió la captación durante 9 meses."
+   ]
+  },
+  {
+   "id": "ejercicio-tendinopatia-sintesis-hta-2023",
+   "seccion": "tendinopatias",
+   "subtema": "Ejercicio",
+   "tipo": "Síntesis de evidencia (métodos mixtos)",
+   "titulo": "Ejercicio terapéutico en las tendinopatías: síntesis de viabilidad, aceptación y eficacia",
+   "titulo_original": "Exercise therapy for tendinopathy: a mixed-methods evidence synthesis exploring feasibility, acceptability and effectiveness",
+   "autores": "Cooper K, Alexander L, Brandie D, Tzortziou Brown V, Greig L, Harrison I, MacLean C, Mitchell L, Morrissey D, Moss RA, Parkinson E, Pavlova AV, Shim J, Swinton PA",
+   "revista": "Health Technology Assessment",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10641714/",
+   "añadido": "2026-12-27",
+   "mini": "Con 204 estudios de eficacia, el ejercicio resultó seguro y beneficioso. Combinarlo con otro tratamiento conservador aumentó el tamaño del efecto entre 0,1 y 0,3, con evidencia de calidad baja o muy baja.",
+   "claves": [
+    "Reúne la evidencia sobre ejercicio terapéutico en las tendinopatías. Pregunta qué ejercicios se han estudiado, cuáles funcionan mejor y si cambia según la localización. También analiza si los pacientes y profesionales lo ven viable y aceptable.",
+    "Trabajo en dos fases publicado en la revista Health Technology Assessment. La primera es una revisión de alcance con 555 estudios. La segunda incluye revisiones de eficacia con 204 estudios y una revisión de métodos mixtos con 94, de los que 11 son cualitativos. La búsqueda cubre estudios desde 1998.",
+    "En el hombro, el ejercicio de fuerza y el de flexibilidad dieron efectos parecidos, con una diferencia de 0,18 (intervalo de credibilidad 95 % 0,07 a 0,29). Entre excéntrico solo y concéntrico más excéntrico la diferencia fue de 0,48, con un intervalo que incluye el cero (−0,13 a 1,1). Sumar otro tratamiento conservador al ejercicio aumentó el efecto entre 0,1 y 0,3. Los pacientes percibieron la mejoría como importante.",
+    "Los autores apoyan combinar el ejercicio con otra modalidad conservadora. En el hombro ven útiles también la flexibilidad y la propiocepción. Para la fuerza, apoyan el trabajo concéntrico y excéntrico juntos, no solo el excéntrico. No fijan una dosis óptima: piden más investigación sobre número de ejercicios y resistencia.",
+    "La calidad de la evidencia es, en general, baja o muy baja. Los autores señalan fallos de método y de descripción en los estudios. Eso limita las recomendaciones que pueden hacer. La ficha se basa sobre todo en el resumen, porque el informe completo tiene 389 páginas."
+   ]
+  },
+  {
+   "id": "ejercicio-espondiloartritis-axial-2026",
+   "seccion": "ejercicio",
+   "subtema": "Espondiloartritis",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Prescripción de ejercicio en la espondiloartritis axial: revisión sistemática y metaanálisis",
+   "titulo_original": "Exercise prescription for axial spondyloarthritis: a systematic review and meta-analysis of randomized controlled trials",
+   "autores": "Yu C, Guo L, Gao X, Shen X, Ma X, Li J, Wu W, Cai J",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1783569/full",
+   "añadido": "2026-12-27",
+   "mini": "El ejercicio redujo la actividad de la enfermedad (BASDAI: DME −0,75; IC 95 % −1,19 a −0,31) y mejoró la función (BASFI: DME −0,37). Son 15 ensayos con 1.699 pacientes, con certeza baja en la mayoría de medidas.",
+   "claves": [
+    "Analiza si el ejercicio mejora la espondiloartritis axial frente a la atención convencional. Mide actividad de la enfermedad, función, movilidad de la columna, expansión torácica y fatiga. También intenta concretar qué dosis se está usando.",
+    "Revisión sistemática con metaanálisis de 15 ensayos aleatorizados y 1.699 pacientes de ocho países. La búsqueda llega a septiembre de 2025 y está registrada en PROSPERO. Hay ejercicio cardiorrespiratorio, de fuerza, combinado, de alta intensidad y de cuerpo y mente, como yoga o baduanjin. Lo habitual fueron sesiones de 30-60 minutos, 2-3 veces por semana, durante 8 a 24 semanas.",
+    "Bajó la actividad de la enfermedad en BASDAI (DME −0,75) y en ASDAS (DME −0,91; IC 95 % −1,54 a −0,29). Mejoraron la función en BASFI (DME −0,37; IC 95 % −0,47 a −0,26) y la movilidad en BASMI (DME −0,26; IC 95 % −0,49 a −0,04). La expansión torácica aumentó (DME 0,35; IC 95 % 0,04 a 0,65). La fatiga también bajó, con una DME de −0,53.",
+    "Apoya incluir ejercicio individualizado como parte del tratamiento habitual. El rango más usado sirve de punto de partida: 2-3 días por semana y 30-60 minutos. Tanto el ejercicio de cuerpo y mente (DME −0,70) como el de alta intensidad (−0,77) redujeron el BASDAI. Eso deja margen para elegir según la preferencia del paciente.",
+    "La heterogeneidad fue muy alta en BASDAI (I²=89,3 %) y ASDAS (I²=86,3 %). La certeza es moderada solo para BASMI; el resto es baja o muy baja. No se pudo cegar a los participantes y hay señales de sesgo de publicación en BASFI y expansión torácica. El seguimiento no pasó de 52 semanas."
+   ]
+  },
+  {
+   "id": "cinta-antigravedad-protesis-cadera-2026",
+   "seccion": "ejercicio",
+   "subtema": "Cadera",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Cinta antigravedad tras prótesis total de cadera: efecto en fuerza, movilidad y función",
+   "titulo_original": "Effects of Anti-Gravity Treadmill Training on Functional Outcomes After Total Hip Arthroplasty: A Randomized Controlled Trial",
+   "autores": "Dolusic I, Bazdaric K, Segulja S, Starcevic Klasan G, Vlahovic H, Miletic B, Vuckovic M",
+   "revista": "Acta Medica Academica",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13641026",
+   "añadido": "2026-12-27",
+   "mini": "Añadir cinta antigravedad no mejoró la fuerza de abductores (34,5 frente a 35,0 Nm; p=0,558). Solo hubo ventaja en la abducción de cadera: 32,5° frente a 25,0° (p=0,044).",
+   "claves": [
+    "Estudia si caminar en cinta antigravedad aporta algo a la rehabilitación tras una prótesis total de cadera. El resultado principal es la fuerza de los abductores. También mide movilidad, dolor y pruebas funcionales a los tres meses de la operación.",
+    "Ensayo aleatorizado abierto en un solo centro, con 34 pacientes que terminaron: 18 con cinta y 16 en el grupo control. Los dos grupos hicieron 15 sesiones diarias en tres semanas. Cada sesión tenía 25 minutos de ejercicio individual, 25 de electroestimulación del cuádriceps y 25 de hidroterapia. El grupo experimental sumó 20 minutos de cinta antigravedad, así que entrenó 95 minutos en vez de 75.",
+    "No hubo diferencia en la fuerza de abductores entre grupos. La abducción de cadera fue mayor con la cinta (p=0,044). El TUG quedó en 5,35 frente a 6,50 segundos, sin llegar a ser significativo (p=0,051). Tampoco hubo diferencias en la marcha rápida de 40 metros (p=0,125) ni en el dolor (p=0,388). Ambos grupos mejoraron en todo menos en el dolor, que ya era bajo.",
+    "El programa de ejercicio, electroestimulación e hidroterapia ya consigue la mejora principal. La cinta antigravedad no fue superior en fuerza ni en función. Con estos datos no parece un equipo imprescindible en esta fase. Los autores piden probar otros niveles de descarga y muestras mayores.",
+    "La muestra es pequeña y de un solo centro. No hubo cegamiento de pacientes, terapeutas ni evaluadores. No se analizó por intención de tratar ni se corrigió por comparaciones múltiples, así que la ventaja en abducción puede deberse al azar. El grupo de la cinta entrenó 20 minutos más por sesión."
+   ]
+  },
+  {
    "id": "tens-dosis-artrosis-rodilla-2026",
    "seccion": "electroterapia",
    "subtema": "TENS",
