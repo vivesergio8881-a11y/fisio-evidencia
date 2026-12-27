@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "epi-vs-puncion-elevador-escapula-2023",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Electrólisis percutánea frente a punción seca profunda en puntos gatillo del elevador de la escápula",
+   "titulo_original": "Efficacy of Deep Dry Needling versus Percutaneous Electrolysis in Ultrasound-Guided Treatment of Active Myofascial Trigger Points of the Levator Scapulae in Short-Term: A Randomized Controlled Trial",
+   "autores": "Benito-de-Pedro AI, Becerro-de-Bengoa-Vallejo R, Losa-Iglesias ME, Rodríguez-Sanz D, Calvo-Lobo C, Benito-de-Pedro M",
+   "revista": "Life",
+   "anio": "2023",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2075-1729/13/4/939",
+   "añadido": "2026-12-27",
+   "mini": "A los 14 días el dolor bajó de forma parecida: de 6,77 a 2,77 con electrólisis y de 6,80 a 3,00 con punción seca (p=0,650). La electrólisis dolió más durante la sesión: 6,54 frente a 4,54 (p=0,002).",
+   "claves": [
+    "Compara la electrólisis percutánea y la punción seca profunda, ambas ecoguiadas, en puntos gatillo activos del elevador de la escápula. Los pacientes tenían dolor cervical inespecífico de más de tres meses. Mide sobre todo la intensidad del dolor a corto plazo.",
+    "Ensayo aleatorizado simple ciego con 52 personas analizadas, 26 por grupo. Se hizo una sola sesión. En la electrólisis se usó corriente galvánica de 1,5 mA, con 3 a 5 aplicaciones de 5 segundos. En la punción seca se limitó a 4 respuestas de espasmo local. Se midió al acabar, a las 72 horas y a los 14 días.",
+    "El dolor bajó en los dos grupos y no hubo diferencias en ningún momento. El dolor tras la punción fue similar: 0,42 con electrólisis y 0,88 con punción a las 72 horas (p=0,061). La discapacidad cervical a los 14 días tampoco fue distinta (15,7 % frente a 14 %; p=0,639). El umbral de dolor a la presión fue parecido entre grupos en todas las mediciones. No se registraron efectos adversos.",
+    "Para puntos gatillo del elevador de la escápula, añadir corriente galvánica no dio ventaja frente a la punción seca sola en dos semanas. Como la electrólisis duele más durante la sesión, la punción seca puede tolerarse mejor. La elección puede depender de la tolerancia del paciente y del material disponible. El resultado no se puede trasladar a la EPI en tendones, porque aquí se trató músculo.",
+    "Fue una sola sesión y el seguimiento duró 14 días. No hubo grupo sin tratamiento, así que parte de la mejoría puede ser natural. La dosis no estaba igualada entre técnicas. La COVID-19 redujo la captación y la muestra es pequeña."
+   ]
+  },
+  {
+   "id": "microcorrientes-funcion-muscular-mayores-2017",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Ensayo clínico aleatorizado doble ciego",
+   "titulo": "Microcorrientes de corta duración para mejorar la función muscular en personas mayores",
+   "titulo_original": "Short-term microcurrent electrical neuromuscular stimulation to improve muscle function in the elderly: A randomized, double-blinded, sham-controlled clinical trial",
+   "autores": "Kwon DR, Kim J, Kim Y, An S, Kwak J, Lee S, Park S, Choi YH, Lee YK, Park JW",
+   "revista": "Medicine (Baltimore)",
+   "anio": "2017",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5500099",
+   "añadido": "2026-12-27",
+   "mini": "Una aplicación de 40 minutos a 25 μA mejoró la prensión (p=0,01) y las elevaciones de talón (p=0,006) en mayores sanos. Con el aparato simulado, las elevaciones de talón empeoraron (p=0,02).",
+   "claves": [
+    "Estudia si las microcorrientes mejoran a corto plazo la fuerza, la resistencia y la actividad muscular en personas mayores sanas. Mide la fuerza de prensión, la electromiografía y las elevaciones de talón. Compara el aparato real con uno simulado.",
+    "Ensayo aleatorizado doble ciego hecho en un hospital de Seúl en 2016. Participaron 38 personas de 65 años o más, 19 por grupo. La edad media fue de 73,7 años en el grupo real y 77,2 en el simulado. Se aplicaron 25 μA a 8 Hz durante 40 minutos en 8 puntos del brazo y la pierna dominantes. La polaridad cambiaba cada 3 segundos.",
+    "La fuerza de prensión aumentó con microcorrientes (p=0,01) y no cambió con el aparato simulado. Las elevaciones de talón subieron en el grupo real (p=0,006) y bajaron en el simulado (p=0,02), con diferencia entre grupos (p<0,001). La señal electromiográfica bajó en el grupo real (p=0,003), también con diferencia entre grupos (p=0,002). Las medias están en las tablas: cifras en el artículo.",
+    "Apunta a un posible efecto inmediato de las microcorrientes sobre la función muscular en mayores. Los autores hablan de un papel parcial, no de un tratamiento principal. No sustituye al ejercicio de fuerza, que aquí no se comparó. La dosis descrita es concreta y se puede reproducir.",
+    "La muestra es pequeña y no hubo seguimiento, así que no se sabe cuánto dura el efecto. Eran personas sanas, no pacientes con sarcopenia. Los autores reconocen que 40 minutos pueden ser poco y que su definición de mayor sano no es clara. El grupo simulado tenía de media 3,5 años más."
+   ]
+  },
+  {
+   "id": "ecografia-musculos-respiratorios-fiabilidad-2023",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Revisión sistemática",
+   "titulo": "Fiabilidad y validez de la ecografía para medir los músculos respiratorios en personas no hospitalizadas",
+   "titulo_original": "Reliability and validity of ultrasonography in evaluating the thickness, excursion, stiffness, and strain rate of respiratory muscles in non-hospitalized individuals: a systematic review",
+   "autores": "Zhou EF, Fu SN, Huang C, Huang XP, Wong AYL",
+   "revista": "BMC Oral Health",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10693145",
+   "añadido": "2026-12-27",
+   "mini": "En 24 estudios con 787 personas, medir el grosor del diafragma derecho en modo B fue fiable en el mismo día en dolor lumbar (CCI>0,7). La evidencia es moderada para esa medida y baja o muy baja para la mayoría.",
+   "claves": [
+    "Revisa si la ecografía mide bien los músculos respiratorios fuera del hospital. Incluye diafragma, intercostales y músculos abdominales. Valora el grosor, la excursión, la rigidez y la velocidad de deformación.",
+    "Revisión sistemática con búsqueda en cinco bases de datos hasta mayo de 2022. Incluye 24 estudios y 787 participantes de 12 a 70 años. De ellos, 603 eran sanos, 73 tenían dolor lumbar, 63 EPOC y 48 escoliosis idiopática del adolescente. La calidad se valoró con COSMIN y la certeza con un GRADE adaptado. No se pudo hacer metaanálisis.",
+    "Hay evidencia moderada de buena fiabilidad intraevaluador en el mismo día para el grosor del diafragma derecho en modo B en dolor lumbar (CCI>0,7). También la hay entre días para la excursión del diafragma derecho en modo M. La excursión se relacionó con el FEV1 o la FVC en sanos, con evidencia alta (r≥0,3). Un estudio de elastografía dio un CCI de 0,93 para la rigidez del diafragma derecho.",
+    "Para seguir a un paciente, las medidas mejor respaldadas son el grosor en modo B y la excursión en modo M del diafragma derecho. Conviene que repita la medida el mismo evaluador. Los autores aconsejan que cada profesional compruebe su propia fiabilidad antes de usarla. Esto interesa tanto en respiratorio como en dolor lumbar.",
+    "Los estudios eran muy distintos entre sí y con muestras pequeñas. La mayoría tenía una calidad metodológica dudosa. Ningún estudio analizó la sensibilidad al cambio, es decir, si la ecografía detecta bien la mejora tras un tratamiento. La mayoría de participantes eran personas sanas."
+   ]
+  },
+  {
+   "id": "ecografia-isquiotibiales-proximales-2026",
+   "seccion": "ecografia",
+   "subtema": "Exploración de tendón y músculo",
+   "tipo": "Revisión narrativa",
+   "titulo": "Ecografía musculoesquelética de los isquiotibiales proximales en la tuberosidad isquiática",
+   "titulo_original": "Diagnostic Musculoskeletal Ultrasound in the Evaluation of the Proximal Hamstrings at the Ischial Tuberosity",
+   "autores": "Manske RC, Wolfe C, Page P, Voight M",
+   "revista": "International Journal of Sports Physical Therapy",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13046448",
+   "añadido": "2026-12-27",
+   "mini": "Describe cómo explorar el origen isquiotibial con sonda lineal de 5-15 MHz. Da como referencia un grosor de 4-6 mm para el tendón conjunto y de 5-7 mm para el semimembranoso.",
+   "claves": [
+    "Explica el uso de la ecografía en las lesiones de los isquiotibiales proximales. Repasa la anatomía, los patrones de lesión y la técnica de exploración. Está escrito para profesionales de la rehabilitación.",
+    "Es una revisión clínica descriptiva, no un estudio con pacientes. Propone explorar en decúbito lateral, con la cadera algo flexionada y la rodilla en flexión ligera, o en prono. Usa una sonda lineal de 5-15 MHz, o cónvex si hace falta más profundidad. Se parte de la tuberosidad isquiática y se explora en eje largo y corto, comparando con el otro lado.",
+    "El tendón normal tiene fibras paralelas y uniformes, sin líquido ni zonas de discontinuidad. En la tendinopatía aparece engrosado, con zonas hipoecoicas cerca de la entesis y pérdida del patrón fibrilar. En la rotura parcial hay un defecto focal anecoico o hipoecoico. En la avulsión se ve separación del hueso, retracción y líquido o hematoma. El nervio ciático se localiza lateral y profundo al tendón conjunto.",
+    "Ayuda a distinguir tendinopatía, rotura parcial y rotura completa antes de planificar la carga. Permite explorar en movimiento y repetir la prueba para seguir la evolución. También sirve para guiar la punción seca. Localizar el ciático debería formar parte de la rutina.",
+    "No aporta datos propios de precisión diagnóstica ni de fiabilidad. La técnica depende mucho de la experiencia de quien explora. El hueso y las calcificaciones generan artefactos, y la profundidad es un problema en algunos pacientes. En casos complejos del origen isquiotibial sigue haciendo falta la resonancia."
+   ]
+  },
+  {
    "id": "de-quervain-isometrico-pulgar-2023",
    "seccion": "tendinopatias",
    "subtema": "De Quervain",
