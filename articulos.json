@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-26",
-  "proxima": "2026-12-27"
+  "ultima": "2026-12-27",
+  "proxima": "2026-12-28"
  },
  "articulos": [
+  {
+   "id": "tens-dosis-artrosis-rodilla-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Dosis de TENS en la artrosis de rodilla: ¿qué parámetros influyen en el dolor?",
+   "titulo_original": "Dose-response effects of transcutaneous electrical nerve stimulation for knee osteoarthritis: A systematic review and meta-analysis",
+   "autores": "Bueno-López S, Jordán-López J, Arguisuelas MD, Ferrer-Sargues FJ, Biviá-Roig G, Benavent-Caballer V, Badenes-Ribera L, Amer-Cuenca JJ, Lisón JF",
+   "revista": "Osteoarthritis and Cartilage Open",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12992102/",
+   "añadido": "2026-12-27",
+   "mini": "Las sesiones de TENS de 40 minutos o más redujeron el dolor (d=0,465), y las más cortas no (d=−0,013). Con los 36 ensayos juntos, el efecto no fue significativo (d=0,169; p=0,074).",
+   "claves": [
+    "Revisa si el TENS alivia el dolor de la artrosis de rodilla. También analiza si el resultado cambia según la frecuencia, la intensidad, la duración y el número de sesiones. Los autores fijaron antes cuatro criterios de dosis: más de 10 Hz, intensidad sensitiva sin contracción, al menos 40 minutos y al menos 10 sesiones.",
+    "Revisión sistemática con metaanálisis de efectos aleatorios, registrada en PROSPERO. Reúne 36 ensayos aleatorizados con 2.518 participantes, de los que 1.116 recibieron TENS. La edad media fue de 62,5 años y el 77,9 % eran mujeres. Solo 6 de los 36 ensayos cumplían los cuatro criterios de dosis.",
+    "El efecto global no fue significativo: d=0,169 (IC 95 % −0,017 a 0,355). Al quitar dos resultados extremos pasó a 0,161 (IC 95 % 0,011 a 0,312; p=0,036). Frente a control o placebo el efecto fue de 0,495 (IC 95 % 0,277 a 0,713), y frente a otros tratamientos activos no hubo diferencia (−0,041). La duración de la sesión fue el único parámetro que cambió el resultado (p=0,001); frecuencia, intensidad y número de sesiones no lo hicieron.",
+    "Si se usa TENS en artrosis de rodilla, los datos orientan a sesiones de 40 minutos o más. El TENS supera al placebo, pero no a otros tratamientos activos. Eso encaja con usarlo como complemento y no como sustituto. Los autores piden aplicar los parámetros con fidelidad y describirlos completos.",
+    "El 47 % de los ensayos tenía alto riesgo de sesgo y la heterogeneidad fue alta (I²=83,9 %). Hay señales de sesgo de publicación: al corregirlo, el efecto dejó de ser significativo (p=0,803). El análisis por dosis es secundario o exploratorio. Solo se agrupó el dolor, no la función, y se dio prioridad al dolor en reposo sobre el dolor al moverse."
+   ]
+  },
+  {
+   "id": "nmes-artrosis-rodilla-metaanalisis-2026",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Electroestimulación neuromuscular en la artrosis de rodilla: dolor, discapacidad, fuerza y función",
+   "titulo_original": "Neuromuscular Electrical Stimulation for Knee Osteoarthritis: A Meta-analysis of Randomized Controlled Trials Evaluating Pain, Disability, Muscle Strength, and Functional Performance",
+   "autores": "Samarkandi WO, Mesri HE, Alqahtani FKM, Alanazi RN, Alqahtani STM, Tarabishi MM, et al.",
+   "revista": "Orthopedic Reviews",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537660/",
+   "añadido": "2026-12-27",
+   "mini": "Añadir NMES al ejercicio redujo más el dolor que el ejercicio solo (g=−0,63; IC 95 % −1,03 a −0,22). Al juntar todos los comparadores no hubo mejora clara en dolor, discapacidad ni fuerza.",
+   "claves": [
+    "Evalúa la electroestimulación neuromuscular (NMES), sola o con ejercicio, en adultos con artrosis de rodilla. Mide dolor, discapacidad, fuerza del cuádriceps y pruebas funcionales. También comprueba si el efecto cambia según con qué se compara.",
+    "Revisión sistemática con metaanálisis de efectos aleatorios y búsqueda hasta el 20 de abril de 2026. Incluye 8 ensayos aleatorizados, publicados entre 2012 y 2025 en seis países. Cada ensayo tenía entre 41 y 100 participantes, la mayoría mujeres. Los protocolos variaban: por ejemplo, 50 Hz 20 minutos 5 días por semana, o 80 Hz 2 días por semana durante 8 semanas.",
+    "En dolor (4 ensayos), el efecto global fue nulo: g=−0,13 (IC 95 % −1,18 a 0,93). NMES más ejercicio superó al ejercicio solo (g=−0,63). En cambio, frente a otras modalidades físicas o atención habitual el resultado favoreció al comparador (g=0,56; IC 95 % 0,09 a 1,02). En fuerza del cuádriceps no hubo diferencia clara (g=0,24; IC 95 % −0,33 a 0,82). El TUG mejoró 0,51 segundos, pero un solo ensayo aportó el 98,9 % del peso.",
+    "La NMES tiene más sentido añadida a un programa de ejercicio que en lugar de él. No conviene esperar por sistema más fuerza o mejor marcha solo por poner corriente. La mejora del TUG es pequeña y depende de un único estudio. No hay un protocolo de parámetros claramente superior.",
+    "Son pocos ensayos y casi todos pequeños. Solo 1 tenía bajo riesgo de sesgo; 5 generaban algunas dudas y 2 tenían riesgo alto. Protocolos, comparadores y medidas eran muy distintos entre sí. El seguimiento fue corto y no se evaluó el sesgo de publicación."
+   ]
+  },
+  {
+   "id": "neuromodulacion-mediano-fuerza-prension-2026",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Neuromodulación percutánea ecoguiada del nervio mediano: dos protocolos y su efecto en la fuerza de prensión",
+   "titulo_original": "Comparison of Two Ultrasound-Guided Percutaneous Neuromodulation Protocols Applied to the Median Nerve on Maximal Handgrip Strength in Healthy Adults: A Randomized Clinical Trial",
+   "autores": "Barbosa da Silva HM, Valera-Garrido F, Minaya-Muñoz F, Álvarez-Prats D, Lapuente-Hernández D, Herrero P, Carcasona-Otal A, Carvajal-Fernández Ó",
+   "revista": "Neuromodulation: Technology at the Neural Interface",
+   "anio": "2026",
+   "fuente": "Zaguán, repositorio de la Universidad de Zaragoza (acceso libre)",
+   "url": "https://zaguan.unizar.es/record/170472?ln=en",
+   "añadido": "2026-12-27",
+   "mini": "Una sola sesión no cambió la fuerza de prensión: −0,20 kg con 10 Hz y +0,14 kg con 100 Hz (p=0,592). El dolor durante la técnica fue bajo: 1,56 y 2,00 sobre 10.",
+   "claves": [
+    "Compara dos protocolos de neuromodulación percutánea ecoguiada sobre el nervio mediano. Quiere saber si una sesión aumenta de inmediato la fuerza máxima de prensión. También mide el dolor durante la técnica.",
+    "Ensayo aleatorizado con triple ciego (evaluador, participantes y estadístico) en 86 adultos sanos, 43 por grupo. La edad media fue de 30,9 años. Protocolo 1: 10 Hz, 250 µs, 10 segundos de corriente y 10 de pausa, 10 ciclos. Protocolo 2: 100 Hz, 350 µs, 5 segundos de corriente y 55 de pausa, 5 ciclos. La aguja, de 0,30 × 30 mm, se colocó junto al nervio, unos 5 cm por encima del epicóndilo medial.",
+    "Con 10 Hz la fuerza pasó de 40,09 a 39,89 kg. Con 100 Hz pasó de 42,19 a 42,33 kg. No hubo diferencias en el tiempo (p=0,921) ni entre protocolos a lo largo del tiempo (p=0,592). El dolor tampoco fue distinto entre grupos (p=0,068).",
+    "En personas sanas, una sesión sobre el mediano no da más fuerza de prensión inmediata. Ninguno de los dos protocolos destaca sobre el otro. La técnica se toleró bien, con dolor bajo. El estudio no dice nada sobre pacientes con dolor o debilidad, que habría que estudiar aparte.",
+    "No hubo grupo placebo ni control sin tratamiento. Fue una sola sesión y sin seguimiento. Los participantes eran jóvenes, sanos y activos, con poco margen de mejora. No se registraron los efectos adversos de forma sistemática y no se dan intervalos de confianza."
+   ]
+  },
+  {
+   "id": "puncion-seca-manipulacion-codo-dunning-2024",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado multicéntrico",
+   "titulo": "Punción seca del tendón y manipulación añadidas a fisioterapia multimodal en la tendinopatía lateral de codo",
+   "titulo_original": "Percutaneous tendon dry needling and thrust manipulation as an adjunct to multimodal physical therapy in patients with lateral elbow tendinopathy: A multicenter randomized clinical trial",
+   "autores": "Dunning J, Mourad F, Bliton P, Charlebois C, Gorby P, Zacharko N, Layson B, Maselli F, Young I, Fernández-de-las-Peñas C",
+   "revista": "Clinical Rehabilitation",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11348637/",
+   "añadido": "2026-12-27",
+   "mini": "A los 3 meses, añadir punción seca eléctrica y manipulación mejoró la escala PRTEE 15 puntos más que la fisioterapia sola (IC 95 % 10,6 a 19,4). El 72,6 % dejó la medicación para el dolor, frente al 38,6 %.",
+   "claves": [
+    "Estudia si añadir punción seca con corriente y manipulación articular mejora un programa de fisioterapia para la tendinopatía lateral de codo. El programa base incluía ejercicio, movilización y ultrasonido. El resultado principal es la escala PRTEE de dolor y discapacidad (0-100).",
+    "Ensayo aleatorizado en 13 clínicas de 9 estados de EE. UU. con 143 pacientes: 73 con punción y manipulación añadidas y 70 con fisioterapia sola. Se hicieron hasta 8 sesiones en 4 semanas. Ambos grupos recibieron ejercicio excéntrico, estiramientos, movilización de Mulligan, fricción transversa y ultrasonido. El grupo experimental sumó 20 minutos de punción seca eléctrica, más manipulación de codo, muñeca y C5-C6. A los 3 meses completaron 140.",
+    "La diferencia en PRTEE a favor del grupo experimental fue de 6,1 puntos a la semana, 7,2 a las 4 semanas y 15,0 a los 3 meses (p<0,001). El dolor bajó 2 puntos más sobre 10 a los 3 meses (IC 95 % 1,5 a 2,6). El 78 % notó una mejoría importante, frente al 36 % del grupo de fisioterapia sola. Tras la punción, el 43,8 % tuvo dolor y el 17,8 % hematomas leves, sin efectos graves.",
+    "El paquete de punción eléctrica más manipulación aportó un beneficio añadido a los 3 meses. El número necesario a tratar fue de 1,9 para lograr un 50 % de mejora en PRTEE. No se puede separar cuánto aporta la punción y cuánto la manipulación. Conviene avisar al paciente del dolor posterior a la punción.",
+    "No hubo punción placebo ni cegamiento de pacientes y terapeutas. El grupo experimental recibió más tratamiento, lo que puede influir en el resultado. El seguimiento terminó a los 3 meses. Todos los terapeutas venían del mismo programa de posgrado, dirigido por el primer autor."
+   ]
+  },
   {
    "id": "tens-trabert-cervicalgia-estudiantes-2026",
    "seccion": "electroterapia",
