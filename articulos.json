@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "estimulacion-baja-frecuencia-hombro-hemiplejico-2025",
+   "seccion": "electroterapia",
+   "subtema": "Varias corrientes",
+   "tipo": "Metaanálisis",
+   "titulo": "Estimulación eléctrica de baja frecuencia en el hombro doloroso hemipléjico",
+   "titulo_original": "The effectiveness of low-frequency electrical stimulation in treating hemiplegic shoulder pain: a systematic review and meta-analysis",
+   "autores": "Qin T, Hu T, Dan Y, Qiu C, Chen M, Kong F, Huang S, Zhai Z, Xu Y, Sun T",
+   "revista": "Frontiers in Neurology",
+   "anio": "2025",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1574338/full",
+   "añadido": "2026-12-28",
+   "mini": "En 8 ensayos con 341 personas, la estimulación redujo el dolor (DME -0,68; IC 95 %: -1,18 a -0,18; p=0,006). La certeza de la evidencia sobre el dolor fue baja.",
+   "claves": [
+    "Revisa si la estimulación eléctrica de baja frecuencia alivia el dolor de hombro tras un ictus. Incluye NMES, TENS y estimulación funcional, entre otras. También analiza la función motora del brazo con la escala Fugl-Meyer.",
+    "Revisión sistemática con metaanálisis de 8 ensayos aleatorizados y 341 participantes, registrada en PROSPERO. Se comparó con placebo, rehabilitación convencional u otras intervenciones de rehabilitación. Los autores hicieron subgrupos por tipo de corriente y por duración.",
+    "El dolor bajó más con estimulación, aunque con mucha variación entre estudios (I²=76 %). En los subgrupos, la NMES redujo el dolor (DME -0,89; p<0,001) y la TENS no mostró un efecto claro (DME -0,33; p=0,53). La diferencia entre ambas no fue significativa (p=0,31). Con más de 1 hora la DME fue de -1,16, y con 1 hora o menos, de -0,48. La función motora subió 8,50 puntos, pero ese dato depende de un estudio de peor calidad.",
+    "La estimulación puede añadirse a la rehabilitación para el dolor del hombro hemipléjico. Los datos apuntan más hacia la NMES que hacia la TENS, sin demostrar que una sea mejor. No conviene prometer mejora motora con estos resultados.",
+    "Son pocos ensayos, con muestras pequeñas y resultados muy variables. No hay acuerdo sobre la frecuencia ni la duración óptimas. El artículo da cifras distintas para la función motora al excluir el estudio dudoso, según el apartado que se lea. Por eso ese resultado debe tomarse con cautela."
+   ]
+  },
+  {
+   "id": "puncion-seca-realidad-virtual-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Realidad virtual inmersiva durante la punción seca para reducir el dolor del procedimiento",
+   "titulo_original": "Immediate and Short-Term Effects of Nature-Based Immersive Virtual Reality During Dry Needling: A Single-Blinded Randomized Controlled Trial",
+   "autores": "Martín-San Agustín R, Gadea-Blázquez A, Millán-Magariños E, Escriche-Escuder A, Tronchoni-Crespo B, Guerra-Armas J",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre, PDF)",
+   "url": "https://mdpi-res.com/d_attachment/jcm/jcm-15-05683/article_deploy/jcm-15-05683.pdf",
+   "añadido": "2026-12-28",
+   "mini": "El dolor justo después de la punción fue de 4,6 sobre 10 con realidad virtual y de 6 sin ella (p=0,032). A la hora, a las 6 y a las 24 horas ya no hubo diferencias.",
+   "claves": [
+    "Estudia si unas gafas de realidad virtual con escenas de naturaleza reducen el dolor de la punción seca. La punción se hizo en un punto gatillo latente del vasto medial. Mide la intensidad del dolor y el umbral de dolor a la presión.",
+    "Ensayo aleatorizado simple ciego con 40 adultos jóvenes sanos, de unos 22 años. Un grupo (21) recibió solo punción y el otro (19) punción con realidad virtual. Se usó la técnica de Hong con aguja de 0,30 × 40 mm, un máximo de 20 inserciones y un minuto de aplicación. Las gafas mostraban una pradera y guiaban la respiración.",
+    "La diferencia de dolor inmediato fue de 1,34 puntos (IC 95 %: 0,11 a 2,56). Después el dolor bajó en ambos grupos y se igualó. El umbral de dolor a la presión no fue distinto en ningún momento (p>0,05). No hubo efectos adversos más allá de la molestia esperada.",
+    "Puede ser una ayuda para pacientes que toleran mal la aguja, solo durante el procedimiento. No cambió el dolor posterior ni la sensibilidad a la presión. No sustituye a explicar la técnica ni a ajustar la dosis de punción.",
+    "Los participantes eran jóvenes sin dolor, así que falta probarlo en pacientes. El grupo de control no tuvo música, respiración guiada ni otra distracción, y no se sabe qué parte funciona. No se midieron la ansiedad ni el miedo. Tampoco se contaron las respuestas de espasmo local."
+   ]
+  },
+  {
+   "id": "isometricos-tendinopatia-metaanalisis-2020",
+   "seccion": "tendinopatias",
+   "subtema": "Ejercicio",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicio isométrico en tendinopatías: no supera al isotónico",
+   "titulo_original": "Effectiveness of isometric exercise in the management of tendinopathy: a systematic review and meta-analysis of randomised trials",
+   "autores": "Clifford C, Challoumas D, Paul L, Syme G, Millar NL",
+   "revista": "BMJ Open Sport & Exercise Medicine",
+   "anio": "2020",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7406028/",
+   "añadido": "2026-12-28",
+   "mini": "En 10 ensayos con 294 personas, el isométrico no fue mejor que el isotónico ni al momento ni hasta las 12 semanas. En tendinopatía rotuliana, el alivio inmediato fue similar (p=0,19).",
+   "claves": [
+    "Revisa si el ejercicio isométrico reduce más el dolor que otras opciones en las tendinopatías. Lo compara con ejercicio isotónico, hielo, ningún tratamiento y la combinación de isométrico e isotónico. Analiza el efecto inmediato tras una sesión y el efecto a corto plazo.",
+    "Revisión sistemática con metaanálisis de 10 ensayos aleatorizados y 294 participantes. Está registrada en PROSPERO. El efecto inmediato se midió unos 45 minutos después de una sesión. Solo se pudieron agrupar tres estudios de tendinopatía rotuliana.",
+    "Al agrupar los tres estudios rotulianos no hubo diferencia entre isométrico e isotónico en el dolor inmediato (p=0,19). Los resultados por estudio fueron muy dispares: uno halló 4,3 puntos menos de dolor con isométrico y otro ninguna ventaja. En un ensayo, combinar ambos tipos redujo el dolor 1,3 puntos más que el isotónico solo. En la tendinopatía aguda del manguito, el isométrico no superó al hielo a corto plazo.",
+    "El isométrico no debe venderse como analgésico fiable para cualquier tendón. Puede usarse como un paso dentro de una carga progresiva si al paciente le alivia. Probarlo en consulta y ver la respuesta individual es más útil que pautarlo por norma.",
+    "La evidencia fue en su mayoría limitada (nivel 3). Hay pocos estudios, con tendones, cargas y medidas distintas. La mayoría no tuvo un grupo sin tratamiento, así que no se puede separar la evolución natural. No se evaluó formalmente el sesgo de publicación."
+   ]
+  },
+  {
+   "id": "ejercicio-dosis-inestabilidad-tobillo-2025",
+   "seccion": "ejercicio",
+   "subtema": "Tobillo",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicio en la inestabilidad crónica de tobillo: efecto y dosis",
+   "titulo_original": "Effects and dosage of exercise therapy on functional outcomes in chronic ankle instability: a systematic review and meta-analysis",
+   "autores": "Liu Y, Song Q, Wang D, et al.",
+   "revista": "BMC Sports Science, Medicine and Rehabilitation",
+   "anio": "2025",
+   "fuente": "Springer (acceso libre)",
+   "url": "https://link.springer.com/article/10.1186/s13102-025-01404-y",
+   "añadido": "2026-12-28",
+   "mini": "En 26 ensayos con 1.032 personas, el ejercicio mejoró la estabilidad percibida 4,59 puntos en el CAIT (IC 95 %: 4,16 a 5,03). En la función deportiva (FAAM-S) la mejora fue de 11,86 puntos, con certeza muy baja.",
+   "claves": [
+    "Analiza cuánto mejora la función con ejercicio en la inestabilidad crónica de tobillo. También explora qué duración, frecuencia y tipo de programa dan mejor resultado. Usa cuestionarios que rellena el paciente: CAIT, FAAM y FADI.",
+    "Revisión sistemática con metaanálisis de 26 ensayos aleatorizados y 1.032 participantes, registrada en PROSPERO. Incluyó equilibrio, fuerza, propiocepción, trabajo neuromuscular, tai chi y programas combinados. Los autores contaron también la terapia manual. Se comparó con no intervenir, placebo o atención habitual.",
+    "El CAIT subió 4,59 puntos y la FAAM de vida diaria 7,71 (IC 95 %: 6,36 a 9,05), ambos con certeza moderada. La FAAM deportiva subió 11,86 (IC 95 %: 7,86 a 15,85). En los subgrupos, los programas combinados lograron los mayores cambios en la FAAM: 12,30 puntos en vida diaria y 20,50 en deporte.",
+    "Respalda pautar ejercicio en la inestabilidad crónica. Un programa que combine equilibrio, fuerza y trabajo neuromuscular es una opción razonable cuando el objetivo es volver al deporte. Los datos de dosis orientan, pero no fijan una pauta exacta.",
+    "Los programas, las medidas y la supervisión variaron mucho entre estudios. Las muestras eran pequeñas y el cegamiento insuficiente. Los subgrupos de dosis son exploratorios y se basan en pocos ensayos. Faltan datos a largo plazo."
+   ]
+  },
+  {
    "id": "ifc-tens-subacromial-2023",
    "seccion": "electroterapia",
    "subtema": "Interferenciales",
