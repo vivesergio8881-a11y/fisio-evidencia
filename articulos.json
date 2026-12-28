@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-27",
-  "proxima": "2026-12-28"
+  "ultima": "2026-12-28",
+  "proxima": "2026-12-29"
  },
  "articulos": [
+  {
+   "id": "ifc-tens-subacromial-2023",
+   "seccion": "electroterapia",
+   "subtema": "Interferenciales",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Corrientes interferenciales y TENS en el síndrome subacromial: sin beneficio añadido al calor y el ejercicio",
+   "titulo_original": "Efficacy of Interferential Current Therapy in Patients Diagnosed with Subacromial Impingement Syndrome",
+   "autores": "Tugay M, Kul A",
+   "revista": "Eurasian Journal of Medicine",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10724834/",
+   "añadido": "2026-12-28",
+   "mini": "Los tres grupos mejoraron, pero sin diferencias entre interferenciales, TENS e interferencial simulada en dolor, movilidad ni función (p>0,05). En el último control, el DASH fue de 41,3, 42,9 y 48,3 puntos (p=0,855).",
+   "claves": [
+    "Estudia si añadir corrientes interferenciales al calor y al ejercicio mejora el síndrome subacromial. Las compara con TENS y con una interferencial simulada. Mide movilidad, dolor (EVA), función (DASH) y calidad de vida.",
+    "Ensayo prospectivo, aleatorizado y controlado con 52 pacientes diagnosticados por historia, exploración y resonancia. Hubo 17 con interferenciales, 18 con TENS y 17 con interferencial simulada. Todos recibieron compresa caliente y el mismo programa de ejercicio: 15 sesiones en 3 semanas. La TENS se aplicó a 95 Hz con pulsos de 20 a 60 μs. En la interferencial, el artículo indica 80-150 Hz.",
+    "Los tres grupos mejoraron respecto al inicio (p<0,05). Con interferenciales, el DASH bajó de 62 a 41,3 puntos (p<0,001). Entre grupos no hubo diferencias en movilidad, dolor ni DASH en ninguna medición. Una de las medidas de dolor quedó al final en 4,6 con interferenciales, 4,9 con TENS y 5,4 con simulada (p=0,290). Solo la percepción general de salud favoreció a la TENS en el último control.",
+    "Con calor y ejercicio ya pautados, estas corrientes no sumaron un beneficio medible. El tiempo de sesión puede aprovecharse mejor en el ejercicio. Si se usa electroterapia, este ensayo no da motivos para elegir interferenciales antes que TENS.",
+    "La muestra es pequeña y se redujo por la COVID-19. El seguimiento fue corto. No hubo TENS simulada ni un grupo sin tratamiento. Tampoco se probó la corriente sola, así que el estudio solo responde sobre su uso añadido."
+   ]
+  },
+  {
+   "id": "dn-terapia-manual-cervical-combate-2024",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca más terapia manual en dolor cervical agudo de deportistas de combate",
+   "titulo_original": "Combination of Manual Therapy and Dry Needling Effectively Improves Acute Neck Pain and Muscular Tone and Stiffness in Combat Sports Athletes: A Randomized Controlled Study",
+   "autores": "Kużdżał A, Clemente FM, Klich S, Kawczyński A, Trybulski R",
+   "revista": "Journal of Sports Science & Medicine",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11622045",
+   "añadido": "2026-12-28",
+   "mini": "A las 72 horas, el umbral de dolor a la presión fue 7,4 N/cm mayor con punción real que con punción simulada (IC 95 %: 4,32 a 10,49; p<0,001). La fuerza máxima y la movilidad cervical no fueron distintas entre grupos.",
+   "claves": [
+    "Estudia si la punción seca añade algo a la terapia manual en el dolor cervical unilateral agudo. Los participantes eran deportistas de combate con puntos gatillo activos en el trapecio superior. Mide tono, rigidez, umbral de dolor a la presión, fuerza y movilidad.",
+    "Ensayo aleatorizado, simple ciego, con 30 deportistas, 15 por grupo. Un grupo recibió punción seca en el trapecio superior y después compresión isquémica de hasta 90 segundos y masaje con el pulgar. El otro recibió la misma terapia manual con una aguja telescópica simulada. Se hicieron 3 sesiones separadas por 3 días.",
+    "Tras la tercera sesión, el tono fue menor con punción real (diferencia de 0,867 Hz; IC 95 %: 0,391 a 1,391). La rigidez también fue menor, tanto tras la tercera sesión como a las 72 horas (p<0,001). El umbral de dolor a la presión fue más alto a las 72 horas (d=1,80). No hubo diferencias en fuerza máxima (p=0,791), inclinación lateral (p=0,142) ni rotación (p=0,896).",
+    "La punción puede servir como complemento si se busca reducir la sensibilidad a la presión y el tono del trapecio a corto plazo. Si el objetivo es ganar movilidad o fuerza, la terapia manual sola dio resultados similares. Los autores la plantean como técnica complementaria, no como sustituta.",
+    "Son solo 30 deportistas de nivel regional, así que no se puede generalizar a otros pacientes. El seguimiento acabó a las 72 horas. Los terapeutas no estaban cegados. No hubo un grupo sin tratamiento y el estudio no explica el mecanismo."
+   ]
+  },
+  {
+   "id": "leap-tendinopatia-glutea-2018",
+   "seccion": "tendinopatias",
+   "subtema": "Glútea",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Educación y ejercicio frente a corticoide o esperar en la tendinopatía glútea",
+   "titulo_original": "Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy: prospective, single blinded, randomised clinical trial",
+   "autores": "Mellor R, Bennell K, Grimaldi A, Nicolson P, Kasza J, Hodges P, Wajswelner H, Vicenzino B",
+   "revista": "BMJ",
+   "anio": "2018",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5930290",
+   "añadido": "2026-12-28",
+   "mini": "A las 8 semanas mejoró el 77 % con educación y ejercicio, el 58 % con infiltración y el 29 % con esperar. Al año, los porcentajes fueron del 78 %, 57 % y 52 %.",
+   "claves": [
+    "Compara tres opciones para la tendinopatía glútea: educación con ejercicio, una infiltración de corticoide y esperar. Los resultados principales son la mejoría global percibida y el dolor de la última semana. Se midieron a las 8 y a las 52 semanas.",
+    "Ensayo multicéntrico australiano, aleatorizado y simple ciego, con 204 personas de 35 a 70 años. Tenían dolor lateral de cadera de más de 3 meses y tendinopatía confirmada por clínica y resonancia. El grupo de ejercicio (69) hizo 14 sesiones con fisioterapeuta en 8 semanas, con control de cargas y fuerza de abductores. El de infiltración (66) recibió una inyección ecoguiada y el de espera (69) una sesión informativa. El 92,6 % completó el seguimiento al año.",
+    "A las 8 semanas, el ejercicio superó a la infiltración en 19,9 puntos porcentuales de éxito (IC 95 %: 4,7 a 35,0). El dolor medio fue de 1,5 con ejercicio, 2,7 con infiltración y 3,8 con espera. Al año, el ejercicio mantuvo más mejoría global que la infiltración (diferencia de 20,4 puntos). El dolor al año ya no fue distinto entre ambos (2,1 y 2,3; p=0,53). La infiltración no superó a la espera en éxito al año (p=0,46).",
+    "Apoya empezar por educación sobre la carga y ejercicio de abductores antes que por la infiltración. Hubo que tratar a 5 personas con ejercicio, en vez de infiltrar, para lograr un éxito más a las 8 semanas. También sirve para explicar al paciente que la ventaja de la infiltración sobre esperar se pierde en mejoría global al año.",
+    "Los pacientes sabían qué tratamiento recibían y los resultados principales son percibidos por ellos. El tiempo de contacto con el profesional fue muy distinto entre grupos. El dolor inicial era leve. No se ajustó por comparaciones múltiples, y la resonancia no siempre está disponible en consulta."
+   ]
+  },
+  {
+   "id": "escape-menisco-5-anos-2022",
+   "seccion": "ejercicio",
+   "subtema": "Rodilla",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Fisioterapia frente a meniscectomía parcial en roturas degenerativas de menisco: resultados a 5 años",
+   "titulo_original": "Effect of Physical Therapy vs Arthroscopic Partial Meniscectomy in People With Degenerative Meniscal Tears: Five-Year Follow-up of the ESCAPE Randomized Clinical Trial",
+   "autores": "Noorduyn JCA, van de Graaf VA, Willigenburg NW, Scholten-Peeters GGM, Kret EJ, van Dijk RA, et al.",
+   "revista": "JAMA Network Open",
+   "anio": "2022",
+   "fuente": "JAMA Network Open (acceso libre)",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2794027",
+   "añadido": "2026-12-28",
+   "mini": "La fisioterapia no fue inferior a la cirugía en 5 años: 3,5 puntos de diferencia en el IKDC, por debajo del margen de 11. El 32,1 % del grupo de fisioterapia acabó operándose.",
+   "claves": [
+    "Compara la fisioterapia basada en ejercicio con la meniscectomía parcial artroscópica en roturas degenerativas de menisco. Es el seguimiento a 5 años del ensayo ESCAPE. Mide la función de la rodilla con el cuestionario IKDC (0 a 100) y la progresión de la artrosis en radiografía.",
+    "Ensayo multicéntrico de no inferioridad en 9 servicios de ortopedia de Países Bajos. Incluyó a 321 personas de 45 a 70 años con rotura confirmada por resonancia: 159 a cirugía y 162 a fisioterapia. La fisioterapia fue de 16 sesiones supervisadas de 30 minutos en 8 semanas. A los 5 años respondieron 278 (87,1 %).",
+    "La diferencia global fue de 3,5 puntos a favor de la cirugía (IC 95 %: 0,7 a 6,3), dentro del margen de no inferioridad. A los 5 años fue de 2,8 puntos (IC 95 %: -0,9 a 6,5). La mejora desde el inicio fue de 29,6 puntos con cirugía y 25,1 con fisioterapia. La progresión radiográfica de la artrosis fue similar (p=0,78).",
+    "Respalda la fisioterapia como primera opción en la rotura degenerativa. Dos de cada tres pacientes del grupo de fisioterapia no pasaron por quirófano en 5 años. Al paciente se le puede explicar que operarse más tarde sigue siendo posible si los síntomas persisten.",
+    "El 32,1 % del grupo de fisioterapia se operó después, lo que acerca los grupos. Pacientes y clínicos conocían el tratamiento. La artrosis se valoró con radiografía, menos sensible que la resonancia, y con un solo radiólogo. No se registraron otros tratamientos no invasivos."
+   ]
+  },
   {
    "id": "epi-vs-puncion-elevador-escapula-2023",
    "seccion": "aft",
