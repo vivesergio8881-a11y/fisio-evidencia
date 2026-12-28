@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ondas-choque-puntos-miofasciales-fascitis-2021",
+   "seccion": "aft",
+   "subtema": "Ondas de choque",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Ondas de choque focales en puntos miofasciales frente a la aplicación en el talón en la fascitis plantar",
+   "titulo_original": "Myofascial points treatment with focused extracorporeal shock wave therapy (f-ESWT) for plantar fasciitis: an open label randomized clinical trial",
+   "autores": "Tognolo L, Giordani F, Biz C, Bernini A, Ruggieri P, Stecco C, Frigo AC, Masiero S",
+   "revista": "European Journal of Physical and Rehabilitation Medicine",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9980534/",
+   "añadido": "2026-12-28",
+   "mini": "Tratar los puntos miofasciales mejoró más la función que tratar solo el talón: 14,2 puntos de diferencia en la escala FAOS en la última medición (p=0,016). Se analizaron solo 26 pacientes.",
+   "claves": [
+    "Compara dos formas de aplicar ondas de choque focales en la fascitis plantar. Una trata puntos miofasciales y la otra el punto habitual del talón. Mide la función y el dolor del pie con las escalas FFI y FAOS.",
+    "Ensayo aleatorizado y abierto con 30 adultos con dolor de talón de al menos 3 meses que no mejoraban con tratamiento conservador. Se analizaron 26. El grupo experimental recibió 1.500 impulsos por punto en 3 o 4 puntos, a 5 Hz y 0,05-0,167 mJ/mm². El control recibió 2.000 impulsos en el talón, a 5 Hz y 0,20-0,32 mJ/mm². Fueron 3 sesiones semanales, con control al mes y a los 4 meses.",
+    "En la primera comparación tras empezar no hubo diferencias (p=1,000). Después, el grupo de puntos miofasciales fue mejor en todas las mediciones. En la última, el FFI fue 19,9 puntos más bajo (IC 95 %: 3,2 a 36,7; p=0,013). El FAOS fue 14,2 puntos más alto (IC 95 %: 1,9 a 26,5; p=0,016).",
+    "En una fascitis plantar que no responde al tratamiento local, puede tener sentido explorar y tratar también puntos miofasciales. El ensayo usó menos energía por impulso que el protocolo del talón. Es una opción a valorar, no un cambio de protocolo demostrado.",
+    "La muestra es muy pequeña y los grupos quedaron desiguales. Los cuatro abandonos fueron del grupo de control. No hubo cegamiento y el número de impulsos fue distinto, así que la dosis puede explicar parte del efecto. Al grupo experimental se le añadió tratamiento manual si el punto no se liberaba."
+   ]
+  },
+  {
+   "id": "pemf-lumbalgia-revision-2023",
+   "seccion": "aft",
+   "subtema": "Magnetoterapia",
+   "tipo": "Revisión sistemática",
+   "titulo": "Campos electromagnéticos pulsados en la lumbalgia inespecífica",
+   "titulo_original": "Efficacy of pulsed electromagnetic field therapy on pain and physical function in patients with non-specific low back pain: a systematic review",
+   "autores": "Kull P, Keilani M, Remer F, Crevenna R",
+   "revista": "Wiener Medizinische Wochenschrift",
+   "anio": "2023",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11775040/",
+   "añadido": "2026-12-28",
+   "mini": "De 9 ensayos con 420 personas, 5 hallaron menos dolor con campos electromagnéticos pulsados que en el control (p<0,05). Las dosis fueron muy distintas y no se pudo hacer metaanálisis.",
+   "claves": [
+    "Revisa si los campos electromagnéticos pulsados reducen el dolor y mejoran la función en la lumbalgia inespecífica. Incluye estudios que los usan solos o añadidos a la fisioterapia convencional. La función se midió sobre todo con el cuestionario de Oswestry.",
+    "Revisión sistemática de 9 ensayos aleatorizados con 420 participantes y una edad media de 44,6 años. La frecuencia fue de 3 a 50 Hz y la intensidad de 2 a 150 mT. Las sesiones duraron de 10 a 30 minutos, de 2 a 7 veces por semana, durante 2 a 13 semanas. La calidad media fue de 7,2 en la escala PEDro.",
+    "Cinco de los nueve estudios encontraron una reducción del dolor mayor que en el control (p<0,05). En función física, cinco mostraron más mejora con los campos pulsados. Uno la mostró solo en una de cuatro mediciones y tres no vieron diferencias. No se calculó un efecto conjunto por la variedad de protocolos.",
+    "Puede plantearse como complemento de la fisioterapia, no como tratamiento único. Los autores lo consideran seguro. La revisión no permite recomendar una dosis concreta, por lo que conviene priorizar el ejercicio y valorar la respuesta de cada paciente.",
+    "Los estudios son pocos, pequeños y con pautas muy diferentes. Ninguno tuvo seguimiento a largo plazo. En varios no hubo cegamiento. Contar estudios positivos no informa del tamaño del efecto, y el protocolo de la revisión no se registró."
+   ]
+  },
+  {
+   "id": "fiabilidad-recto-femoral-ecografia-2024",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad de la ecografía para medir el grosor del recto femoral",
+   "titulo_original": "Reliability of ultrasound assessment of the rectus femoris muscle thickness: intra-rater, inter-rater, and inter-day analysis accounting for age and sex",
+   "autores": "Stausholm MB, da Silva KR, Inácio PA, de Sá Filho AS, Lopes-Martins PSL, Bjordal JM, Leonardo PS, Lopes-Martins RAB",
+   "revista": "BMC Musculoskeletal Disorders",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11566654/",
+   "añadido": "2026-12-28",
+   "mini": "La fiabilidad fue muy alta: ICC de 0,998 con el mismo evaluador y de 0,976 entre evaluadores. Entre días distintos, el cambio mínimo detectable fue de unos 0,29 cm.",
+   "claves": [
+    "Comprueba si el grosor del recto femoral medido con ecografía es repetible. Analiza la coincidencia de un mismo evaluador, entre dos evaluadores y entre días. También mira si cambia con la edad o el sexo.",
+    "Estudio de fiabilidad con 106 personas sanas de 18 a 73 años, 58 mujeres y 48 hombres. Dos evaluadores exploraron a cada persona en dos visitas separadas de 7 a 10 días. Se usó una sonda lineal de 10 MHz, con la persona boca arriba tras 10 minutos de reposo. Cada evaluador tomó tres imágenes del muslo derecho por visita.",
+    "El grosor medio fue de 2,12 cm: 1,86 en mujeres y 2,43 en hombres. El ICC del mismo evaluador fue de 0,998, con un cambio mínimo detectable de 0,074 a 0,082 cm. Entre evaluadores fue de 0,976-0,977, con 0,27 cm. Entre días fue de 0,972-0,973, con 0,286 a 0,291 cm. Usar la media de tres imágenes apenas cambió el resultado.",
+    "Sirve para poner un umbral al seguir a un paciente. Un cambio menor de unos 3 mm entre dos días puede ser error de medida. Es preferible que mida siempre la misma persona y en la misma posición. Una sola imagen bien tomada puede bastar.",
+    "Los participantes estaban sanos, así que no se puede asumir lo mismo con atrofia, edema o tras cirugía. Solo 15 tenían más de 50 años. Se midió únicamente la pierna derecha. Un técnico aparte hizo las mediciones sobre las imágenes, algo poco habitual en consulta."
+   ]
+  },
+  {
+   "id": "elastografia-tendon-rotuliano-2020",
+   "seccion": "ecografia",
+   "subtema": "Elastografía",
+   "tipo": "Estudio de casos y controles",
+   "titulo": "Rigidez del tendón rotuliano medida con elastografía en deportistas con tendinopatía",
+   "titulo_original": "The association between patellar tendon stiffness measured with shear-wave elastography and patellar tendinopathy—a case-control study",
+   "autores": "Breda SJ, van der Vlist A, de Vos RJ, Krestin GP, Oei EHG",
+   "revista": "European Radiology",
+   "anio": "2020",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7553897",
+   "añadido": "2026-12-28",
+   "mini": "La rigidez mediana fue de 74,9 kPa en deportistas con tendinopatía rotuliana y de 35,6 kPa en los sanos (p<0,001). La fiabilidad fue de 0,95 con el mismo evaluador y de 0,79 entre evaluadores.",
+   "claves": [
+    "Estudia si la rigidez del tendón rotuliano, medida con elastografía de onda de corte, se asocia a la tendinopatía rotuliana. También comprueba si la medida es repetible. Compara a deportistas con y sin síntomas.",
+    "Estudio de casos y controles con 76 deportistas con tendinopatía y 35 sin síntomas. Se exploró la rodilla en extensión pasiva, con la sonda en el eje longitudinal del tendón. La rigidez se midió en kPa en los 20 mm proximales. La fiabilidad entre evaluadores se calculó en 28 controles.",
+    "La mediana fue de 74,9 kPa (rango intercuartílico 56,4-105,4) frente a 35,6 kPa (29,9-43,0). La asociación se mantuvo al ajustar por otros factores (OR 1,294 por kPa; p=0,018). El ICC del mismo evaluador fue de 0,95 y el de evaluadores distintos de 0,79. Entre evaluadores, el coeficiente de repetibilidad fue de 18 kPa.",
+    "La elastografía puede complementar la ecografía convencional en la tendinopatía rotuliana. Para comparar mediciones en el tiempo conviene que explore la misma persona. Entre evaluadores distintos, un cambio menor de 18 kPa puede ser error de medida. El estudio no fija un punto de corte diagnóstico.",
+    "Quien medía conocía el estado clínico de los deportistas. Los grupos diferían en edad, sexo y medidas corporales. Es un estudio transversal, así que no indica si la rigidez causa la tendinopatía o aparece después. La fiabilidad entre evaluadores solo se probó en personas sanas."
+   ]
+  },
+  {
    "id": "estimulacion-baja-frecuencia-hombro-hemiplejico-2025",
    "seccion": "electroterapia",
    "subtema": "Varias corrientes",
