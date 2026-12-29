@@ -1,9 +1,273 @@
 {
  "meta": {
-  "ultima": "2026-12-28",
-  "proxima": "2026-12-29"
+  "ultima": "2026-12-29",
+  "proxima": "2026-12-30"
  },
  "articulos": [
+  {
+   "id": "nmes-disfagia-metaanalisis-2026",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Metaanálisis",
+   "titulo": "Electroestimulación neuromuscular en la disfagia orofaríngea, sobre todo neurógena: metaanálisis de ensayos aleatorizados",
+   "titulo_original": "Efficacy of neuromuscular electrical stimulation for predominantly neurogenic oropharyngeal dysphagia: a meta-analysis of randomised controlled trials",
+   "autores": "Wang C-Y, Chen R, Lai Y-J, Chiang K-J, Arifin H, Banda KJ, Chang L-F, Chou K-R",
+   "revista": "Journal of Global Health",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13883000",
+   "añadido": "2026-12-29",
+   "mini": "25 ensayos con 1.464 participantes: la NMES mejoró la función deglutoria global (g = 1,06; IC 95% 0,62 a 1,51) y la ingesta oral (g = 0,61; IC 95% 0,33 a 0,90). La certeza fue de muy baja a moderada y ningún ensayo usó estimulación simulada.",
+   "claves": [
+    "El metaanálisis mide el efecto de la electroestimulación neuromuscular (NMES) en personas con disfagia orofaríngea. Valora la función deglutoria, el tiempo de tránsito, la seguridad de la vía aérea, la ingesta oral y la calidad de vida. La mayor parte de la evidencia previa venía de pacientes tras un ictus, con protocolos dispares y poco seguimiento.",
+    "Se buscó en 6 bases de datos, sin límite de idioma ni fecha. Se incluyeron 25 ensayos aleatorizados con 1.464 participantes: 21 de disfagia neurógena y 4 de disfagia estructural. Se usó un modelo de efectos aleatorios con g de Hedges. En 26 de las 31 comparaciones el grupo control recibió rehabilitación de la deglución.",
+    "Tras el tratamiento, el efecto fue grande en función deglutoria (g = 1,06) y tiempo de tránsito total (g = −1,02; IC 95% −1,52 a −0,53). Fue moderado en ingesta oral (g = 0,61) y calidad de vida (g = 0,79; IC 95% 0,33 a 1,25), y pequeño en seguridad de la vía aérea (g = −0,46; IC 95% −0,67 a −0,25). Vía aérea, ingesta y calidad de vida mantenían la mejoría entre las 8 y las 24 semanas.",
+    "En función deglutoria, el efecto fue mayor al combinar NMES con rehabilitación que con NMES sola (g = 1,37 frente a 0,38; p = 0,001). También fue mayor con 5 semanas o más de tratamiento (1,19 frente a 0,40; p = 0,009). Estos análisis por subgrupos son exploratorios. Los autores no ven base suficiente para una recomendación rutinaria definitiva.",
+    "Ningún ensayo comparó con estimulación simulada, así que no se puede aislar el efecto propio de la NMES. La heterogeneidad fue alta en función deglutoria (I² 86,65%) y el intervalo de predicción cruzó el cero (−0,53 a 2,66). La certeza fue baja para función deglutoria y muy baja para calidad de vida. Los efectos adversos no se comunicaron de forma sistemática."
+   ]
+  },
+  {
+   "id": "tens-cirugia-toracica-dolor-afectivo-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico (análisis secundario)",
+   "titulo": "TENS y dimensión afectiva del dolor tras cirugía torácica: análisis secundario de un ensayo aleatorizado",
+   "titulo_original": "Effect of Transcutaneous Electrical Nerve Stimulation on Multidimensional Pain Outcomes After Thoracic Surgery: A Secondary Analysis of a Randomized Controlled Trial",
+   "autores": "Álamo-Arce DD, López-Fernández D, Medina-Ramirez R, Etopa-Bitata MDP, Quintana-Montesdeoca MDP, García-Rodríguez I, Domínguez-Trujillo PD, García-Quintana M, Freixinet-Gilart JL",
+   "revista": "Medicina (Kaunas)",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13515320/",
+   "añadido": "2026-12-29",
+   "mini": "109 pacientes: el dolor afectivo (subescala PRI-A) bajó 0,97 puntos con TENS más fisioterapia, 0,27 con TENS simulada y 0,57 con fisioterapia sola. El cambio absoluto es modesto y su relevancia clínica, incierta.",
+   "claves": [
+    "El estudio analiza si la TENS cambia la dimensión afectiva del dolor tras una cirugía torácica. Esa dimensión recoge cómo se vive el dolor, no solo su intensidad. Se midió con la subescala PRI-A del cuestionario de dolor de McGill, antes y después de un programa de rehabilitación de 3 semanas.",
+    "Es un análisis secundario y exploratorio de un ensayo aleatorizado. Se analizaron 109 pacientes: 37 con TENS más fisioterapia, 37 con TENS simulada más fisioterapia y 35 con fisioterapia sola. La TENS fue de 100 Hz y 100 µs, 30 minutos por sesión. Los dos electrodos se colocaron paralelos a la cicatriz de la toracotomía.",
+    "La reducción media del PRI-A fue de 0,97 con TENS, 0,27 con placebo y 0,57 en el control. La diferencia frente al control fue de 0,40 (IC 95% 0,13 a 0,67; d = 0,68). Frente al placebo fue de 0,70 (IC 95% 0,47 a 0,93; d = 1,17).",
+    "Apoya la TENS como complemento de la fisioterapia tras cirugía torácica, no como sustituto. Los parámetros son sencillos de reproducir: 100 Hz, 100 µs y 30 minutos junto a la cicatriz. El tamaño del efecto estadístico es de moderado a grande, pero son menos de 1 punto de cambio. Los autores piden más estudios.",
+    "El análisis no tenía potencia calculada para el PRI-A ni ajuste por comparaciones múltiples. Se hizo en un solo centro y con cirugías distintas. Los fisioterapeutas no estaban cegados y no se comprobó si el cegamiento funcionó. No hubo medidas funcionales objetivas ni seguimiento a largo plazo."
+   ]
+  },
+  {
+   "id": "puncion-seca-localizacion-cervicalgia-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "¿Importa dónde se pincha? Punción seca local, a distancia o simulada en dolor cervical crónico",
+   "titulo_original": "Clinical impact and relevance of dry needling site location in the management of chronic neck pain: a randomized controlled trial",
+   "autores": "Piña-Pozo F, Fricke-Comellas H, Oliva Pascual-Vaca Á, Paredes-López F, Hueso-Pérez AI, Heredia-Rizo AM",
+   "revista": "The Journal of Manual & Manipulative Therapy",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573512",
+   "añadido": "2026-12-29",
+   "mini": "68 adultos: a los 6 meses, la punción local más ejercicio dio menos dolor que la simulada (razón 0,55 ± 0,09; p = 0,017). La discapacidad no difirió entre grupos (interacción p = 0,146) y pinchar en el punto gatillo o a distancia dio resultados similares.",
+   "claves": [
+    "El ensayo comprueba si el lugar de la punción seca cambia el resultado en el dolor cervical mecánico crónico. Compara punción local, a distancia y simulada, todas añadidas a ejercicio en casa, con el ejercicio solo. Mide dolor, discapacidad y sensibilidad a la presión durante 6 meses.",
+    "Participaron 68 adultos, alrededor del 79% mujeres, con 47 años de media. Se repartieron en punción local (17), a distancia (17), simulada (18) y solo ejercicio (16). Todos hicieron 12 semanas de ejercicio de cuello y hombro en casa. Los grupos de punción recibieron 3 sesiones en 4 semanas. La punción a distancia se hizo al menos a 1-1,5 cm del punto gatillo, evitando la respuesta de espasmo local.",
+    "A los 6 meses, el dolor global fue menor con punción local que con la simulada (razón 0,55 ± 0,09; p = 0,017). Al alta, el cambio percibido fue mayor con punción local que con ejercicio solo (mediana 4,5 frente a 1; p = 0,024). En discapacidad (NDI) no hubo diferencias entre grupos. Cuatro personas tuvieron efectos adversos leves y ninguna, graves.",
+    "La punción local puede sumar algo de alivio al ejercicio en casa. Local y a distancia no se diferenciaron, salvo en el cambio percibido al alta. Eso cuestiona que acertar en el punto gatillo sea imprescindible. No hay base aquí para esperar una ventaja en discapacidad.",
+    "Los grupos son pequeños, de 16 a 18 personas. Hubo bastantes abandonos, sobre todo a los 3 meses. Parte de la mejoría puede deberse a efectos inespecíficos, según los autores. Además, se apartaron del protocolo registrado: añadieron una medida compuesta de dolor y ajustaron por edad."
+   ]
+  },
+  {
+   "id": "puncion-seca-pes-tenistas-epicondilalgia-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "Punción seca con estimulación eléctrica percutánea en tenistas con epicondilalgia lateral",
+   "titulo_original": "Effectiveness of Dry Needling Combined With Percutaneous Electrical Stimulation for Pain Reduction in Tennis Players: A Randomized Clinical Trial",
+   "autores": "González-Raja R, Moreno-Pascual C, Llamas-Ramos I, Velázquez-Saornil J, Rodríguez-Fragua I, García-García D, Martín-Holguera R, Llamas-Ramos R",
+   "revista": "Scientifica (Cairo)",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793796",
+   "añadido": "2026-12-29",
+   "mini": "48 tenistas: al mes, el umbral de dolor a la presión fue de 5,13 kgf con punción más corriente, 4,28 con punción sola y 4,02 con fisioterapia convencional (p = 0,008). No se midió fuerza de agarre ni función.",
+   "claves": [
+    "El ensayo estudia si pasar corriente por la aguja mejora el resultado de la punción seca. Los participantes eran tenistas con epicondilalgia lateral y puntos gatillo activos en los extensores de muñeca y dedos. La medida principal fue el umbral de dolor a la presión. También se midió el dolor con escala visual (EVA).",
+    "Se aleatorizó a 48 tenistas (33 hombres y 15 mujeres) en tres grupos de 16. Un grupo recibió punción seca, corriente bifásica de 4 Hz y 250 µs durante 15 minutos por la misma aguja y fisioterapia. Otro recibió punción más fisioterapia y el tercero, solo fisioterapia. Fueron 2 sesiones, separadas por una semana.",
+    "Al mes, el umbral de presión fue de 5,13 ± 1,11 kgf con punción y corriente, 4,28 ± 0,61 con punción sola y 4,02 ± 0,58 con fisioterapia. El tamaño del efecto fue d = 0,95 frente a punción sola y d = 1,26 frente a fisioterapia. Justo después del tratamiento, el grupo de punción sola fue el que más dolor tuvo. No hubo efectos adversos graves.",
+    "Añadir 15 minutos de corriente a 4 Hz puede reducir el dolor posterior a la punción y mejorar la tolerancia a la presión al mes. Conviene avisar al paciente: la molestia tras la punción desapareció en 48-72 horas. Dos personas del grupo con corriente lo dejaron por intolerancia. El estudio no permite decir que se vuelva antes a jugar.",
+    "El seguimiento fue de solo 1 mes y la muestra es pequeña. No se midió fuerza de agarre, PRTEE, DASH ni vuelta al deporte. Pacientes y fisioterapeutas conocían el tratamiento; solo los evaluadores estaban cegados. Los autores consideran los resultados preliminares."
+   ]
+  },
+  {
+   "id": "terex-descanso-tendinopatia-rotuliana-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Rotuliana",
+   "tipo": "Ensayo clínico",
+   "titulo": "Entrenar 1 o 3 días por semana en la tendinopatía rotuliana: ensayo TEREX",
+   "titulo_original": "Extended Restitution Between Sessions Does Not Enhance the Benefits of 12 Weeks Exercise‐Based Treatment for Patellar Tendinopathy: A Randomized Controlled Clinical Trial (The TEREX Trial)",
+   "autores": "Agergaard AS, Svensson RB, Hoeffner R, Gillani SZ, Magnusson SP",
+   "revista": "Scandinavian Journal of Medicine & Science in Sports",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12968374/",
+   "añadido": "2026-12-29",
+   "mini": "52 personas, 12 semanas: el VISA-P pasó de 55,9 a 68,3 entrenando 3 días por semana y de 48,8 a 63,9 entrenando 1 día, sin diferencias entre grupos (p = 0,16). La fuerza subió un 21% y un 20%.",
+   "claves": [
+    "El ensayo estudia si dejar más descanso entre sesiones de carga mejora el tratamiento de la tendinopatía rotuliana crónica. Compara entrenar 3 días por semana con entrenar 1 día. Se midieron síntomas (VISA-P), dolor, fuerza, salto y estructura del tendón.",
+    "Participaron 52 personas: 28 con descanso corto (al menos 48 horas) y 24 con descanso largo (al menos 96 horas). Ambos grupos hicieron prensa de piernas bilateral y extensión de rodilla unilateral durante 12 semanas. La carga empezó en torno al 60% de 1RM y subió al 75% en las tres primeras semanas. Se restringieron la carrera y el salto en los dos grupos.",
+    "El VISA-P mejoró en ambos grupos (efecto del tiempo p < 0,0001), sin diferencia entre ellos (p = 0,16). El dolor en la actividad física bajó de 5,7 a 2,6 con 3 días y de 6,3 a 3,3 con 1 día. La fuerza aumentó un 21% y un 20%. La altura de salto, el grosor del tendón y la señal Doppler no cambiaron de forma significativa.",
+    "Más descanso no dio mejores resultados que la pauta de 3 días. Una sesión semanal tampoco mostró peores datos, así que puede ser una opción si el paciente tiene poca disponibilidad. La adherencia fue mayor con 1 día (93% frente a 81%; p = 0,04). La mejoría clínica llegó sin cambios visibles en el tendón.",
+    "No hubo grupo sin ejercicio, así que no se puede descartar una mejoría natural. El volumen total de trabajo fue distinto entre grupos. La actividad física se registró con lo que contaban los pacientes. Doce semanas pueden ser pocas para ver cambios en la estructura del tendón. No encontrar diferencias no demuestra que las dos pautas sean equivalentes."
+   ]
+  },
+  {
+   "id": "excentrico-aquiles-metaanalisis-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Ejercicio excéntrico en la tendinopatía de Aquiles: revisión sistemática y metaanálisis",
+   "titulo_original": "The efficacy of eccentric exercise in the treatment of Achilles tendinopathy: a systematic review and meta-analysis",
+   "autores": "Yuan F, Ren K, Zhao Z, Wang P, Song L",
+   "revista": "BMC Musculoskeletal Disorders",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13238048/",
+   "añadido": "2026-12-29",
+   "mini": "21 ensayos con 994 participantes: el excéntrico no redujo el dolor (EVA) más que otros ejercicios (DME 0,03; IC 95% −0,18 a 0,23). En función (VISA-A) no superó a los demás tratamientos (DME −0,18; IC 95% −0,33 a −0,03).",
+   "claves": [
+    "La revisión compara el ejercicio excéntrico con otros tratamientos conservadores en la tendinopatía de Aquiles. Los comparadores fueron otros ejercicios, modalidades físicas, inyecciones y simulación o espera. Se valoraron el dolor, la función con VISA-A y la ecografía del tendón.",
+    "Incluye 21 ensayos aleatorizados y 994 participantes, con búsqueda hasta septiembre de 2025. Los resultados se expresan como diferencia de medias estandarizada (DME). El seguimiento fue de 4 a 52 semanas. En riesgo de sesgo, los autores clasificaron 4 estudios como bajo, 10 con algunas dudas y 4 como alto.",
+    "En dolor global, la diferencia no fue significativa (DME −0,14; IC 95% −0,29 a 0,00). En EVA, el excéntrico igualó a otros ejercicios (0,03) y superó a las modalidades físicas (−0,54; IC 95% −0,92 a −0,17). En VISA-A la diferencia global fue contraria al excéntrico (−0,18; IC 95% −0,33 a −0,03), con heterogeneidad muy alta (I² 86,1%).",
+    "El excéntrico no muestra ventaja en dolor frente a otros ejercicios. Eso deja margen para elegir la modalidad según tolerancia y preferencia del paciente. Frente a tratamientos pasivos hay datos a favor en dolor (EVA). El resultado de función no debe leerse como que el excéntrico empeore al paciente, porque compara con otros tratamientos.",
+    "No se separó la tendinopatía insercional de la no insercional ni los distintos protocolos excéntricos. Los autores avisan de que algunos ensayos pudieron codificar el VISA-A al revés. La certeza fue baja para VISA-A y moderada para dolor. El resumen y el texto no coinciden en algún dato, como el dolor en escala numérica frente a modalidades físicas."
+   ]
+  },
+  {
+   "id": "ejercicio-pie-tobillo-femoropatelar-2026",
+   "seccion": "ejercicio",
+   "subtema": "Rodilla",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Ejercicio de pie y tobillo en el dolor femoropatelar: revisión sistemática y metaanálisis",
+   "titulo_original": "From distal adaptation to clinical outcomes: foot- and ankle-targeted exercise for patellofemoral pain—a systematic review and meta-analysis",
+   "autores": "Han C, Peng Y, Zhao Z, Xiong Z",
+   "revista": "Frontiers in Physiology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13895987",
+   "añadido": "2026-12-29",
+   "mini": "10 ensayos: añadir ejercicio de pie y tobillo bajó el dolor 2,12 puntos sobre 10 (IC 95% −2,84 a −1,41), pero con un cálculo más conservador el intervalo incluye el cero (−6,78 a 2,53). Junto a ejercicio de rodilla no aportó diferencia (−0,01).",
+   "claves": [
+    "La revisión estudia si trabajar pie y tobillo ayuda en el dolor femoropatelar. Separa tres preguntas: añadirlo a otro tratamiento, compararlo con ejercicio proximal y sumarlo al ejercicio de rodilla. Valora dolor, función y fuerza de extensores de rodilla y abductores de cadera.",
+    "Se buscó en 8 bases de datos hasta el 3 de octubre de 2026, solo en inglés. Se incluyeron 11 publicaciones de 10 ensayos aleatorizados, con 18 a 50 participantes analizados en cada una. Seis ensayos entraron en los metaanálisis, con 2 a 4 estudios por comparación. En riesgo de sesgo hubo 3 valoraciones bajas, 5 con dudas y 2 altas.",
+    "Como añadido, el dolor bajó 2,12 puntos sobre 10 y la fuerza de extensores de rodilla mejoró (g = 0,42; IC 95% 0,01 a 0,82). Con el método de Hartung-Knapp modificado, ambos intervalos incluyen el cero. Frente al ejercicio proximal no hubo diferencia en dolor (0,39; IC 95% −0,75 a 1,53). Pie y tobillo más rodilla frente a rodilla dio −0,01 (IC 95% −0,52 a 0,49).",
+    "Puede probarse como complemento, por ejemplo si se observa un déficit en pie o tobillo. No hay datos para que sustituya al trabajo de rodilla y cadera. Los autores no dan por demostrado un beneficio añadido que sea relevante y reproducible.",
+    "Cada comparación reúne solo de 2 a 4 ensayos pequeños. En 14 de 19 datos hubo que estimar la desviación estándar del cambio. Las intervenciones fueron cortas y la dosis y la adherencia se describieron de forma incompleta. Un autor de la revisión también firmó uno de los ensayos incluidos."
+   ]
+  },
+  {
+   "id": "cadera-rodilla-dolor-anterior-lca-2026",
+   "seccion": "ejercicio",
+   "subtema": "Rodilla",
+   "tipo": "Ensayo clínico",
+   "titulo": "Fortalecimiento de cadera y rodilla para el dolor anterior de rodilla tras reconstrucción del LCA",
+   "titulo_original": "Hip–knee strengthening for anterior knee pain after ACL reconstruction: patient-reported outcomes and patellofemoral kinematics in a randomized trial",
+   "autores": "Jiang L, Li M, Lai F, Zhang L, Jiang H, Fang G, Liu P, Zeng H, Huang W",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13844347",
+   "añadido": "2026-12-29",
+   "mini": "38 pacientes: añadir 12 semanas de ejercicio de cadera dio 12,50 puntos más en KOOS dolor a los 6 meses (IC 95% 5,27 a 19,73) y 9,19 a los 9 meses. La interacción grupo por tiempo no fue significativa (p = 0,314) y la fuerza de rodilla no difirió.",
+   "claves": [
+    "El ensayo estudia si añadir fuerza de cadera a la rehabilitación habitual ayuda a pacientes con dolor anterior de rodilla tras la reconstrucción del ligamento cruzado anterior. Mide el KOOS, la fuerza isocinética de rodilla y el movimiento femoropatelar. Las evaluaciones fueron a los 3, 6 y 9 meses de la cirugía.",
+    "Se aleatorizó a 38 pacientes, 19 por grupo, y se analizó a 32 (16 por grupo). Ambos siguieron la rehabilitación estándar. El grupo de cadera añadió 12 semanas de trabajo, de la semana 13 a la 24, con 3-4 sesiones semanales. Los ejercicios fueron abducción en decúbito lateral, rotación externa con goma o almeja, extensión de cadera y abducción de pie, con 3 series de 10.",
+    "La diferencia en KOOS dolor fue de 12,50 puntos a los 6 meses y de 9,19 a los 9 meses (IC 95% 6,38 a 12,00). La interacción grupo por tiempo no fue significativa (p = 0,314). La fuerza isocinética de rodilla no cambió entre grupos. A los 9 meses, a 60° de flexión, la rótula se desplazó más hacia lateral en el grupo de cadera (0,91 frente a −1,56 mm; p = 0,049).",
+    "Sumar cuatro ejercicios de cadera desde el tercer mes es factible y se asoció con menos dolor. El programa necesita poco material: lastres y gomas. El tamaño real del beneficio es incierto, así que encaja como complemento y no como cambio de protocolo.",
+    "La muestra es pequeña y de un solo centro. Se excluyó a 6 de los 38 pacientes del análisis principal. En los análisis de sensibilidad, todos los intervalos a los 9 meses incluyeron el cero. No se midió la adherencia y el grupo de cadera tuvo más tiempo de contacto. Tampoco se corrigió por comparaciones múltiples."
+   ]
+  },
+  {
+   "id": "tecar-epicondilitis-lateral-2025",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Tecarterapia en la epicondilitis lateral: ensayo clínico aleatorizado",
+   "titulo_original": "The Assessment of TECAR Therapy Efficacy to Manage Lateral Epicondylitis: A Randomized Clinical-Trial",
+   "autores": "Taheri P, Maghroori R, Arzaghi S",
+   "revista": "Advanced Biomedical Research",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12867187/",
+   "añadido": "2026-12-29",
+   "mini": "46 pacientes: 5 sesiones de tecarterapia no redujeron el dolor más que la férula con meloxicam (p = 0,262 al final y p = 0,085 al mes). La función sí mejoró más: DASH de 34,98 frente a 38,62 al mes (p = 0,006).",
+   "claves": [
+    "El ensayo estudia si la tecarterapia (diatermia capacitiva y resistiva) añade beneficio al tratamiento conservador de la epicondilitis lateral. El tratamiento de base fue meloxicam y férula de muñeca. Se midieron el dolor con EVA y la función del brazo con DASH, al terminar y al mes.",
+    "Se aleatorizó a 50 pacientes y se analizó a 46, con 23 por grupo y 45,5 años de media. Todos tomaron meloxicam 15 mg al día y llevaron férula durante 2 semanas. El grupo de tecarterapia sumó 5 sesiones en días alternos. Cada sesión tuvo 10 minutos con electrodo resistivo y 10 con capacitivo, a una intensidad del 20-40%.",
+    "Los dos grupos mejoraron en dolor y función (p < 0,001). En dolor no hubo diferencias entre ellos al terminar (p = 0,262) ni al mes (p = 0,085). En DASH, la tecarterapia quedó en 39,61 al terminar y 34,98 al mes. El control quedó en 42,46 y 38,62 (p = 0,002 y p = 0,006).",
+    "La tecarterapia puede aportar una pequeña mejora de función a corto plazo, sin ventaja en dolor. La diferencia en DASH al mes fue de unos 3,6 puntos sobre 100. El estudio no la compara con ejercicio, que es una comparación útil en consulta. Los autores apuntan que el efecto parece temporal.",
+    "La muestra es pequeña y el seguimiento, de solo 1 mes. No se valoró la actividad física diaria al margen del trabajo. El grupo control no recibió tecarterapia simulada, según la descripción de los tratamientos. Los resultados son de un único entorno universitario en Isfahán (Irán)."
+   ]
+  },
+  {
+   "id": "alto-voltaje-anodico-catodico-ulceras-neuro-2018",
+   "seccion": "aft",
+   "subtema": "Alto voltaje",
+   "tipo": "Ensayo clínico",
+   "titulo": "Corriente de alto voltaje anódica o catódica en úlceras por presión de pacientes neurológicos",
+   "titulo_original": "A Randomized, Controlled Clinical Study to Assess the Effect of Anodal and Cathodal Electrical Stimulation on Periwound Skin Blood Flow and Pressure Ulcer Size Reduction in Persons with Neurological Injuries",
+   "autores": "Polak A, Kucio, Kloth, Paczula, Hordynska, Ickowicz, Blaszczak, Oleszczyk, Ficek, Franek",
+   "revista": "Wound Management & Prevention",
+   "anio": "2018",
+   "fuente": "HMP Global (acceso libre)",
+   "url": "https://www.hmpgloballearningnetwork.com/site/wmp/article/randomized-controlled-clinical-study-assess-effect-anodal-and-cathodal-electrical",
+   "añadido": "2026-12-29",
+   "mini": "61 pacientes: a las 8 semanas la úlcera se redujo un 74,06% con corriente catódica, un 64,10% con anódica y un 41,42% con placebo. Las dos polaridades superaron al placebo (p = 0,0024 y p = 0,0391), sin diferencias entre ellas.",
+   "claves": [
+    "El ensayo compara la corriente monofásica pulsada de alto voltaje con polaridad anódica, catódica y simulada en úlceras por presión. Los pacientes tenían lesiones neurológicas y estaban ingresados. Se midieron el flujo sanguíneo de la piel que rodea la herida y la reducción de su superficie.",
+    "Ensayo aleatorizado, controlado y doble ciego con 61 pacientes: 20 con ánodo, 21 con cátodo y 20 con placebo. Las úlceras eran de estadio 2 a 4 y de al menos 4 semanas de evolución. La corriente fue de 154 µs a 100 pulsos por segundo, 50 minutos al día, 5 días por semana y hasta 8 semanas. Todos recibieron además la cura habitual.",
+    "A las 2 semanas, el flujo sanguíneo aumentó un 109,52% con ánodo, un 131,54% con cátodo y un 35,83% con placebo. A las 4 semanas ya no había diferencias significativas. La superficie bajó un 64,10%, un 74,06% y un 41,42% a las 8 semanas. El tiempo para reducirla a la mitad fue de unas 4,30, 3,86 y 9,86 semanas.",
+    "El alto voltaje sumado a la cura habitual aceleró la reducción de la úlcera. Las dos polaridades funcionaron, así que el estudio no obliga a elegir una concreta. El protocolo exige constancia: 50 minutos diarios, 5 días por semana. Es un complemento de la cura habitual, no una alternativa.",
+    "El tratamiento fue demasiado corto para que cerraran todas las úlceras, y no se puede fijar la duración óptima. Entre las semanas 4 y 8 se perdió al 31,15% de los pacientes. Los grupos eran pequeños para controlar el estadio y la profundidad de la herida. No se comprobó si el cegamiento funcionó."
+   ]
+  },
+  {
+   "id": "swe-piriforme-fiabilidad-2026",
+   "seccion": "ecografia",
+   "subtema": "Elastografía",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Elastografía por ondas de corte del piriforme: fiabilidad intra e interexaminador en adultos jóvenes sanos",
+   "titulo_original": "Reproducibility of a Shear Wave Elastography Procedure for Assessing the Piriformis Muscle Stiffness in a Sample of Healthy Young Adults Under Controlled Laboratory Conditions: An Intra- and Inter-Examiner Reliability Study",
+   "autores": "Varol U, Kobylarz MD, López-Redondo M, Vicente-Campos D, Sánchez-Jorge S, Buffet-García J, Valera-Calero JA",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2077-0383/15/12/4548",
+   "añadido": "2026-12-29",
+   "mini": "21 voluntarios sanos: la fiabilidad fue alta con un mismo examinador (ICC 0,938-0,979) y algo menor entre dos (ICC 0,813-0,872). Con un solo examinador, un cambio menor de 0,19-0,22 m/s puede ser error de medida.",
+   "claves": [
+    "El estudio comprueba si un protocolo fijo de elastografía por ondas de corte mide de forma fiable la rigidez del piriforme. Valora la repetición por un mismo examinador y entre dos examinadores. También calcula el cambio mínimo detectable, que separa un cambio real del error de medida.",
+    "Participaron 21 voluntarios sanos y se midieron ambos lados: 42 observaciones y 168 imágenes. Las tomaron dos examinadores con distinta experiencia. La persona estaba en prono y el piriforme se veía en eje largo, bajo el glúteo mayor. Se usó un ecógrafo Canon Aplio A y la zona de medida se dibujó después.",
+    "Entre examinadores, el ICC con una medida fue de 0,813 para la velocidad de onda y 0,872 para el módulo de corte. Con la media de dos subió a 0,832 y 0,876. Con el mismo examinador fue de 0,938 a 0,979. El cambio mínimo detectable fue de 0,37-0,39 m/s entre examinadores y de 0,19-0,22 m/s con uno solo.",
+    "Para seguir la rigidez del piriforme conviene que mida siempre la misma persona. El error es casi la mitad que al cambiar de examinador. Un cambio por debajo de esos umbrales no debe interpretarse como efecto del tratamiento. Promediar dos medidas mejora poco la fiabilidad.",
+    "La muestra era de personas sanas, sobre todo mujeres jóvenes, así que no se puede extrapolar a pacientes. Se usó un solo ecógrafo y no se cuantificó la presión de la sonda. Solo se midió la repetición a corto plazo y en laboratorio. No se estudió la validez diagnóstica ni la relación con síntomas."
+   ]
+  },
+  {
+   "id": "swe-largo-del-cuello-fiabilidad-2026",
+   "seccion": "ecografia",
+   "subtema": "Elastografía",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Elastografía por ondas de corte del largo del cuello en personas con dolor cervical: estudio de fiabilidad",
+   "titulo_original": "Testing the Reliability of a Procedure Using Shear-Wave Elastography for Measuring Longus Colli Muscle Stiffness",
+   "autores": "Izquierdo-García J, Valera-Calero JA, Navarro-Santana MJ, López-de-Uralde-Villanueva I, Rabanal-Rodríguez G, Sanz-Ayán MP, Castillo-Martín JI, Plaza-Manzano G",
+   "revista": "Sensors",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/1424-8220/26/1/65",
+   "añadido": "2026-12-29",
+   "mini": "19 adultos con dolor cervical mecánico: el ICC fue de 0,974 con el examinador experto, 0,906 con el novel y 0,818 entre ambos (velocidad de onda). Entre examinadores hace falta un cambio de 1,03 m/s para superar el error de medida.",
+   "claves": [
+    "El estudio comprueba si la elastografía por ondas de corte mide de forma fiable la rigidez del largo del cuello. Este músculo es un flexor cervical profundo. Se hizo en personas con dolor cervical de al menos 6 meses. Compara a dos examinadores con muy distinta experiencia.",
+    "Participaron 19 adultos con dolor cervical mecánico (6 hombres y 13 mujeres) y se midieron ambos lados. Un examinador tenía más de 10 años de experiencia en ecografía y el otro, menos de 1. Se usó un ecógrafo Logiq E9 con sonda lineal de 6-15 MHz. Cada lado se exploró 4 veces y la medida abarcó todo el grosor del músculo, sin la fascia.",
+    "Entre examinadores, el ICC con una medida fue de 0,818 para la velocidad y 0,849 para el módulo de corte. Con la media de dos subió a 0,866 y 0,883. Con el mismo examinador fue de 0,906 en el novel y 0,974 en el experto (velocidad). El cambio mínimo detectable fue de 0,71 m/s en el novel, 0,38 en el experto y 1,03 entre ambos.",
+    "La técnica es repetible incluso con poca experiencia, pero el margen de error depende mucho de quién mide. Para seguir a un paciente conviene el mismo examinador. Si miden personas distintas, promediar dos tomas baja el cambio mínimo detectable a 0,83 m/s. Con un ICC alto, el error absoluto puede seguir siendo grande.",
+    "Son solo 19 personas y todas con dolor cervical mecánico; otros tipos pueden dar valores distintos. Se midió en un único punto y con un solo ecógrafo. El tamaño de muestra se calculó para fiabilidad, no para comparar grupos. Las diferencias por sexo o lado deben leerse con cautela."
+   ]
+  },
   {
    "id": "prevencion-isquios-futbol-nma-2026",
    "seccion": "roturas",
