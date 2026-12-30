@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "epi-manguito-rotador-metaanalisis-2026",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Metaanálisis",
+   "titulo": "Electrólisis y microelectrólisis percutánea en la tendinopatía del manguito rotador: revisión sistemática y metaanálisis",
+   "titulo_original": "Percutaneous Electrolysis and Microelectrolysis for Rotator Cuff Tendinopathy: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "autores": "de la Barra Ortiz HA, Chamorro Lange C, Ronzio Ó",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13706561",
+   "añadido": "2026-12-30",
+   "mini": "8 ensayos con 330 participantes: la electrólisis redujo el dolor tras el tratamiento (DME −1,44; IC 95% −2,21 a −0,67) y la discapacidad del hombro (DME −0,81; IC 95% −1,25 a −0,36). La certeza de ambos resultados es baja.",
+   "claves": [
+    "La revisión analiza la electrólisis percutánea y la microelectrólisis en la tendinopatía del manguito rotador. Mide dolor, discapacidad del hombro, movilidad y umbral de dolor a la presión. En la mayoría de los ensayos la técnica se sumó a ejercicio o a un programa de rehabilitación.",
+    "Revisión sistemática con metaanálisis, según PRISMA 2020 y registrada en PROSPERO. Incluye 8 ensayos aleatorizados con 330 participantes: 174 con electrólisis y 156 controles. Se publicaron entre 2015 y 2026, sobre todo en España. Casi todos compararon con tratamientos activos.",
+    "El dolor bajó tras el tratamiento (DME −1,44; IC 95% −2,21 a −0,67) y en el primer seguimiento, dentro de los 3 meses (−2,25 puntos; IC 95% −3,40 a −1,09). A los 6 meses la diferencia fue de −2,89 puntos (IC 95% −3,68 a −2,10), con certeza moderada. La discapacidad también mejoró (DME −0,81; IC 95% −1,25 a −0,36). El umbral de dolor a la presión no dio un resultado concluyente.",
+    "La electrólisis puede ser un complemento del ejercicio en la tendinopatía del manguito. Los efectos adversos comunicados fueron en su mayoría leves y pasajeros, como molestias tras la sesión. Los autores avisan de que la confianza en los resultados de dolor sigue siendo limitada. No hay comparaciones directas entre electrólisis y microelectrólisis.",
+    "Son 8 ensayos pequeños, de 30 a 50 participantes. La heterogeneidad fue alta en dolor tras el tratamiento (I² 82,9%), y los protocolos y comparadores variaban. Algunos análisis, como la discapacidad a los 3 meses, se apoyan en solo dos ensayos. No se valoró el sesgo de publicación por haber menos de 10 estudios."
+   ]
+  },
+  {
+   "id": "microcorriente-entrenamiento-fuerza-2019",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Ensayo clínico",
+   "titulo": "Microcorriente combinada con entrenamiento de fuerza en hombres entrenados: ensayo aleatorizado doble ciego",
+   "titulo_original": "Effectiveness of combining microcurrent with resistance training in trained males",
+   "autores": "Naclerio F, Seijo M, Karsten B, Brooker G, Carbone L, Thirkell J, Larumbe-Zabala E",
+   "revista": "European Journal of Applied Physiology",
+   "anio": "2019",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6858393",
+   "añadido": "2026-12-30",
+   "mini": "En 18 hombres entrenados, 8 semanas de fuerza con microcorriente 3 horas al día no dieron más fuerza que con un aparato simulado (press de banca +8,7 frente a +6,4 kg; p = 0,28). El dolor muscular tardío solo se redujo con microcorriente.",
+   "claves": [
+    "El ensayo comprueba si la microcorriente potencia las adaptaciones al entrenamiento de fuerza. Mide composición corporal, grosor y arquitectura muscular, y rendimiento. También valora el dolor muscular de aparición tardía tras el ejercicio.",
+    "Ensayo aleatorizado doble ciego con 18 hombres entrenados analizados, 9 por grupo, de 20 reclutados. Entrenaron 3 días por semana durante 8 semanas, con 3 circuitos de 9 ejercicios. La microcorriente fue de 50 a 400 μA y se llevó 3 horas al día. El grupo simulado usó un aparato idéntico sin corriente perceptible.",
+    "Los dos grupos ganaron grosor muscular y fuerza. En press de banca subieron 8,7 kg con microcorriente y 6,4 kg con el aparato simulado (p = 0,28). Tampoco hubo diferencias en masa libre de grasa (p = 0,75) ni en salto vertical (p = 0,61). El dolor muscular a las 12, 24 y 48 horas solo bajó en el grupo de microcorriente (interacción p = 0,003).",
+    "La microcorriente no aportó más fuerza, músculo ni rendimiento que entrenar sin ella. Su posible utilidad estaría en reducir las agujetas. Exige llevar el aparato 3 horas al día, y eso limita su uso práctico. Son hombres entrenados y sanos, no pacientes con lesión.",
+    "La muestra es muy pequeña y solo hay hombres. El programa duró 8 semanas y no se controló la dieta. El grosor se midió solo en la zona media del músculo. En los ángulos de penación, el texto y la tabla dan valores de p distintos, así que esos datos deben tomarse con cautela."
+   ]
+  },
+  {
+   "id": "ecografia-tendones-ictus-rehabilitacion-2026",
+   "seccion": "ecografia",
+   "subtema": "Tendón",
+   "tipo": "Estudio observacional prospectivo",
+   "titulo": "Cambios ecográficos en los tendones de la pierna tras la rehabilitación del ictus y su relación con el equilibrio",
+   "titulo_original": "Ultrasonographic changes in lower extremity tendon thickness after stroke rehabilitation and their associations with balance and functional outcomes",
+   "autores": "Alisik T, Demir E",
+   "revista": "Frontiers in Neurology",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1773636/full",
+   "añadido": "2026-12-30",
+   "mini": "En 45 pacientes con ictus, el tendón del cuádriceps del lado afecto pasó de 5,94 a 6,48 mm tras 4 semanas de rehabilitación (p < 0,001). El cambio se asoció de forma débil a la mejora del equilibrio (rho 0,346).",
+   "claves": [
+    "El estudio mide por ecografía si los tendones de la pierna cambian de grosor durante la rehabilitación del ictus. Analiza cuádriceps, rotuliano, Aquiles y fascia plantar en ambos lados. Además, relaciona esos cambios con el equilibrio (escala de Berg) y la independencia (Barthel).",
+    "Estudio prospectivo antes-después con 45 pacientes con un primer ictus y hemiplejía. Hicieron 20 sesiones de unos 60 minutos en 4 semanas, ingresados. Se añadieron 15 controles sanos, medidos una sola vez. Se usó una sonda lineal de 7-12 MHz y la media de dos mediciones.",
+    "El tendón del cuádriceps del lado afecto pasó de 5,94 a 6,48 mm y el del otro lado, de 6,09 a 6,54 mm (ambos p < 0,001). En el lado afecto, el 46,7% superó el cambio mínimo detectable. La escala de Berg subió de 36 a 42 puntos de mediana. El cambio del cuádriceps afecto se asoció a la mejora del equilibrio (rho 0,346; q = 0,037), pero no a la del Barthel.",
+    "La ecografía detectó cambios de tendón en solo 4 semanas. Puede servir para seguir la recuperación junto a las escalas funcionales. La asociación con el equilibrio es débil, así que no sustituye a la valoración clínica. Los autores piden estudios más amplios y largos.",
+    "No hubo un grupo de pacientes sin rehabilitación, y los cambios pueden deberse a la recuperación natural. Más de la mitad no superó el cambio mínimo detectable en el lado afecto. La ecografía en modo B no informa de la calidad mecánica del tendón. Es un solo centro, sin seguimiento a largo plazo."
+   ]
+  },
+  {
+   "id": "ecografia-fascia-plantar-curva-aprendizaje-2026",
+   "seccion": "ecografia",
+   "subtema": "Formación",
+   "tipo": "Estudio transversal",
+   "titulo": "Medir la fascia plantar por ecografía: curva de aprendizaje de un examinador novel frente a uno experto",
+   "titulo_original": "Ultrasound Measurement of Plantar Fascia Thickness: A Learning Curve Analysis Between a Novice and an Expert Examiner",
+   "autores": "García-Martínez MT, Martín Llorens J, Ledesma-Alcázar MC, Hernández-Guillén D, Blasco JM, García-Gomariz C",
+   "revista": "Life",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2075-1729/16/6/1006",
+   "añadido": "2026-12-30",
+   "mini": "En 84 personas, un estudiante sin formación previa y un experto midieron un grosor medio similar de la fascia plantar (4,7 y 4,6 mm en los casos; p = 0,419). La concordancia entre ambos fue de moderada a buena (CCI 0,74; IC 95% 0,63 a 0,83).",
+   "claves": [
+    "El estudio analiza cuánto tarda un principiante en medir la fascia plantar por ecografía de forma parecida a un experto. Compara a un estudiante sin formación ecográfica previa con un examinador de más de 10 años de experiencia. Se hizo en la clínica podológica de la Universidad de Valencia.",
+    "Estudio transversal exploratorio con 84 adultos analizados: 42 con fasciopatía plantar y 42 sin dolor de talón. Se midió la inserción de la fascia en corte longitudinal, con sonda lineal de hasta 23 MHz. Cada examinador hizo dos medidas por persona. El experto no conocía las medidas del estudiante.",
+    "Las medias fueron similares: 4,7 y 4,6 mm en los casos (p = 0,419) y 3,3 mm con ambos en los controles. El CCI entre examinadores fue de 0,74 (IC 95% 0,63 a 0,83), y el de cada uno consigo mismo, de 0,94. En los casos, las diferencias dejaron de ser constantes tras unas 13 mediciones. En la muestra completa, a partir de la 35.",
+    "Un principiante puede acercarse a las medidas de un experto con unas decenas de exploraciones. Los autores aconsejan formación estructurada y práctica supervisada. Para el seguimiento conviene que mida siempre la misma persona, porque la fiabilidad de cada examinador fue mayor que la concordancia entre los dos.",
+    "Solo hubo un estudiante y un experto, así que la curva no se puede generalizar. No se calculó el tamaño de muestra y se hicieron muchas comparaciones sin corregir. Algunos subgrupos eran mínimos, como los 6 controles del primer periodo. El orden de medición no fue del todo aleatorio."
+   ]
+  },
+  {
    "id": "fasciopatia-plantar-carga-lenta-radiofrecuencia-2026",
    "seccion": "tendinopatias",
    "subtema": "Fascia plantar",
