@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-29",
-  "proxima": "2026-12-30"
+  "ultima": "2026-12-30",
+  "proxima": "2026-12-31"
  },
  "articulos": [
+  {
+   "id": "tens-ifc-cervicalgia-programa-multimodal-2025",
+   "seccion": "electroterapia",
+   "subtema": "TENS e interferenciales",
+   "tipo": "Ensayo clínico",
+   "titulo": "Añadir TENS o corrientes interferenciales a terapia manual y ejercicio en el dolor cervical crónico: ensayo aleatorizado",
+   "titulo_original": "Does Adding Electroanalgesic Modalities to a Multimodal Therapeutic Program Improve Clinical Outcomes in Individuals With Chronic Nonspecific Neck Pain? A Randomised Controlled Trial",
+   "autores": "Nascimento de Santana G, Barbosa da Silva AC, dos Santos PG, Girasol CE, Rodrigues de Oliveira A, Dibai-Filho AV, Fidelis de Paula Gomes CA",
+   "revista": "European Journal of Pain",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412195/",
+   "añadido": "2026-12-30",
+   "mini": "En 75 personas, añadir TENS o interferenciales a 8 semanas de terapia manual y ejercicio no mejoró la discapacidad cervical (NDI: 0,78 y 0,06 puntos de diferencia, no significativas). La TENS redujo algo más el dolor en reposo al mes, sin alcanzar relevancia clínica.",
+   "claves": [
+    "El ensayo comprueba si las corrientes analgésicas suman algo a un programa de terapia manual y ejercicio en el dolor cervical crónico inespecífico. Compara TENS y corrientes interferenciales (IFC) con el programa solo. La variable principal es la discapacidad cervical, medida con el índice NDI.",
+    "Ensayo simple ciego de tres grupos paralelos, con 75 personas de 18 a 65 años (25 por grupo) y más de 90 días de dolor. Todos hicieron dos sesiones semanales durante 8 semanas. La IFC usó portadora de 4 kHz y AMF de 60 Hz; la TENS, 100 Hz y 100 μs. Cada corriente se aplicó 30 minutos después del programa. Se midió al terminar y un mes después.",
+    "Los tres grupos mejoraron en NDI, sin diferencias entre ellos. Al terminar, la diferencia fue de 0,06 puntos frente a IFC (IC 95% −0,88 a 1,02) y de 0,78 frente a TENS (IC 95% −0,16 a 1,74). Al mes, el dolor en reposo fue menor con TENS que con el programa solo (0,68 puntos) y que con IFC (1,15 puntos). El dolor al movimiento fue menor con el programa solo que con IFC (1,23) o TENS (1,02).",
+    "Con 8 semanas de terapia manual y ejercicio, añadir estas corrientes parece innecesario, según los autores. Ninguna de las diferencias significativas alcanzó relevancia clínica. Tampoco cambiaron el catastrofismo, la kinesiofobia ni la mejoría percibida. El tiempo de sesión puede dedicarse antes al ejercicio y la terapia manual.",
+    "No hubo grupo con corriente simulada ni grupo sin tratamiento. Los terapeutas conocían la asignación. Se perdieron 15 de los 75 participantes al mes, más de lo previsto en el cálculo muestral. Todos procedían de centros públicos de una zona de São Paulo."
+   ]
+  },
+  {
+   "id": "nmes-inmovilizacion-rodilla-cuadriceps-2026",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico",
+   "titulo": "NMES en casa durante 7 días de inmovilización de rodilla: efecto sobre la calidad y el grosor del cuádriceps",
+   "titulo_original": "Effects of Neuromuscular Electrical Stimulation on Quadriceps Muscle Quality and Thickness During Short-Term Knee Joint Immobilization: A Randomized Controlled Study",
+   "autores": "Pourhatami Z, Girts RM, Stock MS, Harmon KK",
+   "revista": "Muscles",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/2813-0413/6/1/1",
+   "añadido": "2026-12-30",
+   "mini": "En 29 adultos sanos, la NMES autoadministrada dos veces al día durante 7 días de inmovilización no preservó de forma clara el cuádriceps. El recto femoral quedó incluso más fino que con inmovilización sola (1,63 frente a 1,84 cm; p = 0,028).",
+   "claves": [
+    "El estudio valora si la electroestimulación neuromuscular (NMES) protege el cuádriceps durante una inmovilización corta de rodilla. Mide la ecointensidad, como indicador de calidad muscular, y el grosor por ecografía. También relaciona la fuerza máxima con el grosor muscular.",
+    "Es un análisis exploratorio de un ensayo aleatorizado más amplio. Se aleatorizaron 37 adultos jóvenes sanos y se analizaron 29: 9 con inmovilización sola, 12 con inmovilización y NMES, y 8 controles sin inmovilizar. La rodilla izquierda se inmovilizó 7 días. La NMES se hizo en casa dos veces al día: 30 minutos a 100 Hz y 400 μs, con 5 s de trabajo y 10 s de pausa.",
+    "No hubo diferencias en ecointensidad del recto femoral (p = 0,190) ni del vasto lateral (p = 0,080). El recto femoral fue más fino con NMES que con inmovilización sola: 1,63 frente a 1,84 cm (p = 0,028), cerca de un 11% menos. El grosor del vasto lateral (p = 0,309) y la fuerza relativa al grosor (p = 0,300) no cambiaron entre grupos.",
+    "Los datos no apoyan que una semana de NMES autoadministrada preserve el grosor o la calidad del cuádriceps. La intensidad la ajustaba cada participante, y eso pudo hacer variar la dosis. El resultado no se puede trasladar a pacientes operados o con lesión, porque eran personas sanas. La respuesta individual fue muy variable.",
+    "Los grupos son pequeños y el análisis es exploratorio. La adherencia del 100% es declarada por los participantes. El grosor no equivale al área de sección transversal, y la ecointensidad se altera con la hidratación o la hinchazón. El menor grosor del recto femoral con NMES necesita confirmarse en otra muestra."
+   ]
+  },
+  {
+   "id": "puncion-seca-trocanterico-ecoguiada-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "Punción seca profunda ecoguiada frente a punción superficial simulada en el síndrome doloroso del trocánter mayor",
+   "titulo_original": "Ultrasound-Guided Deep Dry Needling Versus Sham-Like Superficial Dry Needling for Greater Trochanteric Pain Syndrome: A Participant- and Assessor-Blinded, Randomized Controlled Clinical Trial",
+   "autores": "Gökpınar HH, Koyunoğlu T, Telli H, Saraçoğlu İ",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804224/",
+   "añadido": "2026-12-30",
+   "mini": "En 50 pacientes, tres sesiones de punción seca profunda no superaron a la punción superficial simulada en dolor (0,50 puntos de diferencia; IC 95% −0,44 a 1,43). Los dos grupos mejoraron, y ambos hacían estiramientos en casa.",
+   "claves": [
+    "El ensayo mide si la punción seca profunda ecoguiada reduce el dolor en el síndrome doloroso del trocánter mayor. La compara con una punción superficial que no pasa del tejido subcutáneo. La variable principal es el dolor en escala visual analógica. También valora el umbral de dolor a la presión y la discapacidad (ODI).",
+    "Ensayo aleatorizado con pacientes y evaluadores cegados, en un hospital de Turquía. Participaron 50 personas (25 por grupo), 46 de ellas mujeres. Recibieron una sesión semanal durante 3 semanas. La punción profunda abarcó glúteos, banda iliotibial y puntos sintomáticos, con 16 a 24 inserciones. Ambos grupos hicieron estiramientos en casa dos veces al día durante 4 semanas.",
+    "En dolor, la diferencia final entre grupos fue de 0,50 puntos (IC 95% −0,44 a 1,43; p = 0,301). En discapacidad fue de −3,03 puntos (IC 95% −11,21 a 5,15; p = 0,468). El umbral de dolor a la presión fue mayor con punción profunda en la región glútea (1,14 kg/cm²; p = 0,027) y en la banda iliotibial (0,81 kg/cm²; p = 0,027). No se comunicaron efectos adversos.",
+    "La punción profunda no demostró ventaja en dolor ni en discapacidad sobre la superficial. Las diferencias en el umbral de presión son exploratorias y su relevancia clínica es incierta. La mejoría de ambos grupos puede deberse a los estiramientos, al contexto o a la evolución natural. No hay base aquí para usarla como tratamiento principal.",
+    "Es un solo centro, con muestra pequeña y casi toda femenina. El seguimiento acabó una semana después de la última sesión. La punción superficial no es un placebo inerte y no se comprobó si el cegamiento funcionó. El ODI está validado para dolor lumbar, no para este síndrome."
+   ]
+  },
+  {
+   "id": "epi-gemelo-medial-lesion-muscular-2026",
+   "seccion": "invasiva",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Electrólisis percutánea de alta y baja intensidad en lesiones musculares del gemelo medial: ensayo aleatorizado",
+   "titulo_original": "Effectiveness of percutaneous electrolysis in subacute and early chronic medial gastrocnemius muscle injuries: a single-blinded randomized clinical trial",
+   "autores": "Vicente-Vega C, Barbero-Iglesias FJ, Martín-Vallejo J, Varela-Rodríguez S",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1757222/pdf",
+   "añadido": "2026-12-30",
+   "mini": "En 71 pacientes analizados, la electrólisis a 3 mA redujo el dolor al caminar 1,01 puntos más que la simulada (IC 95% 0,01 a 2,00; p = 0,049). La de 0,3 mA solo superó a la simulada en fatiga del tríceps sural (p = 0,024).",
+   "claves": [
+    "El estudio valora la electrólisis percutánea en lesiones del gemelo medial de al menos 3 semanas de evolución. Compara una dosis alta, una baja y una aplicación simulada. La variable principal es el dolor al caminar (escala NPRS). También mide dolor a la contracción, kinesiofobia, dorsiflexión de tobillo y fatiga del tríceps sural.",
+    "Ensayo aleatorizado simple ciego de tres grupos, con 75 pacientes de 18 a 65 años y 71 analizados. Hubo tres sesiones, una por semana. La dosis alta fue de 3 mA en tres pulsos de 3 s; la baja, 0,3 mA continuos durante 90 s. En el grupo simulado se insertó la aguja sin pasar corriente. Todos recibieron antes masaje, movilización subastragalina y diatermia.",
+    "A los 28 días, la dosis alta redujo más el dolor al caminar que la simulada: 1,01 puntos (IC 95% 0,01 a 2,00; p = 0,049). También redujo más el dolor a la contracción (g = 0,81; p = 0,017). La dosis baja no fue mejor en dolor, pero sí en fatiga (−2,71; IC 95% −5,05 a −0,37; p = 0,024). No hubo diferencias en kinesiofobia ni en movilidad.",
+    "La dosis de 3 mA puede aportar algo de alivio al caminar en lesiones subagudas del gemelo. El efecto ronda 1 punto sobre 10 y su intervalo casi toca el cero. Los autores consideran exploratorias las diferencias según la dosis. La aguja sola, sin corriente, también formó parte del grupo de comparación.",
+    "El seguimiento fue de 28 días, sin datos a largo plazo. El terapeuta no estaba cegado y no se comprobó el cegamiento de los pacientes. El tratamiento previo común pudo ocultar parte del efecto. No hubo control por imagen de la cicatriz, y el análisis fue por protocolo."
+   ]
+  },
   {
    "id": "nmes-disfagia-metaanalisis-2026",
    "seccion": "electroterapia",
