@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "fasciopatia-plantar-carga-lenta-radiofrecuencia-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Fascia plantar",
+   "tipo": "Ensayo clínico",
+   "titulo": "Ejercicio de carga lenta y pesada frente a microtenotomía por radiofrecuencia en la fasciopatía plantar rebelde",
+   "titulo_original": "Comparison of Radiofrequency Microtenotomy vs. Heavy-Slow Resistance for Refractory Plantar Fasciopathy: A Randomised Controlled Trial",
+   "autores": "Møller S, Jensen C, Wester J, Mejldal A, Aagaard P, Simony A, Riel H, Viberg B",
+   "revista": "Sports Medicine - Open",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13759911/",
+   "añadido": "2026-12-30",
+   "mini": "En 72 pacientes analizados con 9 meses o más de dolor, la radiofrecuencia no superó al ejercicio de carga lenta y pesada a los 6 meses (−4,9 puntos sobre 100; IC 95% −13,8 a 4,0). Ambos grupos mejoraron: unos 26 y 21 puntos.",
+   "claves": [
+    "El ensayo compara una técnica quirúrgica percutánea, la microtenotomía por radiofrecuencia, con un programa de ejercicio de carga lenta y pesada. Se dirige a personas con fasciopatía plantar que no mejora. La variable principal es el dolor del cuestionario FHSQ-DK a los 6 meses, de 0 a 100.",
+    "Ensayo aleatorizado de superioridad, con evaluador y estadístico cegados. Se aleatorizaron 82 personas y se analizaron 72 (34 con radiofrecuencia y 38 con ejercicio), con 9 meses o más de dolor y fascia de al menos 4 mm. El ejercicio era elevación de talón a una pierna con toalla bajo los dedos, cada dos días, a un máximo de 8RM y ritmo 3-2-3. Se recomendó mantenerlo 3 meses o más. Ambos grupos usaron taloneras o plantillas y vieron un vídeo educativo.",
+    "A los 6 meses, la diferencia en dolor fue de −4,9 puntos (IC 95% −13,8 a 4,0), no significativa. El dolor mejoró unos 26 puntos con radiofrecuencia y 21 con ejercicio. Función, calzado y salud general del pie tampoco difirieron en ningún momento. No hubo efectos adversos graves.",
+    "Los autores no recomiendan la radiofrecuencia por encima del ejercicio, porque no dio mejores resultados. El programa de carga evita anestesia y punciones y se hace en casa. En los registros, 47 sesiones superaron 5/10 de dolor y 4 se interrumpieron. La carga se reducía cuando el dolor pasaba de 5/10.",
+    "Los pacientes sabían qué tratamiento recibían. Los diarios de ejercicio quedaron casi todos incompletos, así que no se conoce la adherencia real. Entre el 70 y el 73% ya había recibido tratamiento, y puede haber más casos resistentes. Sin grupo de control, no se sabe si alguna opción supera a la evolución natural."
+   ]
+  },
+  {
+   "id": "epicondilitis-excentrico-isocinetico-nadadoras-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Epicondilalgia lateral",
+   "tipo": "Ensayo clínico",
+   "titulo": "Entrenamiento excéntrico isocinético en nadadoras con epicondilitis lateral crónica: ensayo aleatorizado",
+   "titulo_original": "Eccentric Isokinetic Rehabilitation for Chronic Lateral Epicondylitis in Female Swimmers: A Randomized Controlled Trial of Bilateral Neuromuscular Adaptations and Functional Performance",
+   "autores": "Dhahbi W, Ghouili H, Ceylan Hİ, Adhadhi N, Bchini S, Bessifi M, Ceylan NB, Stefanica V, Ouerghi N, Hammami N",
+   "revista": "Medicina",
+   "anio": "2026",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/1648-9144/62/3/494",
+   "añadido": "2026-12-30",
+   "mini": "En 25 nadadoras, 6 semanas de excéntrico isocinético mejoraron las flexiones de brazos 3,21 repeticiones más que la movilización pasiva (IC 95% 1,52 a 4,90). La movilidad del codo no cambió entre grupos.",
+   "claves": [
+    "El estudio valora un programa excéntrico isocinético de codo en nadadoras con epicondilitis lateral de más de 3 meses. Lo compara con los mismos movimientos en modo pasivo. Mide fuerza de flexores y extensores de ambos codos, movilidad y dos pruebas de rendimiento del tren superior.",
+    "Ensayo aleatorizado de grupos paralelos, con evaluadores cegados. Se aleatorizaron 30 mujeres y terminaron 25 (13 en el grupo excéntrico y 12 en el control), con 46 años de media. Hicieron 18 sesiones supervisadas en 6 semanas, a 60°/s. El volumen subió de 1 a 12 series de 5 repeticiones.",
+    "El grupo excéntrico ganó más flexiones de brazos: diferencia ajustada de 3,21 repeticiones (IC 95% 1,52 a 4,90; p = 0,001). También lanzó más lejos el balón medicinal sentado: 0,35 m (IC 95% 0,25 a 0,45; p < 0,001). La fuerza de los flexores mostró ganancias más equilibradas entre los dos brazos (p = 0,008). En los extensores el resultado no superó el umbral corregido (p = 0,040), y la movilidad no difirió.",
+    "El trabajo excéntrico máximo mejoró la fuerza-resistencia y la potencia del tren superior en 6 semanas. Los autores lo presentan como evidencia preliminar. Los resultados destacados son de fuerza y rendimiento, no de dolor. Necesita un dinamómetro isocinético, que no está en todas las consultas.",
+    "La muestra quedó por debajo de las 14 personas por grupo previstas. Solo se analizó a quienes terminaron, con un 17% de pérdidas. El control fue movilización pasiva, así que no demuestra que el excéntrico supere a otras cargas. No hubo seguimiento tras las 6 semanas ni se controló el entrenamiento de natación."
+   ]
+  },
+  {
+   "id": "ejercicio-fibromialgia-metaanalisis-2026",
+   "seccion": "ejercicio",
+   "subtema": "Fibromialgia",
+   "tipo": "Metaanálisis",
+   "titulo": "Efecto del ejercicio sobre el dolor, la fatiga y la calidad de vida en la fibromialgia: revisión sistemática y metaanálisis",
+   "titulo_original": "Effects of exercise on pain, fatigue, and quality of life in people with fibromyalgia: a systematic review and meta-analysis of randomized controlled trials",
+   "autores": "Wang T, Su H, Zhou Y, Du L, Lv Y, Yu L",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1782714/full",
+   "añadido": "2026-12-30",
+   "mini": "Con 1.740 pacientes, el ejercicio redujo el dolor (DME −0,77; IC 95% −1,06 a −0,48) y mejoró la calidad de vida (DME 0,53; IC 95% 0,39 a 0,66). La certeza fue muy baja para dolor y fatiga, y moderada para calidad de vida.",
+   "claves": [
+    "La revisión mide el efecto del ejercicio en personas con fibromialgia. Valora dolor, fatiga y calidad de vida. También busca qué duración, frecuencia y volumen de ejercicio aeróbico se asocian a más alivio.",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados, registrada en PROSPERO y con búsqueda hasta el 30 de julio de 2025. Reúne 1.740 pacientes, casi todo mujeres: 896 con ejercicio y 844 controles. El resumen habla de 24 estudios y el diagrama de selección, de 25. Se usó un modelo de efectos aleatorios.",
+    "El ejercicio redujo el dolor (DME −0,77; IC 95% −1,06 a −0,48; 23 ensayos) y la fatiga (DME −0,39; IC 95% −0,73 a −0,05; 4 ensayos). La calidad de vida mejoró (DME 0,53; IC 95% 0,39 a 0,66; 17 ensayos). En dolor, el efecto fue de −0,83 con aeróbico, −0,69 con programas combinados y −0,55 con fuerza.",
+    "Los autores proponen ejercicio aeróbico durante 8 semanas o más, dos días por semana, 60-90 minutos por sesión y menos de 180 minutos semanales. Con 3 o más días por semana el alivio no fue significativo (DME −0,32; IC 95% −0,93 a 0,30). Es una pauta exploratoria, sacada de subgrupos, y hay que validarla. Sirve como punto de partida para ajustar a cada paciente.",
+    "La heterogeneidad en dolor fue alta (I² 85%). La certeza fue muy baja para dolor y fatiga, por riesgo de sesgo y diferencias entre estudios. Solo 4 ensayos midieron la fatiga. Pocos estudios describían bien la intensidad, así que no se pudo analizar."
+   ]
+  },
+  {
+   "id": "fnp-hombro-tras-infiltracion-2026",
+   "seccion": "ejercicio",
+   "subtema": "Hombro",
+   "tipo": "Ensayo clínico",
+   "titulo": "Facilitación neuromuscular propioceptiva frente a ejercicio estandarizado tras infiltración en el dolor crónico de hombro",
+   "titulo_original": "Effectiveness of Proprioceptive Neuromuscular Facilitation Compared with Standardized Exercise-Based Physiotherapy for Chronic Shoulder Pain Treated with Ultrasound-Guided Corticosteroid Injections: A Randomized Controlled Trial",
+   "autores": "de Sire A, Demeco A, Prestifilippo E, De Socio RI, Mazzei M, Filippo A, Fasano S, Efremov K, Marotta N, Ammendolia A",
+   "revista": "Journal of Functional Morphology and Kinesiology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13301735/",
+   "añadido": "2026-12-30",
+   "mini": "En 60 pacientes infiltrados por bursitis subacromial, la FNP dio menos discapacidad que el ejercicio estándar al mes (DASH 14,75 frente a 26,43; p = 0,004), pero no a los 6 meses (p = 0,269). Los autores no dan por demostrada su superioridad.",
+   "claves": [
+    "El ensayo compara dos programas de ejercicio tras infiltrar corticoide en el hombro. Uno usa facilitación neuromuscular propioceptiva (FNP) con diagonales de Kabat y el otro, ejercicio estandarizado. La variable principal es el dolor (NRS). También mide discapacidad (DASH), calidad de vida y movilidad.",
+    "Ensayo piloto aleatorizado con 60 adultos con dolor crónico por bursitis subacromial, 30 por grupo. Los pacientes y el evaluador estaban cegados. Todos recibieron tres infiltraciones semanales ecoguiadas de 40 mg de triamcinolona. Cada programa tuvo 10 sesiones en 2 semanas: de 60 minutos con FNP y de 45 en el control. Se siguió a los pacientes 6 meses y no hubo pérdidas.",
+    "El dolor fue menor con FNP a las 2 semanas (4,80 frente a 5,83; p = 0,046) y a los 6 meses (3,50 frente a 4,53; p = 0,032). Al mes y a los 3 meses no hubo diferencias. La discapacidad fue menor con FNP al mes (14,75 frente a 26,43; p = 0,004) y a los 3 meses (p = 0,043), pero no a los 6. La flexión y la abducción fueron mayores con FNP en todos los controles.",
+    "Los dos programas se asociaron a mejoría tras la infiltración. La FNP puede aportar algo más de movilidad y función a corto plazo. Los autores concluyen que su superioridad no se puede establecer de forma definitiva. Las sesiones de FNP duraban 15 minutos más, y eso también puede influir.",
+    "Es un ensayo piloto pequeño y no comunica intervalos de confianza. El grupo control era mayor: 71,2 frente a 64,5 años (p = 0,011). Sin un grupo sin infiltrar, no se puede separar el efecto del corticoide. Las diferencias en dolor aparecen en unos controles y en otros no."
+   ]
+  },
+  {
    "id": "tens-ifc-cervicalgia-programa-multimodal-2025",
    "seccion": "electroterapia",
    "subtema": "TENS e interferenciales",
