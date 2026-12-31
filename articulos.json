@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "carga-progresiva-tendinopatia-rotuliana-2021",
+   "seccion": "tendinopatias",
+   "subtema": "Rotuliana",
+   "tipo": "Ensayo clínico",
+   "titulo": "Carga progresiva del tendón frente a ejercicio excéntrico en la tendinopatía rotuliana: ensayo aleatorizado",
+   "titulo_original": "Effectiveness of progressive tendon-loading exercise therapy in patients with patellar tendinopathy: a randomised clinical trial",
+   "autores": "Breda SJ, Oei EHG, Zwerver J, Visser E, Waarsing E, Krestin GP, de Vos RJ",
+   "revista": "British Journal of Sports Medicine",
+   "anio": "2021",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8070614",
+   "añadido": "2026-12-31",
+   "mini": "En 76 pacientes, la carga progresiva dio a las 24 semanas 9 puntos más en VISA-P que el excéntrico (IC 95% 1 a 16; p = 0,023). Volvió a su nivel deportivo previo el 43% frente al 27%, sin diferencia significativa.",
+   "claves": [
+    "El ensayo compara dos programas de ejercicio para la tendinopatía rotuliana. Uno es la carga progresiva del tendón, dentro de los límites del dolor. El otro es el ejercicio excéntrico doloroso. El resultado principal es la escala VISA-P a las 24 semanas.",
+    "Ensayo aleatorizado con 76 pacientes, 38 por grupo, con 24 años de media y 2 años de síntomas de mediana. La carga progresiva tuvo cuatro fases: isométricos, isotónicos, pliometría o carrera, y gesto deportivo, con dolor de 3 sobre 10 como máximo. El grupo excéntrico hizo sentadilla en plano inclinado de 25° dos veces al día durante 12 semanas, con dolor de 5 o más.",
+    "A las 24 semanas el VISA-P estimado fue de 84,0 con carga progresiva y 75,2 con excéntrico (diferencia de 9; IC 95% 1 a 16; p = 0,023). A las 12 semanas no había diferencia (1 punto; p = 0,69). El dolor durante los ejercicios fue de 2 frente a 4 sobre 10 (p = 0,006). La vuelta al nivel deportivo previo fue del 43% frente al 27%, no significativa.",
+    "Los autores recomiendan la carga progresiva como tratamiento conservador inicial. El programa se hace con menos dolor y progresa según la tolerancia. Conviene avisar al paciente de que a los 6 meses menos de la mitad había recuperado su nivel deportivo previo.",
+    "Los pacientes no podían estar cegados. Se perdieron 9 participantes, 8 de ellos en el grupo excéntrico. La ventaja desaparecía en el peor escenario de datos perdidos. El ejercicio no estaba supervisado y la adherencia fue baja: 40% y 49%."
+   ]
+  },
+  {
+   "id": "bfr-epicondilalgia-lateral-piloto-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Epicondilalgia lateral",
+   "tipo": "Ensayo clínico piloto",
+   "titulo": "Entrenamiento con restricción del flujo sanguíneo y fisioterapia convencional en la epicondilitis lateral crónica: ensayo piloto aleatorizado",
+   "titulo_original": "Effects of Blood Flow Restriction Training Combined With Conventional Physical Therapy on Pain, Muscle Architecture, Strength, Function, and Psychosocial Outcomes in Chronic Lateral Epicondylitis: A Pilot Randomized Controlled Trial",
+   "autores": "Park JH, Kim H, Lee MM",
+   "revista": "Medical Science Monitor",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12951797",
+   "añadido": "2026-12-31",
+   "mini": "En 20 pacientes analizados, 6 semanas de ejercicio con restricción del flujo mejoraron más la función (PRTEE, p = 0,001; Quick-DASH, p = 0,025) que el mismo ejercicio sin manguito. El dolor bajó en los dos grupos sin diferencias entre ellos (p = 0,795).",
+   "claves": [
+    "El ensayo piloto estudia si hacer el ejercicio con restricción del flujo sanguíneo mejora los resultados en la epicondilitis lateral crónica. Mide dolor, fuerza, arquitectura muscular y función. También valora el miedo al movimiento y la calidad de vida.",
+    "Ensayo aleatorizado con 22 personas, 11 por grupo, y 20 analizadas. Hubo dos sesiones semanales de 60 minutos durante 6 semanas, con 40 minutos de tratamiento convencional. Ambos grupos hicieron los mismos ejercicios durante 20 minutos. El manguito se ajustó al 40-50% de la presión de oclusión arterial y se desinflaba en los descansos de 60 segundos.",
+    "El grupo con restricción mejoró más en PRTEE (p = 0,001; DME 2,22), Quick-DASH (p = 0,025; DME 1,10) y miedo-evitación (p = 0,039; DME 0,99). También mejoró más el componente físico del SF-12 (p = 0,003). No hubo diferencias entre grupos en dolor (p = 0,795), umbral de dolor, ángulo de penneación ni fuerza. Ambos grupos mejoraron en todas las medidas.",
+    "La restricción del flujo puede añadirse al ejercicio cuando se busca mejorar la función del codo. No aportó más alivio del dolor ni más fuerza que el ejercicio sin manguito. No se comunicaron efectos adversos ligados al programa. La presión se individualizó con Doppler.",
+    "La muestra es muy pequeña y de un solo centro. No hubo seguimiento tras las 6 semanas. Los participantes notaban el manguito y el evaluador no estaba cegado. Las mejoras se dieron sobre todo en cuestionarios, que son sensibles a las expectativas. El análisis fue por protocolo."
+   ]
+  },
+  {
+   "id": "ejercicio-calidad-vida-osteoporosis-2026",
+   "seccion": "ejercicio",
+   "subtema": "Osteoporosis",
+   "tipo": "Metaanálisis",
+   "titulo": "Ejercicio y calidad de vida en personas mayores con osteoporosis: revisión sistemática y metaanálisis",
+   "titulo_original": "Effects of exercise interventions on health-related quality of life in older adults with osteoporosis: a systematic review and meta-analysis",
+   "autores": "Kenzhegazova G, Baspakova A, Suleimenova R, Zare A, Mussin N, Zhilisbayeva K, Safarzoda Sharoffidin R, Tamadon A",
+   "revista": "PeerJ",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045839",
+   "añadido": "2026-12-31",
+   "mini": "18 ensayos con 1.591 participantes: el entrenamiento de fuerza mejoró la calidad de vida (10,58 puntos; IC 95% 6,79 a 14,36) y el multicomponente también (5,62; IC 95% 2,65 a 8,58). El análisis global con escalas mezcladas no fue significativo.",
+   "claves": [
+    "La revisión estudia el efecto del ejercicio en la calidad de vida relacionada con la salud. La población son personas de 50 años o más con osteoporosis. Compara tipos de ejercicio y duración de los programas.",
+    "Revisión sistemática con metaanálisis de 18 ensayos aleatorizados y 1.591 participantes. De ellos, 1.448 aportaron datos a los metaanálisis. Se buscó en PubMed, Scopus y Web of Science. La certeza se valoró con GRADE.",
+    "La fuerza mejoró la calidad de vida en 10,58 puntos (IC 95% 6,79 a 14,36; 4 ensayos; I² 44%). El ejercicio multicomponente la mejoró en 5,62 (IC 95% 2,65 a 8,58; 5 ensayos; I² 95%). Los programas de menos de 20 semanas dieron 9,91 puntos (IC 95% 7,27 a 12,55). A unos 6 y 12 meses la diferencia no fue significativa. El análisis global exploratorio tampoco lo fue (DME −0,18; IC 95% −0,42 a 0,06).",
+    "El entrenamiento de fuerza es la opción con datos más consistentes para la calidad de vida en esta población. La certeza es moderada para la fuerza y los programas cortos. Para el multicomponente y los programas largos es baja. La revisión se centra en la calidad de vida, no en las fracturas.",
+    "La heterogeneidad fue muy alta en varios análisis, hasta el 98%. Los cuestionarios de calidad de vida variaban entre ensayos. Solo se incluyeron estudios en inglés y tres bases de datos. El artículo no es uniforme al calificar la certeza del resultado global."
+   ]
+  },
+  {
+   "id": "ejercicio-espondilitis-anquilosante-metaanalisis-red-2026",
+   "seccion": "ejercicio",
+   "subtema": "Espondiloartritis",
+   "tipo": "Metaanálisis en red",
+   "titulo": "Modalidades de ejercicio en la espondilitis anquilosante: metaanálisis en red y de dosis",
+   "titulo_original": "The effectiveness of different exercise mode interventions in improving disease activity in patients with ankylosing spondylitis: a network and dose-dependent meta-analysis",
+   "autores": "Ye G, Gao L, Liu C, Huang J, Zheng X, Gao Y, Wang H, Wang H",
+   "revista": "Frontiers in Physiology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12864062",
+   "añadido": "2026-12-31",
+   "mini": "32 ensayos con 1.757 participantes: ejercicio aeróbico más pilates quedó primero en actividad de la enfermedad (BASDAI, DME −1,51; IC 95% −2,20 a −0,83) y en movilidad (BASMI, DME −3,33; IC 95% −4,69 a −1,96). La certeza va de muy baja a moderada.",
+   "claves": [
+    "El estudio compara 12 modalidades de ejercicio en la espondilitis anquilosante. Mide la actividad de la enfermedad (BASDAI), la función (BASFI), la movilidad (BASMI) y la expansión torácica. También busca una relación entre dosis y respuesta.",
+    "Metaanálisis en red de 32 ensayos aleatorizados con 1.757 participantes. La búsqueda llegó hasta el 31 de diciembre de 2024. El comparador de referencia fue el tratamiento convencional. La certeza se valoró con CINeMA.",
+    "Aeróbico más pilates quedó primero en BASDAI (DME −1,51; IC 95% −2,20 a −0,83) y en BASMI (DME −3,33; IC 95% −4,69 a −1,96). También mejoró la función BASFI (DME −0,91; IC 95% −1,45 a −0,38). En expansión torácica quedó primero el aeróbico con fuerza y supervisión (DME 0,86; IC 95% 0,42 a 1,29). La relación entre dosis y respuesta no fue lineal.",
+    "Los datos apoyan incluir ejercicio en el tratamiento de la espondilitis anquilosante. La combinación de aeróbico y pilates es una opción para síntomas y movilidad. Para la expansión torácica, el programa supervisado de aeróbico y fuerza fue el mejor situado. El estudio no da una dosis óptima única.",
+    "La certeza de las comparaciones va de muy baja a moderada. La mayoría de participantes tomaba inmunosupresores o biológicos, y no se pudo ajustar por ello. La heterogeneidad fue alta en algunas intervenciones. Un puesto alto en la clasificación no demuestra que una modalidad sea superior a las demás."
+   ]
+  },
+  {
    "id": "tens-dosis-lumbalgia-cronica-2026",
    "seccion": "electroterapia",
    "subtema": "TENS",
