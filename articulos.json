@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-30",
-  "proxima": "2026-12-31"
+  "ultima": "2026-12-31",
+  "proxima": "2027-01-01"
  },
  "articulos": [
+  {
+   "id": "tens-dosis-lumbalgia-cronica-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Metaanálisis",
+   "titulo": "Dosis de TENS en la lumbalgia crónica: revisión sistemática y metaanálisis",
+   "titulo_original": "Dose–Response Effects of Transcutaneous Electrical Nerve Stimulation for Chronic Low Back Pain: A Systematic Review and Meta‐Analysis",
+   "autores": "Amer-Cuenca JJ, Lisón JF, Ferrer-Sargues FJ, Biviá-Roig G, Baños RM, Badenes-Ribera L, Arguisuelas MD",
+   "revista": "European Journal of Pain",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857606",
+   "añadido": "2026-12-31",
+   "mini": "29 ensayos con 1.969 participantes: sin tener en cuenta la dosis, el TENS no redujo el dolor de forma significativa (d = 0,16; IC 95% −0,08 a 0,39). Frente a control o placebo, el efecto fue mayor con intensidad adecuada (d = 0,97) que con intensidad inadecuada (d = 0,30).",
+   "claves": [
+    "La revisión estudia si el efecto del TENS sobre el dolor lumbar crónico depende de la dosis. Analiza la intensidad, la frecuencia, el número de sesiones y la colocación de los electrodos. El resultado medido es el dolor.",
+    "Revisión sistemática con metaanálisis, registrada en PROSPERO. Incluye 29 ensayos aleatorizados con 1.969 participantes, de los que 1.095 recibieron TENS. Los autores consideran adecuada una intensidad sensitiva, claramente perceptible y ajustada durante la sesión.",
+    "El efecto global sobre el dolor no fue significativo (d = 0,16; IC 95% −0,08 a 0,39; p = 0,198). Frente a control o placebo, la intensidad adecuada dio un efecto de 0,97 (IC 95% 0,65 a 1,30) y la inadecuada de 0,30 (IC 95% −0,11 a 0,72). La diferencia entre ambas fue significativa (p = 0,016). La frecuencia, el número de sesiones y la colocación de los electrodos no influyeron de forma significativa.",
+    "Si se usa TENS, los datos apoyan una intensidad perceptible y cómoda, sin contracción muscular, que se reajuste durante la sesión. Los autores no recomiendan la intensidad fija ni la de nivel motor. Lo sitúan como analgésico complementario a corto plazo, no como sustituto del tratamiento activo. No fue superior a otros tratamientos activos.",
+    "El 72% de los estudios tenía alto riesgo de sesgo y la certeza es baja. La heterogeneidad fue alta (I² 86,5%). En 16 de los 29 estudios no se midió el dolor en el momento de máximo efecto del TENS. No se valoraron función ni calidad de vida. Los autores indican que los datos no justifican cambiar las guías clínicas."
+   ]
+  },
+  {
+   "id": "nmes-mas-bfr-metaanalisis-2026",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Metaanálisis",
+   "titulo": "Electroestimulación neuromuscular añadida a la restricción del flujo sanguíneo frente a restricción sola: revisión sistemática y metaanálisis",
+   "titulo_original": "Effects of Combined Blood Flow Restriction and Neuromuscular Electrical Stimulation Versus Blood Flow Restriction Alone: A Systematic Review and Meta-Analysis",
+   "autores": "Al-dawoodi S, Safaii E, Patni MM, George BT, Kar SS, Dube R, Ravi RK, Rajiv R",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13763699",
+   "añadido": "2026-12-31",
+   "mini": "5 ensayos con 174 participantes: añadir NMES a la restricción del flujo no mostró un beneficio claro en fuerza (diferencia de 41,78 Nm a favor de la combinación; IC 95% de −313,12 a 396,68; p = 0,375). La certeza es muy baja en todos los resultados.",
+   "claves": [
+    "La revisión pregunta si sumar electroestimulación neuromuscular (NMES) a la restricción del flujo sanguíneo (BFR) mejora los resultados de la BFR sola. Analiza fuerza, sección transversal del músculo, actividad electromiográfica y masa magra. La combinación se plantea para ganar o conservar músculo.",
+    "Revisión sistemática con metaanálisis registrada en PROSPERO. Incluye 5 ensayos aleatorizados con 174 participantes: 3 de grupos paralelos, 1 cruzado y 1 con asignación por extremidad. Solo la fuerza se pudo combinar en un metaanálisis, con 2 ensayos y 52 participantes.",
+    "La diferencia combinada de fuerza favoreció a BFR con NMES en 41,78 Nm, pero sin significación (IC 95% de −313,12 a 396,68; p = 0,375). La heterogeneidad fue muy alta (I² 95,2%). Los dos ensayos, por separado, favorecían la combinación: 71,00 y 15,08 Nm. En sección transversal del músculo, los análisis originales no encontraron diferencias significativas.",
+    "Los datos no demuestran un beneficio constante de añadir NMES a la BFR. En un ensayo de desuso, la combinación pareció proteger la masa magra del muslo, pero el dato es preliminar. Ningún ensayo estudió la combinación tras reconstrucción del ligamento cruzado anterior, así que ahí su eficacia se desconoce.",
+    "Hay pocos ensayos y son pequeños. Los cinco tenían «algunas dudas» en riesgo de sesgo y la certeza GRADE fue muy baja. Las poblaciones, las dosis y las medidas eran distintas entre estudios. Solo se incluyeron publicaciones en inglés."
+   ]
+  },
+  {
+   "id": "puncion-seca-ejercicio-artrosis-rodilla-metaanalisis-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Metaanálisis",
+   "titulo": "Punción seca más ejercicio frente a ejercicio solo en la artrosis de rodilla: revisión sistemática y metaanálisis",
+   "titulo_original": "Effectiveness of dry needling combined with exercise therapy versus exercise alone for pain and functional outcomes in knee osteoarthritis: a systematic review and meta-analysis of randomized controlled trials",
+   "autores": "Tayyab M, Khan AA, Syed R, Shah S, Al Meqbaali M, Khan A, Al Sinani M",
+   "revista": "Therapeutic Advances in Musculoskeletal Disease",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13365652",
+   "añadido": "2026-12-31",
+   "mini": "6 ensayos con 453 participantes: añadir punción seca al ejercicio redujo más el dolor a los 3 meses (diferencia de −1,91 puntos; IC 95% −2,60 a −1,21). A los 12 meses ya no había diferencia (−0,19; IC 95% −1,18 a 0,80).",
+   "claves": [
+    "La revisión compara punción seca más ejercicio con ejercicio solo en personas con artrosis de rodilla. El resultado principal es el dolor. También analiza la escala WOMAC, el dolor neuropático y la función.",
+    "Revisión sistemática con metaanálisis según PRISMA 2020 y registrada en PROSPERO. Incluye 6 ensayos aleatorizados con 453 participantes: 225 con punción seca y 228 controles. La búsqueda llegó hasta octubre de 2025. El riesgo de sesgo se valoró con RoB 2.",
+    "A los 3 meses el dolor bajó 1,91 puntos más con punción (IC 95% −2,60 a −1,21; I² 66%). Justo después del tratamiento (−1,76) y a los 6 meses (−1,71) la diferencia no fue significativa. A los 12 meses fue de −0,19 (IC 95% −1,18 a 0,80). La función WOMAC mejoró 6,85 puntos más a los 3 meses (IC 95% −11,10 a −2,61).",
+    "La punción seca puede sumar algo de alivio y función a los 3 meses si se añade al ejercicio. No hay pruebas de un beneficio a largo plazo. Los autores concluyen que los datos aún no apoyan su uso clínico rutinario.",
+    "Son pocos ensayos y los protocolos de punción y ejercicio variaban mucho. El cegamiento era difícil, por lo que las expectativas pueden influir. Los datos a largo plazo vienen de uno o dos estudios. Se mezclaron comparadores distintos: ejercicio solo y ejercicio más punción simulada."
+   ]
+  },
+  {
+   "id": "pens-educacion-ejercicio-artrosis-rodilla-piloto-2026",
+   "seccion": "invasiva",
+   "subtema": "Neuromodulación percutánea",
+   "tipo": "Ensayo clínico piloto",
+   "titulo": "Estimulación eléctrica percutánea añadida a educación en dolor y ejercicio en la artrosis de rodilla: ensayo piloto aleatorizado",
+   "titulo_original": "Feasibility and Preliminary Effects of Adding Percutaneous Electrical Nerve Stimulation to a Pain Education and Exercise Program in Patients with Knee Osteoarthritis: A Pilot Randomized Controlled Trial",
+   "autores": "Rodríguez-Lagos L, Arribas-Romano A, Laguarta-Val S, Serrano García B, Martín-Vera D, Menéndez-Torre A, Fernández-Carnero J",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12841921",
+   "añadido": "2026-12-31",
+   "mini": "En 30 personas con artrosis de rodilla, 8 sesiones de estimulación percutánea (PENS) no mejoraron los resultados de un programa de educación y ejercicio. No hubo diferencias entre grupos en WOMAC (p = 0,595) ni en dolor medio (p = 0,727).",
+   "claves": [
+    "El ensayo piloto comprueba si es viable añadir estimulación eléctrica nerviosa percutánea (PENS) a un programa de educación en dolor y ejercicio. Mide dolor, función, sensibilización al dolor y factores psicológicos. Los participantes tenían artrosis de rodilla.",
+    "Ensayo aleatorizado con 30 personas en tres grupos de 10: PENS, TENS de control y PENS simulada. La PENS usó 100 Hz y 100 µs con cuatro agujas en zonas dolorosas de la rodilla. Fueron 8 sesiones de 30 minutos en un mes. Todos recibieron cuatro sesiones de educación y 12 semanas de ejercicio.",
+    "El conjunto de participantes mejoró con el tiempo en dolor medio (p = 0,004) y en WOMAC (p < 0,001). No hubo interacción significativa entre grupo y tiempo en ninguna variable. En WOMAC el valor fue p = 0,595 y en dolor medio p = 0,727. Tampoco hubo diferencias entre grupos en ningún momento.",
+    "Con estos datos, la PENS no aportó un beneficio extra sobre la educación y el ejercicio. La mejoría observada fue común a los tres grupos. Los autores consideran la intervención viable y segura, y proponen un ensayo más grande.",
+    "Es un piloto con 10 personas por grupo y sin cálculo formal del tamaño de muestra. No hubo un grupo con solo educación y ejercicio. El seguimiento fue corto y quien aplicaba la estimulación no estaba cegado. El artículo se contradice en los efectos adversos: el resumen cita algunos leves y los resultados dicen que no hubo."
+   ]
+  },
   {
    "id": "epi-manguito-rotador-metaanalisis-2026",
    "seccion": "aft",
