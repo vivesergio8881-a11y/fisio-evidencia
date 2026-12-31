@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ondas-choque-espasticidad-ictus-paraguas-2026",
+   "seccion": "aft",
+   "subtema": "Ondas de choque",
+   "tipo": "Revisión paraguas",
+   "titulo": "Ondas de choque en la espasticidad tras un ictus: revisión paraguas de revisiones sistemáticas y metaanálisis",
+   "titulo_original": "Extracorporeal shock wave therapy for post-stroke spasticity: an umbrella review of systematic reviews and meta-analyses",
+   "autores": "Chang J, Sun Y, Zeng J, Gao H, Yu Y",
+   "revista": "Frontiers in Neurology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13135996",
+   "añadido": "2026-12-31",
+   "mini": "17 revisiones sistemáticas: las ondas de choque mejoran la espasticidad tras un ictus, pero 12 de las 17 tienen calidad baja o muy baja. De 108 resultados valorados con GRADE, ninguno alcanzó certeza alta y el 27,8% fue moderado.",
+   "claves": [
+    "La revisión resume los datos sobre ondas de choque en la espasticidad posterior a un ictus. Reúne revisiones sistemáticas y metaanálisis ya publicados. Analiza espasticidad, función sensitivomotora, movilidad y dolor.",
+    "Revisión paraguas con búsqueda en ocho bases de datos hasta mayo de 2025. Incluye 17 revisiones publicadas entre 2017 y 2025, con 6 a 19 estudios primarios cada una. La calidad se valoró con AMSTAR 2 y la certeza con GRADE. El solapamiento de estudios entre revisiones fue moderado, de alrededor del 9,46%.",
+    "Los autores concluyen que las ondas de choque mejoran la espasticidad, la función sensitivomotora, la movilidad y el dolor. En una de las revisiones, el efecto en la escala de Ashworth modificada pasó de −1,78 a las 24 horas a −0,53 a más de 12 semanas. Otra no encontró diferencias en la escala Fugl-Meyer a las 8 semanas. Los efectos adversos, como petequias o dolor leve, solían resolverse en pocos días.",
+    "Las ondas de choque pueden ser un complemento en la espasticidad tras un ictus, con un efecto que parece disminuir con el tiempo. Los autores proponen un protocolo orientativo de 1.500 pulsos, 4-5 Hz y 1,0-3,0 bar. Lo presentan como piloto, basado solo en las revisiones de mejor calidad.",
+    "La calidad fue alta en 3 revisiones, moderada en 2, baja en 7 y muy baja en 5. La certeza fue baja o muy baja en el 72,2% de los resultados. La mayoría de los datos procede de China y solo se buscó en inglés y chino. Las medidas fueron sobre todo escalas subjetivas."
+   ]
+  },
+  {
+   "id": "pemf-artrosis-rodilla-metaanalisis-2026",
+   "seccion": "aft",
+   "subtema": "Magnetoterapia",
+   "tipo": "Metaanálisis",
+   "titulo": "Campos electromagnéticos pulsados en la artrosis de rodilla: revisión sistemática y metaanálisis",
+   "titulo_original": "Pulsed Electromagnetic Field Therapy in People with Knee Osteoarthritis: A Systematic Review and Meta-Analysis",
+   "autores": "Chang YS, Lin CY, Huang WC",
+   "revista": "Medicina (Kaunas)",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13117759",
+   "añadido": "2026-12-31",
+   "mini": "9 ensayos con 457 pacientes: al mes, la magnetoterapia no redujo de forma significativa el dolor (−6,17 sobre 100; IC 95% −17,19 a 4,86) ni mejoró el WOMAC total (−1,78; IC 95% −13,01 a 9,45). Sí hubo cambios pequeños en rigidez y actividad diaria.",
+   "claves": [
+    "La revisión estudia los campos electromagnéticos pulsados en personas con artrosis de rodilla. Mide dolor, función, rigidez y actividad diaria. También explora si influyen la frecuencia y la intensidad del campo.",
+    "Revisión sistemática con metaanálisis de 9 ensayos aleatorizados y 457 pacientes. Los resultados se analizaron a los 18-21 días y al mes. Siete de los nueve ensayos tenían alto riesgo de sesgo.",
+    "Al mes, el dolor en escala de 0 a 100 no cambió de forma significativa (−6,17; IC 95% −17,19 a 4,86; p = 0,27). El dolor WOMAC sí mejoró a los 18-21 días (−1,63; IC 95% −2,43 a −0,82), pero no al mes. El WOMAC total tampoco mejoró al mes (−1,78; IC 95% −13,01 a 9,45). La rigidez bajó 1,11 puntos y la actividad diaria mejoró 3,39 puntos al mes (ambas p < 0,00001).",
+    "No hay un beneficio global claro en dolor ni en función. Las mejoras significativas no alcanzan, en su mayoría, el umbral de relevancia clínica. Los datos no permiten fijar unos parámetros óptimos. Los autores piden ensayos grandes y con protocolos estandarizados.",
+    "Son pocos ensayos, con seguimiento corto y protocolos distintos. La búsqueda se limitó al inglés. No se evaluó la seguridad. Los análisis por frecuencia e intensidad se apoyan en muy pocos estudios, y los propios autores los consideran especulativos."
+   ]
+  },
+  {
+   "id": "ecografia-panoramica-musculo-metaanalisis-2026",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Metaanálisis",
+   "titulo": "Reproducibilidad de la ecografía panorámica para medir el músculo: revisión sistemática actualizada y metaanálisis",
+   "titulo_original": "Reproducibility of Panoramic Ultrasound Imaging for Assessing Skeletal Muscle Morphology, Architecture, and Brightness-Derived Outcomes: An Updated Systematic Review and Meta-Analysis",
+   "autores": "Valera-Calero JA, Monclús-Díez G, Varol U",
+   "revista": "Diagnostics",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13904075",
+   "añadido": "2026-12-31",
+   "mini": "50 estudios: en personas sanas, la fiabilidad intraexaminador fue alta para la sección transversal (CCI 0,985), la longitud de los fascículos (0,954) y el grosor muscular (0,940). La certeza es baja y hay pocos datos en pacientes.",
+   "claves": [
+    "La revisión estudia la reproducibilidad de la ecografía panorámica al medir músculos. Incluye sección transversal, grosor, longitud de los fascículos, ángulo de penneación y ecointensidad. Actualiza una revisión anterior de 2021.",
+    "Revisión sistemática con metaanálisis en PubMed, Scopus y Web of Science. Incluye 50 estudios, de los que 20 aportaron 59 valores de fiabilidad a siete metaanálisis. La calidad se valoró con QAREL y COSMIN.",
+    "El CCI intraexaminador fue de 0,985 para la sección transversal (IC 95% 0,972 a 0,992) y de 0,940 para el grosor (0,912 a 0,960). En longitud de los fascículos fue de 0,954 (0,941 a 0,964). El ángulo de penneación dio 0,921 y la ecointensidad 0,931, con intervalos muy amplios. Entre examinadores, la sección transversal alcanzó 0,990 (0,962 a 0,998).",
+    "La técnica permite medir de forma reproducible la sección, el grosor y la longitud de los fascículos en personas sanas. El ángulo de penneación y la ecointensidad deben interpretarse con más cautela. Un CCI alto no basta para seguir a un paciente concreto: hace falta conocer el error de medida, que solo dan algunos estudios.",
+    "En 40 de los 50 estudios la calidad de la fiabilidad se calificó como dudosa. La certeza fue baja o muy baja en todos los análisis citados. Hay pocas poblaciones clínicas. No se buscó en Embase, CINAHL ni SPORTDiscus. Algunos autores de la revisión lo son también de estudios incluidos."
+   ]
+  },
+  {
+   "id": "ecografia-arquitectura-muscular-ictus-fiabilidad-2025",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Revisión sistemática",
+   "titulo": "Fiabilidad de la ecografía para medir la arquitectura muscular tras un ictus: revisión sistemática",
+   "titulo_original": "Reliability of muscle architecture assessment using clinical ultrasound in post-stroke patients: a systematic review",
+   "autores": "Li YY, Liu W, Luo CL, Feng SF, Wu HD, Li L, Chen SC, Ma CZH",
+   "revista": "BMC Musculoskeletal Disorders",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12619294",
+   "añadido": "2026-12-31",
+   "mini": "13 estudios con 440 pacientes tras un ictus: la fiabilidad del grosor muscular y del ángulo de penneación fue de moderada a excelente (CCI 0,69 a 0,99). En la sección transversal el CCI fue de 0,76 a 0,97.",
+   "claves": [
+    "La revisión analiza si la ecografía mide de forma fiable la arquitectura muscular en personas que han tenido un ictus. Incluye grosor, ángulo de penneación, sección transversal, longitud y volumen muscular. Valora la fiabilidad de un mismo examinador y entre examinadores.",
+    "Revisión sistemática registrada en PROSPERO, sin metaanálisis. Incluye 13 estudios publicados entre 2011 y 2024, con 440 pacientes de 48 a 80,5 años. Los músculos más estudiados fueron el gastrocnemio y el tibial anterior. Doce estudios se calificaron como de alta calidad y uno como de baja.",
+    "El CCI del grosor y del ángulo de penneación fue de 0,69 a 0,99. En el gastrocnemio, el grosor superó 0,90 con uno y con varios examinadores. En el tibial anterior, el grosor dio 0,74-0,92 con el mismo examinador y 0,69-0,96 entre examinadores. La sección transversal tuvo un CCI de 0,76 a 0,97.",
+    "La ecografía es una opción fiable para medir el músculo tras un ictus, sobre todo el grosor del gastrocnemio. En el tibial anterior los valores varían más entre estudios. Para el seguimiento, falta información: solo un estudio dio el cambio mínimo detectable.",
+    "No se hizo metaanálisis por la heterogeneidad y los pocos estudios. Solo se incluyeron artículos en inglés. No se analizó la validez de las medidas. Varios estudios no aclaraban el cegamiento ni controlaban la presión de la sonda."
+   ]
+  },
+  {
    "id": "carga-progresiva-tendinopatia-rotuliana-2021",
    "seccion": "tendinopatias",
    "subtema": "Rotuliana",
