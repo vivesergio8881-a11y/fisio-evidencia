@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "ondas-ejercicio-plantillas-fascia-plantar-2024",
+   "seccion": "tendinopatias",
+   "subtema": "Fascia plantar",
+   "tipo": "Ensayo clínico",
+   "titulo": "Ondas de choque radiales o ejercicio de fuerza añadidos a consejos y plantillas en la fasciopatía plantar: ensayo clínico doble ciego",
+   "titulo_original": "Is radial extracorporeal shock wave therapy (rESWT), sham-rESWT or a standardised exercise programme in combination with advice plus customised foot orthoses more effective than advice plus customised foot orthoses alone in the treatment of plantar fasciopathy? A double-blind, randomised, sham-controlled trial",
+   "autores": "Heide M, Røe C, Mørk M, Myhre K, Brunborg C, Brox JI, Hoksrud AF",
+   "revista": "British Journal of Sports Medicine",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11347971/",
+   "añadido": "2027-01-01",
+   "mini": "200 personas con fasciopatía plantar: añadir ondas de choque radiales o ejercicio de fuerza a los consejos y plantillas a medida no redujo más el dolor a los 6 meses. La diferencia en dolor fue de −0,02 puntos con ondas y −0,11 con ejercicio, sobre 10.",
+   "claves": [
+    "Comprueba si las ondas de choque radiales, unas ondas simuladas o un programa de ejercicio aportan algo a los consejos con plantillas a medida. La población tiene fasciopatía plantar. La medida principal es el dolor del talón durante la actividad a los 6 meses.",
+    "Ensayo aleatorizado con 200 personas, 50 por grupo. Las ondas, reales o simuladas, se dieron en 3 sesiones, una por semana. El ejercicio incluía elevaciones de talón y sentadillas a una pierna, 3 series, 3 días por semana durante 12 semanas. La carga pasó de 12 RM a 6 RM y hubo 8 sesiones supervisadas. El seguimiento llegó a 12 meses.",
+    "Ningún grupo superó a los consejos con plantillas en dolor a los 6 meses. La diferencia fue de −0,02 puntos con ondas (IC 95%: −1,01 a 0,96), 0,52 con ondas simuladas (IC 95%: −0,49 a 1,53) y −0,11 con ejercicio (IC 95%: −1,11 a 0,89). La función del pie (FFI-RS) tampoco fue distinta. No se registraron daños graves, aunque hubo molestias en todos los grupos de tratamiento.",
+    "Cuando la persona ya recibe consejos y plantillas a medida, sumar 3 sesiones de ondas o 12 semanas de fuerza no dio más alivio de media. Sirve para ajustar expectativas antes de añadir técnicas. No demuestra que los consejos con plantillas curen, porque no hubo un grupo sin tratamiento.",
+    "Es un solo centro, con un fisioterapeuta muy experto y pacientes con síntomas de larga duración en su mayoría. El fisioterapeuta no estaba cegado. Las plantillas a medida no son habituales en atención primaria. El estudio no tenía tamaño para analizar subgrupos."
+   ]
+  },
+  {
+   "id": "terapia-manual-fisioterapia-hombro-manguito-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Hombro",
+   "tipo": "Ensayo clínico piloto",
+   "titulo": "Terapia manual añadida a educación y ejercicio en el dolor de hombro relacionado con el manguito: ensayo piloto aleatorizado",
+   "titulo_original": "Effectiveness of manual therapy with pragmatic physiotherapy for rotator cuff-related shoulder pain: a pilot randomized clinical trial",
+   "autores": "Sole G, Samaranayaka A, Douglas C, Perry M, Bell R, Roy JS, Lewis J, Swain N",
+   "revista": "Archives of Physiotherapy",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13294671/",
+   "añadido": "2027-01-01",
+   "mini": "68 personas con dolor persistente de hombro relacionado con el manguito: añadir terapia manual a la educación y el ejercicio no cambió la función. La diferencia en QuickDASH fue de 0,8 puntos a los 3 meses y 1,9 a los 6 meses, por debajo del margen fijado de 11.",
+   "claves": [
+    "Estudia si la terapia manual aporta algo a la educación y el ejercicio en el dolor de hombro relacionado con el manguito rotador. Al ser un piloto, también comprueba si es viable un ensayo mayor. La medida principal de función es el cuestionario QuickDASH.",
+    "Ensayo piloto aleatorizado con ciego simple y dos grupos. Se analizaron 68 personas con dolor persistente: 33 con terapia manual y 35 sin ella. Todas recibieron educación y ejercicio, con un máximo de 8 sesiones en 3 meses. El grupo de terapia manual la recibió en al menos 4 sesiones. El seguimiento fue a los 3 y 6 meses, con un 93% y un 88% de participantes.",
+    "La función fue similar en los dos grupos. La diferencia en QuickDASH fue de 0,8 puntos a los 3 meses (IC 95%: −5,5 a 7,0) y de 1,9 a los 6 meses (IC 95%: −4,5 a 8,2). Las dos quedan por debajo del margen de no inferioridad de 11 puntos. La única diferencia fue la autoeficacia ante el dolor a los 6 meses, 6,3 puntos mejor con terapia manual (IC 95%: 1,4 a 11,2). Una persona tuvo más dolor tras la movilización de tejidos blandos y dejó la terapia manual.",
+    "La educación y el ejercicio sin terapia manual dieron una función parecida a los 3 y 6 meses. La terapia manual puede quedar como opción según la preferencia del paciente, no como parte imprescindible. El formato es cercano a la consulta real: 6-7 sesiones de mediana en 3 meses.",
+    "Es un estudio piloto exploratorio, así que sus resultados no son definitivos. Todas las medidas son declaradas por el propio paciente. Solo se devolvió el 72% de los diarios de ejercicio. La asignación no estaba oculta para la persona que gestionaba el proyecto, lo que se aparta del protocolo registrado."
+   ]
+  },
+  {
+   "id": "ejercicio-neuromuscular-dolor-multiple-sanitarias-2026",
+   "seccion": "ejercicio",
+   "subtema": "Dolor en varias zonas",
+   "tipo": "Análisis secundario de un ensayo clínico",
+   "titulo": "Ejercicio neuromuscular para el dolor en varias zonas en trabajadoras sanitarias: resultados a 24 meses",
+   "titulo_original": "The Effectiveness of Neuromuscular Exercise on Multisite Pain Among Currently Working Healthcare Workers",
+   "autores": "Virkkunen T, Husu P, Tokola K, Taulaniemi A, Rinne M, Parkkari J, Kankaanpää M",
+   "revista": "Journal of Occupational and Environmental Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898885/",
+   "añadido": "2027-01-01",
+   "mini": "219 trabajadoras sanitarias con dolor lumbar: tras 6 meses de ejercicio tipo Pilates, el dolor en varias zonas bajó del 27,1% al 9,3%, y en el grupo sin ejercicio subió del 19,4% al 23,9%. A los 12 y 24 meses la diferencia ya no era significativa.",
+   "claves": [
+    "Analiza si el ejercicio neuromuscular reduce el dolor en varias zonas del cuerpo en trabajadoras sanitarias con dolor lumbar. Compara a quienes hicieron el programa con quienes no lo hicieron. El seguimiento llega a los 24 meses.",
+    "Análisis secundario del ensayo aleatorizado NURSE-RCT. Participaron 110 mujeres en el grupo de ejercicio y 109 en el de control, de 30 a 55 años. El programa era de tipo Pilates, con sesiones de unos 60 minutos. Se planificaron 2 sesiones por semana durante 6 meses, 48 en total, en 3 etapas progresivas.",
+    "A los 6 meses tenía dolor en varias zonas el 9,3% del grupo de ejercicio y el 23,9% del control (OR 0,196; IC 95%: 0,071 a 0,541). A los 12 meses eran el 16,7% y el 20,0%, sin diferencia significativa. A los 24 meses eran el 24,3% y el 29,2%, también sin diferencia significativa. En el conjunto de los 24 meses el resultado quedó en p = 0,053.",
+    "El programa ayuda mientras se hace y el efecto se pierde después. Conviene planificar cómo seguir con el ejercicio cuando acaban las sesiones. La asistencia media fue de 1,1 sesiones por semana, la mitad de lo previsto. Puede interesar a fisioterapeutas que trabajan en salud laboral.",
+    "Solo participaron mujeres de 30 a 55 años con dolor lumbar. Siguió hasta el final el 67%, y esas pérdidas pueden sesgar el resultado. El dolor en varias zonas no se midió con un cuestionario validado. Además, es un análisis secundario de un ensayo ya hecho."
+   ]
+  },
+  {
+   "id": "ejercicio-domiciliario-miembro-superior-mayores-2026",
+   "seccion": "ejercicio",
+   "subtema": "Personas mayores",
+   "tipo": "Ensayo clínico",
+   "titulo": "Programa de ejercicio en casa para la función del brazo en personas mayores: ensayo pragmático con 617 participantes",
+   "titulo_original": "Effectiveness of a home-based exercise program for improving upper limb function in community-dwelling older people: A pragmatic randomized controlled trial",
+   "autores": "Bates A, Sherrington C, Furber S, Gilchrist H, van den Dolder P, Ginn K, Bauman A, Kershaw M, Franco L, Chittenden C, Tiedemann A",
+   "revista": "PLOS ONE",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232793/",
+   "añadido": "2027-01-01",
+   "mini": "617 personas de 65 años o más: un programa de brazos en casa durante 12 meses no mejoró la función frente a un programa de piernas. La diferencia en el cuestionario DASH fue de 0,99 puntos (IC 95%: −0,82 a 2,79).",
+   "claves": [
+    "Estudia si un programa de ejercicio de brazos en casa mejora la función del miembro superior en personas mayores que viven en la comunidad. Se compara con un programa de piernas y equilibrio. La medida principal es el cuestionario DASH a los 12 meses.",
+    "Ensayo aleatorizado pragmático con 617 personas de 65 años o más. El programa de brazos tenía 8 ejercicios sentados, 1 serie de 10 repeticiones, 3 veces por semana durante 12 meses. Se usaban mancuernas de 600 g a 3 kg y una banda elástica. El control hizo 17 ejercicios basados en el programa Otago. Los dos grupos tuvieron 3 talleres en grupo, en las semanas 1, 4 y 12.",
+    "La función no cambió entre grupos a los 12 meses: 0,99 puntos de diferencia en el DASH (IC 95%: −0,82 a 2,79; p = 0,283). El programa de brazos tampoco mejoró la fuerza ni la movilidad del brazo. A los 3 meses hubo pequeñas diferencias de fuerza en el hombro izquierdo a favor del grupo de piernas, sin relevancia clínica según los autores. La media fue de 104 sesiones en el año en el grupo de brazos, unas 2 por semana.",
+    "Una serie de 10 repeticiones con poca carga y poca supervisión no bastó para ganar fuerza ni función. Para buscar esos cambios habría que revisar la dosis, la progresión y el seguimiento. La parte útil es que los mayores aprendieron el programa en grupo y lo mantuvieron cerca de 2 días por semana.",
+    "Los participantes eran voluntarios en buena forma, sin dolor ni limitación de brazo como requisito. Partían de puntuaciones DASH bajas, con poco margen de mejora. No hubo progresión supervisada tras los 3 primeros meses y los ejercicios pudieron hacerse mal. El 69% entregó los calendarios de los 12 meses."
+   ]
+  },
+  {
    "id": "tens-baclofeno-estiramiento-espasticidad-lesion-medular-2026",
    "seccion": "electroterapia",
    "subtema": "TENS",
