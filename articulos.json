@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "diatermia-capacitiva-pulsada-lumbalgia-2024",
+   "seccion": "aft",
+   "subtema": "Diatermia",
+   "tipo": "Ensayo clínico",
+   "titulo": "Diatermia por radiofrecuencia capacitiva pulsada en la lumbalgia crónica: ensayo clínico aleatorizado",
+   "titulo_original": "Effects of monopolar pulsed-capacitive dielectric radiofrequency diathermy in patients with chronic low back pain: a randomised clinical trial",
+   "autores": "Lara-Palomo IC, Capel-Alcaraz AM, García-López H, Castro-Sánchez AM, Albornoz-Cabello M",
+   "revista": "Scientific Reports",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11189424/",
+   "añadido": "2027-01-01",
+   "mini": "60 personas con lumbalgia crónica: 9 sesiones de diatermia capacitiva pulsada (840 kHz) redujeron la discapacidad 4,93 puntos más en el Roland-Morris que el aparato apagado. A los 2 meses la ventaja en dolor ya no era significativa.",
+   "claves": [
+    "Evalúa la diatermia por radiofrecuencia capacitiva pulsada en la lumbalgia crónica. La compara con el mismo tratamiento con el aparato apagado. Mide discapacidad, dolor, miedo al movimiento, flexión lumbar, calidad de vida y sueño.",
+    "Ensayo aleatorizado con ciego simple y 60 adultos, 30 por grupo. Se dieron 9 sesiones de 20 minutos, 3 por semana durante 3 semanas. La emisión era pulsada, a 840 kHz y 30 V, con el cabezal en movimiento. Se aplicó sobre puntos gatillo activos del cuadrado lumbar, los multífidos y el iliocostal. Se midió al terminar y a los 2 meses.",
+    "La discapacidad bajó más con la diatermia real. En el Roland-Morris la diferencia fue de 4,93 puntos al terminar (IC 95%: 3,34 a 6,52) y de 2,70 a los 2 meses (IC 95%: 1,36 a 4,04). En el Oswestry fue de 13,13 y 12,40 puntos. El dolor (VAS) mejoró 1,75 puntos más al terminar (IC 95%: 0,78 a 2,72), pero a los 2 meses no había diferencia (p = 0,166).",
+    "Da parámetros concretos para probar: 840 kHz, modo pulsado, 20 minutos y 9 sesiones. El efecto se ve más en la discapacidad que en el dolor, y el alivio del dolor no duró 2 meses. Puede servir como apoyo a corto plazo. El estudio no la compara con ejercicio ni con otras técnicas.",
+    "El seguimiento acaba a los 2 meses, poco para un problema crónico. Los autores reconocen que no hay acuerdo sobre los mejores parámetros ni el número de sesiones. El texto tiene incoherencias: el resumen da el dolor como significativo, mientras que su análisis de varianza no lo es. No informa de si hubo efectos adversos."
+   ]
+  },
+  {
+   "id": "alto-voltaje-epicondilitis-lateral-2022",
+   "seccion": "aft",
+   "subtema": "Alto voltaje",
+   "tipo": "Estudio clínico con grupo de referencia sano",
+   "titulo": "Corriente de alto voltaje en la epicondilitis lateral crónica: resultados a 180 días",
+   "titulo_original": "Analgesic and Functional Efficiency of High-Voltage Electrical Stimulation in Patients with Lateral Epicondylitis—A Report with a 180-Day Follow-Up",
+   "autores": "Dolibog PT, Porębska B, Grzegorczyn S, Chmielewska D, Ślęzak A, Dolibog P",
+   "revista": "Journal of Clinical Medicine",
+   "anio": "2022",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9105087/",
+   "añadido": "2027-01-01",
+   "mini": "29 personas con epicondilitis lateral crónica recibieron 10 sesiones de alto voltaje: el dolor en actividad pasó de 7,8 a 0,9 sobre 10 a las 24 semanas. No hubo grupo placebo, solo 29 personas sanas como referencia.",
+   "claves": [
+    "Describe la evolución del dolor y la fuerza tras tratar la epicondilitis lateral crónica con corriente de alto voltaje. Los valores se comparan con los de personas sanas. El seguimiento es de 180 días.",
+    "Estudio de un solo centro con 58 adultos: 29 con epicondilitis y 29 sanos sin tratamiento. Se usaron impulsos monofásicos dobles de 200 µs, a 100 Hz y 100 V, con una corriente media de 21,5 mA. La intensidad daba hormigueo sin contracción. El electrodo activo iba sobre el epicóndilo y el pasivo en el antebrazo. Fueron sesiones de 50 minutos, de lunes a viernes, durante 2 semanas.",
+    "A las 24 semanas el dolor en reposo pasó de 5,1 a 0,2 y el nocturno de 5,6 a 0,3. El dolor en actividad pasó de 7,8 a 0,9 (p < 0,001 en los tres). La fuerza de agarre subió de 24,1 a 37,1 kg. Justo al terminar el tratamiento, el cambio de fuerza no era significativo (p = 0,103). A las 3 semanas el agarre ya era similar al de las personas sanas: 34,2 y 34,3 kg.",
+    "Ofrece parámetros detallados de alto voltaje para el codo, a nivel sensitivo y sin contracción. La mejora se mantuvo durante casi 6 meses. Sin un grupo con epicondilitis no tratado, no se puede atribuir la mejora a la corriente. Es información para plantear un protocolo, no una prueba de eficacia.",
+    "No hay grupo placebo ni otro tratamiento con el que comparar, y los autores lo reconocen. La epicondilitis puede mejorar sola con el tiempo, y eso no se ha controlado. La muestra es de 29 pacientes de un solo centro. El artículo dice que la técnica es segura, pero no detalla un registro de efectos adversos."
+   ]
+  },
+  {
+   "id": "actividad-previa-ecografia-grosor-rigidez-gemelo-2026",
+   "seccion": "ecografia",
+   "subtema": "Fiabilidad y medición muscular",
+   "tipo": "Ensayo cruzado aleatorizado",
+   "titulo": "¿Hay que controlar la actividad física antes de medir con ecografía el grosor y la rigidez del músculo?",
+   "titulo_original": "Should pre–measurement physical activity be standardized in muscle thickness and stiffness evaluations?",
+   "autores": "Warneke K, Plöschberger G, Oraze M, Jochum D, Siegel SD",
+   "revista": "BMC Medical Imaging",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13231601/",
+   "añadido": "2027-01-01",
+   "mini": "30 adultos sanos: tras 5 series de 12 elevaciones de talón, el grosor del gemelo medido con ecografía subió un 10,3% y la rigidez por elastografía bajó un 16,7%. A los 10 minutos de reposo el grosor seguía un 5,3% más alto.",
+   "claves": [
+    "Estudia si moverse justo antes de la prueba cambia las medidas ecográficas del músculo. Mide el grosor y la rigidez del gemelo medial con ecografía y elastografía. También usa un miotonómetro (MyotonPRO) en el gemelo y el tendón de Aquiles.",
+    "Ensayo cruzado aleatorizado con 30 adultos sanos y activos, de unos 28 años de media. Cada persona pasó por 4 condiciones en días distintos. Eran 5 series de 12 elevaciones de talón, 10 minutos de carrera suave, 10 minutos de bicicleta o 10 minutos sentado. Se midió al llegar, tras 10 minutos de reposo, justo después de la actividad y 10 minutos más tarde.",
+    "Las elevaciones de talón aumentaron el grosor 2,1 mm (10,3%) y la carrera suave 0,6 mm (3,0%). La bicicleta y el reposo no lo cambiaron. Con las elevaciones, la rigidez por elastografía bajó un 16,7%, y un 21,1% a los 10 minutos. El miotonómetro dio lo contrario: un 20,1% más de rigidez. La fiabilidad del grosor en el mismo día fue excelente (ICC 0,974 a 0,995) y la de la elastografía entre días, más baja (ICC 0,679 a 0,786).",
+    "Conviene medir antes del ejercicio, no después, y siempre en las mismas condiciones. Tras elevaciones de talón, 10 minutos de reposo no bastan. Un aumento de grosor justo después de entrenar no indica ganancia de músculo. La elastografía y el miotonómetro no son intercambiables.",
+    "Solo se estudiaron los flexores plantares en personas sanas y activas. No se siguió la recuperación más allá de 10 minutos. La presión y el ángulo de la sonda no estaban estandarizados. El cambio con la carrera suave (0,6 mm) queda por debajo del cambio mínimo detectable (1,28 mm)."
+   ]
+  },
+  {
+   "id": "grosor-aquiles-edad-obesidad-ecografia-2026",
+   "seccion": "ecografia",
+   "subtema": "Tendón",
+   "tipo": "Estudio de casos y controles",
+   "titulo": "Edad, obesidad y grosor del tendón de Aquiles medido con ecografía en personas mayores",
+   "titulo_original": "Age is associated with Achilles tendon thickness in older adults: an ultrasound case–control study with intra-observer reliability",
+   "autores": "Posada-Ordax J, Losa-Iglesias ME, Becerro de Bengoa-Vallejo R, Pérez-Boal E, Trevissón-Redondo B, Casado-Hernández I, Casanova-Malpica AJ, Martínez-Jiménez EM, Espigares-Martínez H, Ruiz-Sánchez FJ",
+   "revista": "Frontiers in Physiology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13212035/",
+   "añadido": "2027-01-01",
+   "mini": "120 personas sedentarias de 65 años o más: al ajustar por edad, la obesidad no se asoció con el grosor del tendón de Aquiles (p = 0,143) y la edad sí (p = 0,002). La fiabilidad de un mismo examinador fue muy alta (ICC 0,98-0,99).",
+   "claves": [
+    "Analiza si la obesidad se relaciona con el grosor del tendón de Aquiles en personas mayores. También tiene en cuenta la edad. Además, comprueba la fiabilidad de la medida ecográfica cuando la repite el mismo examinador.",
+    "Estudio de casos y controles con 120 personas sedentarias de 65 años o más. Eran 60 con obesidad (72,5 años de media) y 60 con peso normal (79,3 años). Se midió el tendón derecho en corte longitudinal, a 4 cm de la inserción en el calcáneo, con la persona boca abajo. Se usó una sonda lineal a 10 MHz y la media de 3 medidas.",
+    "Sin ajustar, el tendón era más grueso en el grupo con obesidad: 0,6 frente a 0,5 (p = 0,003). La tabla no indica la unidad. Al ajustar por edad, la obesidad dejó de ser significativa (p = 0,143) y la edad sí lo fue (p = 0,002), con menos grosor a más edad. El ICC fue de 0,99 en el grupo de peso normal y de 0,98 en el de obesidad.",
+    "Da un punto de medida fácil de repetir: 4 cm por encima de la inserción, en longitudinal y con la media de 3 medidas. Al valorar un Aquiles en mayores hay que tener en cuenta la edad antes de atribuir el grosor al peso. La fiabilidad apoya el seguimiento cuando mide siempre la misma persona.",
+    "Los grupos tenían edades distintas, lo que complica la comparación. No se estudió la fiabilidad entre examinadores ni entre días. Solo se midió el tendón derecho, en un plano y en reposo. La obesidad se definió solo por el índice de masa corporal."
+   ]
+  },
+  {
    "id": "ondas-ejercicio-plantillas-fascia-plantar-2024",
    "seccion": "tendinopatias",
    "subtema": "Fascia plantar",
