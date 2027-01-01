@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "momento-inicio-rehabilitacion-tras-icp-eca-2026",
+   "seccion": "cardio",
+   "subtema": "Infarto tratado con angioplastia (momento de inicio)",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Cuándo empezar la rehabilitación cardiaca tras la angioplastia primaria por infarto: ensayo clínico aleatorizado",
+   "titulo_original": "Timing of Cardiac Rehabilitation After Primary Percutaneous Coronary Intervention for Myocardial Infarction: A Randomized Clinical Trial",
+   "autores": "Dabiri A, Nikoo M, Mozayanimonfared A, Pirdehghan A, Ghiasvandi S, Majidi L",
+   "revista": "Medical Journal of the Islamic Republic of Iran",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676753",
+   "mini": "40 pacientes: empezar la rehabilitación 1 mes o 2 meses después de la angioplastia dio resultados sin diferencias significativas. La calidad de vida SF-36 quedó en 65,85 frente a 67,05 (p=0,192).",
+   "claves": [
+    "Compara empezar la rehabilitación cardiaca un mes o dos meses después de una angioplastia primaria. Mide calidad de vida, función del ventrículo izquierdo, respuesta de la frecuencia cardiaca y capacidad en MET. Todo se valora a corto plazo, justo al acabar el programa.",
+    "Ensayo aleatorizado de dos grupos en un hospital de Hamadán, Irán, entre marzo de 2021 y marzo de 2022. Participaron 40 adultos, 20 por grupo. Los dos hicieron el mismo programa: 12 sesiones supervisadas en 4 semanas, de 60 a 90 minutos. Cada sesión tenía 40 minutos de cinta o bicicleta y después fuerza y flexibilidad.",
+    "Al terminar, el SF-36 fue de 65,85 con inicio al mes y 67,05 a los dos meses (p=0,192). La fracción de eyección cambió 2,25 % y 0,15 % (p=0,305). La capacidad cambió 6,60 y 6,20 MET (p=0,556). La recuperación de la frecuencia cardiaca fue de 22,50 y 23,10 latidos (p=0,800). Los dos grupos mejoraron su calidad de vida respecto al inicio.",
+    "Si un paciente no puede empezar al mes, este ensayo no encontró peor resultado a corto plazo por hacerlo a los dos. Eso no prueba que los dos plazos sean equivalentes. Tampoco es motivo para retrasar el inicio, porque no se midieron reingresos ni mortalidad.",
+    "La muestra es pequeña: se planearon 30 por grupo y se quedó en 20, así que pudo no detectar diferencias modestas. Es un solo centro y no hubo seguimiento posterior. Los dos grupos empezaron tarde, por lo que no informa sobre el inicio en las primeras semanas. El artículo no da intervalos de confianza y tiene alguna incoherencia entre la discusión y las tablas."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
+   "id": "app-movil-rehabilitacion-cardiaca-coronarios-eca-2026",
+   "seccion": "cardio",
+   "subtema": "Enfermedad coronaria (programa móvil en casa)",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Programa móvil en casa añadido a la rehabilitación cardiaca para aumentar la actividad física en enfermedad coronaria: ensayo clínico aleatorizado",
+   "titulo_original": "A cardiac-rehab home-based mHealth program to improve physical activity in patients with coronary artery disease: a randomized controlled trial",
+   "autores": "Kroesen SH, Vonk T, Nuijten MAH, Zegers ES, Hopman MTE, Bakker EA, Eijsvogels TMH",
+   "revista": "",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090453/",
+   "mini": "100 pacientes coronarios: añadir 6 semanas de entrenamiento con una app a la rehabilitación habitual no aumentó la actividad física. La actividad moderada-vigorosa subió 0,1 h/día en los dos grupos (p=0,75).",
+   "claves": [
+    "Estudia si un programa de ejercicio en casa con el móvil, sumado a la rehabilitación cardiaca en el centro, hace que los pacientes se muevan más. Se dirige a personas con enfermedad coronaria. También mide forma física, fuerza de agarre, calidad de vida y ansiedad cardiaca.",
+    "Ensayo aleatorizado 1:1, con análisis cegado de los resultados. De 272 personas contactadas entraron 100 y se analizaron 93: 44 con la app y 49 en el control. La mediana de edad era de 63 años y el 16 % eran mujeres. El programa duró 6 semanas, con fuerza, ejercicio aeróbico, objetivos y recordatorios. La actividad se midió con un acelerómetro en el muslo durante 8 días.",
+    "La actividad moderada-vigorosa subió 0,1 horas al día en los dos grupos, sin diferencia entre ellos (p=0,75). Los pasos aumentaron 660 al día con la app y 887 en el control (p=0,67). El tiempo sentado bajó 0,4 horas al día en ambos (p=0,95). Tampoco hubo diferencias en forma física, fuerza de agarre, calidad de vida ni ansiedad cardiaca.",
+    "Una app de ejercicio de 6 semanas no aporta un beneficio medible si el paciente ya hace rehabilitación en el centro. Los autores creen que haría falta una intervención móvil más completa. El ensayo no evalúa la app como sustituto de la rehabilitación, así que no sirve para decidir en quien no puede acudir al centro.",
+    "Hubo restricciones por la COVID-19 durante el estudio. El abandono fue alto: 25 % con la app y 29 % en el control. No se pudo saber cuánto usó la app cada paciente. Los participantes ya eran bastante activos al empezar, lo que deja menos margen de mejora. No hay seguimiento a largo plazo."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
+   "id": "prehabilitacion-reseccion-pulmonar-eca-2025",
+   "seccion": "respiratorio",
+   "subtema": "Cirugía de resección pulmonar (prehabilitación)",
+   "tipo": "Ensayo clínico aleatorizado multicéntrico",
+   "titulo": "Prehabilitación multimodal antes de la resección pulmonar: ensayo clínico aleatorizado multicéntrico",
+   "titulo_original": "Multimodal prehabilitation before lung resection surgery: a multicentre randomised controlled trial",
+   "autores": "Brat K, Sova M, Homolka P, Plutinsky M, Genzor S, Pokorna A, Dosbaba F, Imrichova B, Chovanec Z, Mitas L, Mikulaskova M, Svoboda M, Olson L, Cundrle I",
+   "revista": "British Journal of Anaesthesia",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12597589/",
+   "mini": "122 pacientes de alto riesgo: 2 semanas de entrenamiento respiratorio antes de operar bajaron las complicaciones pulmonares del 55 % al 34 % (p=0,029). La estancia pasó de 9 a 7 días.",
+   "claves": [
+    "Estudia si dos semanas de prehabilitación antes de una resección pulmonar reducen las complicaciones y los días de ingreso. El núcleo del programa es el entrenamiento de la musculatura respiratoria a alta intensidad. Se dirige a pacientes de alto riesgo, definidos por una relación VE/VCO2 de 33 o más en la prueba de esfuerzo.",
+    "Ensayo aleatorizado en 3 centros checos, de junio de 2021 a junio de 2024, registrado como NCT04826575. Se sortearon 132 pacientes y terminaron 122: 58 con prehabilitación y 64 con atención habitual. Entrenaban en casa 20 minutos por la mañana y 20 por la tarde, mitad inspiratorio y mitad espiratorio. La carga fue del 50 % de la presión máxima la primera semana y del 60 % la segunda. Hubo además 6 sesiones supervisadas por fisioterapeuta, apoyo psicológico, nutricional y para dejar de fumar.",
+    "Las complicaciones pulmonares aparecieron en 20 de 58 (34 %) con prehabilitación y en 35 de 64 (55 %) sin ella. La OR fue de 2,29 para la atención habitual (IC 95% 1,10 a 4,77; p=0,029). La fuga aérea prolongada bajó del 41 % al 19 % (p=0,010). La estancia mediana fue de 7 días frente a 9 (p=0,038). La neumonía, 14 % frente a 27 %, no alcanzó significación (p=0,115).",
+    "Da un protocolo corto y reproducible que cabe en la espera quirúrgica. Entrena inspiración y espiración dos veces al día, con carga medida y supervisión. Está probado en pacientes con VE/VCO2 alto, no en todos los que se operan de pulmón. Al ser multimodal, no se puede saber cuánto aporta cada parte.",
+    "El índice de fragilidad es 2: con dos pacientes de resultado distinto se perdería la significación. Solo entraron pacientes de alto riesgo. El estudio no tenía tamaño para valorar mortalidad. Algunas operaciones se aplazaron y eso pudo romper el cegamiento de los médicos. El manejo de los drenajes fue distinto entre centros o equipos y pudo influir en su duración."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
+   "id": "pep-vs-otras-tecnicas-bronquiectasias-cochrane-2017",
+   "seccion": "respiratorio",
+   "subtema": "Bronquiectasias · presión espiratoria positiva (PEP)",
+   "tipo": "Revisión sistemática (Cochrane)",
+   "titulo": "Presión espiratoria positiva frente a otras técnicas de drenaje de secreciones en bronquiectasias",
+   "titulo_original": "Positive expiratory pressure therapy versus other airway clearance techniques for bronchiectasis",
+   "autores": "Lee AL, Burge AT, Holland AE",
+   "revista": "Cochrane Database of Systematic Reviews",
+   "anio": "2017",
+   "fuente": "Cochrane (resumen en acceso libre)",
+   "url": "https://www.cochrane.org/evidence/CD011699_pep-therapy-bronchiectasis",
+   "mini": "9 ensayos con 213 adultos: la PEP (Flutter, Acapella) da resultados parecidos a otras técnicas de drenaje. La calidad de vida no cambió tras 4 semanas de PEP oscilante (DM −0,09; IC 95% −0,37 a 0,19).",
+   "claves": [
+    "Compara la presión espiratoria positiva con otras técnicas de drenaje de secreciones en adultos con bronquiectasias. Los objetivos principales son calidad de vida, agudizaciones y hospitalización. También valora esputo, disnea, fatiga y función pulmonar.",
+    "Revisión Cochrane de 9 ensayos aleatorizados, 7 de ellos cruzados, con búsqueda hasta febrero de 2017. Reúne 213 adultos con edades medias de 45 a 74 años. Ocho estudios usaron PEP oscilante, como Flutter o Acapella, y uno PEP mínima. Se comparó con ciclo activo, drenaje por gravedad, drenaje autógeno y ELTGOL.",
+    "La PEP oscilante dos veces al día durante 4 semanas dio una calidad de vida similar a la de las otras técnicas (DM −0,09; IC 95% −0,37 a 0,19). En esputo los datos no coinciden: un estudio no vio diferencias y otro obtuvo más con drenaje por gravedad y ciclo activo. En otro, la PEP oscilante sacó menos que el drenaje autógeno (diferencia mediana de 3,1 g; 1,5 a 4,8). La disnea y los volúmenes pulmonares fueron similares.",
+    "No hay una técnica claramente mejor, así que se puede elegir según preferencia, autonomía y tolerancia del paciente. Los aparatos de PEP oscilante son una opción válida para el tratamiento en casa. Una sesión cansó más que el ciclo activo solo, y conviene preguntarlo. La elección por preferencia es una lectura clínica de la falta de diferencias.",
+    "La calidad de la evidencia es baja. Los estudios son pequeños, casi ninguno tenía cegamiento y los cruzados usaron periodos de lavado cortos o ninguno. No se informó de la tasa de agudizaciones ni de hospitalizaciones. Solo un estudio recogió efectos adversos, con náuseas. La búsqueda es de 2017 y no incluye ensayos posteriores."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
    "id": "riesgo-nueva-lesion-tras-rtp-bundesliga-2026",
    "seccion": "roturas",
    "subtema": "Riesgo de nueva lesión tras la vuelta (fútbol)",
