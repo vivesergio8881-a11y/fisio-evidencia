@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2026-12-31",
-  "proxima": "2027-01-01"
+  "ultima": "2027-01-01",
+  "proxima": "2027-01-02"
  },
  "articulos": [
+  {
+   "id": "tens-baclofeno-estiramiento-espasticidad-lesion-medular-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Ensayo clínico",
+   "titulo": "Baclofeno, TENS o estiramiento mantenido para la espasticidad tras una lesión medular traumática: ensayo clínico aleatorizado",
+   "titulo_original": "Comparing the Effects of Baclofen, Transcutaneous Electrical Nerve Stimulation, and Sustained Stretch for Treating Spasticity After Traumatic Spinal Cord Injury: A Randomized Clinical Trial",
+   "autores": "Afridi B, Gul S, Mahmood Z, Sikander MS, ur Rehman K, Batool F",
+   "revista": "Cureus",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871545/",
+   "añadido": "2027-01-01",
+   "mini": "63 personas con lesión medular: los tres tratamientos redujeron la espasticidad del gemelo en 4 semanas. Solo hubo diferencia entre grupos en la semana 4 (p = 0,022), con la media más baja de Ashworth en el grupo de baclofeno (1,21 frente a 2,05 con TENS y 2,29 con estiramiento).",
+   "claves": [
+    "Compara tres formas de tratar la espasticidad de la pierna tras una lesión medular traumática. Son el baclofeno oral, el TENS y el estiramiento mantenido. La medida principal es la escala de Ashworth modificada en el gemelo.",
+    "Ensayo aleatorizado con ciego simple, hecho en el Paraplegic Center de Peshawar (Pakistán). Participaron 63 personas, 21 por grupo, con una edad media de 30,75 años. El TENS se aplicó a 100 Hz y 50 mA, 10 minutos por sesión, dos veces al día durante 4 semanas. El baclofeno fue de 45 mg al día en tres tomas. El estiramiento se mantenía 20 segundos, también dos veces al día.",
+    "Los tres grupos mejoraron respecto al inicio (p < 0,001). No hubo diferencias entre grupos en las semanas 1, 2 y 3 (p = 0,983, 0,576 y 0,614). En la semana 4 sí las hubo (p = 0,022). Las medias de Ashworth fueron entonces de 1,21 con baclofeno, 2,05 con TENS y 2,29 con estiramiento.",
+    "El TENS a 100 Hz y el estiramiento diario acompañan a una bajada de la espasticidad en 4 semanas. El baclofeno fue el que antes actuó y el que acabó con la media más baja. Los autores plantean el estiramiento mantenido como opción sin fármacos, sin efectos adversos en su grupo. Cualquier cambio de baclofeno corresponde al médico.",
+    "No hay grupo sin tratamiento, así que no se puede saber cuánto de la mejora se debe a cada técnica. La muestra es pequeña y de un solo centro, y el seguimiento acaba en la semana 4. El artículo se contradice en algunos datos: el resumen y los resultados no coinciden en desde cuándo mejora el TENS ni en la dosis de estiramiento. No incluye un apartado propio de limitaciones."
+   ]
+  },
+  {
+   "id": "electroestimulacion-riesgo-sarcopenia-revision-2025",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Revisión sistemática",
+   "titulo": "Electroestimulación en personas mayores con riesgo de sarcopenia: revisión sistemática",
+   "titulo_original": "The Use of Electrical Stimulation for Older Adults at Risk for Developing Sarcopenia: A Systematic Review",
+   "autores": "Deshmukh SM, McLean GA, Purohit RM, Arena R, Bhatt TS",
+   "revista": "Journal of Frailty, Sarcopenia and Falls",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12670216/",
+   "añadido": "2027-01-01",
+   "mini": "12 ensayos con 435 personas: 9 de los 12 encontraron una mejora significativa de la fuerza con electroestimulación neuromuscular. Los 6 estudios que usaron 40-50 Hz mostraron aumentos de fuerza.",
+   "claves": [
+    "Revisa si la electroestimulación neuromuscular (NMES) mejora la fuerza en personas mayores con riesgo de sarcopenia. Incluye a personas con y sin enfermedades sistémicas. También compara la estimulación estática con la dinámica, es decir, combinada con movimiento.",
+    "Revisión sistemática en PubMed, Cochrane Library y Scopus, con ensayos aleatorizados publicados entre 2017 y 2023. Se incluyeron 12 ensayos con 435 participantes de 45 a 70 años. La puntuación PEDro fue de 5 a 9. Las frecuencias iban de 20 a 100 Hz y los programas, de unas 10 a 24 sesiones.",
+    "9 de los 12 estudios encontraron una mejora significativa de la fuerza en el músculo tratado. Los 6 que usaron 40-50 Hz mostraron aumentos. Tres estudios no vieron cambios significativos, lo que el artículo atribuye en parte a la falta de grupo control. La estimulación dinámica, o la estática antes de entrenar fuerza o resistencia, pareció más eficaz que la estática sola.",
+    "Si se usa NMES en mayores, los datos apuntan a combinarla con movimiento o con entrenamiento posterior. La franja de 40-50 Hz es la que tiene resultados más constantes en esta revisión. Hay que contar con la molestia de la contracción, que los autores describen como importante. Ningún estudio probó el uso en casa.",
+    "La mayoría de los estudios tiene muestras pequeñas. Las poblaciones, los protocolos y las medidas son muy distintos entre sí. No se clasificó la fuerza inicial de los participantes. Hay pocos datos de mayores con sarcopenia que viven en la comunidad, por lo que se incluyeron grupos con enfermedades crónicas."
+   ]
+  },
+  {
+   "id": "puncion-seca-vs-electrolisis-aquiles-2026",
+   "seccion": "invasiva",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico",
+   "titulo": "Punción seca frente a electrólisis percutánea en la tendinopatía aquílea: ensayo clínico aleatorizado",
+   "titulo_original": "Effectiveness of Dry Needling Versus Percutaneous Electrolysis in Achilles Tendinopathy: A Randomized Clinical Trial",
+   "autores": "Delgado Álvarez S, Méndez Sánchez R, Polo Ferrero L, Rodríguez Fragua I, Loaiciga Espeleta C, González Raja R, Sánchez Milá Z, Velázquez Saornil J",
+   "revista": "Cureus",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13033277/",
+   "añadido": "2027-01-01",
+   "mini": "60 personas con tendinopatía aquílea completaron 4 sesiones semanales. La electrólisis ecoguiada en el tendón (350 μA, 1 min 20 s) mejoró más el dolor y la función que la punción seca del gemelo, con seguimiento de solo 1 mes.",
+   "claves": [
+    "Compara dos técnicas invasivas en la tendinopatía aquílea. Una es la punción seca de los puntos gatillo del gemelo. La otra es la electrólisis percutánea ecoguiada sobre el tendón de Aquiles. Mide dolor, umbral de dolor a la presión, dorsiflexión, calidad de vida (VISA-A) y función del pie y tobillo (FAAM).",
+    "Ensayo aleatorizado con evaluador ciego. Se aleatorizaron 68 personas y terminaron 60, 30 por grupo. Cada grupo recibió una sesión semanal durante 4 semanas. La electrólisis usó corriente galvánica de 350 μA durante 1 minuto y 20 segundos. Los dos grupos hicieron además estiramientos de gemelo (3 × 20 s) y excéntricos de talón (2 × 15 repeticiones).",
+    "La interacción entre grupo y tiempo fue significativa en todas las medidas. La electrólisis superó a la punción seca en dolor desde la semana 1 aproximadamente, y en el resto desde la semana 2. El artículo no da intervalos de confianza. Hubo 4 pérdidas por grupo, entre ellas 2 personas que no toleraron la punción y 1 que no toleró la electrólisis.",
+    "Con el mismo ejercicio en ambos grupos, tratar el propio tendón dio mejor resultado a corto plazo que tratar solo el gemelo. Da un protocolo concreto: 4 sesiones, una por semana, a 350 μA. No responde a si la electrólisis mejora al ejercicio solo, porque no hay un tercer grupo sin aguja.",
+    "Las dos técnicas se aplican en sitios distintos, músculo y tendón, así que no es una comparación directa de la misma zona. El seguimiento llega solo a 1 mes y los autores piden al menos 3. Un único fisioterapeuta hizo todos los tratamientos. El texto tiene datos que no cuadran: el resumen dice que la movilidad no cambió y los resultados dicen que subió con la electrólisis."
+   ]
+  },
+  {
+   "id": "puncion-seca-popliteo-ejercicio-artrosis-rodilla-2025",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico",
+   "titulo": "Punción seca del poplíteo más ejercicio en la artrosis de rodilla: ensayo clínico con seguimiento de 6 meses",
+   "titulo_original": "Effects of dry needling combined with exercise on knee osteoarthritis at 6 month follow up a randomized clinical trial",
+   "autores": "Agost-González A, Escobio-Prieto I, Cardero-Durán MÁ, Yáñez-Álvarez ÁR, Fernández-Morales C, Albornoz-Cabello M",
+   "revista": "Scientific Reports",
+   "anio": "2025",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12714805/",
+   "añadido": "2027-01-01",
+   "mini": "38 personas con artrosis de rodilla: 3 sesiones de punción seca del poplíteo más ejercicio redujeron más el dolor que el ejercicio con punción simulada. A los 6 meses la diferencia fue de 30 puntos en la escala VAS (IC 95%: 18,4 a 42,0).",
+   "claves": [
+    "Estudia si añadir punción seca del músculo poplíteo al ejercicio mejora la artrosis de rodilla. El grupo de comparación hace el mismo ejercicio con una punción simulada. Mide dolor, función, fuerza, movilidad, catastrofismo y miedo al movimiento.",
+    "Ensayo clínico aleatorizado con 38 personas: 18 con punción real y 20 con punción simulada. La edad media era de 49 años. El tratamiento duró 3 semanas, con 1 sesión de punción y 4 de ejercicio por semana. Se midió al terminar, a los 3 meses y a los 6 meses.",
+    "El dolor (VAS) mejoró más con la punción real: 30 puntos de diferencia a los 3 meses (IC 95%: 17,5 a 41,1) y a los 6 meses (IC 95%: 18,4 a 42,0). La función del WOMAC también fue mejor a los 6 meses, con 16,0 puntos (IC 95%: 7,9 a 23,9). La movilidad en flexión y extensión no cambió entre grupos (p = 0,60 y p = 0,85). El catastrofismo a los 6 meses tampoco fue distinto.",
+    "Apunta al poplíteo como músculo a explorar en la artrosis de rodilla con dolor. Tres sesiones de punción se sumaron a un programa de ejercicio de 4 días por semana. No se observaron efectos secundarios en el seguimiento. La punción se probó como añadido al ejercicio, no como sustituto.",
+    "La muestra es pequeña y los propios autores dicen que no permite conclusiones firmes. Los puntos gatillo se localizaron solo por palpación, sin ecografía. Dos personas se retiraron antes de empezar por inseguridad con la técnica. La edad media de 49 años es baja para la artrosis, así que cuesta aplicarlo a personas mayores."
+   ]
+  },
   {
    "id": "criterios-vuelta-lesion-muscular-futbol-2026",
    "seccion": "roturas",
