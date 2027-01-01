@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "riesgo-nueva-lesion-tras-rtp-bundesliga-2026",
+   "seccion": "roturas",
+   "subtema": "Riesgo de nueva lesión tras la vuelta (fútbol)",
+   "tipo": "Estudio epidemiológico descriptivo (datos prospectivos)",
+   "titulo": "Riesgo de nueva lesión tras volver a jugar después de una lesión muscular de la pierna en fútbol profesional masculino",
+   "titulo_original": "Subsequent Injury Risk After Return-to-Play From Lower-Extremity Muscle Injuries in Professional Male Football (Soccer)",
+   "autores": "Zhang G, Brink MS, Szymski D, Huber L, Krutsch W, Alt V, aus der Fünten K, Tröß T, Meyer T, Lemmink KAPM, Hecksteden A",
+   "revista": "Orthopaedic Journal of Sports Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13351198/",
+   "mini": "678 lesiones musculares en la 1.ª y 2.ª Bundesliga: tras una lesión aguda de aductores, el 39,3 % tuvo otra lesión sin contacto. El riesgo era el doble del basal justo al volver y bajó a la mitad en unas 4 semanas.",
+   "claves": [
+    "Estudia cómo cambia con los días el riesgo de una nueva lesión sin contacto después de volver a jugar. Incluye lesiones de isquiotibiales, cuádriceps, aductores y gemelo-sóleo. Separa las lesiones agudas de las de sobrecarga.",
+    "Datos prospectivos de clubes de la primera y segunda división alemanas, de la temporada 2022-23 a la 2024-25. Participaron 1.475 jugadores. De 1.640 lesiones, 678 eran de los cuatro grupos musculares: 374 agudas y 304 por sobrecarga. Se usaron curvas de Kaplan-Meier y una función de riesgo continua.",
+    "Tras lesión aguda hubo nueva lesión en 33 de 84 casos de aductores (39,3 %), 43 de 154 de isquiotibiales (27,9 %), 22 de 84 de cuádriceps (26,2 %) y 11 de 52 de pantorrilla (21,2 %). La diferencia entre músculos no fue significativa (p=0,08). En las de sobrecarga las cifras fueron parecidas, entre 27,2 % y 28,1 % (p=0,98). En la pantorrilla por sobrecarga el riesgo subió más tarde, con un pico hacia las 3 semanas y valores altos hasta cerca del día 50.",
+    "El alta no cierra el riesgo: las primeras semanas tras volver piden control de carga. En aductores agudos conviene vigilar sobre todo el primer mes. En sobrecarga de pantorrilla la vigilancia debería llegar al menos a los 50 días. Son inferencias a partir de las curvas, no de un programa probado en el estudio.",
+    "Es observacional y no permite hablar de causas. No se recogió la carga de entrenamiento y partidos ni el grado de la lesión. Los criterios de vuelta no eran iguales en todos los clubes. Las curvas de riesgo no se compararon con pruebas estadísticas y algunos grupos son pequeños. Solo vale para fútbol masculino de élite."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
+   "id": "tiempos-vuelta-deporte-futbol-metaanalisis-2026",
+   "seccion": "roturas",
+   "subtema": "Plazos de vuelta al deporte (fútbol)",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Tiempo de vuelta al deporte en futbolistas con lesiones de tejidos blandos de la pierna: revisión sistemática con metaanálisis",
+   "titulo_original": "Time to return to sports in football players recovering from lower limb soft tissue injuries: a systematic review with meta-analysis",
+   "autores": "Wagemans J, Ahmadi E, Taeymans J, Van Eetvelt J, Van Neylen G, Catteeuw P, Baur H, Vissers D",
+   "revista": "BMJ Open Sport & Exercise Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13141215/",
+   "mini": "Vuelta media al entrenamiento en isquiotibiales: 17,1 días en grado 1 y 23 días en grado 2. La vuelta al partido fue de 32 días en aductores y 69,1 en sóleo, con mucha incertidumbre en este último.",
+   "claves": [
+    "Calcula cuántos días tardan de media los futbolistas en volver tras una lesión sin contacto de la pierna. Distingue entre volver a entrenar y volver a competir. Cubre músculo, ligamento y tendón; aquí se resumen sobre todo los datos musculares.",
+    "Revisión sistemática con metaanálisis descriptivo, con búsqueda en 6 fuentes hasta marzo de 2026. Se cribaron 2.677 registros. El resumen habla de 39 estudios incluidos y el texto de 44. La mayoría eran jugadores de élite y solo 5 estudios incluían mujeres.",
+    "Isquiotibiales, vuelta a entrenar: grado 0, 8 días (IC 95% 2 a 13,9); grado 1, 17,1 (15,6 a 18,6); grado 2, 23 (22 a 24). Recto femoral: 15,6 días para entrenar y 27,4 (14,7 a 40,2) para competir. Aductores: 13,1 para entrenar y 32 (13 a 51) para competir. Sóleo: 69,1 días para competir (12,3 a 125,9), con 2 estudios y 36 jugadores.",
+    "Da plazos orientativos para explicar el pronóstico al deportista. Entre volver a entrenar y volver a competir pasan días o semanas, y conviene decirlo desde el principio. En isquiotibiales el grado cambia el plazo. Son medias: la decisión de alta debe basarse en criterios funcionales, no solo en el calendario.",
+    "La heterogeneidad es alta y cada estudio define la vuelta al deporte a su manera. No se describe bien la rehabilitación que se hizo. El artículo tiene cifras que no coinciden entre apartados, como el número de estudios y el intervalo del grado 3 de isquiotibiales, que por eso no se cita aquí. Hay pocos datos de mujeres y de aficionados."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
+   "id": "entrenamiento-sensoriomotor-cognitivo-parkinson-eca-2026",
+   "seccion": "neuro",
+   "subtema": "Parkinson (equilibrio y marcha)",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Efectos del entrenamiento sensoriomotor y cognitivo en el equilibrio y la marcha en la enfermedad de Parkinson idiopática: ensayo clínico aleatorizado",
+   "titulo_original": "Effects of sensorimotor–cognitive training on balance and gait in patients with idiopathic Parkinson’s disease: a randomized controlled trial",
+   "autores": "Seçkinoğulları Korkusuz B, Fil A, Korkusuz S, Özcan A, Yiğit Ö, Yalçın Çakmaklı G, Elibol B",
+   "revista": "Irish Journal of Medical Science",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342404/",
+   "mini": "40 personas con Parkinson: 24 sesiones en 8 semanas subieron el alcance funcional de 20,35 a 24,60 cm. La parte motora de la MDS-UPDRS bajó de 34,90 a 22,05; el control, en lista de espera, no recibió tratamiento añadido.",
+   "claves": [
+    "Estudia si un entrenamiento que mezcla trabajo sensorial, motor y cognitivo mejora el equilibrio y la marcha en Parkinson. Mide alcance funcional, índice dinámico de la marcha modificado, parte motora de la MDS-UPDRS y posturografía. También comprueba si el efecto se mantiene un mes después.",
+    "Ensayo aleatorizado con evaluadores cegados, hecho en 2024 y registrado como NCT06390163. Analiza 40 personas de 45 a 75 años, en estadio 2-3 de Hoehn y Yahr modificado, 20 por grupo. El grupo tratado hizo sesiones de 60 minutos, 3 por semana, durante 8 semanas. El control siguió con su vida habitual en lista de espera.",
+    "El alcance funcional pasó de 20,35 a 24,60 cm a las 8 semanas y quedó en 24,72 a las 12 (interacción p<0,001). El índice de la marcha subió de 42,70 a 52,75 y a 53,44 (p<0,001). La parte motora de la MDS-UPDRS bajó de 34,90 a 22,05 y se mantuvo (p<0,001). No cambiaron de forma significativa el control direccional ni la simetría del paso.",
+    "Apoya añadir tareas sensoriales y cognitivas al trabajo de equilibrio y marcha. La dosis es concreta: 3 horas por semana durante 8 semanas. La mejora seguía presente un mes después de acabar. El ensayo no dice si es mejor que una fisioterapia convencional con las mismas horas.",
+    "La muestra es pequeña. El control no recibió tratamiento, así que parte del efecto puede venir de la atención y del tiempo de ejercicio. El seguimiento tras acabar fue de solo un mes. No se separó por estadio de la enfermedad. El artículo no da intervalos de confianza y el resumen y una tabla no coinciden en un dato de posturografía."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
+   "id": "ejercicio-remoto-mayores-esclerosis-multiple-2026",
+   "seccion": "neuro",
+   "subtema": "Esclerosis múltiple (mayores, ejercicio a distancia)",
+   "tipo": "Ensayo clínico aleatorizado (análisis secundario)",
+   "titulo": "Ejercicio a distancia en personas mayores con esclerosis múltiple: efectos secundarios en cognición, síntomas y calidad de vida",
+   "titulo_original": "Randomized controlled trial of a remotely-delivered exercise training program in older adults with multiple sclerosis: Secondary effects on cognition, symptoms, and quality of life",
+   "autores": "Zheng P, DeJonge SR, DuBose NG, Kidwell-Chandler A, Martin TB, Huynh TLT, Motl RW",
+   "revista": "Multiple Sclerosis and Related Disorders",
+   "anio": "2026",
+   "fuente": "PMC (manuscrito de autor)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13325968/",
+   "mini": "51 personas con esclerosis múltiple, 16 semanas de ejercicio en casa por videollamada frente a estiramientos. El impacto de la fatiga bajó dentro del grupo de ejercicio (d=−0,65), pero no hubo diferencias significativas entre grupos.",
+   "claves": [
+    "Estudia si un programa de ejercicio en casa, guiado por videollamada, mejora la cognición, los síntomas y la calidad de vida. Se dirige a personas mayores con esclerosis múltiple y discapacidad moderada. Son resultados secundarios de un ensayo de fase Ib.",
+    "Ensayo aleatorizado con evaluadores cegados, registrado como NCT05930821. Se sortearon 51 personas: 26 a ejercicio y 25 a estiramientos. La edad media era de 60,5 años y el 78 % eran mujeres. El ejercicio fue de 3 días por semana durante 16 semanas: 10-30 minutos de marcha a 100 pasos por minuto o más, y 5-10 ejercicios con banda elástica, 1-2 series de 10-15 repeticiones.",
+    "No hubo interacción significativa entre grupo y tiempo en ninguna variable (p>0,05). Dentro del grupo de ejercicio mejoraron la atención en la prueba Flanker (d=0,48; p=0,043) y la velocidad de procesamiento (d=0,54; p=0,027). También el impacto total de la fatiga (d=−0,65; p=0,009) y los componentes físico y mental del SF-36 (d=0,53 y d=0,65). El grupo de estiramientos no cambió de forma significativa. Ansiedad, depresión y dolor no mejoraron.",
+    "Ofrece una pauta concreta y de bajo coste para casa: marcha a 100 pasos por minuto y bandas elásticas. Puede servir a pacientes con dificultad para desplazarse. No demuestra que sea mejor que estirar con el mismo seguimiento. Hace falta un ensayo mayor antes de prometer mejoras cognitivas.",
+    "La muestra es pequeña y hay pérdidas: se analizaron datos de 20 personas del grupo de ejercicio y 16 del control. Las mejoras son comparaciones antes-después, más débiles que una diferencia entre grupos. El análisis es secundario. No se sabe si el efecto dura más de 16 semanas. El artículo no da intervalos de confianza."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
    "id": "diatermia-capacitiva-pulsada-lumbalgia-2024",
    "seccion": "aft",
    "subtema": "Diatermia",
