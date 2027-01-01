@@ -5,6 +5,50 @@
  },
  "articulos": [
   {
+   "id": "rehabilitacion-fisica-criticos-metaanalisis-40-eca-2026",
+   "seccion": "uci",
+   "subtema": "Rehabilitación física y recuperación funcional",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Rehabilitación física y recuperación funcional en pacientes críticos: revisión sistemática y metaanálisis",
+   "titulo_original": "Systematic review and meta-analysis of physical rehabilitation on functional recovery in critically ill patients",
+   "autores": "Wang G, Li X, Fan L, Lin L, Yu Z, Fang Q, Lu W",
+   "revista": "Frontiers in Medicine",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13529707/",
+   "mini": "40 ensayos con 5.135 pacientes: la rehabilitación física redujo la debilidad adquirida en UCI (OR 0,62; IC 95% 0,43 a 0,87) y acortó la ventilación 1,32 días. La mortalidad no cambió.",
+   "claves": [
+    "Estudia qué aporta la rehabilitación física frente a la rehabilitación habitual en adultos críticos. La variable principal es la fuerza medida con la escala MRC. También analiza debilidad adquirida en UCI, función, calidad de vida, días de ventilación, estancia y mortalidad.",
+    "Revisión sistemática con metaanálisis de 40 ensayos aleatorizados y 5.135 pacientes, registrada en PROSPERO. Buscó en 4 bases hasta marzo de 2026. Los programas incluían movilización, cicloergómetro, electroestimulación y combinaciones. En la mayoría se empezó entre 24 y 96 horas después del ingreso en UCI.",
+    "La debilidad adquirida bajó: OR 0,62 (IC 95% 0,43 a 0,87) en 10 estudios, con certeza moderada. La ventilación mecánica se acortó 1,32 días (0,65 a 1,98) y la estancia en UCI 1,41 días (0,78 a 2,03). La fuerza MRC mejoró poco: DME 0,26 (0,05 a 0,46), y perdió la significación al quitar dos estudios. El índice de Barthel mejoró con DME 0,62 (0,21 a 1,03). La mortalidad no cambió: OR 0,93 (0,76 a 1,15).",
+    "Apoya empezar la rehabilitación en los primeros días de UCI para reducir debilidad y tiempo de ventilador. No hay que presentarla como una medida que baje la mortalidad. No señala qué modalidad, intensidad o dosis es la mejor. Los 6 minutos marcha y la fuerza de agarre no mejoraron de forma significativa.",
+    "Los programas, los pacientes y las dosis fueron muy distintos entre estudios. La certeza de la fuerza MRC es baja y su gráfico de embudo es asimétrico. La mayoría de ensayos son de un solo centro con muchos recursos. Apenas hay datos más allá de 6 meses."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
+   "id": "tres-programas-entrenamiento-inspiratorio-destete-dificil-2024",
+   "seccion": "uci",
+   "subtema": "Destete difícil (intensidad del entrenamiento inspiratorio)",
+   "tipo": "Ensayo clínico aleatorizado multicéntrico",
+   "titulo": "Tres programas de entrenamiento inspiratorio en pacientes intubados con destete difícil: ensayo clínico aleatorizado multicéntrico",
+   "titulo_original": "Impacts of three inspiratory muscle training programs on inspiratory muscles strength and endurance among intubated and mechanically ventilated patients with difficult weaning: a multicentre randomised controlled trial",
+   "autores": "Réginault T, Martinez Alejos R, Coueron R, Burle JF, Boyer A, Frison E, Vargas F",
+   "revista": "Journal of Intensive Care",
+   "anio": "2024",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11271199/",
+   "mini": "89 pacientes con destete difícil: la presión inspiratoria máxima subió 10,8 cmH2O con intensidad mixta, 6,7 con alta y 4,5 con baja. Las diferencias entre programas no fueron significativas.",
+   "claves": [
+    "Compara tres intensidades de entrenamiento inspiratorio en pacientes intubados con destete difícil: baja, alta y mixta. La variable principal es el cambio en la presión inspiratoria máxima (PIM). También mide resistencia, días de ventilación, éxito del destete, reintubación y seguridad.",
+    "Ensayo aleatorizado en 2 UCI francesas, Burdeos y Lyon, de octubre de 2016 a enero de 2020, registrado como NCT02855619. Se analizaron 89 pacientes: 43 en mixta, 23 en alta y 23 en baja. Todos entrenaban con dispositivo umbral dos veces al día, los 7 días de la semana. Alta: 4 series de 6 respiraciones con la mayor carga tolerada. Baja: 5 minutos al 30 % de la PIM. Mixta: 4 series, del 30 % al 60 % de la PIM.",
+    "La PIM subió 10,8 cmH2O con mixta, 6,7 con alta y 4,5 con baja. La diferencia ajustada entre baja y mixta fue de −6,59 (IC 97,5% −14,36 a 1,18; p=0,056). Entre alta y mixta fue de −3,52 (−11,57 a 4,53; p=0,321). El destete tuvo éxito en el 83,7 %, 82,6 % y 73,9 %, respectivamente. En 629 sesiones hubo 6 efectos adversos posiblemente relacionados, sobre todo bradicardias, 5 de ellos con intensidad baja.",
+    "Ningún programa demostró ser mejor, así que la intensidad puede ajustarse a la tolerancia del paciente. La mixta muestra una tendencia favorable, sin confirmar. Conviene vigilar la frecuencia cardiaca durante la sesión. Las cargas descritas sirven de referencia para programar con dispositivo umbral.",
+    "No hubo grupo sin entrenamiento, por lo que no demuestra que entrenar sea mejor que no hacerlo. Pacientes, fisioterapeutas y evaluadores conocían el grupo asignado. La muestra es heterogénea y pudo quedarse corta. No se midió la calidad de vida. El resumen y el texto no dan el mismo número de efectos adversos en el grupo de intensidad baja."
+   ],
+   "añadido": "2027-01-01"
+  },
+  {
    "id": "momento-inicio-rehabilitacion-tras-icp-eca-2026",
    "seccion": "cardio",
    "subtema": "Infarto tratado con angioplastia (momento de inicio)",
