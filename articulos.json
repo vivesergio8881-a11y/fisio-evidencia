@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "electrolisis-vs-pens-fascitis-plantar-militares-2026",
+   "seccion": "aft",
+   "subtema": "EPI",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Electrólisis percutánea o PENS en la fascitis plantar de militares",
+   "titulo_original": "Effectiveness of percutaneous electrolysis versus percutaneous electrical nerve stimulation in military personnel with plantar fasciitis: A randomized clinical trial",
+   "autores": "Vidal-Valverde LC, Pecos-Martín D, Almazán-Polo J, González-de-la-Flor Á, Canosa-Carro L, Abuín-Porras V, Muñoz-Fernández A, Mogedano-Cruz S, Romero Morales C",
+   "revista": "PLoS One",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885518/",
+   "mini": "67 militares: el dolor bajó de 7,47 a 3,44 con electrólisis y de 7,36 a 4,24 con PENS en 4 semanas, ambas con excéntricos. La diferencia ajustada fue de 0,82 puntos a favor de la electrólisis (IC 95 % 0,24 a 1,41), pero la interacción grupo por tiempo no fue significativa (p = 0,056).",
+   "claves": [
+    "Compara dos técnicas ecoguiadas o percutáneas añadidas a ejercicio excéntrico en la fascitis plantar. Una es la electrólisis percutánea sobre la fascia y la otra la estimulación percutánea (PENS) del nervio tibial. Mide dolor, grosor de la fascia, tendón de Aquiles y flexibilidad del tobillo.",
+    "Ensayo aleatorizado en un hospital militar de Lima con 67 pacientes analizados: 34 con electrólisis y 33 con PENS. La electrólisis usó 300 µA durante 40 segundos, 2 veces por semana durante 4 semanas. El PENS usó 4 Hz y 250 µs durante 25 minutos, con la misma frecuencia semanal. Todos hicieron excéntricos diarios, 3 series de 8.",
+    "A 1 mes de seguimiento el dolor fue de 2,97 con electrólisis y 3,64 con PENS. La fascia pasó de 5,34 a 4,36 mm con electrólisis y de 5,30 a 4,70 mm con PENS (diferencia ajustada -0,36 mm; IC 95 % -0,48 a -0,24). La flexibilidad del tobillo mejoró en ambos grupos sin diferencias. El grosor del Aquiles tampoco difirió.",
+    "Las dos técnicas acompañan una mejora clara del dolor junto al ejercicio excéntrico. La ventaja de la electrólisis es menor de 1 punto sobre 10, así que pesan también la tolerancia y la experiencia del fisioterapeuta. Los autores tratan sus resultados como punto de partida, no como prueba definitiva.",
+    "No hubo un grupo solo con ejercicio, así que no se sabe cuánto aporta cada técnica. El tamaño de muestra no se calculó antes. De los 67 pacientes, 64 eran hombres militares de un solo centro. El seguimiento fue de 1 mes y los efectos adversos no se registraron de forma sistemática."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "microcorrientes-postoperatorio-manguito-rotador-2021",
+   "seccion": "aft",
+   "subtema": "Microcorrientes",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Microcorrientes en el postoperatorio temprano del manguito rotador",
+   "titulo_original": "Effect of Microcurrent Stimulation on Pain, Shoulder Function, and Grip Strength in Early Post-Operative Phase after Rotator Cuff Repair",
+   "autores": "Yi D, Lim H, Yim J",
+   "revista": "Medicina",
+   "anio": "2021",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/1648-9144/57/5/491",
+   "mini": "28 pacientes operados del supraespinoso: el dolor bajó 4,86 puntos con microcorrientes y 4,29 con simulado en 4 semanas (p = 0,039). La diferencia entre grupos fue de unos 0,6 puntos sobre 10.",
+   "claves": [
+    "Estudia si las microcorrientes añadidas a la fisioterapia mejoran el dolor y la función tras reparar el manguito rotador. Los pacientes estaban a 1 o 2 semanas de una reparación artroscópica del supraespinoso. Mide dolor, función del hombro, movilidad y fuerza de agarre.",
+    "Ensayo aleatorizado simple ciego con 28 pacientes ingresados, 14 por grupo. Ambos recibieron frío 15 minutos y ejercicio manual sin dolor 15 minutos, 3 veces por semana durante 4 semanas. El grupo experimental sumó 15 minutos de microcorrientes con dos electrodos junto a la zona operada. El control llevó el mismo montaje sin corriente.",
+    "El dolor pasó de 7,21 a 2,35 con microcorrientes y de 7,50 a 3,21 con simulado. La fuerza de agarre subió 3,43 y 2,36 (p = 0,036). La flexión llegó a 121,36° y 112,00° (p = 0,031), y la abducción a 118,36° y 108,29° (p = 0,006). La prueba simple de hombro también favoreció a las microcorrientes (p = 0,035).",
+    "Las microcorrientes pueden ser un complemento en el postoperatorio temprano, cuando la carga activa está limitada. La mayor parte de la mejora también apareció con el simulado, así que el peso sigue en la fisioterapia y la evolución natural. La ganancia en dolor es pequeña.",
+    "La muestra es muy pequeña y no hay seguimiento tras las 4 semanas. No se controló la medicación. La intensidad de la corriente está mal descrita: el artículo la da en Hz, así que la dosis no se puede reproducir. Algunas cifras de las tablas no cuadran entre sí."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "fiabilidad-elastografia-esternocleidomastoideo-2026",
+   "seccion": "ecografia",
+   "subtema": "Elastografía",
+   "tipo": "Estudio de fiabilidad",
+   "titulo": "Fiabilidad de la elastografía del esternocleidomastoideo con examinador novel y experto",
+   "titulo_original": "Reliability of Sternocleidomastoid Muscle Stiffness Assessment Using Shear-Wave Elastography Under a Standardized Protocol with Novice and Experienced Examiners: An Intra- and Inter-Examiner Reliability Study",
+   "autores": "Monclús-Díez G, Sánchez-Jorge S, Buffet-García J, López-Redondo M, Vicente-Campos D, Varol U, Ortega-Santiago R, Valera-Calero JA",
+   "revista": "Medicina",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12941568/",
+   "mini": "25 adultos sin dolor: la fiabilidad de un mismo examinador fue excelente (CCI 0,929 a 0,936). Entre experto y novel bajó a 0,858 en kPa y 0,770 en m/s con una sola medida.",
+   "claves": [
+    "Evalúa si la rigidez del esternocleidomastoideo se puede medir de forma repetible con elastografía de onda de corte. Compara un examinador con más de 10 años de experiencia y otro con menos de 20 horas de formación. Da también el error de medida y el cambio mínimo detectable.",
+    "Estudio de fiabilidad con 25 adultos sin dolor cervical, edad media de 21,7 años y 200 imágenes de ambos lados. Se midió en supino, con el cuello relajado y la sonda paralela a las fibras. El punto fue la mitad de la distancia entre la mastoides y la inserción esternal. Los dos examinadores hicieron antes 2 horas de entrenamiento conjunto.",
+    "En un mismo examinador, el cambio mínimo detectable fue de unos 15 a 16 kPa y 0,60 m/s. Entre examinadores, con una medida, fue de 23,6 kPa y 1,24 m/s. Con la media de dos medidas el CCI subió a 0,870 y 0,791, y el cambio detectable bajó a 20,5 kPa y 1,10 m/s. No hubo diferencias medias significativas entre ellos.",
+    "Para seguir a un paciente conviene que mida siempre la misma persona. Promediar dos imágenes mejora algo la precisión. Un cambio menor de unos 16 kPa con el mismo examinador puede ser error de medida. Un examinador novel puede obtener datos válidos si sigue un protocolo estricto.",
+    "Son adultos jóvenes y sin dolor, así que falta comprobarlo en cervicalgia y en mayores. Solo se midió un punto, en supino y con un único ecógrafo. Todas las medidas se hicieron en la misma sesión. No se sabe cuánto varía de un día a otro."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "elastografia-recto-femoral-posicion-contraccion-2026",
+   "seccion": "ecografia",
+   "subtema": "Elastografía",
+   "tipo": "Estudio transversal y de fiabilidad",
+   "titulo": "Elastografía del recto femoral: cuánto influyen la posición y la contracción",
+   "titulo_original": "Shear wave elastography for assessing rectus femoris stiffness: a study on the interaction and reliability of body position and contraction state",
+   "autores": "Wang Y, Wang T, Liu X, Liu X, Li L, Ge H",
+   "revista": "Frontiers in Bioengineering and Biotechnology",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891165/",
+   "mini": "46 adultos sanos: la velocidad de onda del recto femoral subió un 45,9 % sentado con 5 kg en el tobillo frente a la relajación. La posición y la contracción cambiaron el resultado (ambas p < 0,001), con CCI de 0,80 a 0,85 para el mismo observador.",
+   "claves": [
+    "Estudia cómo cambian las medidas de rigidez del recto femoral según la postura y el grado de contracción. Usa elastografía de onda de corte, que mide la velocidad de la onda en el músculo. También comprueba la fiabilidad de un mismo observador y entre dos observadores.",
+    "Estudio transversal con 46 voluntarios sanos de 21 a 45 años. En supino se midió en relajación, flexión plantar y flexión dorsal. Sentado se midió en relajación, con la pierna elevada y con 5 kg en el tobillo. Se promediaron tres medidas por estado. La fiabilidad entre observadores se probó en 20 participantes.",
+    "Frente a la relajación, la velocidad subió un 16,7 % con flexión plantar, un 25,4 % con flexión dorsal, un 21,3 % con la pierna elevada y un 45,9 % con 5 kg. Hubo interacción entre posición y contracción (p < 0,001). El CCI entre observadores fue de 0,95 a 0,97. Con la pierna elevada y con carga sus intervalos fueron muy amplios, desde 0,41 y 0,43.",
+    "Para comparar la rigidez del cuádriceps entre visitas hay que repetir la misma postura y el mismo estado de contracción. Medir un día en supino y otro sentado puede parecer un cambio clínico que no existe. El músculo relajado es la condición con fiabilidad más estable entre observadores.",
+    "La muestra es joven y con mayoría de mujeres, sin pacientes. No se registró electromiografía ni fuerza, así que la intensidad de la contracción no está verificada. El artículo tiene datos que no cuadran: el reparto por sexos y las velocidades medias cambian entre apartados."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
    "id": "laser-alta-intensidad-vs-ondas-choque-codo-metaanalisis-2026",
    "seccion": "tendinopatias",
    "subtema": "Epicondilalgia lateral",
