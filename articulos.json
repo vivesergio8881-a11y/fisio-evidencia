@@ -1,9 +1,97 @@
 {
  "meta": {
-  "ultima": "2027-01-01",
-  "proxima": "2027-01-02"
+  "ultima": "2027-01-02",
+  "proxima": "2027-01-03"
  },
  "articulos": [
+  {
+   "id": "tens-dolor-pelvico-mujeres-revision-2026",
+   "seccion": "electroterapia",
+   "subtema": "TENS",
+   "tipo": "Revisión sistemática",
+   "titulo": "TENS para el dolor pélvico en mujeres: revisión sistemática",
+   "titulo_original": "Effectiveness of transcutaneous electrical nerve stimulation for pelvic pain in women: a systematic review",
+   "autores": "Ronconi G, Calciano R, Gullo G, Vitale A, Rampulla E, Cutaia A, Fusco A, Lama E, Conti E, Billone V, Ferrara PE",
+   "revista": "Przegląd Menopauzalny (Menopause Review)",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13371684/",
+   "mini": "4 ensayos con 281 participantes analizadas: el TENS redujo el dolor en dismenorrea primaria y vestibulodinia. En un ensayo el dolor menstrual bajó un 53 % (p < 0,0001), pero en otro el ciclo de control con antiinflamatorio bajó más que los ciclos con TENS.",
+   "claves": [
+    "Revisa si el TENS reduce el dolor pélvico en mujeres. Tres de los ensayos tratan la dismenorrea primaria y uno la vestibulodinia. También recoge función sexual, uso de analgésicos y suelo pélvico cuando los ensayos lo miden.",
+    "Revisión sistemática de ensayos aleatorizados con búsqueda en PubMed y ClinicalTrials.gov. Incluye 4 ensayos y 281 participantes analizadas, con edades medias de 17 a 31 años. No hace metaanálisis. Los parámetros van de 50 a 100 Hz en dismenorrea, con sesiones de 20 a 90 minutos. En vestibulodinia se usó TENS intravaginal en casa, 3 veces por semana durante 120 días.",
+    "En un ensayo cruzado frente a simulado, el dolor menstrual bajó un 53 % y el uso de analgésicos un 93 %. En otro, el dolor bajó 2,10 y 2,19 puntos con TENS de una y dos unidades, y 3,52 puntos en el ciclo de control con antiinflamatorio. En ese ensayo las dosis de antiinflamatorio fueron menores con TENS: 1,5 y 1,1 frente a 3,5 (p = 0,004). En vestibulodinia mejoraron el ardor (p = 0,003) y el dolor con las relaciones (p = 0,01), sin cambios significativos en función sexual.",
+    "El TENS de alta frecuencia es una opción para aliviar el síntoma en la dismenorrea y puede reducir la toma de antiinflamatorios. Los autores lo plantean como tratamiento sintomático, no como rehabilitación completa. No hay base para prometer mejoras en función sexual o de suelo pélvico.",
+    "Son pocos ensayos, pequeños y con parámetros y colocación de electrodos distintos. No hay intervalos de confianza ni efecto combinado. Uno de los ensayos no da valores numéricos y dos tienen riesgo alto de sesgo de detección. La seguridad no se analizó de forma sistemática."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "nmes-vs-magnetica-cuadriceps-artroscopia-rodilla-2027",
+   "seccion": "electroterapia",
+   "subtema": "NMES",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Estimulación eléctrica o magnética del cuádriceps tras artroscopia de rodilla",
+   "titulo_original": "Comparison of Electrical and Magnetic Stimulation Combined with Outpatient Rehabilitation on Quadriceps Femoris Strength, Cross-Sectional Area, and Echogenicity After Arthroscopic Knee Surgery: A Randomized Controlled Trial",
+   "autores": "Repečkaitė G, Kubilius R, Rutkauskas S, Pacevičiūtė A, Bileviciute-Ljungar I",
+   "revista": "Medicina",
+   "anio": "2027",
+   "fuente": "MDPI (acceso libre)",
+   "url": "https://www.mdpi.com/1648-9144/63/1/64",
+   "mini": "75 pacientes: la fuerza subió 11,8 kgf con NMES, 11,5 con magnética y 6,7 con rehabilitación sola (p = 0,006 sin ajustar). Al ajustar por edad, sexo y valor inicial, la ventaja dejó de ser significativa: 2,47 kgf con NMES (IC 95 % -1,54 a 6,48).",
+   "claves": [
+    "Compara añadir NMES o estimulación magnética periférica a la rehabilitación ambulatoria tras cirugía artroscópica de rodilla. Mide fuerza del cuádriceps, área de sección y ecogenicidad muscular. Los pacientes tenían reparación de menisco, reconstrucción del cruzado anterior o ambas.",
+    "Ensayo aleatorizado de un centro con tres grupos: magnética (24), NMES (27) y control (24). Ambas estimulaciones se aplicaron 20 minutos en 14 sesiones. La NMES usó corriente de 4 kHz modulada a 50 Hz, con 8 segundos de contracción y 10 de descanso. La magnética usó 10 Hz, con 5 segundos de trabajo y 5 de descanso.",
+    "La fuerza aumentó en los tres grupos (p < 0,001). Tras el ajuste, la diferencia frente al control fue de 2,17 kgf con magnética (IC 95 % -1,80 a 6,14) y de 2,47 kgf con NMES (-1,54 a 6,48). Entre las dos estimulaciones la diferencia fue de -0,30 kgf (-3,96 a 3,35). No hubo diferencias ajustadas en área muscular y los cambios de ecogenicidad fueron pequeños e inconsistentes.",
+    "La rehabilitación sola ya mejora la fuerza, y el añadido de la estimulación no queda demostrado en este ensayo. La magnética no superó a la NMES, aunque el estudio no permite decir que sean equivalentes. Conviene registrar la intensidad y la contracción conseguida, dos datos que aquí faltan.",
+    "No hubo grupo simulado y la asignación no estaba oculta. La evaluadora conocía el grupo de cada paciente. La muestra es pequeña, con cirugías distintas y seguimiento corto. Algunos análisis se añadieron durante la revisión del artículo."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "puncion-profunda-vs-superficial-trapecio-eco-emg-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca profunda o superficial en el dolor cervical: ecografía y electromiografía",
+   "titulo_original": "Ultrasonographic and Electromyographic Evaluation of the Effects of Deep Versus Superficial Dry Needling on Myofascial Trigger Points in Patients with Neck Pain: A Triple-Blind Randomized Clinical Trial",
+   "autores": "Alhakami AM, Algazwi DAR, Al-Awjami MH, Elsayed WH, Alshami AM",
+   "revista": "Biosensors",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702262/",
+   "mini": "44 pacientes: el dolor bajó 3,35 cm con punción profunda y 3,08 cm con superficial a las 2 semanas, sin diferencia entre técnicas (p = 0,685). La profunda causó más sangrado: 36,4 % frente a 0 %.",
+   "claves": [
+    "Compara la punción seca profunda y la superficial en puntos gatillo activos del trapecio superior. Mide dolor y discapacidad cervical. Añade ecografía (rigidez, grosor y flujo) y electromiografía de superficie.",
+    "Ensayo aleatorizado de dos grupos con 44 adultos con dolor cervical inespecífico, 22 por grupo. Cada uno recibió 4 sesiones en 2 semanas. La profunda usó aguja de 50 mm y la superficial de 13 mm, ambas con 3 a 5 entradas rápidas. Se evaluó a las 2 y a las 6 semanas.",
+    "La diferencia de dolor entre grupos fue de -0,27 cm a las 2 semanas (IC 95 % -1,60 a 1,06) y de 0,26 cm a las 6 (-1,17 a 1,69). La discapacidad mejoró 5,4 puntos con profunda y 5,0 con superficial a las 2 semanas, sobre 50. Rigidez, grosor y flujo no difirieron. Solo la actividad muscular en contracción a las 6 semanas favoreció a la profunda (p = 0,039), sin corregir por comparaciones múltiples.",
+    "Si el paciente tolera mal la punción profunda, la superficial es una alternativa razonable: la mejora clínica fue similar en este ensayo. El dolor durante la punción apareció en el 77,3 % con profunda y en el 40,9 % con superficial. El dolor posterior, en el 63,6 % y el 27,3 %. Son datos útiles para informar antes de tratar.",
+    "No hubo grupo simulado ni sin tratamiento, así que la mejora no se puede atribuir solo a la aguja. No se diseñó para demostrar equivalencia. La profundidad real de la superficial no se comprobó. El terapeuta no estaba cegado y los resultados solo valen para el trapecio superior."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "puncion-seca-subescapular-hombro-congelado-2026",
+   "seccion": "invasiva",
+   "subtema": "Punción seca",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Punción seca del subescapular en el hombro congelado",
+   "titulo_original": "Dry Needling of the Subscapularis Muscle to Improve Clinical Outcomes in Patients With Frozen Shoulder: A Single-Blinded Randomized Controlled Trial",
+   "autores": "Momenzadeh A, Adigozali H, Ahadi J, Oskouei AE, Jahanjoo F, Dommerholt J",
+   "revista": "Pain Research & Management",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13920460/",
+   "mini": "40 pacientes: añadir 3 sesiones de punción seca del subescapular a la fisioterapia dio 9,4° más de flexión (IC 95 % 3,44 a 15,36) y 1,1 cm menos de dolor (0,18 a 2,02). La rotación externa no mejoró de forma significativa (p = 0,079).",
+   "claves": [
+    "Estudia si pinchar el subescapular aporta algo a la fisioterapia en el hombro congelado en fase crónica. Todos los pacientes tenían un punto gatillo en ese músculo. La variable principal es la movilidad activa del hombro. También mide dolor, umbral de dolor a la presión y discapacidad (DASH).",
+    "Ensayo aleatorizado con 40 adultos de 35 a 65 años, 20 por grupo. Ambos grupos hicieron 10 sesiones en 4 semanas con TENS, ultrasonido, calor, deslizamientos articulares y ejercicios. El grupo de intervención añadió punción en las sesiones 3, 6 y 9, por vía axilar. Solo estaban cegados el evaluador y el analista.",
+    "Frente al control, la flexión mejoró 9,40° más, la abducción 5,50° (IC 95 % 0,53 a 10,47) y la rotación interna 6,60° (2,93 a 10,27). La rotación externa mejoró 3,35° (-0,40 a 7,10), sin significación en el modelo principal. El dolor bajó 1,10 cm más y el DASH 5,05 puntos más (1,07 a 9,03). El umbral de presión subió 0,89 kg/cm² más.",
+    "La punción del subescapular puede añadirse a un programa de movilidad y ejercicio cuando hay un punto gatillo doloroso. La ganancia en DASH es de unos 5 puntos, un cambio modesto. Los dos grupos mejoraron mucho: la flexión subió 49,65° con punción y 33,90° sin ella.",
+    "La muestra es pequeña y no hubo punción simulada, por lo que el efecto placebo no se descarta. No hay seguimiento a largo plazo. Solo se trató el punto más sensible y por una única vía. Uno de los autores declara vínculos con una empresa de formación en punción seca y derechos de libros sobre el tema."
+   ],
+   "añadido": "2027-01-02"
+  },
   {
    "id": "rehabilitacion-fisica-criticos-metaanalisis-40-eca-2026",
    "seccion": "uci",
