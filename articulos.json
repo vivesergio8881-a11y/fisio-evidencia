@@ -5,6 +5,94 @@
  },
  "articulos": [
   {
+   "id": "laser-alta-intensidad-vs-ondas-choque-codo-metaanalisis-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Epicondilalgia lateral",
+   "tipo": "Revisión sistemática y metaanálisis",
+   "titulo": "Láser de alta intensidad frente a ondas de choque en la tendinopatía lateral de codo",
+   "titulo_original": "High-Intensity Laser Therapy Versus Extracorporeal Shockwave Therapy for Lateral Elbow Tendinopathy: A Systematic Review and Meta-Analysis",
+   "autores": "Wu PC, Liu DH, Cheng YS, Lin CS, Yang FA",
+   "revista": "Bioengineering",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938723/",
+   "mini": "4 ensayos con 169 pacientes: el láser de alta intensidad mejoró más la función que las ondas de choque entre 1 y 3 meses (DME -0,50; IC 95 % -0,94 a -0,06). En dolor, fuerza de agarre y grosor del tendón no hubo diferencias.",
+   "claves": [
+    "Compara dos tratamientos físicos para la tendinopatía lateral de codo: láser de alta intensidad y ondas de choque. Analiza dolor en reposo y en actividad, función del miembro superior, fuerza de agarre y grosor del tendón. Separa el corto plazo (menos de 1 mes) del medio plazo (1 a 3 meses).",
+    "Revisión sistemática con metaanálisis de ensayos aleatorizados. Buscó en PubMed, Cochrane y Embase hasta el 23 de junio de 2025. Incluye 4 ensayos y 169 pacientes: 84 con láser y 85 con ondas de choque. La certeza se valoró con GRADE.",
+    "La función favoreció al láser a corto plazo (DME -0,42; IC 95 % -0,73 a -0,12) y a medio plazo (-0,50; -0,94 a -0,06). El dolor en actividad no difirió: -0,38 (-1,05 a 0,29) y -0,73 (-1,65 a 0,19). La fuerza de agarre tampoco: 0,24 y 0,20, con intervalos que cruzan el cero. El grosor del tendón fue prácticamente igual.",
+    "Ninguno de los dos equipos es claramente mejor para el dolor. Si la clínica tiene ambos, la función inclina algo la balanza hacia el láser, con certeza moderada. El estudio no compara con ejercicio, así que no sirve para sustituir el programa de carga.",
+    "Son solo 4 ensayos pequeños. La certeza para el dolor es baja, con resultados muy distintos entre estudios y falta de cegamiento. Las dosis variaron mucho. No hay datos más allá de 3 meses."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "entrenamiento-tendon-aquiles-metaanalisis-red-2026",
+   "seccion": "tendinopatias",
+   "subtema": "Aquiles",
+   "tipo": "Revisión sistemática y metaanálisis en red",
+   "titulo": "Qué tipo de ejercicio cambia más el tendón de Aquiles: metaanálisis en red en adultos sanos",
+   "titulo_original": "The effect of exercise training modalities on the morphological and mechanical properties of the achilles tendon: a systematic review and network meta-analysis",
+   "autores": "Fu B, Qian Y, Wang Y, Fang J, Gu Y, Zhang X",
+   "revista": "Frontiers in Sports and Active Living",
+   "anio": "2026",
+   "fuente": "Frontiers (acceso libre)",
+   "url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1782503/full",
+   "mini": "49 estudios en adultos sanos: los isométricos de flexión plantar a largo plazo aumentaron la rigidez del tendón de Aquiles (DME 1,07; IC 95 % 0,40 a 1,74). Los estiramientos aportaron un beneficio mínimo.",
+   "claves": [
+    "Compara cómo distintos ejercicios modifican la forma y la mecánica del tendón de Aquiles. Mide área de sección, longitud, elongación, fuerza, tensión y rigidez. Los participantes eran adultos sanos de 18 a 55 años, no pacientes con tendinopatía.",
+    "Revisión sistemática con metaanálisis en red y búsqueda hasta el 18 de febrero de 2025. Incluye 49 estudios y 1.388 participantes, según los resultados del artículo. Agrupa estiramientos, reeducación de la marcha, fuerza, resistencia y programas combinados. Las intervenciones duraban al menos 4 semanas, o 3 en los estiramientos.",
+    "En rigidez destacaron los isométricos de flexión plantar a largo plazo (DME 1,07 en 3 estudios) y los saltos pliométricos a corto plazo (0,65; IC 95 % 0,12 a 1,18, en 5 estudios). La restricción de flujo con carga baja dio 1,04 (0,06 a 2,02), con un solo estudio. En área de sección, los saltos a corto plazo dieron 1,33 (0,18 a 2,49), también con un solo estudio.",
+    "Apoya usar carga progresiva y suficiente cuando se busca adaptar el tendón, con isométricos de flexión plantar como opción con respaldo. Los estiramientos por sí solos no bastan para ese objetivo. Es una referencia para prevención y preparación física. En tendinopatía hay que aplicarlo con cautela, porque no se estudió a pacientes ni se midió dolor.",
+    "Las poblaciones y los programas son muy distintos y casi todos los ensayos tienen menos de 50 participantes. Varias posiciones altas de la clasificación dependen de un único estudio. No se informa de certeza GRADE ni de efectos sobre función. Los autores lo presentan como base para nuevas hipótesis."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "control-motor-lumbar-mas-fuerza-cadera-lumbalgia-2026",
+   "seccion": "ejercicio",
+   "subtema": "Lumbar",
+   "tipo": "Ensayo clínico aleatorizado",
+   "titulo": "Control motor lumbar con o sin fuerza de cadera en la lumbalgia crónica",
+   "titulo_original": "Effects of a Combined Lumbar Motor Control and Hip Strengthening Program on Pain and Function in Chronic Non-Specific Low Back Pain: A Randomized Clinical Trial",
+   "autores": "Rodríguez-López M, Losada-Baz L, Arias-Gómez FA, Cigarroa I, Marzetti E, Arroyo-Fernández R, Bravo-Esteban E",
+   "revista": "Sports",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13709891/",
+   "mini": "54 pacientes: el dolor bajó 15 mm en los dos grupos tras 8 semanas. Añadir fuerza de glúteos no superó al control motor lumbar solo (diferencia -11,03 mm; IC 95 % -26,73 a 4,67; p = 0,165).",
+   "claves": [
+    "Estudia si sumar ejercicios de fuerza de cadera a un programa de control motor lumbar mejora más el dolor y la discapacidad. Los pacientes tenían lumbalgia crónica inespecífica de más de 3 meses. El dolor se midió con escala visual de 100 mm y la discapacidad con el índice de Oswestry.",
+    "Ensayo aleatorizado con 54 pacientes, 27 por grupo, sin abandonos. Hicieron 24 sesiones supervisadas de 1 hora, 3 por semana durante 8 semanas. El grupo experimental añadió siete ejercicios de glúteo mayor y medio con banda elástica entre las semanas 4 y 8. El control hizo 2 series más de ejercicios lumbares para igualar el volumen.",
+    "El dolor bajó 15 mm en ambos grupos (p = 0,01 y p = 0,03). El Oswestry bajó 5 puntos con cadera y 4 sin ella, con una diferencia de -3,41 (IC 95 % -11,13 a 4,32). Mejoraron al menos 15 mm de dolor el 55,6 % y el 51,9 %. Ninguna diferencia entre grupos fue significativa.",
+    "Los dos programas sirven para reducir el dolor, así que se puede elegir según preferencia y tolerancia del paciente. Añadir glúteos no empeora, pero tampoco aporta una ventaja demostrada a igual volumen. La mejora de discapacidad quedó por debajo del cambio relevante de 6,4 puntos.",
+    "No hubo seguimiento: se midió 48 horas después de la última sesión. Pacientes y fisioterapeuta no estaban cegados. No se registró la medicación ni los hábitos de ejercicio previos. Los intervalos de confianza son amplios y no descartan una diferencia real."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
+   "id": "estenosis-lumbar-gravedad-respuesta-ejercicio-2026",
+   "seccion": "ejercicio",
+   "subtema": "Lumbar",
+   "tipo": "Análisis secundario de ensayo de un solo grupo",
+   "titulo": "La gravedad de la estenosis lumbar no cambia la respuesta al ejercicio",
+   "titulo_original": "Severity of structural lumbar spinal stenosis does not impact responsiveness to exercise-based rehabilitation",
+   "autores": "Shahidi B, Zavareh A, Richards C, Taitano L, Raiszadeh K",
+   "revista": "Physical Therapy",
+   "anio": "2026",
+   "fuente": "PMC (acceso libre)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13613343/",
+   "mini": "1.336 pacientes con estenosis lumbar: el dolor bajó 26,6 puntos sobre 100 tras un programa de ejercicio de unos 3 meses. No hubo diferencias entre estenosis leve, moderada y grave (p > 0,49).",
+   "claves": [
+    "Analiza si la gravedad de la estenosis lumbar en la imagen condiciona la respuesta al ejercicio. Compara pacientes con estenosis leve, moderada y grave según el informe radiológico. Mide discapacidad, objetivos del paciente, dolor, fuerza extensora y uso de opioides.",
+    "Análisis retrospectivo de un ensayo de un solo grupo, sin control. De 1.806 pacientes se analizaron 1.336: 19,3 % con estenosis leve, 36,6 % moderada y 44,1 % grave. El programa se basó en extensión lumbar resistida en máquina, desde el 60 % de la fuerza máxima y 15 a 20 repeticiones. La media fue de unas 13 visitas en 92 días.",
+    "El dolor bajó 26,6 puntos y el Oswestry 5,1 puntos (ambos p < 0,001). La fuerza extensora subió un 35,1 %. El 16 % mejoró al menos la mitad de su discapacidad. El 11,5 % dejó los opioides. Los resultados fueron similares en los tres niveles de gravedad.",
+    "Una imagen de estenosis grave no es motivo para descartar el ejercicio como tratamiento. El programa puede plantearse igual que en casos leves, ajustando la carga a la tolerancia. Conviene explicar que el dolor mejora más que la discapacidad: esta no alcanzó el cambio mínimo relevante.",
+    "Sin grupo control no se puede separar el efecto del ejercicio de la evolución natural. Se excluyó a quienes hicieron menos de 3 visitas. Faltan datos de discapacidad y fuerza en una parte importante de la muestra. La gravedad salió de informes con escalas distintas. Un autor es director médico de la empresa que aplica el programa."
+   ],
+   "añadido": "2027-01-02"
+  },
+  {
    "id": "tens-dolor-pelvico-mujeres-revision-2026",
    "seccion": "electroterapia",
    "subtema": "TENS",
